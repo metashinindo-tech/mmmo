@@ -1,0 +1,156 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_ready:bandit_den"
+      ],
+      "node": "bandit_den_done"
+    },
+    {
+      "when": [
+        "quest_active:bandit_den"
+      ],
+      "node": "bandit_den_wait"
+    },
+    {
+      "when": [
+        "quest_active:stolen_molds"
+      ],
+      "node": "stolen_molds_wait"
+    },
+    {
+      "when": [
+        "quest_active:calm_caravan_guard"
+      ],
+      "node": "calm_caravan_guard_wait"
+    },
+    {
+      "when": [
+        "quest_active:calm_dig_raid"
+      ],
+      "node": "calm_dig_raid_wait"
+    },
+    {
+      "when": [
+        "quest_can:bandit_den"
+      ],
+      "node": "bandit_den_brief"
+    },
+    {
+      "when": [
+        "quest_can:stolen_molds"
+      ],
+      "node": "stolen_molds_brief"
+    },
+    {
+      "when": [
+        "quest_can:calm_caravan_guard"
+      ],
+      "node": "calm_caravan_guard_brief"
+    },
+    {
+      "when": [
+        "quest_can:calm_dig_raid"
+      ],
+      "node": "calm_dig_raid_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "bandit_den_done": {
+      "text": "dialogue.mmmo.tariq.bandit_den_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tariq.bandit_den_done.c0",
+          "do": [
+            "complete:bandit_den"
+          ],
+          "next": "bandit_den_thanks"
+        }
+      ]
+    },
+    "bandit_den_thanks": {
+      "text": "dialogue.mmmo.tariq.bandit_den_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tariq.bandit_den_thanks.c0",
+          "next": "stolen_molds_brief"
+        }
+      ]
+    },
+    "bandit_den_wait": {
+      "text": "dialogue.mmmo.tariq.bandit_den_wait"
+    },
+    "stolen_molds_wait": {
+      "text": "dialogue.mmmo.tariq.stolen_molds_wait"
+    },
+    "calm_caravan_guard_wait": {
+      "text": "dialogue.mmmo.tariq.calm_caravan_guard_wait"
+    },
+    "calm_dig_raid_wait": {
+      "text": "dialogue.mmmo.tariq.calm_dig_raid_wait"
+    },
+    "bandit_den_brief": {
+      "text": "dialogue.mmmo.tariq.bandit_den_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tariq.bandit_den_brief.c0",
+          "do": [
+            "accept:bandit_den"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tariq.bandit_den_brief.c1"
+        }
+      ]
+    },
+    "stolen_molds_brief": {
+      "text": "dialogue.mmmo.tariq.stolen_molds_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tariq.stolen_molds_brief.c0",
+          "do": [
+            "accept:stolen_molds"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tariq.stolen_molds_brief.c1"
+        }
+      ]
+    },
+    "calm_caravan_guard_brief": {
+      "text": "dialogue.mmmo.tariq.calm_caravan_guard_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tariq.calm_caravan_guard_brief.c0",
+          "do": [
+            "accept:calm_caravan_guard"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tariq.calm_caravan_guard_brief.c1"
+        }
+      ]
+    },
+    "calm_dig_raid_brief": {
+      "text": "dialogue.mmmo.tariq.calm_dig_raid_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tariq.calm_dig_raid_brief.c0",
+          "do": [
+            "accept:calm_dig_raid"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tariq.calm_dig_raid_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.tariq.idle"
+    }
+  }
+}

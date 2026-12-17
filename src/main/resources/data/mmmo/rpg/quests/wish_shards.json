@@ -1,0 +1,19 @@
+{
+  "level": 19,
+  "requires": [
+    "hollow_village"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:wish_shard",
+      "count": 3,
+      "x": -1200,
+      "z": -2360,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.045,
+  "turn_in": "alden",
+  "chapter": -1
+}

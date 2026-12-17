@@ -1,0 +1,30 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.rokurou.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rokurou.idle.c0",
+          "do": [
+            "skiff:quote"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.rokurou.idle.c1",
+          "do": [
+            "skiff:build"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.rokurou.idle.c2"
+        }
+      ]
+    }
+  }
+}

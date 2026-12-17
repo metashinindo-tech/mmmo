@@ -1,0 +1,13 @@
+{
+  "motion": "biped/skill/magi_release",
+  "effect": "job",
+  "spell": "magi_release",
+  "mana": 0,
+  "cooldown": 20,
+  "scale": 2.0,
+  "radius": 1.0,
+  "angle": 120,
+  "forward": 4.0,
+  "knockback": 0.6,
+  "color": 10116351
+}

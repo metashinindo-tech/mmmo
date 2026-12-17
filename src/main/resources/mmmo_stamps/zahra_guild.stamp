@@ -1,0 +1,82 @@
+18 17 17 -34 0 -30
+45
+minecraft:smooth_sandstone
+minecraft:calcite
+minecraft:end_stone_bricks
+minecraft:potted_pink_tulip
+minecraft:air
+minecraft:spruce_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]
+minecraft:potted_orange_tulip
+handcrafted:spruce_chair[color=red,facing=south,waterlogged=false]
+minecraft:lectern[facing=east,has_book=false,powered=false]
+handcrafted:spruce_chair[color=red,facing=east,waterlogged=false]
+handcrafted:spruce_table[color=none,shape=single,waterlogged=false]
+handcrafted:spruce_chair[color=red,facing=west,waterlogged=false]
+minecraft:bookshelf
+handcrafted:spruce_counter[counter=spruce_planks,facing=east,type=2]
+handcrafted:spruce_chair[color=red,facing=north,waterlogged=false]
+handcrafted:spruce_counter[counter=spruce_planks,facing=east,type=3]
+handcrafted:spruce_counter[counter=spruce_planks,facing=east,type=1]
+handcrafted:spruce_chair[color=blue,facing=east,waterlogged=false]
+handcrafted:spruce_chair[color=blue,facing=west,waterlogged=false]
+minecraft:potted_flowering_azalea_bush
+minecraft:potted_blue_orchid
+minecraft:brown_stained_glass
+mmmo:guild_board[facing=south,sheet=3]
+mmmo:guild_board[facing=south,sheet=2]
+mmmo:guild_board[facing=south,sheet=1]
+handcrafted:wood_cup[facing=north,pieces=2,waterlogged=false]
+mmmo:guild_board[facing=south,sheet=0]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:polished_granite
+minecraft:chain[axis=y,waterlogged=false]
+minecraft:yellow_wool
+minecraft:blue_glazed_terracotta[facing=north]
+minecraft:light_blue_glazed_terracotta[facing=north]
+minecraft:blue_wool
+minecraft:chiseled_red_sandstone
+minecraft:orange_wool
+minecraft:packed_mud
+minecraft:red_carpet
+handcrafted:spruce_desk[color=none,facing=east,waterlogged=false]
+handcrafted:spruce_chair[color=none,facing=west,waterlogged=false]
+minecraft:spruce_fence[east=false,north=false,south=false,waterlogged=false,west=false]
+minecraft:lectern[facing=south,has_book=false,powered=false]
+minecraft:flowering_azalea_leaves[distance=1,persistent=true,waterlogged=false]
+minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]
+minecraft:waxed_oxidized_cut_copper
+1x17 0 1x17 0 1x17 0 1x17 0 1x17 0 1x17 0 1x17 0 1x17 0 1x17 0 1x17 0 1x17 0 1x17 0 1x17 0 1x17 0 1x17 0 1x17 0 1x17 0 1x3 2 1 3 1 3
+1x2 2x2 3 1 2 1x2 0 1 4 5x10 6 5x2 7 1 0 2 5x7 8 5x7 1 0 1 9 5x5 10 11 12 5x3 8 5x2 2 0 2 13 5x3 14 5x2 15 5x3 10
+11 12 5 1 0 1 13 5x3 16 5x7 15 5x2 1 0 1 9 5x3 17 5x10 2 0 2 13 5x3 14 5x11 0 2 13 5x15 0 3 9 5x3 17 5x11 0 2 13 5x3
+14 5x10 1 0 1 13 5x3 16 5x10 1 0 1 9 5x3 17 5x10 1 0 1 13 5x9 18 11 19 5x2 1 0 1 13 5x5 18 11 19 5x6 2 0 1 20 5x13 21
+2 0 1 2 1 2 1x2 3 2 1x3 2 1 2 1 3 1 0 1 3 22 1x3 22 2 1x2 22 1 2 1 22 2 1 0 1 5x2 23 24 25 5x5 6 5x4
+1 0 22 5x15 22 0 1 5x7 26 5x7 1 0 2 5x12 26 5x2 2 0 1 5x15 1 0 22 5x15 22 0 1 5x16 0 3 5x16 0 2 5x16 0 22 5x15 22 0 2
+5x15 1 0 3 5x15 2 0 3 5x11 26 5x3 1 0 22 5x7 26 5x7 22 0 2 5x15 1 0 1 3 22 3 1x2 22 2 1 3 22 1x2 2 22 1x2 0 1x6 2
+3x2 1x2 2x2 3 1 2 1 0 2 5x2 27 23 24 5x4 6 5x5 1 0 3 5x15 1 0 2 5x2 28 5x4 28 5x4 28 5x2 1 0 1 5x15 2 0 2 5x15 1 0
+1 5x15 1 0 1 5x16 0 1 5x2 28 5x4 28 5x4 28 5x3 0 1 5x16 0 1 5x15 2 0 1 5x15 1 0 2 5x15 2 0 2 5x2 28 5x4 28 5x4 28 5x2 1
+0 3 5x15 1 0 2 5x15 2 0 1x4 3 1 2x3 1x2 3x2 1x4 0 29x17 0 29 5x8 6 5x6 29 0 29 5x15 29 0 29 5x2 30 5x4 30 5x4 30 5x2 29 0 29
+5x15 29 0 29 5x15 31 0 29 5x15 29 0 29 5x16 0 29 5x2 30 5x4 30 5x4 30 5x3 0 29 5x16 0 29 5x15 29 0 29 5x15 31 0 29 5x15 29 0 29 5x2
+30 5x4 30 5x4 30 5x2 29 0 29 5x15 29 0 29 5x15 29 0 29x17 0 32 33 32 33 32 33 32 33 32 33 32 33 32 33 32 33 32 0 33 5x7 6 5x7
+33 0 32 5x15 32 0 33 5x2 30 5x4 30 5x4 30 5x2 33 0 32 5x15 32 0 33 5x15 34 0 32 5x15 32 0 33 5x15 35 36 32 5x2 30 5x4 30 5x4 30 5x2
+35 36 33 5x15 35 36 32 5x15 32 0 33 5x15 34 0 32 5x15 32 0 33 5x2 30 5x4 30 5x4 30 5x2 33 0 32 5x15 32 0 33 5x15 33 0 32 33 32 33
+32 33 32 33 32 33 32 33 32 33 32 33 32 0 29x17 0 29 37x6 6 5x5 37x3 29 0 29 37x15 29 0 29 37x15 29 0 29 37x15 29 0 29 37x15 29 0 29
+37x15 29 0 29 37x15 29 0 29 37x15 29 0 29 37x15 29 0 29 37x15 29 0 29 37x15 29 0 29 37x15 29 0 29 37x15 29 0 29 37x15 29 0 29 37x15 29 0 29x17
+0 1 2x4 1x4 2x8 0 1 13 5x6 3 0x7 2 0 1 13 38x5 13 3 0x7 2 0 1 39 40 38x4 13 2 0x7 2 0 2 5 38x5 13 1 0x7 2 0 1 5
+38x5 13 2 0x7 2 0 2 5 38x5 5 1 0 41 0x3 41 0 2 0 2 5 38x5 5 2 0x7 2 0 2 5 38x2 42 38x2 5x2 0x7 2 0 3 5 38x5 5 1
+0x7 2 0 2 5 38x5 5 1 0 41 0x3 41 0 2 0 2 5 38x5 5 1 0x7 2 0 3 5 38x5 5 3 0x7 2 0 1 5 38x5 5 1 0x7 2 0 2
+5 38x5 5 2 0x7 2 0 1 5x7 1 0x7 2 0 2 1x3 2 1 3 1 3 2x8 0 1 22 1 2 22 2 1 22 1 0 2 0 2 0 2 0 2 0
+22 5x7 22 0x9 2 5x7 2 0x7 2 0 2 5x7 2 0x9 22 5x7 22 0x7 2 0 1 5x7 1 0x9 1 5x7 2 0 41 0x3 41 0 2 0 22 5x7 22 0x9 1 5x8
+0x7 2 0 1 5x7 1 0x9 22 5x7 22 0 41 0x3 41 0 2 0 1 5x7 2 0x9 1 5x7 2 0x7 2 0 22 5x7 22 0x9 2 5x7 2 0x7 2 0 1 5x7 2
+0x9 1 22 1x2 22 2 1 22 1 0 2 0 2 0 2 0 2 0 3 1 2 1x2 3 1 3 1 0x9 1 5x7 1 0x9 3 5x7 1 0x9 1 5 28 5x3 28
+5 1 0x9 1 5x7 1 0x9 1 5x7 1 0x9 2 5x7 2 0 41 0x3 41 0x3 2 5x7 2 0x9 1 5 28 5x3 28 5 2 0x3 28 0x5 1 5x7 1 0x9 1 5x7 2
+0 41 0x3 41 0x3 1 5x7 2 0x9 2 5x7 3 0x9 3 5 28 5x3 28 5 1 0x9 1 5x7 1 0x9 1 5x7 1 0x9 3 1x6 3 1 0x9 1 2x2 1x2 2x2 1x2 0x9
+1 5x7 1 0x9 2 5x7 1 0x9 2 5 30 5x3 30 5 2 0x9 2 5x7 1 0x9 2 5x7 2 0x9 1 5x7 1 0 43 44x3 43 0x3 1 5x7 1 0 44x3 43 44 0x3
+1 5 30 5x3 30 5 3 0 44x2 43 44x2 0x3 2 5x7 3 0 44 43 44x3 0x3 1 5x7 1 0 43 44x3 43 0x3 1 5x7 1 0x9 1 5x7 3 0x9 1 5 30 5x3
+30 5 1 0x9 2 5x7 2 0x9 1 5x7 1 0x9 1 2 3 2 1x5 0x9 32 33 32 33 32 33 32 33 32 0x9 33 5x7 33 0x9 32 5x7 32 0x9 33 5 30 5x3
+30 5 33 0x9 32 5x7 32 0x9 33 5x7 33 0x9 32 5x7 32 0x9 33 5x7 33 0x9 32 5 30 5x3 30 5 32 0x9 33 5x7 33 0x9 32 5x7 32 0x9 33 5x7 33 0x9
+32 5x7 32 0x9 33 5 30 5x3 30 5 33 0x9 32 5x7 32 0x9 33 5x7 33 0x9 32 33 32 33 32 33 32 33 32 0x9 29x9 0x9 29 1x7 29 0x9 29 1x7 29 0x9
+29 1x7 29 0x9 29 1x7 29 0x9 29 1x7 29 0x9 29 1x7 29 0x9 29 1x7 29 0x9 29 1x7 29 0x9 29 1x7 29 0x9 29 1x7 29 0x9 29 1x7 29 0x9 29 1x7 29 0x9
+29 1x7 29 0x9 29 1x7 29 0x9 29 1x7 29 0x9 29x9 0x9 2x9 0x9 2 0x7 2 0x9 2 0x7 2 0x9 2 0x7 2 0x9 2 0x7 2 0x9 2 0x2 32 33 32 0x2 2 0x9
+2 0 32 33 32 33 32 0 2 0x9 2 32 33 0x3 33 32 2 0x9 2 33 32 0x3 32 33 2 0x9 2 32 33 0x3 33 32 2 0x9 2 0 32 33 32 33
+32 0 2 0x9 2 0x2 32 33 32 0x2 2 0x9 2 0x7 2 0x9 2 0x7 2 0x9 2 0x7 2 0x9 2 0x7 2 0x9 2x9 0x103 45 0x15 45x5 0x13 45 0x3 45 0x12 45x2 0x3
+45x2 0x12 45 0x3 45 0x13 45x5 0x15 45 0x214 45x3 0x14 45x2 0 45x2 0x13 45 0x3 45 0x13 45x2 0 45x2 0x14 45x3 0x250 45 0x16 45x3 0x16 45 0x139

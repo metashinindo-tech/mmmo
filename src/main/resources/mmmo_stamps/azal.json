@@ -1,0 +1,200 @@
+{
+ "version": 1,
+ "ground": "azal_ground",
+ "buildings": [
+  {
+   "id": "t0",
+   "stamp": "azal_t0",
+   "kind": "facility",
+   "box": [
+    18,
+    4,
+    22,
+    10
+   ],
+   "top": 5,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     18,
+     7,
+     17,
+     7
+    ]
+   ],
+   "spots": {
+    "nadim": [
+     21,
+     1,
+     6,
+     90.0
+    ]
+   },
+   "rooms": [
+    [
+     "tent",
+     19,
+     5,
+     21,
+     9,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 0,
+   "style": "tent"
+  },
+  {
+   "id": "t1",
+   "stamp": "azal_t1",
+   "kind": "house",
+   "box": [
+    4,
+    18,
+    10,
+    22
+   ],
+   "top": 5,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     7,
+     18,
+     7,
+     17
+    ]
+   ],
+   "spots": {
+    "aziz": [
+     6,
+     1,
+     20,
+     180.0
+    ]
+   },
+   "rooms": [
+    [
+     "tent",
+     5,
+     19,
+     9,
+     21,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 0,
+   "style": "tent"
+  },
+  {
+   "id": "t2",
+   "stamp": "azal_t2",
+   "kind": "house",
+   "box": [
+    -14,
+    16,
+    -8,
+    20
+   ],
+   "top": 5,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -11,
+     16,
+     -11,
+     15
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "tent",
+     -13,
+     17,
+     -9,
+     19,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 0,
+   "style": "tent"
+  },
+  {
+   "id": "t3",
+   "stamp": "azal_t3",
+   "kind": "house",
+   "box": [
+    -18,
+    -17,
+    -12,
+    -13
+   ],
+   "top": 5,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -15,
+     -13,
+     -15,
+     -12
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "tent",
+     -17,
+     -16,
+     -13,
+     -14,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 0,
+   "style": "tent"
+  },
+  {
+   "id": "t4",
+   "stamp": "azal_t4",
+   "kind": "house",
+   "box": [
+    16,
+    -14,
+    20,
+    -8
+   ],
+   "top": 5,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     16,
+     -11,
+     15,
+     -11
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "tent",
+     17,
+     -13,
+     19,
+     -9,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 0,
+   "style": "tent"
+  }
+ ]
+}

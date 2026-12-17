@@ -1,0 +1,54 @@
+11 17 11 45 0 29
+39
+minecraft:cobblestone
+minecraft:spruce_planks
+minecraft:cobblestone_slab[type=double,waterlogged=false]
+minecraft:smooth_sandstone
+minecraft:air
+minecraft:bookshelf
+handcrafted:spruce_shelf[facing=south,shape=single,type=1]
+minecraft:brown_carpet
+handcrafted:spruce_chair[color=none,facing=south,waterlogged=false]
+minecraft:dark_oak_door[facing=east,half=lower,hinge=left,open=false,powered=false]
+handcrafted:spruce_chair[color=none,facing=east,waterlogged=false]
+handcrafted:spruce_table[color=none,shape=single,waterlogged=false]
+handcrafted:spruce_chair[color=green,facing=west,waterlogged=false]
+minecraft:ladder[facing=west,waterlogged=false]
+handcrafted:spruce_chair[color=none,facing=north,waterlogged=false]
+handcrafted:spruce_couch[color=green,facing=north,shape=single,waterlogged=false]
+handcrafted:spruce_side_table[color=none,facing=north,waterlogged=false]
+minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]
+minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]
+minecraft:dark_oak_door[facing=east,half=upper,hinge=left,open=false,powered=false]
+minecraft:potted_allium
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:cut_sandstone
+handcrafted:spruce_desk[color=none,facing=east,waterlogged=false]
+handcrafted:spruce_chair[color=none,facing=west,waterlogged=false]
+minecraft:white_carpet
+handcrafted:spruce_drawer[facing=east,shape=single,type=1]
+handcrafted:spruce_nightstand[color=none,facing=west,waterlogged=false]
+handcrafted:spruce_cupboard[facing=east,type=1]
+handcrafted:spruce_fancy_bed[color=orange,facing=east,occupied=false,part=foot,shape=single]
+handcrafted:spruce_fancy_bed[color=orange,facing=east,occupied=false,part=head,shape=single]
+handcrafted:stackable_book[books=2,facing=east,seed=42]
+minecraft:yellow_candle[candles=1,lit=true,waterlogged=false]
+minecraft:warped_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+minecraft:warped_planks
+minecraft:warped_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]
+minecraft:warped_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]
+minecraft:warped_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+minecraft:lightning_rod[facing=up,powered=false,waterlogged=false]
+0x14 1x5 0x5 1x2 2x3 1x2 0x3 1x2 2x5 1x2 0x2 1 2x7 1 0 3 1 2x7 1 0x2 1 2x7 1 0x2 1x2 2x5 1x2 0x3 1x2 2x3 1x2 0x5 1x5 0x28 4x5 0x5 4x2 5x3 4x2 0x3
+4x2 6x2 7 5x2 4x2 0x2 4 5x2 8 9 8 5x2 4 0x2 10 5x2 11 12 13 5 14 4 0x2 4 5x2 8 15 8 5x2 4 0x2 4x2 16 17 5x3 4x2 0x3 4x2 5x3 4x2
+0x5 4x5 0x28 4x2 18 4x2 0x5 4x2 5x3 4x2 0x3 19 4 5x5 4x2 0x2 4 5x7 4 0x2 20 5x3 21 5x2 14 19 0x2 4 5x7 4 0x2 4x2 5x5 4x2 0x3 4x2 5x3 4x2 0x5 4x2
+18 4x2 0x28 4x5 0x5 4x2 5x3 4x2 0x3 4x2 5x5 4x2 0x2 4 5x7 4 0x2 4 5x3 22 5x2 14 4 0x2 4 5x7 4 0x2 4x2 5x5 4x2 0x3 4x2 5x3 4x2 0x5 4x5 0x28 23x5 0x5
+23x2 2x3 23x2 0x3 23x2 2x5 23x2 0x2 23 2x7 23 0x2 23 2x6 14 23 0x2 23 2x7 23 0x2 23x2 2x5 23x2 0x3 23x2 2x3 23x2 0x5 23x5 0x28 4x5 0x5 4x2 5x3 4x2 0x3 4x2 5x5 4x2
+0x2 4 5 24 25 26x2 5x2 4 0x2 4 5x2 26x3 5 14 4 0x2 4 5 27 26x3 28 5 4 0x2 4x2 29 5x2 30 31 4x2 0x3 4x2 5x3 4x2 0x5 4x5 0x28 4x2 18 4x2
+0x5 4x2 5x3 4x2 0x3 4x2 5x5 4x2 0x2 4 5 32 5x5 4 0x2 19 5x6 14 19 0x2 4 5x5 33 5 4 0x2 4x2 5x5 4x2 0x3 4x2 5x3 4x2 0x5 4x2 18 4x2 0x28 4x5 0x5
+4x2 5x3 4x2 0x3 4x2 5x5 4x2 0x2 4 5x7 4 0x2 4 5x3 22 5x2 14 4 0x2 4 5x7 4 0x2 4x2 5x5 4x2 0x3 4x2 5x3 4x2 0x5 4x5 0x28 23x5 0x5 23x2 2x3 23x2 0x3 23x2
+2x5 23x2 0x2 23 2x7 23 0x2 23 2x7 23 0x2 23 2x7 23 0x2 23x2 2x5 23x2 0x3 23x2 2x3 23x2 0x5 23x5 0x19 34 0x7 34x3 35 34x3 0x3 34 35x7 34 0x2 36 35x7 37 0x2 36
+35x7 37 0 34 35x9 34 0 36 35x7 37 0x2 36 35x7 37 0x2 38 35x7 38 0x3 38x3 35 38x3 0x7 38 0x20 34x3 0x6 34x2 35x3 34x2 0x4 36 35x5 37 0x3 34 35x7 34 0x2 36
+35x7 37 0x2 38 35x7 38 0x3 36 35x5 37 0x4 38x2 35x3 38x2 0x6 38x3 0x41 34x3 0x7 34 35x3 34 0x5 34 35x5 34 0x4 36 35x5 37 0x4 38 35x5 38 0x5 38 35x3 38 0x7 38x3
+0x63 34x3 0x7 34 35x3 34 0x6 36 35x3 37 0x6 38 35x3 38 0x7 38x3 0x75 34 0x9 34 35 34 0x7 34 35x3 34 0x7 38 35 38 0x9 38 0x87 34 0x9 34 35 34 0x9 38
+0x109 35 0x120 39 0x60

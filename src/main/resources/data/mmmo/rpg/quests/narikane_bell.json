@@ -1,0 +1,19 @@
+{
+  "level": 46,
+  "requires": [
+    "peat_dead"
+  ],
+  "objectives": [
+    {
+      "type": "defend",
+      "target": "narikane_bell",
+      "count": 90,
+      "x": 1380,
+      "z": -2356,
+      "radius": 10
+    }
+  ],
+  "exp_ratio": 0.03,
+  "turn_in": "kaneyoshi",
+  "chapter": -1
+}

@@ -1,0 +1,19 @@
+{
+  "level": 7,
+  "requires": [
+    "miel_bees"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:bee_stinger",
+      "count": 4,
+      "x": 330,
+      "z": -380,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.035,
+  "turn_in": "bern",
+  "chapter": -1
+}

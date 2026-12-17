@@ -1,0 +1,17 @@
+{
+  "level": 1,
+  "requires": [],
+  "objectives": [
+    {
+      "type": "talk",
+      "target": "garou",
+      "count": 1,
+      "x": -11,
+      "z": 386,
+      "radius": 3
+    }
+  ],
+  "exp_ratio": 0.156,
+  "turn_in": "garou",
+  "chapter": 0
+}

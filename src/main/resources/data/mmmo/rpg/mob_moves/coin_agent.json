@@ -1,0 +1,42 @@
+{
+  "slash": {
+    "windup": 14,
+    "active": 4,
+    "recover": 17
+  },
+  "lunge": {
+    "windup": 20,
+    "active": 5,
+    "recover": 22
+  },
+  "hook": {
+    "windup": 25,
+    "active": 8,
+    "recover": 28
+  },
+  "cleave": {
+    "windup": 31,
+    "active": 4,
+    "recover": 34
+  },
+  "coin_storm": {
+    "windup": 28,
+    "active": 24,
+    "recover": 22
+  },
+  "coin_burst": {
+    "windup": 25,
+    "active": 4,
+    "recover": 28
+  },
+  "call": {
+    "windup": 17,
+    "active": 16,
+    "recover": 11
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 14
+  }
+}

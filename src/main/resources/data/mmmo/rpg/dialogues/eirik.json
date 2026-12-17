@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:glacie_call"
+      ],
+      "node": "glacie_call_wait"
+    },
+    {
+      "when": [
+        "quest_can:glacie_call"
+      ],
+      "node": "glacie_call_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "glacie_call_wait": {
+      "text": "dialogue.mmmo.eirik.glacie_call_wait"
+    },
+    "glacie_call_brief": {
+      "text": "dialogue.mmmo.eirik.glacie_call_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.eirik.glacie_call_brief.c0",
+          "do": [
+            "accept:glacie_call"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.eirik.glacie_call_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.eirik.idle"
+    }
+  }
+}

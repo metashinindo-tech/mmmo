@@ -1,0 +1,21 @@
+{
+  "item": "tide:slimy_salmon",
+  "role": "supplement",
+  "affix": "life_steal",
+  "buff": "heal",
+  "affixes": {
+    "life_steal": 0.48,
+    "hp_regen": 0.3,
+    "agi": -0.3
+  },
+  "level": 45,
+  "stars": 2,
+  "crafts": [
+    "weapon",
+    "food"
+  ],
+  "req": {
+    "str": 12
+  },
+  "wear": 0.084
+}

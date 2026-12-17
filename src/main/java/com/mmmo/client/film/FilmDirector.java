@@ -1,0 +1,566 @@
+package com.mmmo.client.film;
+
+import com.google.gson.JsonArray;
+import com.google.gson.JsonElement;
+import com.google.gson.JsonObject;
+import com.google.gson.JsonParser;
+import com.mmmo.Mmmo;
+import com.mojang.blaze3d.platform.NativeImage;
+import java.io.IOException;
+import java.io.Writer;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.List;
+import java.util.concurrent.ArrayBlockingQueue;
+import java.util.concurrent.ThreadPoolExecutor;
+import java.util.concurrent.TimeUnit;
+import net.minecraft.client.KeyMapping;
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.Screenshot;
+import net.minecraft.client.player.LocalPlayer;
+import net.minecraft.server.MinecraftServer;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.util.Mth;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.phys.Vec3;
+import net.neoforged.api.distmarker.Dist;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.neoforge.client.event.ClientTickEvent;
+import net.neoforged.neoforge.client.event.RenderFrameEvent;
+import net.neoforged.neoforge.client.event.RenderPlayerEvent;
+import net.neoforged.neoforge.client.event.ViewportEvent;
+
+/**
+ * PV の撮影(開発用。配布 jar には入らない: build.gradle の jar は com/mmmo/gametest/** を外す)。
+ * 起動: ./gradlew runFilm -PfilmScript=<台本の JSON>(build.gradle の film の run。-Dmmmo.film が無ければ何もしない)。
+ * 台本の場面ごとに: 準備のコマンド → 地形の描画を待つ → ゲームの速さを落とし(tickRate)、カメラを台本の道筋で動かし、毎フレーム画面を PNG に書く。
+ * 時刻はゲームの時刻(刻み + 刻みの途中)で測るので、書き出しが遅くても動きは崩れない(後で tools/film/cut.py が等間隔のコマへ並べ直す)。
+ * 画面には触らない(キーは KeyMapping を中から押す)。
+ */
+@EventBusSubscriber(modid = Mmmo.MOD_ID, value = Dist.CLIENT)
+public final class FilmDirector {
+
+    private static final String PROP = "mmmo.film";
+    /** 入ってから最初の場面までの待ち(実時間ミリ秒)、地形の描画を待つ上限。 */
+    private static final long JOIN_WAIT = 20_000, PREP_MAX = 90_000;
+    /** 撮影の安全: 時刻がこれだけ(実時間ミリ秒)進まなければ打ち切る、1 秒(ゲーム)あたりのコマの上限。 */
+    private static final long STALL = 15_000;
+    private static final double MAX_FRAMES_PER_SEC = 400;
+    private static double lastT;
+    private static long lastAdvance;
+
+    private enum Phase { JOIN, PREP, RECORD, DONE }
+
+    private static JsonObject script;
+    private static Path out;
+    private static Phase phase = Phase.JOIN;
+    private static int shot = -1;
+    private static long phaseStart = -1;
+    private static JsonObject cur;
+    private static long startTick;
+    private static Vec3 anchor = Vec3.ZERO;
+    private static float anchorYaw;
+    private static int frame, nextDo;
+    private static Writer times;
+    private static Entity cam;
+    private static float camYaw, camPitch, camRoll;
+    private static double camFov = 70;
+    private static boolean hidePlayer;
+    private static net.minecraft.client.CameraType savedCamera;
+    private static final ThreadPoolExecutor WRITER = new ThreadPoolExecutor(4, 4, 30, TimeUnit.SECONDS, new ArrayBlockingQueue<>(12),
+            new ThreadPoolExecutor.CallerRunsPolicy());
+
+    private FilmDirector() {}
+
+    private static boolean on() {
+        if (script != null) return true;
+        String p = System.getProperty(PROP);
+        if (p == null || p.isEmpty()) return false;
+        try {
+            script = JsonParser.parseString(Files.readString(Path.of(p), StandardCharsets.UTF_8)).getAsJsonObject();
+            out = Path.of(str(script, "out", "C:/tools/mmmo-video/raw"));
+            Files.createDirectories(out);
+            Mmmo.LOGGER.info("FILM 台本 {}(場面 {})", p, script.getAsJsonArray("shots").size());
+        } catch (Exception e) {
+            Mmmo.LOGGER.error("FILM 台本を読めない {}", p, e);
+            System.clearProperty(PROP);
+            return false;
+        }
+        return true;
+    }
+
+    // ---- 進行(刻みごと)
+
+    @SubscribeEvent
+    public static void onTick(ClientTickEvent.Post e) {
+        if (!on()) return;
+        Minecraft mc = Minecraft.getInstance();
+        LocalPlayer pl = mc.player;
+        if (pl == null || mc.level == null) {
+            if (phase != Phase.DONE) phaseStart = -1;
+            return;
+        }
+        long now = System.currentTimeMillis();
+        if (phaseStart < 0) phaseStart = now;
+        // 入った時に開く画面(一時停止する物)が残るとゲームの時刻が止まる: 撮影の間は閉じる
+        if (mc.screen != null && phase != Phase.DONE && !ui() && (mc.screen.isPauseScreen() || mc.screen instanceof com.mmmo.client.ui.MmmoScreen)) {
+            Mmmo.LOGGER.info("FILM 画面を閉じた {}", mc.screen.getClass().getName());
+            mc.setScreen(null);
+        }
+        switch (phase) {
+            case JOIN -> {
+                if (now - phaseStart < JOIN_WAIT) return;
+                for (JsonElement c : arr(script, "setup")) run(c.getAsString());
+                StringBuilder names = new StringBuilder();
+                for (KeyMapping k : mc.options.keyMappings) names.append(k.getName()).append(' ');
+                Mmmo.LOGGER.info("FILM キー {}", names);
+                next(mc);
+            }
+            case PREP -> {
+                long wait = (long) (num(cur, "wait", 6) * 1000);
+                if (now - phaseStart < wait) return;
+                if (!mc.levelRenderer.hasRenderedAllSections() && now - phaseStart < PREP_MAX) return;
+                begin(mc, pl);
+            }
+            case RECORD -> {
+                double t = time(mc, 0);
+                act(mc, pl, t);
+                // 安全: 時刻が進まない・コマが多すぎる時は打ち切る(ディスクを埋めない)
+                if (t > lastT) {
+                    lastT = t;
+                    lastAdvance = now;
+                }
+                boolean stalled = now - lastAdvance > STALL, tooMany = frame > num(cur, "len", 4) * MAX_FRAMES_PER_SEC;
+                if (stalled || tooMany) Mmmo.LOGGER.error("FILM 打ち切り {}({})", str(cur, "id", ""), stalled ? "時刻が止まった" : "コマが多すぎる");
+                if (t >= num(cur, "len", 4) || stalled || tooMany) end(mc);
+            }
+            case DONE -> {}
+        }
+    }
+
+    private static void next(Minecraft mc) {
+        shot++;
+        JsonArray shots = script.getAsJsonArray("shots");
+        if (shot >= shots.size()) {
+            phase = Phase.DONE;
+            shaders(true);
+            run("tick rate 20");
+            Mmmo.LOGGER.info("FILM_DONE");
+            try {
+                Files.writeString(out.resolve("DONE"), "ok");
+            } catch (IOException ignored) {}
+            WRITER.shutdown();
+            mc.stop();
+            return;
+        }
+        cur = shots.get(shot).getAsJsonObject();
+        if (cur.has("skip") && cur.get("skip").getAsBoolean()) {
+            next(mc);
+            return;
+        }
+        Mmmo.LOGGER.info("FILM 準備 {}", str(cur, "id", "s" + shot));
+        shaders(!cur.has("shaders") || cur.get("shaders").getAsBoolean());
+        for (JsonElement c : arr(cur, "prep")) run(c.getAsString());
+        phase = Phase.PREP;
+        phaseStart = System.currentTimeMillis();
+    }
+
+    private static void begin(Minecraft mc, LocalPlayer pl) {
+        String id = str(cur, "id", "s" + shot);
+        anchor = pl.position();
+        anchorYaw = pl.getYRot();
+        if (cur.has("anchor")) anchor = vec(cur.getAsJsonArray("anchor"));
+        Path dir = out.resolve(id);
+        try {
+            if (Files.isDirectory(dir)) try (var s = Files.list(dir)) {
+                for (Path f : s.toList()) Files.delete(f);
+            }
+            Files.createDirectories(dir);
+            times = Files.newBufferedWriter(dir.resolve("times.txt"), StandardCharsets.UTF_8);
+        } catch (IOException ex) {
+            Mmmo.LOGGER.error("FILM 書き出し先を作れない {}", dir, ex);
+        }
+        // playerCam: 撮影のカメラを使わず、プレイヤー自身の目(Diegesis の場面のカメラなど、ゲームが動かすカメラ)で撮る
+        boolean playerCam = cur.has("playerCam") && cur.get("playerCam").getAsBoolean();
+        cam = playerCam ? null : EntityType.MARKER.create(mc.level);
+        if (cam == null && !playerCam) cam = EntityType.ARMOR_STAND.create(mc.level);
+        hidePlayer = cur.has("hidePlayer") && cur.get("hidePlayer").getAsBoolean();
+        mc.options.hideGui = !ui();
+        mc.gameRenderer.setRenderHand(false);
+        run("tick rate " + num(script, "tickRate", 5));
+        frame = 0;
+        nextDo = 0;
+        startTick = mc.level.getGameTime();
+        lastT = -1;
+        lastAdvance = System.currentTimeMillis();
+        place(mc, 0);
+        // 三人称だと Camera.setup が 4 ブロック後ろへ下げる: 撮影の間は一人称(カメラの実体は別なので、プレイヤーは映る)
+        savedCamera = mc.options.getCameraType();
+        mc.options.setCameraType(net.minecraft.client.CameraType.FIRST_PERSON);
+        if (cam != null) mc.setCameraEntity(cam);
+        phase = Phase.RECORD;
+        Mmmo.LOGGER.info("FILM 撮影 {}", id);
+    }
+
+    /** 場面ごとの影シェーダーの入り切り(Iris があれば。shaders:false の場面だけ切る)。Iris のクラスは名前で引き、無い時は何もしない。 */
+    private static void shaders(boolean on) {
+        if (!net.neoforged.fml.ModList.get().isLoaded("iris")) return;
+        try {
+            Object api = Class.forName("net.irisshaders.iris.api.v0.IrisApi").getMethod("getInstance").invoke(null);
+            Object cfg = api.getClass().getMethod("getConfig").invoke(api);
+            Class<?> ci = Class.forName("net.irisshaders.iris.api.v0.IrisApiConfig");
+            if ((boolean) ci.getMethod("areShadersEnabled").invoke(cfg) != on) {
+                ci.getMethod("setShadersEnabledAndApply", boolean.class).invoke(cfg, on);
+                Mmmo.LOGGER.info("FILM シェーダー {}", on);
+            }
+        } catch (ReflectiveOperationException e) {
+            Mmmo.LOGGER.warn("FILM シェーダーを切り替えられない", e);
+        }
+    }
+
+    private static void end(Minecraft mc) {
+        Mmmo.LOGGER.info("FILM 撮り終え {}({} コマ)", str(cur, "id", ""), frame);
+        try {
+            if (times != null) times.close();
+        } catch (IOException ignored) {}
+        times = null;
+        for (KeyMapping k : mc.options.keyMappings) k.setDown(false);
+        mc.setCameraEntity(mc.player);
+        if (savedCamera != null) mc.options.setCameraType(savedCamera);
+        mc.gameRenderer.setRenderHand(true);
+        hidePlayer = false;
+        run("tick rate 20");
+        for (JsonElement c : arr(cur, "after")) run(c.getAsString());
+        next(mc);
+    }
+
+    /** 撮影を始めてからのゲームの秒(刻みの途中まで)。 */
+    private static double time(Minecraft mc, float partial) {
+        return (mc.level.getGameTime() - startTick + partial) / 20.0;
+    }
+
+    // ---- 台本の出来事(コマンド・キー・向き)
+
+    private static void act(Minecraft mc, LocalPlayer pl, double t) {
+        JsonArray dos = arr(cur, "do");
+        while (nextDo < dos.size() && num(dos.get(nextDo).getAsJsonObject(), "t", 0) <= t) {
+            JsonObject d = dos.get(nextDo++).getAsJsonObject();
+            if (d.has("cmd")) run(d.get("cmd").getAsString());
+            if (d.has("key")) {
+                KeyMapping k = key(mc, d.get("key").getAsString());
+                String a = str(d, "act", "click");
+                if (k == null) Mmmo.LOGGER.warn("FILM キーが無い {}", d.get("key"));
+                else if (a.equals("click")) KeyMapping.click(k.getKey());
+                else k.setDown(a.equals("down"));
+            }
+            if (d.has("face")) face(mc, pl, d.get("face"));
+            if (d.has("srv")) srv(d.get("srv").getAsString());
+            if (d.has("log")) Mmmo.LOGGER.info("FILM_MARK {} {} {}", str(cur, "id", ""), String.format("%.3f", t), d.get("log").getAsString());
+        }
+        if (cur.has("aim")) face(mc, pl, cur.get("aim"));
+    }
+
+    private static KeyMapping key(Minecraft mc, String name) {
+        for (KeyMapping k : mc.options.keyMappings) if (k.getName().equals(name)) return k;
+        return null;
+    }
+
+    /** 体の向きを、相手(一番近い生き物 "mob"・[x,y,z] の相対の位置)へ向ける。 */
+    private static void face(Minecraft mc, LocalPlayer pl, JsonElement target) {
+        Vec3 at = target(mc, pl, target);
+        if (at == null) return;
+        Vec3 d = at.subtract(pl.getEyePosition());
+        float yaw = (float) (Mth.atan2(d.z, d.x) * Mth.RAD_TO_DEG) - 90F;
+        pl.setYRot(yaw);
+        pl.setYHeadRot(yaw);
+        pl.yBodyRot = yaw;
+        pl.setXRot((float) -(Mth.atan2(d.y, Math.sqrt(d.x * d.x + d.z * d.z)) * Mth.RAD_TO_DEG));
+    }
+
+    private static Vec3 target(Minecraft mc, LocalPlayer pl, JsonElement t) {
+        if (t.isJsonArray()) return local(vec(t.getAsJsonArray()));
+        String s = t.getAsString();
+        if (s.equals("player")) return pl.position().add(0, 1.1, 0);
+        if (s.equals("mid")) {
+            LivingEntity m = nearest(mc, pl);
+            Vec3 a = pl.position().add(0, 1.1, 0);
+            return m == null ? a : a.add(m.position().add(0, m.getBbHeight() * 0.5, 0)).scale(0.5);
+        }
+        if (s.startsWith("mob")) {
+            double up = s.contains(":") ? Double.parseDouble(s.substring(s.indexOf(':') + 1)) : 0.5;
+            LivingEntity m = nearest(mc, pl);
+            return m == null ? null : m.position().add(0, m.getBbHeight() * up, 0);
+        }
+        return null;
+    }
+
+    private static LivingEntity nearest(Minecraft mc, LocalPlayer pl) {
+        List<LivingEntity> l = new ArrayList<>();
+        for (Entity e : mc.level.entitiesForRendering())
+            if (e instanceof LivingEntity le && e != pl && le.isAlive() && e.distanceToSqr(pl) < 96 * 96 && !(e instanceof net.minecraft.world.entity.decoration.ArmorStand)) l.add(le);
+        return l.stream().min(Comparator.comparingDouble(e -> e.distanceToSqr(pl))).orElse(null);
+    }
+
+    // ---- カメラ(毎フレーム)
+
+    /** 台本の位置(場面の初めのプレイヤーの位置と向きから見た相対。[右, 上, 前])を世界の位置へ。 */
+    private static Vec3 local(Vec3 v) {
+        if (cur.has("world") && cur.get("world").getAsBoolean()) return v;
+        double r = Math.toRadians(anchorYaw);
+        Vec3 fwd = new Vec3(-Math.sin(r), 0, Math.cos(r)), right = new Vec3(-fwd.z, 0, fwd.x);
+        return anchor.add(right.scale(v.x)).add(0, v.y, 0).add(fwd.scale(v.z));
+    }
+
+    private static void place(Minecraft mc, double t) {
+        JsonArray keys = arr(cur, "cam");
+        if (keys.isEmpty() || cam == null) return;
+        int n = keys.size();
+        int i = 0;
+        while (i < n - 1 && num(keys.get(i + 1).getAsJsonObject(), "t", 0) <= t) i++;
+        JsonObject a = keys.get(i).getAsJsonObject(), b = keys.get(Math.min(n - 1, i + 1)).getAsJsonObject();
+        double ta = num(a, "t", 0), tb = num(b, "t", 0);
+        double u = tb > ta ? Mth.clamp((t - ta) / (tb - ta), 0, 1) : 0;
+        String ease = str(cur, "ease", "smooth");
+        if (ease.equals("smooth")) u = u * u * (3 - 2 * u);
+        else if (ease.equals("out")) u = 1 - (1 - u) * (1 - u);
+        else if (ease.equals("in")) u = u * u;
+        // 位置: 4 点の Catmull-Rom(端は繰り返し)
+        Vec3 p0 = local(vec(keys.get(Math.max(0, i - 1)).getAsJsonObject().getAsJsonArray("p"))), p1 = local(vec(a.getAsJsonArray("p"))),
+                p2 = local(vec(b.getAsJsonArray("p"))), p3 = local(vec(keys.get(Math.min(n - 1, i + 2)).getAsJsonObject().getAsJsonArray("p")));
+        Vec3 pos = catmull(p0, p1, p2, p3, u);
+        LocalPlayer pl = mc.player;
+        JsonElement look = a.has("look") ? a.get("look") : cur.get("look");
+        Vec3 at = look != null && pl != null ? target(mc, pl, look) : null;
+        if (at != null) {
+            Vec3 d = at.subtract(pos);
+            float yaw = (float) (Mth.atan2(d.z, d.x) * Mth.RAD_TO_DEG) - 90F, pitch = (float) -(Mth.atan2(d.y, Math.sqrt(d.x * d.x + d.z * d.z)) * Mth.RAD_TO_DEG);
+            // 動く相手を追う時の揺れを抑える(ゲームの時刻に比例しないが、コマが細かいので十分)
+            float k = (float) num(cur, "lookLag", 0);
+            camYaw = frame == 0 || k <= 0 ? yaw : camYaw + Mth.wrapDegrees(yaw - camYaw) * (1 - k);
+            camPitch = frame == 0 || k <= 0 ? pitch : camPitch + (pitch - camPitch) * (1 - k);
+        } else {
+            camYaw = (float) (anchorYawIf() + Mth.lerp(u, num(a, "yaw", 0), num(b, "yaw", 0)));
+            camPitch = (float) Mth.lerp(u, num(a, "pitch", 0), num(b, "pitch", 0));
+        }
+        camRoll = (float) Mth.lerp(u, num(a, "roll", 0), num(b, "roll", 0));
+        camFov = Mth.lerp(u, num(a, "fov", num(cur, "fov", 70)), num(b, "fov", num(cur, "fov", 70)));
+        double eye = cam.getEyeHeight();
+        cam.setPos(pos.x, pos.y - eye, pos.z);
+        cam.xo = cam.xOld = pos.x;
+        cam.yo = cam.yOld = pos.y - eye;
+        cam.zo = cam.zOld = pos.z;
+        cam.setYRot(camYaw);
+        cam.yRotO = camYaw;
+        cam.setXRot(camPitch);
+        cam.xRotO = camPitch;
+    }
+
+    private static double anchorYawIf() {
+        return cur.has("world") && cur.get("world").getAsBoolean() ? 0 : anchorYaw;
+    }
+
+    private static Vec3 catmull(Vec3 p0, Vec3 p1, Vec3 p2, Vec3 p3, double u) {
+        double u2 = u * u, u3 = u2 * u;
+        return p1.scale(2).add(p2.subtract(p0).scale(u)).add(p0.scale(2).subtract(p1.scale(5)).add(p2.scale(4)).subtract(p3).scale(u2))
+                .add(p0.scale(-1).add(p1.scale(3)).subtract(p2.scale(3)).add(p3).scale(u3)).scale(0.5);
+    }
+
+    @SubscribeEvent
+    public static void onFrameStart(RenderFrameEvent.Pre e) {
+        if (phase != Phase.RECORD || script == null) return;
+        Minecraft mc = Minecraft.getInstance();
+        if (mc.level == null) return;
+        place(mc, time(mc, e.getPartialTick().getGameTimeDeltaPartialTick(true)));
+    }
+
+    @SubscribeEvent
+    public static void onAngles(ViewportEvent.ComputeCameraAngles e) {
+        if (phase != Phase.RECORD || script == null || cam == null) return;
+        e.setYaw(camYaw);
+        e.setPitch(camPitch);
+        e.setRoll(camRoll);
+    }
+
+    @SubscribeEvent
+    public static void onFov(ViewportEvent.ComputeFov e) {
+        if (phase != Phase.RECORD || script == null || cam == null) return;
+        e.setFOV(camFov);
+    }
+
+    /** 撮影の間は画面の表示(照準・HUD)を描かない(他の MOD の HUD は hideGui を見ない物がある)。 */
+    @SubscribeEvent
+    public static void onGui(net.neoforged.neoforge.client.event.RenderGuiEvent.Pre e) {
+        if (phase == Phase.RECORD && script != null && !ui()) e.setCanceled(true);
+    }
+
+    /** 画面(UI)を撮る場面か: 開いた画面を閉じず、HUD も消さない。 */
+    private static boolean ui() {
+        return cur != null && cur.has("ui") && cur.get("ui").getAsBoolean();
+    }
+
+    @SubscribeEvent
+    public static void onGuiLayer(net.neoforged.neoforge.client.event.RenderGuiLayerEvent.Pre e) {
+        if (phase == Phase.RECORD && script != null && !ui()) e.setCanceled(true);
+    }
+
+    @SubscribeEvent
+    public static void onPlayer(RenderPlayerEvent.Pre e) {
+        if (hidePlayer && phase == Phase.RECORD && e.getEntity() == Minecraft.getInstance().player) e.setCanceled(true);
+    }
+
+    /** 1 フレーム描き終えたら、画面をそのまま PNG に(書くのは別の糸)。 */
+    @SubscribeEvent
+    public static void onFrameEnd(RenderFrameEvent.Post e) {
+        if (phase != Phase.RECORD || script == null || times == null) return;
+        Minecraft mc = Minecraft.getInstance();
+        if (mc.level == null) return;
+        double t = time(mc, e.getPartialTick().getGameTimeDeltaPartialTick(true));
+        NativeImage img = Screenshot.takeScreenshot(mc.getMainRenderTarget());
+        int n = frame++;
+        Path f = out.resolve(str(cur, "id", "s" + shot)).resolve(String.format("%06d.png", n));
+        try {
+            times.write(n + " " + String.format(java.util.Locale.ROOT, "%.5f", t) + "\n");
+        } catch (IOException ignored) {}
+        WRITER.execute(() -> {
+            try (img) {
+                img.writeToFile(f);
+            } catch (IOException ex) {
+                Mmmo.LOGGER.error("FILM コマを書けない {}", f, ex);
+            }
+        });
+    }
+
+    /** コマンドの無い操作をサーバーで直接(開発用)。casino_stand: カジノの 1 台目のスロットの前へ立つ。casino_spin: 一番近いスロットのレバーを引く。 */
+    private static void srv(String what) {
+        Minecraft mc = Minecraft.getInstance();
+        MinecraftServer server = mc.getSingleplayerServer();
+        if (server == null || mc.player == null) return;
+        var uuid = mc.player.getUUID();
+        server.execute(() -> {
+            ServerPlayer sp = server.getPlayerList().getPlayer(uuid);
+            if (sp == null) return;
+            var lv = server.getLevel(com.mmmo.world.ModDimensions.WORLD);
+            if (lv == null) return;
+            if (what.equals("probe")) {
+                // 足の高さと地面の高さ(撮影で体が地面に沈んで見える時の調べ)。地面 = その列の当たりのある一番上の面
+                for (net.minecraft.world.entity.LivingEntity e : sp.serverLevel().getEntitiesOfClass(net.minecraft.world.entity.LivingEntity.class, sp.getBoundingBox().inflate(12))) {
+                    int gx = Mth.floor(e.getX()), gz = Mth.floor(e.getZ());
+                    int ground = sp.serverLevel().getHeight(net.minecraft.world.level.levelgen.Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, gx, gz);
+                    Mmmo.LOGGER.info("FILM 調べ {} 足 {} 地面 {} 差 {} 足元 {}", e.getType().getDescriptionId(), String.format("%.2f", e.getY()), ground,
+                            String.format("%.2f", e.getY() - ground), sp.serverLevel().getBlockState(e.blockPosition()).getBlock().getDescriptionId());
+                }
+                return;
+            }
+            if (what.equals("craft_cook")) {
+                // 料理の台の 3D の場面の確かめ(シェーダーで場面が見えるか。2026-12-14)。目の前 2 マス(南)に台を置いて見下ろす。
+                // 回は craft_cook_go で始める(向きがクライアントへ届いてから。クライアントは台を見ているとそのまま場面へ入る: CookStage.expect)
+                sp.serverLevel().setBlockAndUpdate(sp.blockPosition().south(2), com.mmmo.core.registry.ModBlocks.COOKING_STATION.get().defaultBlockState());
+                sp.teleportTo(sp.serverLevel(), sp.getX(), sp.getY(), sp.getZ(), 0F, 30F);
+                return;
+            }
+            if (what.equals("craft_cook_go")) {
+                var at = sp.blockPosition().south(2);
+                try {
+                    Class<?> t = Class.forName("com.mmmo.gametest.CraftGameTests");
+                    var skilled = t.getDeclaredMethod("skilled");
+                    var give = t.getDeclaredMethod("giveSeconds", ServerPlayer.class);
+                    var second = t.getDeclaredMethod("second", String.class);
+                    skilled.setAccessible(true);
+                    give.setAccessible(true);
+                    second.setAccessible(true);
+                    sp.setData(com.mmmo.core.registry.ModAttachments.CRAFT, (com.mmmo.craft.CraftLog) skilled.invoke(null));
+                    com.mmmo.playerclass.Progression.setLevel(sp, 10);
+                    give.invoke(null, sp);
+                    sp.getInventory().add(new net.minecraft.world.item.ItemStack(com.mmmo.core.registry.ModItems.GAME_MEAT.get(), 4));
+                    java.util.List<net.minecraft.resources.ResourceLocation> slots = new java.util.ArrayList<>();
+                    slots.add(Mmmo.id("game_meat"));
+                    for (int k = 0; k < com.mmmo.craft.CraftPlan.LEGACY_SIZE - 1; k++) slots.add(null);
+                    var board = new com.mmmo.craft.Crafting.Board(slots, 1, (net.minecraft.resources.ResourceLocation) second.invoke(null, "game_meat"), 1, 0);
+                    Mmmo.LOGGER.info("FILM 料理の台 {} {}", at, com.mmmo.craft.forge.Forging.start(sp, Mmmo.id("cooking_meat"), board, 0, com.mmmo.craft.CraftLine.COOKING, at));
+                } catch (ReflectiveOperationException e) {
+                    Mmmo.LOGGER.warn("FILM 料理の台を始められない", e);
+                }
+                return;
+            }
+            int[] row = com.mmmo.world.MilfenLayout.CASINO_SLOT_ROWS[0];
+            int mx = com.mmmo.world.MilfenLayout.castleX(com.mmmo.world.MilfenLayout.CASINO_SLOT_XS[2]), y = com.mmmo.world.MilfenLayout.CASINO_Y;
+            net.minecraft.core.BlockPos machine = new net.minecraft.core.BlockPos(mx, y, com.mmmo.world.MilfenLayout.castleZ(row[0]));
+            // 遊びの机: "casino_table:<机の番号>" で客の位置に立ち、最初の枠に賭ける。"casino_click:<机>:<枠>" で枠を押す
+            if (what.startsWith("casino_table:") || what.startsWith("casino_click:")) {
+                String[] a = what.split(":");
+                var spot = com.mmmo.casino.table.CasinoTables.ALL.get(Integer.parseInt(a[1]));
+                var game = com.mmmo.casino.table.CasinoTables.game(spot);
+                boolean roulette = spot.kind() == com.mmmo.casino.table.TableSpot.Kind.ROULETTE;
+                int zone;
+                if (a[0].equals("casino_table")) {
+                    net.minecraft.world.phys.Vec3 stand = spot.world(spot.cols() / 2.0, -0.9);
+                    float yaw = (float) (Mth.atan2(spot.facing().getStepZ(), spot.facing().getStepX()) * Mth.RAD_TO_DEG) - 90F;
+                    sp.teleportTo(lv, stand.x, spot.origin().getY(), stand.z, yaw, 35F);
+                    zone = roulette ? com.mmmo.casino.table.Roulette.RED : com.mmmo.casino.table.SeatZones.BET;
+                } else zone = Integer.parseInt(a[2]);
+                double[] r = switch (spot.kind()) {
+                    case ROULETTE -> com.mmmo.casino.table.Roulette.rect(zone);
+                    case RACE, ARENA -> com.mmmo.casino.table.PoolZones.rect(spot.kind(), zone);
+                    case MIMIC -> com.mmmo.casino.table.MimicChests.rect(zone);
+                    default -> com.mmmo.casino.table.SeatZones.rect(spot.kind(), zone);
+                };
+                if (r == null) return;
+                game.click(sp, (r[0] + r[2]) / 2, (r[1] + r[3]) / 2);
+                Mmmo.LOGGER.info("FILM 机 {} {} 枠 {}", a[1], spot.kind(), zone);
+                return;
+            }
+            switch (what) {
+                case "casino_stand" -> {
+                    double sz = com.mmmo.world.MilfenLayout.castleZ(row[1]) + 0.5;
+                    float yaw = (float) (Mth.atan2(machine.getZ() + 0.5 - sz, 0) * Mth.RAD_TO_DEG) - 90F;
+                    sp.teleportTo(lv, mx + 0.5, y, sz, yaw, 10F);
+                }
+                case "casino_spin" -> {
+                    net.minecraft.core.BlockPos best = null;
+                    for (net.minecraft.core.BlockPos q : net.minecraft.core.BlockPos.betweenClosed(sp.blockPosition().offset(-4, -2, -4), sp.blockPosition().offset(4, 2, 4)))
+                        if (lv.getBlockState(q).is(com.mmmo.core.registry.ModBlocks.SLOT_MACHINE.get()) && (best == null || q.distSqr(sp.blockPosition()) < best.distSqr(sp.blockPosition())))
+                            best = q.immutable();
+                    Mmmo.LOGGER.info("FILM スロット {} {}", best, best == null ? null : java.util.Arrays.toString(com.mmmo.casino.Casino.useLever(sp, best)));
+                }
+                default -> Mmmo.LOGGER.warn("FILM 知らない操作 {}", what);
+            }
+        });
+    }
+
+    // ---- 下回り
+
+    /** サーバー(同じ JVM の統合サーバー)で、プレイヤーとしてコマンドを打つ(権限 4)。 */
+    private static void run(String cmd) {
+        Minecraft mc = Minecraft.getInstance();
+        MinecraftServer srv = mc.getSingleplayerServer();
+        if (srv == null || mc.player == null) return;
+        var uuid = mc.player.getUUID();
+        srv.execute(() -> {
+            ServerPlayer sp = srv.getPlayerList().getPlayer(uuid);
+            var src = sp != null ? sp.createCommandSourceStack() : srv.createCommandSourceStack();
+            srv.getCommands().performPrefixedCommand(src.withPermission(4).withSuppressedOutput(), cmd);
+        });
+    }
+
+    private static JsonArray arr(JsonObject o, String k) {
+        return o != null && o.has(k) ? o.getAsJsonArray(k) : new JsonArray();
+    }
+
+    private static double num(JsonObject o, String k, double d) {
+        return o != null && o.has(k) ? o.get(k).getAsDouble() : d;
+    }
+
+    private static String str(JsonObject o, String k, String d) {
+        return o != null && o.has(k) ? o.get(k).getAsString() : d;
+    }
+
+    private static Vec3 vec(JsonArray a) {
+        return new Vec3(a.get(0).getAsDouble(), a.get(1).getAsDouble(), a.get(2).getAsDouble());
+    }
+}

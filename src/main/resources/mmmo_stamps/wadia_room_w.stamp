@@ -1,0 +1,22 @@
+5 7 6 -21 0 -30
+17
+minecraft:sandstone
+minecraft:acacia_planks
+minecraft:cut_sandstone
+minecraft:barrel[facing=up,open=false]
+minecraft:ladder[facing=south,waterlogged=false]
+minecraft:air
+minecraft:hay_block[axis=y]
+minecraft:acacia_door[facing=south,half=lower,hinge=left,open=false,powered=false]
+minecraft:smooth_red_sandstone
+minecraft:brown_stained_glass
+minecraft:acacia_door[facing=south,half=upper,hinge=left,open=false,powered=false]
+minecraft:light_blue_glazed_terracotta[facing=north]
+minecraft:blue_glazed_terracotta[facing=north]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:chiseled_sandstone
+minecraft:spruce_slab[type=bottom,waterlogged=false]
+minecraft:smooth_sandstone
+1x6 2x3 1x2 2x3 1x2 2x3 1x6 0x5 1 3 1 3 1 3 4x2 5 3x2 6x3 3x2 4 6 7 3 1x2 8 9 1 0x5 1 10 3x2 1 10 4 6 5 10 3 6x3 3x2
+6x3 3 1 10 11 1x2 0x5 12 13 12 13 12 13 6x2 5 13 12 6 14 6 12 13 6x3 13 12 13 15 13 12 0x2 16 0x2 3x6 17x2 5 3x2 17x3 3x2 17x3 3x6
+0x5 3x6 0x2 6 3x2 0x3 3x2 0x3 3x6 0x5 1 0 1 0 1 0x5 1 0x3 1 0x5 1 0 1 0 1 0x5

@@ -1,0 +1,139 @@
+{
+  "cooldown_ticks": 12000,
+  "reward_level": 48,
+  "stages": [
+    {
+      "room": "hall0",
+      "enter": "hall0_in",
+      "exit": "hall0_out",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:peat_walker",
+            "count": 3,
+            "level": 46
+          },
+          {
+            "mob": "mmmo:lantern_heron",
+            "count": 2,
+            "level": 46
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:rotten_boatman",
+            "count": 2,
+            "level": 46
+          },
+          {
+            "mob": "mmmo:peat_walker",
+            "count": 2,
+            "level": 46
+          }
+        ]
+      ]
+    },
+    {
+      "room": "hall1",
+      "enter": "hall1_in",
+      "exit": "hall1_out",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:lantern_heron",
+            "count": 3,
+            "level": 47
+          },
+          {
+            "mob": "mmmo:coffin_turtle",
+            "count": 1,
+            "level": 47
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:weed_embracer",
+            "count": 2,
+            "level": 47
+          },
+          {
+            "mob": "mmmo:peat_walker",
+            "count": 2,
+            "level": 47
+          }
+        ]
+      ]
+    },
+    {
+      "room": "hall2",
+      "enter": "hall2_in",
+      "exit": "hall2_out",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:rotten_boatman",
+            "count": 3,
+            "level": 47
+          },
+          {
+            "mob": "mmmo:lantern_heron",
+            "count": 2,
+            "level": 47
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:coffin_turtle",
+            "count": 2,
+            "level": 47
+          },
+          {
+            "mob": "mmmo:weed_embracer",
+            "count": 2,
+            "level": 47
+          }
+        ]
+      ]
+    },
+    {
+      "room": "hall3",
+      "enter": "hall3_in",
+      "exit": "hall3_out",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:weed_embracer",
+            "count": 2,
+            "level": 48
+          },
+          {
+            "mob": "mmmo:rotten_boatman",
+            "count": 3,
+            "level": 48
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:soul_crocodile",
+            "count": 1,
+            "level": 48
+          }
+        ]
+      ]
+    },
+    {
+      "room": "boss",
+      "enter": "boss_in",
+      "exit": "reward_in",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:wisp_shroud",
+            "count": 1,
+            "level": 48
+          }
+        ]
+      ]
+    }
+  ]
+}

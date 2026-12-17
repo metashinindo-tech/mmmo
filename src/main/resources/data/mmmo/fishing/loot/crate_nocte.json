@@ -1,0 +1,23 @@
+{
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:nocte_marsh"
+      ]
+    }
+  ],
+  "loot_table": "mmmo:gameplay/fishing/crate_nocte",
+  "quality": 1.0,
+  "weight": 5.0
+}

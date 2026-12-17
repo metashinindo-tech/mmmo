@@ -1,0 +1,48 @@
+{
+  "behavior": "darts",
+  "display_data": {
+    "entity": "tide:luminescent_jellyfish",
+    "x": -0.1,
+    "y": -0.2,
+    "z": -0.05
+  },
+  "fish": "tide:luminescent_jellyfish",
+  "journal_profile": {
+    "description": "journal.description.tide.luminescent_jellyfish",
+    "group": "underground",
+    "location": "journal.info.location.underground",
+    "rarity": "rare"
+  },
+  "size": {
+    "record_high_cm": 80.0,
+    "typical_high_cm": 50.0,
+    "typical_low_cm": 40.0
+  },
+  "speed": 0.9,
+  "strength": 0.68,
+  "parent": "tide:luminescent_jellyfish",
+  "show_in_journal": false,
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:nocte_marsh"
+      ]
+    },
+    {
+      "type": "tide:luck",
+      "min": 2
+    }
+  ],
+  "selection_weight": 8.0
+}

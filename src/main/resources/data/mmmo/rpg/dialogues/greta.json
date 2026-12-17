@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.greta.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.greta.idle.c0",
+          "do": [
+            "shop:town_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.greta.idle.c1"
+        }
+      ]
+    }
+  }
+}

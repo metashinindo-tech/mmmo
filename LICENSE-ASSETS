@@ -1,0 +1,24 @@
+Copyright (c) 2026 metashinindo-tech
+
+All rights reserved.
+
+The contents of `src/main/resources/assets` and `src/main/resources/data`
+in MMMO -- including but not limited to images, models, animations,
+sounds, music, fonts, translations, text, structures, terrain data and
+game data (JSON) -- are the property of the copyright holder(s), except
+where a separate license is stated below.
+
+No part of these assets may be copied, modified, or distributed without
+the prior written permission of the copyright holder(s).
+
+Separately licensed:
+- assets/mmmo/font/raid_title.ttf: Yuji Syuku, SIL Open Font License 1.1
+  (assets/mmmo/font/ofl_yuji_syuku.txt).
+- Music by こんとどぅふぇ (HiLi, https://conte-de-fees.com/), used under
+  that site's terms. The audio files may not be redistributed on their own.
+
+The program code of MMMO (src/main/java and tools/) is licensed under the
+GNU General Public License v3.0 (see LICENSE).
+
+THE ASSETS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED.

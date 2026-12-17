@@ -1,0 +1,17 @@
+{
+  "level": 13,
+  "requires": [],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:thorn_spider",
+      "count": 5,
+      "x": -1650,
+      "z": -1930,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.035,
+  "turn_in": "kuro",
+  "chapter": -1
+}

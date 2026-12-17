@@ -1,0 +1,23 @@
+{
+  "level": 30,
+  "requires": [],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:mirage_queen",
+      "count": 1,
+      "x": -1380,
+      "z": -4060,
+      "radius": 80
+    }
+  ],
+  "exp_ratio": 0.35,
+  "turn_in": "laila",
+  "chapter": -1,
+  "items": [
+    "mmmo:card_pack",
+    "mmmo:enhance_stone",
+    "mmmo:enhance_stone",
+    "mmmo:enhance_stone"
+  ]
+}

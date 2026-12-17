@@ -1,0 +1,35 @@
+8 7 7 32 0 -29
+27
+minecraft:sandstone
+minecraft:acacia_planks
+minecraft:smooth_sandstone
+minecraft:packed_mud
+handcrafted:jungle_couch[color=red,facing=east,shape=single,waterlogged=false]
+minecraft:air
+minecraft:bookshelf
+handcrafted:jungle_side_table[color=none,facing=east,waterlogged=false]
+minecraft:brown_carpet
+handcrafted:jungle_chair[color=green,facing=south,waterlogged=false]
+minecraft:jungle_door[facing=west,half=lower,hinge=left,open=false,powered=false]
+handcrafted:jungle_table[color=none,shape=single,waterlogged=false]
+handcrafted:jungle_chair[color=red,facing=west,waterlogged=false]
+handcrafted:jungle_shelf[facing=west,shape=single,type=1]
+handcrafted:jungle_chair[color=green,facing=north,waterlogged=false]
+minecraft:calcite
+minecraft:ladder[facing=west,waterlogged=false]
+minecraft:brown_stained_glass
+minecraft:jungle_door[facing=west,half=upper,hinge=left,open=false,powered=false]
+minecraft:potted_cornflower
+minecraft:light_blue_glazed_terracotta[facing=north]
+minecraft:blue_glazed_terracotta[facing=north]
+minecraft:jungle_log[axis=x]
+minecraft:spruce_slab[type=bottom,waterlogged=false]
+minecraft:chiseled_sandstone
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:brown_terracotta
+0x2 1x5 0x2 1 2x5 1 0 1 2x5 1 0 1 2x5 1 0 1 2x5 1 0 1 2x5 1 0x2 1x5 0x3 3x5 0x2 4 5 6x3 7 3 0 3 8 9 10 9 7 3
+0 11 6x2 12 13 14 3 0 3 6 9 15 9 6 16 0 16 6x4 17 3 0x2 4x2 3x2 16 0x3 18 3 16 18 16 0x2 18 6x5 18 0 3 6x5 3 0 19
+6x2 20 6x2 16 0 18 6x5 18 0 16 6x4 17 3 0x2 18 3 16 18 3 0x3 21 22 21 22 21 0x2 21 6x5 21 23 22 6x5 22 24 25 6x2 26 6x2 21 0
+22 6x5 22 0 21 6x4 17 21 0x2 21 22 21 22 21 0x3 27x5 0x2 27 3x5 27 0 27 3x5 27 0 27 3x5 27 0 27 3x5 27 0 27 3x4 17 27 0x2 27x5 0x3
+16x5 0x2 16 0x5 16 0 16 0x5 16 0 16 0x5 16 0 16 0x5 16 0 16 0x4 6 16 0x2 16x5 0x4 1 0 1 0x11 1 0x5 1 0x9 1 0x5 1 0x11 1 0 1
+0x2

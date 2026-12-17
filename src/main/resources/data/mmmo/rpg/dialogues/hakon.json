@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.hakon.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.hakon.idle.c0",
+          "do": [
+            "exchange:frozen_falls:open"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.hakon.idle.c1"
+        }
+      ]
+    }
+  }
+}

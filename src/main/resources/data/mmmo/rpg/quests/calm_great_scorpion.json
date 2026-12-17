@@ -1,0 +1,19 @@
+{
+  "level": 28,
+  "requires": [
+    "calm_salt_flats"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:great_salt_scorpion",
+      "count": 1,
+      "x": -1825,
+      "z": -3700,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.05,
+  "turn_in": "nasra",
+  "chapter": -1
+}

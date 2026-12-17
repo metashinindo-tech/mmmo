@@ -1,0 +1,19 @@
+{
+  "level": 4,
+  "requires": [
+    "slime_trouble"
+  ],
+  "objectives": [
+    {
+      "type": "reach",
+      "target": "sword_hill_prayer",
+      "count": 1,
+      "x": 116,
+      "z": -166,
+      "radius": 8
+    }
+  ],
+  "exp_ratio": 0.03,
+  "turn_in": "elsie",
+  "chapter": -1
+}

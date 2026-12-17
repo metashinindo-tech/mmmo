@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/dragoon_ultimate",
+  "effect": "job",
+  "spell": "dragoon_ultimate",
+  "ultimate": true,
+  "scale": 6.0,
+  "radius": 6.0,
+  "angle": 360,
+  "launch": 0.6,
+  "knockback": 1.2,
+  "color": 6986472
+}

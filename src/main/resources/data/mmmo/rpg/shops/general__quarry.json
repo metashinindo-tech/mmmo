@@ -1,0 +1,35 @@
+{
+  "items": [
+    {
+      "item": "mmmo:skill_book",
+      "level": 4,
+      "skill": "reflect_shield"
+    },
+    {
+      "item": "mmmo:passive_book",
+      "level": 3,
+      "skill": "normal_01"
+    },
+    {
+      "item": "mmmo:passive_book",
+      "level": 8,
+      "skill": "normal_103"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 6,
+      "skill": "chain_pull"
+    },
+    {
+      "item": "mmmo:card_pack",
+      "level": 5
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 8
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

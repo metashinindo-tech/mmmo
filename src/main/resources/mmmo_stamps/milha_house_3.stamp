@@ -1,0 +1,36 @@
+6 11 8 16 0 -49
+27
+minecraft:cut_sandstone
+minecraft:acacia_planks
+minecraft:smooth_sandstone
+minecraft:calcite
+handcrafted:acacia_couch[color=blue,facing=east,shape=single,waterlogged=false]
+minecraft:air
+minecraft:ladder[facing=south,waterlogged=false]
+handcrafted:acacia_side_table[color=none,facing=east,waterlogged=false]
+handcrafted:acacia_chair[color=green,facing=south,waterlogged=false]
+minecraft:red_carpet
+handcrafted:acacia_chair[color=green,facing=east,waterlogged=false]
+handcrafted:acacia_table[color=none,shape=single,waterlogged=false]
+handcrafted:acacia_chair[color=none,facing=west,waterlogged=false]
+minecraft:bookshelf
+handcrafted:acacia_shelf[facing=west,shape=single,type=1]
+minecraft:jungle_door[facing=south,half=lower,hinge=left,open=false,powered=false]
+minecraft:brown_stained_glass
+minecraft:packed_mud
+handcrafted:wood_crockery_combo[facing=north,waterlogged=false]
+minecraft:jungle_door[facing=south,half=upper,hinge=left,open=false,powered=false]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:chiseled_sandstone
+minecraft:spruce_slab[type=bottom,waterlogged=false]
+minecraft:spruce_planks
+handcrafted:acacia_desk[color=none,facing=east,waterlogged=false]
+minecraft:blue_glazed_terracotta[facing=north]
+minecraft:light_blue_glazed_terracotta[facing=north]
+0 1x4 0 1 2x4 1x2 2x4 1x2 2x4 1x2 2x4 1x2 2x4 1 0 1x4 0x8 3x2 4x2 0 3 5 6x2 7 3 4 8 9 10 6 4 3 11 12 13 14 3x2 6x2 10 14
+4 3 6x3 15 4 0 3 16 4 3 0x8 17 3x2 17 0 17 6x3 7 17 18 6x4 18 4 6 19 6x2 3 17 6x4 17 4 6x4 3 0 17 20 3 17 0x8 3x2
+4x2 0 3 6x3 7 3x2 6x4 18 4 6x2 21 6 3 4 6x4 18 4 6x4 4 0 4 22 3x2 0x3 23 0x4 18x4 0 18 24x3 7 18x2 24x4 18x2 24x4 18x2 24x4 18x2 24x4 18
+0 18x4 0x8 18 3 4x2 0 3 14 6x2 7 4 3 14 10x2 6 3 4 25 13 10 14 3 4 6 10x2 14 4x2 6x3 14 3 0 3x4 0x8 17 3 4 17 0 17
+6x3 7 17 4 6x4 4x2 6x4 3 17 6x4 17 3 6x4 3 0 17 3x2 17 0x8 26 27 26 27 0 26 6x3 7 27x2 6x4 26x2 6x2 21 6 27x2 6x4 26x2 6x4 27 0 26
+27 26 27 0x8 18x4 0 18 3x3 7 18x2 3x4 18x2 3x4 18x2 3x4 18x2 3x4 18 0 18x4 0x8 1x4 0 1 0x3 6 1x2 0x4 1x2 0x4 1x2 0x4 1x2 0x4 1 0 1x4 0x9 1 0
+1 0x7 1 0x4 1 0x6 1 0x4 1 0x8 1 0 1 0x7

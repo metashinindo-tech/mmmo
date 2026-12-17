@@ -1,0 +1,41 @@
+{
+  "display_data": {
+    "entity": "tide:brook_trout",
+    "x": -0.05,
+    "y": -0.08
+  },
+  "fish": "tide:brook_trout",
+  "journal_profile": {
+    "description": "journal.description.tide.brook_trout",
+    "group": "freshwater",
+    "location": "journal.info.location.freshwater"
+  },
+  "size": {
+    "record_high_cm": 80.0,
+    "typical_high_cm": 50.0,
+    "typical_low_cm": 30.0
+  },
+  "speed": 0.8,
+  "strength": 0.35,
+  "parent": "tide:brook_trout",
+  "show_in_journal": false,
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:elda_forest"
+      ]
+    }
+  ],
+  "selection_weight": 30.0
+}

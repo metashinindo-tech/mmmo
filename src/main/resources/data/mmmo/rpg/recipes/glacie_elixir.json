@@ -1,0 +1,11 @@
+{
+  "line": "alchemy",
+  "result": "mmmo:glacie_elixir",
+  "group": "herb",
+  "count": 2,
+  "exp": 12,
+  "material": "mmmo:snow_herb",
+  "kind": "elixir",
+  "buff": "reduction",
+  "book": true
+}

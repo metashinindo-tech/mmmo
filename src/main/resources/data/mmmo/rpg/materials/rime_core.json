@@ -1,0 +1,20 @@
+{
+  "item": "mmmo:rime_core",
+  "role": "supplement",
+  "affix": "max_mana",
+  "buff": "mana_regen",
+  "affixes": {
+    "max_mana": 0.408,
+    "spell_raw": 0.255
+  },
+  "level": 31,
+  "stars": 1,
+  "crafts": [
+    "potion",
+    "accessory"
+  ],
+  "req": {
+    "int": 8
+  },
+  "wear": 0.078
+}

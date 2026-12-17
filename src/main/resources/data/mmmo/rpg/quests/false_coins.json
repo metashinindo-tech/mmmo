@@ -1,0 +1,35 @@
+{
+  "level": 21,
+  "requires": [
+    "calm_call"
+  ],
+  "objectives": [
+    {
+      "type": "talk",
+      "target": "jamil",
+      "count": 1,
+      "x": -1331,
+      "z": -3304,
+      "radius": 3
+    },
+    {
+      "type": "talk",
+      "target": "yasmin",
+      "count": 1,
+      "x": -1316,
+      "z": -3274,
+      "radius": 3
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:old_coin",
+      "count": 5,
+      "x": -1450,
+      "z": -2875,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.25,
+  "turn_in": "khalid",
+  "chapter": 2
+}

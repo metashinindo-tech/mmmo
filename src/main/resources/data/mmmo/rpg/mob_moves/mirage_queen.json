@@ -1,0 +1,57 @@
+{
+  "bite": {
+    "windup": 16,
+    "active": 3,
+    "recover": 12
+  },
+  "lunge": {
+    "windup": 24,
+    "active": 6,
+    "recover": 24
+  },
+  "mirage": {
+    "windup": 24,
+    "active": 8,
+    "recover": 20
+  },
+  "foxfire": {
+    "windup": 28,
+    "active": 20,
+    "recover": 24
+  },
+  "sweep": {
+    "windup": 24,
+    "active": 5,
+    "recover": 28
+  },
+  "beam": {
+    "windup": 39,
+    "active": 10,
+    "recover": 36
+  },
+  "haze": {
+    "windup": 32,
+    "active": 6,
+    "recover": 28
+  },
+  "blink": {
+    "windup": 20,
+    "active": 10,
+    "recover": 28
+  },
+  "prism": {
+    "windup": 59,
+    "active": 8,
+    "recover": 47
+  },
+  "storm": {
+    "windup": 47,
+    "active": 30,
+    "recover": 36
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 20
+  }
+}

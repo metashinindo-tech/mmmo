@@ -1,0 +1,22 @@
+{
+  "tier": "rare",
+  "level": 47,
+  "effects": [
+    {
+      "type": "stat",
+      "key": "hp",
+      "value": -0.4
+    },
+    {
+      "type": "hit_free",
+      "key": "skill",
+      "value": 0.25
+    },
+    {
+      "type": "stat",
+      "key": "crit_damage",
+      "value": -0.125
+    }
+  ],
+  "quest": "bell_mist"
+}

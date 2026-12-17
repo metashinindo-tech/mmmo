@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.viktor.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.viktor.idle.c0",
+          "do": [
+            "shop:silvara_identify"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.viktor.idle.c1"
+        }
+      ]
+    }
+  }
+}

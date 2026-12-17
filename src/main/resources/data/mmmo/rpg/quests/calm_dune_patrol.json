@@ -1,0 +1,19 @@
+{
+  "level": 20,
+  "requires": [
+    "calm_call"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:coin_jackal",
+      "count": 6,
+      "x": -1450,
+      "z": -2875,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.035,
+  "turn_in": "laila",
+  "chapter": -1
+}

@@ -1,0 +1,13 @@
+{
+  "motion": "biped/skill/bow_rapid",
+  "effect": "projectile",
+  "mana": 15,
+  "cooldown": 160,
+  "scale": 1.0,
+  "radius": 3,
+  "angle": 120,
+  "knockback": 0.3,
+  "color": 15261872,
+  "count": 3,
+  "spread": 0
+}

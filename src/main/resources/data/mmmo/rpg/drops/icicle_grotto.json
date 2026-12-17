@@ -1,0 +1,523 @@
+{
+  "x": 200,
+  "z": -3275,
+  "radius": 61,
+  "entries": [
+    {
+      "item": "mmmo:sword",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:ring",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:necklace",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:bracelet",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "uncommon",
+      "affixes": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "uncommon",
+      "affixes": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "uncommon",
+      "affixes": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "uncommon",
+      "affixes": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "uncommon",
+      "affixes": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "uncommon",
+      "affixes": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "uncommon",
+      "affixes": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "uncommon",
+      "affixes": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "uncommon",
+      "affixes": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:ring",
+      "rarity": "uncommon",
+      "affixes": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:necklace",
+      "rarity": "uncommon",
+      "affixes": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:bracelet",
+      "rarity": "uncommon",
+      "affixes": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "rare",
+      "affixes": [
+        "agi",
+        "walk_speed"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "rare",
+      "affixes": [
+        "agi",
+        "walk_speed"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "rare",
+      "affixes": [
+        "agi",
+        "walk_speed"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "rare",
+      "affixes": [
+        "agi",
+        "walk_speed"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "rare",
+      "affixes": [
+        "agi",
+        "walk_speed"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "rare",
+      "affixes": [
+        "agi",
+        "walk_speed"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "rare",
+      "affixes": [
+        "agi",
+        "walk_speed"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "rare",
+      "affixes": [
+        "agi",
+        "walk_speed"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "rare",
+      "affixes": [
+        "agi",
+        "walk_speed"
+      ]
+    },
+    {
+      "item": "mmmo:ring",
+      "rarity": "rare",
+      "affixes": [
+        "agi",
+        "walk_speed"
+      ]
+    },
+    {
+      "item": "mmmo:necklace",
+      "rarity": "rare",
+      "affixes": [
+        "agi",
+        "walk_speed"
+      ]
+    },
+    {
+      "item": "mmmo:bracelet",
+      "rarity": "rare",
+      "affixes": [
+        "agi",
+        "walk_speed"
+      ]
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "epic",
+      "affixes": [
+        "agi",
+        "walk_speed",
+        "crit_damage",
+        "dex"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "epic",
+      "affixes": [
+        "agi",
+        "walk_speed",
+        "crit_damage",
+        "dex"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "epic",
+      "affixes": [
+        "agi",
+        "walk_speed",
+        "crit_damage",
+        "dex"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "epic",
+      "affixes": [
+        "agi",
+        "walk_speed",
+        "crit_damage",
+        "dex"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "epic",
+      "affixes": [
+        "agi",
+        "walk_speed",
+        "crit_damage",
+        "dex"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "epic",
+      "affixes": [
+        "agi",
+        "walk_speed",
+        "crit_damage",
+        "dex"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "epic",
+      "affixes": [
+        "agi",
+        "walk_speed",
+        "crit_damage",
+        "dex"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "epic",
+      "affixes": [
+        "agi",
+        "walk_speed",
+        "crit_damage",
+        "dex"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "epic",
+      "affixes": [
+        "agi",
+        "walk_speed",
+        "crit_damage",
+        "dex"
+      ]
+    },
+    {
+      "item": "mmmo:ring",
+      "rarity": "epic",
+      "affixes": [
+        "agi",
+        "walk_speed",
+        "crit_damage",
+        "dex"
+      ]
+    },
+    {
+      "item": "mmmo:necklace",
+      "rarity": "epic",
+      "affixes": [
+        "agi",
+        "walk_speed",
+        "crit_damage",
+        "dex"
+      ]
+    },
+    {
+      "item": "mmmo:bracelet",
+      "rarity": "epic",
+      "affixes": [
+        "agi",
+        "walk_speed",
+        "crit_damage",
+        "dex"
+      ]
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "legend",
+      "affixes": [
+        "agi",
+        "walk_speed",
+        "crit_damage",
+        "dex",
+        "def"
+      ],
+      "negative": [
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "legend",
+      "affixes": [
+        "agi",
+        "walk_speed",
+        "crit_damage",
+        "dex",
+        "def"
+      ],
+      "negative": [
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "legend",
+      "affixes": [
+        "agi",
+        "walk_speed",
+        "crit_damage",
+        "dex",
+        "def"
+      ],
+      "negative": [
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "legend",
+      "affixes": [
+        "agi",
+        "walk_speed",
+        "crit_damage",
+        "dex",
+        "def"
+      ],
+      "negative": [
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "legend",
+      "affixes": [
+        "agi",
+        "walk_speed",
+        "crit_damage",
+        "dex",
+        "def"
+      ],
+      "negative": [
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "legend",
+      "affixes": [
+        "agi",
+        "walk_speed",
+        "crit_damage",
+        "dex",
+        "def"
+      ],
+      "negative": [
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "legend",
+      "affixes": [
+        "agi",
+        "walk_speed",
+        "crit_damage",
+        "dex",
+        "def"
+      ],
+      "negative": [
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "legend",
+      "affixes": [
+        "agi",
+        "walk_speed",
+        "crit_damage",
+        "dex",
+        "def"
+      ],
+      "negative": [
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "legend",
+      "affixes": [
+        "agi",
+        "walk_speed",
+        "crit_damage",
+        "dex",
+        "def"
+      ],
+      "negative": [
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:ring",
+      "rarity": "legend",
+      "affixes": [
+        "agi",
+        "walk_speed",
+        "crit_damage",
+        "dex",
+        "def"
+      ],
+      "negative": [
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:necklace",
+      "rarity": "legend",
+      "affixes": [
+        "agi",
+        "walk_speed",
+        "crit_damage",
+        "dex",
+        "def"
+      ],
+      "negative": [
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:bracelet",
+      "rarity": "legend",
+      "affixes": [
+        "agi",
+        "walk_speed",
+        "crit_damage",
+        "dex",
+        "def"
+      ],
+      "negative": [
+        "def"
+      ]
+    }
+  ]
+}

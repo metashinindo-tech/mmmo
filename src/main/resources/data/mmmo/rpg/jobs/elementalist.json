@@ -1,0 +1,18 @@
+{
+  "base": "summoner",
+  "advance_level": 30,
+  "trial": "trial_elementalist",
+  "skills": [
+    "spirit_call",
+    "spirit_shift",
+    "spirit_shield"
+  ],
+  "ultimate": "spirit_storm",
+  "stats": {
+    "spell": 0.1,
+    "mana": 0.1,
+    "reduction": -0.05,
+    "hp": -0.15
+  },
+  "trait": "elementalist"
+}

@@ -1,0 +1,17 @@
+{
+  "type": "mmmo:world",
+  "generator": {
+    "type": "mmmo:rpg",
+    "biome_source": {
+      "type": "mmmo:regions",
+      "biomes": {
+        "riefe_plains": "mmmo:riefe_plains",
+        "elda_forest": "mmmo:elda_forest",
+        "calm_wastes": "mmmo:calm_wastes",
+        "glacie_mountains": "mmmo:glacie_mountains",
+        "nocte_marsh": "mmmo:nocte_marsh",
+        "ashvel": "mmmo:ashvel"
+      }
+    }
+  }
+}

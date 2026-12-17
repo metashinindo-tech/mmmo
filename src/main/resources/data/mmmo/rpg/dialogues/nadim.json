@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.nadim.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.nadim.idle.c0",
+          "do": [
+            "shop:azal_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.nadim.idle.c1",
+          "do": [
+            "shop:azal_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.nadim.idle.c2",
+          "do": [
+            "shop:azal_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.nadim.idle.c4",
+          "do": [
+            "shop:calm_general__azal"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.nadim.idle.c5"
+        }
+      ]
+    }
+  }
+}

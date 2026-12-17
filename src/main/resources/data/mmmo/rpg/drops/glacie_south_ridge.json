@@ -1,0 +1,409 @@
+{
+  "x": 1500,
+  "z": -2650,
+  "radius": 70,
+  "entries": [
+    {
+      "item": "mmmo:sword",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "uncommon",
+      "affixes": [
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "uncommon",
+      "affixes": [
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "uncommon",
+      "affixes": [
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "uncommon",
+      "affixes": [
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "uncommon",
+      "affixes": [
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "uncommon",
+      "affixes": [
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "uncommon",
+      "affixes": [
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "uncommon",
+      "affixes": [
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "uncommon",
+      "affixes": [
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "rare",
+      "affixes": [
+        "str",
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "rare",
+      "affixes": [
+        "str",
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "rare",
+      "affixes": [
+        "str",
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "rare",
+      "affixes": [
+        "str",
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "rare",
+      "affixes": [
+        "str",
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "rare",
+      "affixes": [
+        "def",
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "rare",
+      "affixes": [
+        "def",
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "rare",
+      "affixes": [
+        "def",
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "rare",
+      "affixes": [
+        "def",
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "epic",
+      "affixes": [
+        "str",
+        "melee_raw",
+        "exploding",
+        "agi"
+      ],
+      "negative": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "epic",
+      "affixes": [
+        "str",
+        "melee_raw",
+        "exploding",
+        "agi"
+      ],
+      "negative": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "epic",
+      "affixes": [
+        "str",
+        "melee_raw",
+        "exploding",
+        "agi"
+      ],
+      "negative": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "epic",
+      "affixes": [
+        "str",
+        "melee_raw",
+        "exploding",
+        "agi"
+      ],
+      "negative": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "epic",
+      "affixes": [
+        "str",
+        "melee_raw",
+        "exploding",
+        "agi"
+      ],
+      "negative": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "epic",
+      "affixes": [
+        "def",
+        "max_hp",
+        "str",
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "epic",
+      "affixes": [
+        "def",
+        "max_hp",
+        "str",
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "epic",
+      "affixes": [
+        "def",
+        "max_hp",
+        "str",
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "epic",
+      "affixes": [
+        "def",
+        "max_hp",
+        "str",
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_raw",
+        "exploding",
+        "melee_pct",
+        "agi"
+      ],
+      "negative": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_raw",
+        "exploding",
+        "melee_pct",
+        "agi"
+      ],
+      "negative": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_raw",
+        "exploding",
+        "melee_pct",
+        "agi"
+      ],
+      "negative": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_raw",
+        "exploding",
+        "melee_pct",
+        "agi"
+      ],
+      "negative": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_raw",
+        "exploding",
+        "melee_pct",
+        "agi"
+      ],
+      "negative": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_raw",
+        "exploding",
+        "melee_pct",
+        "agi"
+      ],
+      "negative": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_raw",
+        "exploding",
+        "melee_pct",
+        "agi"
+      ],
+      "negative": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_raw",
+        "exploding",
+        "melee_pct",
+        "agi"
+      ],
+      "negative": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_raw",
+        "exploding",
+        "melee_pct",
+        "agi"
+      ],
+      "negative": [
+        "agi"
+      ]
+    }
+  ]
+}

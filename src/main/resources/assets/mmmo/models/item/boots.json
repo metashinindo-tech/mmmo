@@ -1,0 +1,1069 @@
+{
+ "loader": "mmmo:lazy_obj",
+ "model": "mmmo:models/item/gear/bb_armor/boots_sabaton.obj",
+ "flip_v": false,
+ "automatic_culling": false,
+ "shade_quads": true,
+ "gui_light": "front",
+ "textures": {
+  "gear": "mmmo:item/gear/base_arm",
+  "particle": "mmmo:item/gear/base_arm"
+ },
+ "display": {
+  "gui": {
+   "rotation": [
+    20,
+    155,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    0.8,
+    0.8,
+    0.8
+   ]
+  },
+  "ground": {
+   "translation": [
+    0,
+    2,
+    0
+   ],
+   "scale": [
+    0.4,
+    0.4,
+    0.4
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "scale": [
+    0.8,
+    0.8,
+    0.8
+   ]
+  },
+  "thirdperson_righthand": {
+   "rotation": [
+    75,
+    225,
+    0
+   ],
+   "translation": [
+    0,
+    2.5,
+    0
+   ],
+   "scale": [
+    0.4,
+    0.4,
+    0.4
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    75,
+    225,
+    0
+   ],
+   "translation": [
+    0,
+    2.5,
+    0
+   ],
+   "scale": [
+    0.4,
+    0.4,
+    0.4
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    225,
+    0
+   ],
+   "scale": [
+    0.4,
+    0.4,
+    0.4
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    0,
+    225,
+    0
+   ],
+   "scale": [
+    0.4,
+    0.4,
+    0.4
+   ]
+  },
+  "head": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "scale": [
+    0.8,
+    0.8,
+    0.8
+   ]
+  }
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "mmmo:look": 0.001
+   },
+   "model": "mmmo:item/gear/craft_riefe_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.002
+   },
+   "model": "mmmo:item/gear/craft_elda_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.003
+   },
+   "model": "mmmo:item/gear/craft_calm_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.004
+   },
+   "model": "mmmo:item/gear/craft_glacie_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.005
+   },
+   "model": "mmmo:item/gear/craft_nocte_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.006
+   },
+   "model": "mmmo:item/gear/amethyst_geode_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.007
+   },
+   "model": "mmmo:item/gear/bandit_fort_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.008
+   },
+   "model": "mmmo:item/gear/bandit_hideout_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.009
+   },
+   "model": "mmmo:item/gear/bergholm_mine_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.01
+   },
+   "model": "mmmo:item/gear/bone_cave_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.011
+   },
+   "model": "mmmo:item/gear/calm_border_dunes_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.012
+   },
+   "model": "mmmo:item/gear/calm_caravan_track_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.013
+   },
+   "model": "mmmo:item/gear/calm_dig_outskirts_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.014
+   },
+   "model": "mmmo:item/gear/calm_east_sands_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.015
+   },
+   "model": "mmmo:item/gear/calm_grain_road_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.016
+   },
+   "model": "mmmo:item/gear/calm_hufra_pans_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.017
+   },
+   "model": "mmmo:item/gear/calm_nomad_dunes_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.018
+   },
+   "model": "mmmo:item/gear/calm_red_mesa_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.019
+   },
+   "model": "mmmo:item/gear/calm_salt_flats_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.02
+   },
+   "model": "mmmo:item/gear/calm_sunken_court_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.021
+   },
+   "model": "mmmo:item/gear/calm_wadi_bed_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.022
+   },
+   "model": "mmmo:item/gear/calm_windward_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.023
+   },
+   "model": "mmmo:item/gear/catacomb_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.024
+   },
+   "model": "mmmo:item/gear/coffin_vault_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.025
+   },
+   "model": "mmmo:item/gear/coin_pool_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.026
+   },
+   "model": "mmmo:item/gear/crevasse_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.027
+   },
+   "model": "mmmo:item/gear/dead_city_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.028
+   },
+   "model": "mmmo:item/gear/drip_cavern_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.029
+   },
+   "model": "mmmo:item/gear/elda_blossom_bank_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.03
+   },
+   "model": "mmmo:item/gear/elda_cap_wilds_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.031
+   },
+   "model": "mmmo:item/gear/elda_divide_foot_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.032
+   },
+   "model": "mmmo:item/gear/elda_east_heights_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.033
+   },
+   "model": "mmmo:item/gear/elda_fen_lights_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.034
+   },
+   "model": "mmmo:item/gear/elda_hollow_wood_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.035
+   },
+   "model": "mmmo:item/gear/elda_mossy_trail_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.036
+   },
+   "model": "mmmo:item/gear/elda_rootdeep_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.037
+   },
+   "model": "mmmo:item/gear/elda_spore_hollow_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.038
+   },
+   "model": "mmmo:item/gear/elda_webwood_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.039
+   },
+   "model": "mmmo:item/gear/elda_west_glade_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.04
+   },
+   "model": "mmmo:item/gear/elda_wild_caps_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.041
+   },
+   "model": "mmmo:item/gear/ember_cave_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.042
+   },
+   "model": "mmmo:item/gear/falls_cave_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.043
+   },
+   "model": "mmmo:item/gear/firefly_cave_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.044
+   },
+   "model": "mmmo:item/gear/flooded_mine_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.045
+   },
+   "model": "mmmo:item/gear/frost_geode_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.046
+   },
+   "model": "mmmo:item/gear/frozen_lake_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.047
+   },
+   "model": "mmmo:item/gear/frozen_mine_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.048
+   },
+   "model": "mmmo:item/gear/glacie_bergholm_slopes_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.049
+   },
+   "model": "mmmo:item/gear/glacie_frost_plateau_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.05
+   },
+   "model": "mmmo:item/gear/glacie_glacion_east_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.051
+   },
+   "model": "mmmo:item/gear/glacie_isholt_fields_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.052
+   },
+   "model": "mmmo:item/gear/glacie_lake_hills_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.053
+   },
+   "model": "mmmo:item/gear/glacie_north_cols_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.054
+   },
+   "model": "mmmo:item/gear/glacie_north_plateau_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.055
+   },
+   "model": "mmmo:item/gear/glacie_pass_fields_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.056
+   },
+   "model": "mmmo:item/gear/glacie_south_ridge_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.057
+   },
+   "model": "mmmo:item/gear/glacie_tarun_flats_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.058
+   },
+   "model": "mmmo:item/gear/glacie_valme_moor_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.059
+   },
+   "model": "mmmo:item/gear/glacie_west_ridge_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.06
+   },
+   "model": "mmmo:item/gear/glass_cave_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.061
+   },
+   "model": "mmmo:item/gear/glow_grotto_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.062
+   },
+   "model": "mmmo:item/gear/gold_mine_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.063
+   },
+   "model": "mmmo:item/gear/hot_spring_cave_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.064
+   },
+   "model": "mmmo:item/gear/hunter_hideout_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.065
+   },
+   "model": "mmmo:item/gear/ice_fortress_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.066
+   },
+   "model": "mmmo:item/gear/ice_tomb_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.067
+   },
+   "model": "mmmo:item/gear/icicle_grotto_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.068
+   },
+   "model": "mmmo:item/gear/leopard_den_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.069
+   },
+   "model": "mmmo:item/gear/magma_rift_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.07
+   },
+   "model": "mmmo:item/gear/moss_lake_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.071
+   },
+   "model": "mmmo:item/gear/mud_roots_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.072
+   },
+   "model": "mmmo:item/gear/noct_boat_graves_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.073
+   },
+   "model": "mmmo:item/gear/noct_coffin_marsh_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.074
+   },
+   "model": "mmmo:item/gear/noct_grave_flats_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.075
+   },
+   "model": "mmmo:item/gear/noct_peat_moor_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.076
+   },
+   "model": "mmmo:item/gear/noct_puppet_wood_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.077
+   },
+   "model": "mmmo:item/gear/noct_reed_flats_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.078
+   },
+   "model": "mmmo:item/gear/noct_toad_pond_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.079
+   },
+   "model": "mmmo:item/gear/noct_weed_shallows_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.08
+   },
+   "model": "mmmo:item/gear/old_mine_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.081
+   },
+   "model": "mmmo:item/gear/ossuary_cave_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.082
+   },
+   "model": "mmmo:item/gear/overgrown_temple_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.083
+   },
+   "model": "mmmo:item/gear/peat_pit_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.084
+   },
+   "model": "mmmo:item/gear/puppet_manor_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.085
+   },
+   "model": "mmmo:item/gear/qanat_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.086
+   },
+   "model": "mmmo:item/gear/root_hollow_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.087
+   },
+   "model": "mmmo:item/gear/root_shaft_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.088
+   },
+   "model": "mmmo:item/gear/salt_grotto_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.089
+   },
+   "model": "mmmo:item/gear/sand_tomb_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.09
+   },
+   "model": "mmmo:item/gear/scorpion_nest_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.091
+   },
+   "model": "mmmo:item/gear/seal_shrine_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.092
+   },
+   "model": "mmmo:item/gear/sludge_pool_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.093
+   },
+   "model": "mmmo:item/gear/spirit_grotto_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.094
+   },
+   "model": "mmmo:item/gear/sunken_chapel_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.095
+   },
+   "model": "mmmo:item/gear/web_hollow_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.096
+   },
+   "model": "mmmo:item/gear/wish_shrine_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.097
+   },
+   "model": "mmmo:item/gear/wolf_den_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.098
+   },
+   "model": "mmmo:item/gear/raid_crater_dragon_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.099
+   },
+   "model": "mmmo:item/gear/raid_star_ram_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.1
+   },
+   "model": "mmmo:item/gear/raid_mask_owl_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.101
+   },
+   "model": "mmmo:item/gear/raid_vessel_colossus_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.102
+   },
+   "model": "mmmo:item/gear/raid_frost_wyvern_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.103
+   },
+   "model": "mmmo:item/gear/raid_grudge_whale_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.104
+   },
+   "model": "mmmo:item/gear/sample_ember_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.105
+   },
+   "model": "mmmo:item/gear/sample_saint_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.106
+   },
+   "model": "mmmo:item/gear/sample_amethyst_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.107
+   },
+   "model": "mmmo:item/gear/sample_dealer_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.108
+   },
+   "model": "mmmo:item/gear/sample_monarch_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.109
+   },
+   "model": "mmmo:item/gear/sample_masque_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.11
+   },
+   "model": "mmmo:item/gear/sample_dice_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.111
+   },
+   "model": "mmmo:item/gear/sample_jester_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.112
+   },
+   "model": "mmmo:item/gear/sample_gale_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.113
+   },
+   "model": "mmmo:item/gear/sample_root_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.114
+   },
+   "model": "mmmo:item/gear/sample_gladiator_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.115
+   },
+   "model": "mmmo:item/gear/sample_champion_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.116
+   },
+   "model": "mmmo:item/gear/sample_verdigris_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.117
+   },
+   "model": "mmmo:item/gear/sample_koi_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.118
+   },
+   "model": "mmmo:item/gear/sample_bones_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.119
+   },
+   "model": "mmmo:item/gear/sample_elder_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.12
+   },
+   "model": "mmmo:item/gear/sample_warden_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.121
+   },
+   "model": "mmmo:item/gear/sample_hat_cavalier_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.122
+   },
+   "model": "mmmo:item/gear/sample_hat_witch_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.123
+   },
+   "model": "mmmo:item/gear/sample_hat_top_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.124
+   },
+   "model": "mmmo:item/gear/sample_hat_crown_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.125
+   },
+   "model": "mmmo:item/gear/sample_cloak_hooded_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.126
+   },
+   "model": "mmmo:item/gear/sample_cloak_half_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.127
+   },
+   "model": "mmmo:item/gear/sample_cloak_casino_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.128
+   },
+   "model": "mmmo:item/gear/sample_hat_tricorne_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.129
+   },
+   "model": "mmmo:item/gear/sample_hat_beret_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.13
+   },
+   "model": "mmmo:item/gear/sample_hat_fox_mask_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.131
+   },
+   "model": "mmmo:item/gear/sample_hat_horns_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.132
+   },
+   "model": "mmmo:item/gear/sample_hat_halo_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.133
+   },
+   "model": "mmmo:item/gear/sample_cloak_raven_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.134
+   },
+   "model": "mmmo:item/gear/sample_cloak_royal_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.135
+   },
+   "model": "mmmo:item/gear/sample_cloak_scarf_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.136
+   },
+   "model": "mmmo:item/gear/sample_cloak_star_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.137
+   },
+   "model": "mmmo:item/gear/sample_hat_laurel_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.138
+   },
+   "model": "mmmo:item/gear/sample_cloak_lion_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.139
+   },
+   "model": "mmmo:item/gear/sample_wing_mech_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.14
+   },
+   "model": "mmmo:item/gear/sample_wing_dragon_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.141
+   },
+   "model": "mmmo:item/gear/sample_wing_angel_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.142
+   },
+   "model": "mmmo:item/gear/sample_back_pack_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.143
+   },
+   "model": "mmmo:item/gear/sample_back_quiver_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.144
+   },
+   "model": "mmmo:item/gear/sample_tail_fox_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.145
+   },
+   "model": "mmmo:item/gear/sample_tail_dragon_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.146
+   },
+   "model": "mmmo:item/gear/sample_pants_sailor_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.147
+   },
+   "model": "mmmo:item/gear/sample_pants_hakama_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.148
+   },
+   "model": "mmmo:item/gear/sample_pants_jester_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.149
+   },
+   "model": "mmmo:item/gear/sample_pants_loin_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.15
+   },
+   "model": "mmmo:item/gear/sample_shoes_curl_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.151
+   },
+   "model": "mmmo:item/gear/sample_shoes_geta_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.152
+   },
+   "model": "mmmo:item/gear/sample_shoes_beast_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.153
+   },
+   "model": "mmmo:item/gear/sample_hat_fox_ears_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.154
+   },
+   "model": "mmmo:item/gear/sample_hat_cat_ears_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.155
+   },
+   "model": "mmmo:item/gear/sample_hat_pirate_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.156
+   },
+   "model": "mmmo:item/gear/sample_hat_mage_boots"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.157
+   },
+   "model": "mmmo:item/gear/sample_hat_kasa_boots"
+  }
+ ]
+}

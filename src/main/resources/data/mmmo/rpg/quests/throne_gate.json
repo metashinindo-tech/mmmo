@@ -1,0 +1,27 @@
+{
+  "level": 60,
+  "requires": [
+    "crater_key"
+  ],
+  "objectives": [
+    {
+      "type": "reach",
+      "target": "throne_pit",
+      "count": 1,
+      "x": -60,
+      "z": -1405,
+      "radius": 40
+    },
+    {
+      "type": "talk",
+      "target": "olven",
+      "count": 1,
+      "x": -35,
+      "z": -1405,
+      "radius": 3
+    }
+  ],
+  "exp_ratio": 0.588,
+  "turn_in": "olven",
+  "chapter": 5
+}

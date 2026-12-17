@@ -1,0 +1,61 @@
+6 27 6 -43 0 -55
+46
+minecraft:smooth_sandstone
+minecraft:acacia_planks
+minecraft:sandstone
+minecraft:spruce_door[facing=north,half=lower,hinge=left,open=false,powered=false]
+minecraft:barrel[facing=up,open=false]
+minecraft:air
+minecraft:end_stone_bricks
+minecraft:ladder[facing=north,waterlogged=false]
+handcrafted:oven[facing=north,lit=false]
+handcrafted:jungle_counter[counter=smooth_stone,facing=north,type=1]
+minecraft:brown_stained_glass
+minecraft:spruce_door[facing=north,half=upper,hinge=left,open=false,powered=false]
+handcrafted:kitchen_hood[facing=north]
+handcrafted:wood_crockery_combo[facing=north,waterlogged=false]
+handcrafted:white_plate[facing=north,pieces=2,waterlogged=false]
+minecraft:spruce_slab[type=bottom,waterlogged=false]
+minecraft:chiseled_sandstone
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:cut_red_sandstone
+minecraft:spruce_planks
+handcrafted:jungle_couch[color=green,facing=east,shape=single,waterlogged=false]
+handcrafted:jungle_chair[color=none,facing=south,waterlogged=false]
+minecraft:bookshelf
+handcrafted:jungle_table[color=none,shape=single,waterlogged=false]
+handcrafted:jungle_chair[color=red,facing=west,waterlogged=false]
+handcrafted:jungle_chair[color=green,facing=north,waterlogged=false]
+handcrafted:jungle_shelf[facing=west,shape=single,type=1]
+minecraft:calcite
+minecraft:lectern[facing=south,has_book=false,powered=false]
+minecraft:red_carpet
+handcrafted:jungle_cupboard[facing=south,type=1]
+handcrafted:jungle_drawer[facing=south,shape=single,type=1]
+handcrafted:jungle_desk[color=none,facing=south,waterlogged=false]
+minecraft:light_blue_carpet
+handcrafted:jungle_fancy_bed[color=yellow,facing=south,occupied=false,part=foot,shape=single]
+handcrafted:jungle_fancy_bed[color=yellow,facing=south,occupied=false,part=head,shape=single]
+handcrafted:stackable_book[books=2,facing=south,seed=21]
+handcrafted:jungle_chair[color=red,facing=south,waterlogged=false]
+handcrafted:jungle_chair[color=green,facing=west,waterlogged=false]
+handcrafted:white_cup[facing=north,pieces=2,waterlogged=false]
+minecraft:white_carpet
+handcrafted:jungle_fancy_bed[color=green,facing=south,occupied=false,part=foot,shape=single]
+handcrafted:jungle_fancy_bed[color=green,facing=south,occupied=false,part=head,shape=single]
+handcrafted:stackable_book[books=2,facing=south,seed=23]
+minecraft:light_blue_glazed_terracotta[facing=north]
+minecraft:blue_glazed_terracotta[facing=north]
+0x6 1x7 2x4 1x2 2x4 1x2 2x4 1x7 0x6 1 3 4 1 3 1x2 5 6x3 3 1 6x4 1 7 8 9 10x2 3 1 3 7 3 1x2 0x6 1 11 12 3 11 1 11 6x4
+11 3 6x4 1x2 8 13 14 15 3 1 11 3x2 11 1 0x2 16 0x3 1 3 17 7 1x2 3 6x4 3x2 6x2 18 6 3x2 8 6x3 3 1 3 1x2 3 1 0x6 19x7 20x4
+19x2 20x4 19x2 8 20x3 19x7 0x6 1 3 7 1 3 1 7 21 22 6 23 1x2 6 24 25 23 1 3 8 26 6 27 1x2 3 1x4 0x6 1 11 7 3 11 1 11
+6x4 11 3 6 14 6x2 1 3 8 6x3 7 1 11 1 3 11 1 0x6 1 28 3x2 28 1 28 6x4 28 1 6x2 18 6 3x2 8 6x3 1x2 28 1x2 28 1 0x6 19x7
+20x4 19x2 20x4 19x2 8 20x3 19x7 0x6 1 3x3 1x3 23 6x2 23 3 1 6 29 30 23 1 3 8 6x2 23 3 1x3 3x2 1 0x6 1 11 3 1 11 1 11 6x4 11 3
+6x4 3 1 8 6x3 3 1 11 1 3 11 1 0x6 1 28 3 1 28 1 28 6x4 28 3 6x2 18 6 1 3 8 6x3 1x2 28 3 1 28 1 0x6 19x7 20x4 19x2
+20x4 19x2 8 20x3 19x7 0x6 1 3x2 1x4 31 32 6 33 7 1 6 34x2 35 1 3 8 6x2 36 7 1x3 3 7 1 0x6 1 11 3 1 11 1 11 6x3 37 11 3
+6x4 3x2 8 6x3 3 1 11 1 3 11 1 0x6 1 28 7 3 28 1 28 6x4 28 3 6x2 18 6 1x2 8 6x3 1x2 28 3x2 28 1 0x6 19x7 20x4 19x2 20x4 19x2 8
+20x3 19x7 0x6 1x2 3x2 1x2 7 5 38 6x2 3x2 6 24 39 6 3x2 8 9 10x2 3 1x4 3 1 0x6 1 11 1 3 11 1 11 6x4 11 1 6 14 6x2 1 3 8
+13 40x2 1x2 11 3 1 11 1 0x6 1 28 3x2 28 1 28 6x4 28 1 6x2 18 6 3 1 8 6x3 7 1 28 1x2 28 1 0x6 19x7 20x4 19x2 20x4 19x2 8 20x3 19x7
+0x6 1 3 1 3x2 1 3 31 32 6 33 3x2 6 41x2 42 3x2 8 6x2 43 1x2 3x4 1 0x6 1 11 7 1 11 1 11 6x3 44 11 3 6x4 1x2 8 6x3 1x2 11
+3 7 11 1 0x6 45 46 45 46 45 46x2 6x4 45x2 6x2 18 6 46x2 8 6x3 45x2 46 45 46 45 46 0x6 19x7 1x4 19x2 1x4 19x2 8 1x3 19x7 0x6 28x7 0x4 28x2 0x4 28x2
+6 0x3 28x7 0x6 1 0 1 0 1x2 0x6 1 0x4 1 0x6 1 0 1 0 1x2

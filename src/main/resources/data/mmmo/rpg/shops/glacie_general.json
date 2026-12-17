@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "item": "mmmo:skill_book",
+      "level": 30,
+      "skill": "revive"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 32,
+      "skill": "time_slow"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 34,
+      "skill": "aerial_slash"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 32,
+      "skill": "rift_strike"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 33,
+      "skill": "song_war"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 32,
+      "skill": "leap_shot"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 32,
+      "skill": "hunter_volley"
+    },
+    {
+      "item": "mmmo:card_pack",
+      "level": 35
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

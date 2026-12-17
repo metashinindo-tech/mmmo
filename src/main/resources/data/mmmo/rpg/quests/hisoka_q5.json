@@ -1,0 +1,19 @@
+{
+  "level": 45,
+  "requires": [
+    "hisoka_q4"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:weed_embracer",
+      "count": 3,
+      "x": 1900,
+      "z": -2000,
+      "radius": 60
+    }
+  ],
+  "exp_ratio": 0.024,
+  "turn_in": "gensai",
+  "chapter": -1
+}

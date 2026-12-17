@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 24,
+  "effects": [
+    {
+      "type": "special",
+      "key": "gauge",
+      "value": 0.08
+    }
+  ]
+}

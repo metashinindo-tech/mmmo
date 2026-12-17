@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "depleted=false": {
+      "model": "mmmo:block/oak_stump"
+    },
+    "depleted=true": {
+      "model": "mmmo:block/oak_stump_depleted"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "cap": 7,
+  "entries": [
+    {
+      "mob": "mmmo:horned_deer",
+      "weight": 3,
+      "level_min": 10,
+      "level_max": 12,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:moss_wolf",
+      "weight": 1,
+      "level_min": 10,
+      "level_max": 11,
+      "group_min": 2,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:dryad",
+      "weight": 2,
+      "level_min": 10,
+      "level_max": 12,
+      "group_min": 1,
+      "group_max": 2
+    }
+  ]
+}

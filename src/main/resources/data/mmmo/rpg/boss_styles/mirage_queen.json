@@ -1,0 +1,40 @@
+{
+  "style": "搦め手",
+  "weights": {
+    "blink": 1.5,
+    "mirage": 1.4,
+    "foxfire": 1.3,
+    "haze": 1.3,
+    "bite": 0.9
+  },
+  "combos": [
+    {
+      "from": "blink",
+      "to": "bite",
+      "chance": 0.55,
+      "at": 1
+    },
+    {
+      "from": "bite",
+      "to": "lunge",
+      "chance": 0.4,
+      "at": 2
+    },
+    {
+      "from": "mirage",
+      "to": "beam",
+      "chance": 0.35,
+      "at": 3
+    }
+  ],
+  "holds": {
+    "beam": {
+      "chance": 0.35,
+      "min": 6,
+      "max": 12
+    }
+  },
+  "windup": 0.9,
+  "recover": 1.0,
+  "area": 1.0
+}

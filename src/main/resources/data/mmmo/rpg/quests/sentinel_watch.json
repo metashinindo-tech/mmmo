@@ -1,0 +1,19 @@
+{
+  "level": 15,
+  "requires": [
+    "elda_trail_patrol"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:sapling_sentinel",
+      "count": 1,
+      "x": -2100,
+      "z": -1280,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.045,
+  "turn_in": "yunis",
+  "chapter": -1
+}

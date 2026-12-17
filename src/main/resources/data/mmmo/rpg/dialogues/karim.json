@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.karim.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.karim.idle.c0",
+          "do": [
+            "market"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.karim.idle.c1"
+        }
+      ]
+    }
+  }
+}

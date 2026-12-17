@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.lior.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.lior.idle.c0",
+          "do": [
+            "shop:lighthouse_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.lior.idle.c1",
+          "do": [
+            "shop:lighthouse_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.lior.idle.c2",
+          "do": [
+            "shop:lighthouse_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.lior.idle.c4",
+          "do": [
+            "shop:general__lighthouse"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.lior.idle.c5"
+        }
+      ]
+    }
+  }
+}

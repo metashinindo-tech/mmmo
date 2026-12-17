@@ -1,0 +1,23 @@
+{
+  "cap": 5,
+  "entries": [
+    {
+      "mob": "mmmo:meadow_slime",
+      "weight": 3,
+      "level_min": 2,
+      "level_max": 4,
+      "group_min": 2,
+      "group_max": 3
+    },
+    {
+      "mob": "mmmo:scarecrow",
+      "weight": 2,
+      "level_min": 3,
+      "level_max": 4,
+      "group_min": 1,
+      "group_max": 1
+    }
+  ],
+  "elite": "mmmo:crystal_bison",
+  "elite_level": 4
+}

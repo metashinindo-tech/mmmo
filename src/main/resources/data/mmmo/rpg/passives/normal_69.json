@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 13,
+  "effects": [
+    {
+      "type": "special",
+      "key": "rest_hp",
+      "value": 0.02
+    }
+  ]
+}

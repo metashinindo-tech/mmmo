@@ -1,0 +1,14 @@
+{
+  "item": "mmmo:giant_beard",
+  "role": "catalyst",
+  "mult": 1.9,
+  "pos": "under",
+  "affixes": {
+    "max_hp": 0.3
+  },
+  "level": 38,
+  "stars": 2,
+  "crafts": [
+    "armor"
+  ]
+}

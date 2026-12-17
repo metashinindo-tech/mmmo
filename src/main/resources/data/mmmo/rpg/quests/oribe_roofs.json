@@ -1,0 +1,43 @@
+{
+  "level": 44,
+  "requires": [
+    "bitter_remedy"
+  ],
+  "objectives": [
+    {
+      "type": "reach",
+      "target": "oribe_roof_a",
+      "count": 1,
+      "x": 1874,
+      "z": -1132,
+      "radius": 3
+    },
+    {
+      "type": "reach",
+      "target": "oribe_roof_b",
+      "count": 1,
+      "x": 1887,
+      "z": -1130,
+      "radius": 3
+    },
+    {
+      "type": "reach",
+      "target": "oribe_roof_c",
+      "count": 1,
+      "x": 1907,
+      "z": -1124,
+      "radius": 3
+    },
+    {
+      "type": "reach",
+      "target": "oribe_roof_d",
+      "count": 1,
+      "x": 1899,
+      "z": -1096,
+      "radius": 3
+    }
+  ],
+  "exp_ratio": 0.024,
+  "turn_in": "yanagi",
+  "chapter": -1
+}

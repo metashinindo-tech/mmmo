@@ -1,0 +1,13 @@
+{
+  "motion": "biped/skill/staff_ultimate",
+  "effect": "field",
+  "mana": 30,
+  "cooldown": 400,
+  "scale": 0.8,
+  "radius": 3.0,
+  "angle": 360,
+  "forward": 3.0,
+  "knockback": 0,
+  "color": 16765514,
+  "duration": 80
+}

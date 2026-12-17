@@ -1,0 +1,23 @@
+{
+  "level": 30,
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:snow_leopard",
+      "count": 5,
+      "x": 1000,
+      "z": -3250,
+      "radius": 55
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:leopard_pelt",
+      "count": 3,
+      "x": 1000,
+      "z": -3250,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.05,
+  "turn_in": "rina"
+}

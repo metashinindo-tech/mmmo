@@ -1,0 +1,16 @@
+{
+  "tier": "normal",
+  "level": 45,
+  "effects": [
+    {
+      "type": "hit",
+      "key": "undead",
+      "value": 0.25
+    },
+    {
+      "type": "stat",
+      "key": "crit_damage",
+      "value": -0.125
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "level": 9,
+  "requires": [
+    "ranch_trouble"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:crystal_bison",
+      "count": 1,
+      "x": -470,
+      "z": -860,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.045,
+  "turn_in": "bruno",
+  "chapter": -1
+}

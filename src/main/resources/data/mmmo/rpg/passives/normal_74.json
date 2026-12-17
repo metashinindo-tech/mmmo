@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 32,
+  "effects": [
+    {
+      "type": "special",
+      "key": "night_eye",
+      "value": 1
+    }
+  ]
+}

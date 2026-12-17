@@ -1,0 +1,37 @@
+11 10 10 9 0 18
+26
+minecraft:spruce_planks
+minecraft:dark_oak_log[axis=y]
+minecraft:spruce_log[axis=x]
+minecraft:spruce_log[axis=z]
+minecraft:potted_allium
+minecraft:air
+handcrafted:dark_oak_counter[counter=dark_oak_planks,facing=west,type=1]
+handcrafted:spruce_chair[color=red,facing=west,waterlogged=false]
+minecraft:cobblestone
+handcrafted:dark_oak_counter[counter=dark_oak_planks,facing=west,type=2]
+minecraft:dark_oak_door[facing=west,half=lower,hinge=left,open=false,powered=false]
+handcrafted:dark_oak_counter[counter=dark_oak_planks,facing=west,type=3]
+minecraft:red_bed[facing=west,occupied=false,part=foot]
+minecraft:red_bed[facing=west,occupied=false,part=head]
+minecraft:barrel[facing=up,open=false]
+handcrafted:dark_oak_table[color=none,shape=single,waterlogged=false]
+minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]
+minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]
+minecraft:dark_oak_door[facing=west,half=upper,hinge=left,open=false,powered=false]
+handcrafted:wood_cup[facing=north,pieces=2,waterlogged=false]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:chain[axis=y,waterlogged=false]
+minecraft:spruce_fence
+minecraft:dark_oak_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+minecraft:dark_oak_planks
+0x12 1x9 0x2 1x9 0x2 1x9 0x2 1x9 0x2 1x9 0x2 1x9 0x2 1x9 0x2 1x9 0x24 2 3x7 2 0x2 4 5 6 7 8 6x2 9 4 0x2 4 6x2 10 6x4 4 0x2 11 6x2 12 8
+6 13 14 4 0x2 4 6x7 4 0x2 4 6x7 4 0x2 4 15 16 6x3 13 14 4 0x2 2 3x7 2 0x24 2 17 3x2 17 3x2 17 2 0x2 18 6x6 9 18 0x2 4 6x7
+4 0x2 19 6x7 4 0x2 18 6x7 18 0 15 4 6x7 4 0x2 4 6 20 6x5 4 0x2 2 17 3x2 17 3x2 17 2 0x24 2 3x7 2 0x2 4 6x6 9 4 0x2 4 6
+21 6x3 21 6 4 0x2 4 6x7 4 0x2 4 6x7 4 0 22 4 6 21 6x3 21 6 4 0x2 4 6x7 4 0x2 2 3x7 2 0x24 2 3x7 2 0x2 4 6x6 9 4 0x2
+4 6 22 6x3 22 6 4 0x2 4 6x7 4 0x2 4 6x7 4 0 23 4 6 22 6x3 22 6 4 0x2 4 6x7 4 0x2 2 3x7 2 0x12 24x11 0 4 6x7 4 0x2 4
+6x6 9 4 0x2 4 6 22 6x3 22 6 4 0x2 4 6x7 4 0x2 4 6x7 4 0x2 4 6 22 6x3 22 6 4 0x2 4 6x7 4 0x2 4 6x7 4 0 25x11 0x11 26x11 0
+4 6x6 9 4 0x2 4 6 22 6x3 22 6 4 0x2 4 6x7 4 0x2 4 6x7 4 0x2 4 6 22 6x3 22 6 4 0x2 4 6x7 4 0 26x11 0x33 26x8 9 26x2 0 4
+6 22 6x3 22 6 4 0x2 4 6x7 4 0x2 4 6x7 4 0x2 4 6 22 6x3 22 6 4 0 26x11 0x52 9 0x2 26x11 0 4 6x7 4 0x2 4 6x7 4 0 26x11 0x63 9
+0x13 26x22 0x44

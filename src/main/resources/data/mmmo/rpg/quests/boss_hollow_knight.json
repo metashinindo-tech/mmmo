@@ -1,0 +1,23 @@
+{
+  "level": 20,
+  "requires": [],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:hollow_knight",
+      "count": 1,
+      "x": -1700,
+      "z": -2440,
+      "radius": 80
+    }
+  ],
+  "exp_ratio": 0.35,
+  "turn_in": "yunis",
+  "chapter": -1,
+  "items": [
+    "mmmo:card_pack",
+    "mmmo:enhance_stone",
+    "mmmo:enhance_stone",
+    "mmmo:enhance_stone"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 7,
+  "effects": [
+    {
+      "type": "special",
+      "key": "gather_double",
+      "value": 0.2
+    }
+  ]
+}

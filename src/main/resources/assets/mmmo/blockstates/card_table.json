@@ -1,0 +1,76 @@
+{
+  "variants": {
+    "facing=north,part=0": {
+      "model": "mmmo:block/card_table"
+    },
+    "facing=north,part=1": {
+      "model": "mmmo:block/card_table"
+    },
+    "facing=north,part=2": {
+      "model": "mmmo:block/card_table"
+    },
+    "facing=north,part=3": {
+      "model": "mmmo:block/card_table"
+    },
+    "facing=north,part=4": {
+      "model": "mmmo:block/card_table"
+    },
+    "facing=north,part=5": {
+      "model": "mmmo:block/card_table"
+    },
+    "facing=east,part=0": {
+      "model": "mmmo:block/card_table"
+    },
+    "facing=east,part=1": {
+      "model": "mmmo:block/card_table"
+    },
+    "facing=east,part=2": {
+      "model": "mmmo:block/card_table"
+    },
+    "facing=east,part=3": {
+      "model": "mmmo:block/card_table"
+    },
+    "facing=east,part=4": {
+      "model": "mmmo:block/card_table"
+    },
+    "facing=east,part=5": {
+      "model": "mmmo:block/card_table"
+    },
+    "facing=south,part=0": {
+      "model": "mmmo:block/card_table"
+    },
+    "facing=south,part=1": {
+      "model": "mmmo:block/card_table"
+    },
+    "facing=south,part=2": {
+      "model": "mmmo:block/card_table"
+    },
+    "facing=south,part=3": {
+      "model": "mmmo:block/card_table"
+    },
+    "facing=south,part=4": {
+      "model": "mmmo:block/card_table"
+    },
+    "facing=south,part=5": {
+      "model": "mmmo:block/card_table"
+    },
+    "facing=west,part=0": {
+      "model": "mmmo:block/card_table"
+    },
+    "facing=west,part=1": {
+      "model": "mmmo:block/card_table"
+    },
+    "facing=west,part=2": {
+      "model": "mmmo:block/card_table"
+    },
+    "facing=west,part=3": {
+      "model": "mmmo:block/card_table"
+    },
+    "facing=west,part=4": {
+      "model": "mmmo:block/card_table"
+    },
+    "facing=west,part=5": {
+      "model": "mmmo:block/card_table"
+    }
+  }
+}

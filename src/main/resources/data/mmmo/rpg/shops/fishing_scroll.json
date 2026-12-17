@@ -1,0 +1,21 @@
+{
+  "items": [
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 3
+    },
+    {
+      "item": "mmmo:passive_book",
+      "level": 3,
+      "skill": "normal_01"
+    },
+    {
+      "item": "mmmo:passive_book",
+      "level": 9,
+      "skill": "normal_12"
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

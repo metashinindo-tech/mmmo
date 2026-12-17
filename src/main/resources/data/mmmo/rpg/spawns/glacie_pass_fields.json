@@ -1,0 +1,21 @@
+{
+  "cap": 8,
+  "entries": [
+    {
+      "mob": "mmmo:key_hunter",
+      "weight": 3,
+      "level_min": 33,
+      "level_max": 34,
+      "group_min": 2,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:frost_wolf",
+      "weight": 2,
+      "level_min": 33,
+      "level_max": 34,
+      "group_min": 2,
+      "group_max": 3
+    }
+  ]
+}

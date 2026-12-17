@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 43,
+  "effects": [
+    {
+      "type": "hit",
+      "key": "defense",
+      "value": 0.2
+    }
+  ]
+}

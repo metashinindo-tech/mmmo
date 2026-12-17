@@ -1,0 +1,14 @@
+{
+  "motion": "biped/skill/staff_cast",
+  "effect": "area",
+  "mana": 25,
+  "cooldown": 200,
+  "scale": 3.87,
+  "radius": 4.5,
+  "angle": 360,
+  "forward": 3.0,
+  "lunge": 0,
+  "launch": 0,
+  "knockback": 0.8,
+  "color": 11569904
+}

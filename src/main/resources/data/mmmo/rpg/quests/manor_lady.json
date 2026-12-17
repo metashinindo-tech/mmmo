@@ -1,0 +1,27 @@
+{
+  "level": 45,
+  "requires": [
+    "peat_dead"
+  ],
+  "objectives": [
+    {
+      "type": "reach",
+      "target": "puppet_manor",
+      "count": 1,
+      "x": 1700,
+      "z": -2490,
+      "radius": 12
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:puppet_queen",
+      "count": 1,
+      "x": 1802,
+      "z": -2490,
+      "radius": 20
+    }
+  ],
+  "exp_ratio": 0.042,
+  "turn_in": "kaneyoshi",
+  "chapter": -1
+}

@@ -1,0 +1,17 @@
+{
+  "bite": {
+    "windup": 8,
+    "active": 3,
+    "recover": 8
+  },
+  "dive": {
+    "windup": 16,
+    "active": 16,
+    "recover": 20
+  },
+  "spit": {
+    "windup": 12,
+    "active": 2,
+    "recover": 12
+  }
+}

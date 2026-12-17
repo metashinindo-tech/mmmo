@@ -1,0 +1,28 @@
+{
+  "biome": "mmmo:riefe_plains",
+  "level": 5,
+  "tier": 0,
+  "fish": [
+    "tide:bluegill",
+    "tide:yellow_perch",
+    "tide:carp",
+    "tide:largemouth_bass",
+    "tide:white_crappie",
+    "tide:mackerel",
+    "tide:flounder",
+    "tide:pike"
+  ],
+  "rare": [
+    "tide:flounder",
+    "tide:pike"
+  ],
+  "lord": "mmmo:lord_moon_eye",
+  "materials": [
+    "mmmo:meadow_herb",
+    "mmmo:sun_petal",
+    "mmmo:oak_timber",
+    "mmmo:tree_sap",
+    "mmmo:iron_ore",
+    "mmmo:quartz_gem"
+  ]
+}

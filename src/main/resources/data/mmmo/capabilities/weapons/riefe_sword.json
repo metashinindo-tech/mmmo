@@ -1,0 +1,9 @@
+{
+  "type": "mmmo:sword",
+  "attributes": {
+    "common": {
+      "impact": 0.9,
+      "max_strikes": 3
+    }
+  }
+}

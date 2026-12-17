@@ -1,0 +1,17 @@
+{
+  "level": 23,
+  "requires": [],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:coin_scarab",
+      "count": 4,
+      "x": -1525,
+      "z": -3325,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.04,
+  "turn_in": "yusuf",
+  "chapter": -1
+}

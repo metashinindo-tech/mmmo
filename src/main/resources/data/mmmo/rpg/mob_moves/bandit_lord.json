@@ -1,0 +1,57 @@
+{
+  "combo": {
+    "windup": 13,
+    "active": 30,
+    "recover": 21
+  },
+  "spin": {
+    "windup": 21,
+    "active": 10,
+    "recover": 24
+  },
+  "knives": {
+    "windup": 16,
+    "active": 4,
+    "recover": 19
+  },
+  "smoke": {
+    "windup": 19,
+    "active": 6,
+    "recover": 16
+  },
+  "vanish": {
+    "windup": 13,
+    "active": 16,
+    "recover": 19
+  },
+  "call": {
+    "windup": 16,
+    "active": 20,
+    "recover": 11
+  },
+  "lunge": {
+    "windup": 19,
+    "active": 10,
+    "recover": 24
+  },
+  "parry": {
+    "windup": 5,
+    "active": 40,
+    "recover": 8
+  },
+  "slam": {
+    "windup": 27,
+    "active": 4,
+    "recover": 30
+  },
+  "shards": {
+    "windup": 30,
+    "active": 24,
+    "recover": 21
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 13
+  }
+}

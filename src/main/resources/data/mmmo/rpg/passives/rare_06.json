@@ -1,0 +1,12 @@
+{
+  "tier": "rare",
+  "level": 44,
+  "effects": [
+    {
+      "type": "affix",
+      "key": "life_steal",
+      "value": 0.006
+    }
+  ],
+  "quest": "eyes_in_water"
+}

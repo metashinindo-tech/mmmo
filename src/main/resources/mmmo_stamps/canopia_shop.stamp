@@ -1,0 +1,47 @@
+11 11 13 -5 0 -21
+34
+minecraft:mossy_cobblestone
+minecraft:spruce_planks
+minecraft:dark_oak_log[axis=y]
+handcrafted:spruce_shelf[facing=south,shape=single,type=1]
+minecraft:barrel[facing=up,open=false]
+minecraft:air
+handcrafted:spruce_counter[counter=spruce_planks,facing=south,type=1]
+handcrafted:spruce_counter[counter=spruce_planks,facing=south,type=3]
+handcrafted:spruce_counter[counter=spruce_planks,facing=south,type=2]
+minecraft:dark_oak_door[facing=south,half=lower,hinge=left,open=false,powered=false]
+minecraft:spruce_fence[east=false,north=false,south=false,waterlogged=false,west=false]
+minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]
+minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]
+handcrafted:berry_jam_jar[facing=south,jars=2]
+handcrafted:white_cup[facing=south,pieces=2,waterlogged=false]
+handcrafted:wood_crockery_combo[facing=south,waterlogged=false]
+minecraft:dark_oak_door[facing=south,half=upper,hinge=left,open=false,powered=false]
+minecraft:lantern[hanging=false,waterlogged=false]
+minecraft:chain[axis=y,waterlogged=false]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:dark_oak_fence[east=false,north=true,south=true,waterlogged=false,west=false]
+minecraft:dark_oak_fence[east=false,north=true,south=false,waterlogged=false,west=false]
+minecraft:stripped_dark_oak_log[axis=x]
+minecraft:stripped_dark_oak_log[axis=z]
+minecraft:dark_oak_stairs[facing=south,half=bottom,shape=outer_right,waterlogged=false]
+minecraft:dark_oak_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+minecraft:dark_oak_stairs[facing=south,half=bottom,shape=outer_left,waterlogged=false]
+minecraft:dark_oak_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]
+minecraft:dark_oak_planks
+minecraft:dark_oak_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]
+minecraft:dark_oak_stairs[facing=north,half=bottom,shape=outer_left,waterlogged=false]
+minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+minecraft:dark_oak_stairs[facing=north,half=bottom,shape=outer_right,waterlogged=false]
+minecraft:dark_oak_slab[type=bottom,waterlogged=false]
+0x12 1x9 0x2 1 2x7 1 0x2 1 2x7 1 0x2 1 2x7 1 0x2 1 2x7 1 0x2 1 2x7 1 0x2 1 2x7 1 0x2 1 2x7 1 0x2 1x9 0x46 3 1x7 3 0x2 1 4 5
+4 5 4 5 4 1 0x2 1 6x7 1 0x2 1 6x7 1 0x2 1 6 7 8 6 7 8 9 1 0x2 1 6x7 1 0x2 1 5 6x5 5 1 0x2 1 5 6x5 5 1
+0x2 3 1x3 10 1x3 3 0x15 11 0x14 5 0x15 3 2 12 2 12 2 12 2 3 0x2 2 6x7 2 0x2 13 6x7 13 0x2 2 6x7 2 0x2 13 6 14 6x2 15 6 16
+13 0x2 2 6x7 2 0x2 13 6x7 13 0x2 2 6x7 2 0x2 3 2 12 2 17 2 12 2 3 0x15 18 0x14 19 0x15 3 2x7 3 0x2 2 6x7 2 0x2 2 6 20 6x3
+20 6 2 0x2 2 6x7 2 0x2 2 6x7 2 0x2 2 6x7 2 0x2 2 6 20 6x3 20 6 2 0x2 2 6x7 2 0x2 3 2x7 3 0x19 21 0x10 22 0x15 3 23x7 3 0x2
+24 6x7 24 0x2 24 6 19 6x3 19 6 24 0x2 24 6x7 24 0x2 24 6x7 24 0x2 24 6x7 24 0x2 24 6 19 6x3 19 6 24 0x2 24 6x7 24 0x2 3 23x7 3 0x34
+25 26x9 27 28 29x9 30 28 29 6x7 29 30 28 29 6 19 6x3 19 6 29 30 28 29 6x7 29 30 28 29 6x7 29 30 28 29 6x7 29 30 28 29 6 19 6x3
+19 6 29 30 28 29 6x7 29 30 28 29x9 30 31 32x9 33 0x34 25 26x7 27 0x2 28 6x7 30 0x2 28 6 19 6x3 19 6 30 0x2 28 6x7 30 0x2 28 6x7 30 0x2
+28 6x7 30 0x2 28 6 19 6x3 19 6 30 0x2 28 6x7 30 0x2 31 32x7 33 0x58 25 26x5 27 0x4 28 19 6x3 19 30 0x4 28 6x5 30 0x4 28 6x5 30 0x4 28 6x5
+30 0x4 28 19 6x3 19 30 0x4 31 32x5 33 0x82 25 26x3 27 0x6 28 6x3 30 0x6 28 6x3 30 0x6 28 6x3 30 0x6 31 32x3 33 0x106 25 26 27 0x8 28 6 30 0x8
+31 32 33 0x130 34 0x82

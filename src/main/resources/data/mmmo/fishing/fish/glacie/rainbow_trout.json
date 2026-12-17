@@ -1,0 +1,40 @@
+{
+  "display_data": {
+    "entity": "tide:rainbow_trout",
+    "x": -0.05,
+    "y": -0.08
+  },
+  "fish": "tide:rainbow_trout",
+  "journal_profile": {
+    "description": "journal.description.tide.rainbow_trout",
+    "group": "freshwater",
+    "location": "journal.info.location.freshwater"
+  },
+  "size": {
+    "record_high_cm": 110.0,
+    "typical_high_cm": 75.0,
+    "typical_low_cm": 50.0
+  },
+  "speed": 0.75,
+  "parent": "tide:rainbow_trout",
+  "show_in_journal": false,
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:glacie_mountains"
+      ]
+    }
+  ],
+  "selection_weight": 30.0
+}

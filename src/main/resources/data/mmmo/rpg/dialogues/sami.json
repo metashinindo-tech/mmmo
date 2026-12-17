@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.sami.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sami.idle.c0",
+          "do": [
+            "shop:hawa_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.sami.idle.c1",
+          "do": [
+            "shop:hawa_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.sami.idle.c2",
+          "do": [
+            "shop:hawa_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.sami.idle.c4",
+          "do": [
+            "shop:calm_general__hawa"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.sami.idle.c5"
+        }
+      ]
+    }
+  }
+}

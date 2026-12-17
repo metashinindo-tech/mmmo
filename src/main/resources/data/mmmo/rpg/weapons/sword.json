@@ -1,0 +1,7 @@
+{
+  "charge": "biped/combat/sword_charge",
+  "heavy": "biped/combat/sword_heavy",
+  "min_charge_ticks": 4,
+  "heavy_scale_min": 1.6,
+  "heavy_scale_max": 2.6
+}

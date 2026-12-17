@@ -1,0 +1,23 @@
+{
+  "cap": 5,
+  "entries": [
+    {
+      "mob": "mmmo:key_hunter",
+      "weight": 4,
+      "level_min": 33,
+      "level_max": 34,
+      "group_min": 2,
+      "group_max": 3
+    },
+    {
+      "mob": "mmmo:frost_wolf",
+      "weight": 1,
+      "level_min": 33,
+      "level_max": 34,
+      "group_min": 2,
+      "group_max": 2
+    }
+  ],
+  "elite": "mmmo:hunter_captain",
+  "elite_level": 34
+}

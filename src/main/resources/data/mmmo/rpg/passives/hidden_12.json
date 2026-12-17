@@ -1,0 +1,13 @@
+{
+  "tier": "hidden",
+  "level": 1,
+  "effects": [
+    {
+      "type": "hit",
+      "key": "behind",
+      "value": 0.15
+    }
+  ],
+  "counter": "kill_behind",
+  "need": 300
+}

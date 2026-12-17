@@ -1,0 +1,57 @@
+{
+  "bite": {
+    "windup": 18,
+    "active": 3,
+    "recover": 18
+  },
+  "tail": {
+    "windup": 22,
+    "active": 4,
+    "recover": 22
+  },
+  "spit": {
+    "windup": 25,
+    "active": 10,
+    "recover": 25
+  },
+  "dive": {
+    "windup": 29,
+    "active": 30,
+    "recover": 36
+  },
+  "swim": {
+    "windup": 29,
+    "active": 20,
+    "recover": 36
+  },
+  "coil": {
+    "windup": 29,
+    "active": 6,
+    "recover": 33
+  },
+  "glass": {
+    "windup": 33,
+    "active": 16,
+    "recover": 29
+  },
+  "quake": {
+    "windup": 36,
+    "active": 4,
+    "recover": 40
+  },
+  "quicksand": {
+    "windup": 44,
+    "active": 40,
+    "recover": 33
+  },
+  "burst": {
+    "windup": 54,
+    "active": 6,
+    "recover": 44
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 18
+  }
+}

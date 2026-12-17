@@ -1,0 +1,29 @@
+{
+  "cap": 8,
+  "entries": [
+    {
+      "mob": "mmmo:frost_wolf",
+      "weight": 3,
+      "level_min": 30,
+      "level_max": 31,
+      "group_min": 2,
+      "group_max": 3
+    },
+    {
+      "mob": "mmmo:ice_ibex",
+      "weight": 2,
+      "level_min": 30,
+      "level_max": 31,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:griffon",
+      "weight": 1,
+      "level_min": 31,
+      "level_max": 31,
+      "group_min": 1,
+      "group_max": 1
+    }
+  ]
+}

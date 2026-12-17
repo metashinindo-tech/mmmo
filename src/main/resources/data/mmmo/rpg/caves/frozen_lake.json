@@ -1,0 +1,23 @@
+{
+  "cap": 5,
+  "entries": [
+    {
+      "mob": "mmmo:frost_sprite",
+      "weight": 3,
+      "level_min": 31,
+      "level_max": 32,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:ice_ibex",
+      "weight": 2,
+      "level_min": 31,
+      "level_max": 32,
+      "group_min": 1,
+      "group_max": 2
+    }
+  ],
+  "elite": "mmmo:frozen_keeper",
+  "elite_level": 32
+}

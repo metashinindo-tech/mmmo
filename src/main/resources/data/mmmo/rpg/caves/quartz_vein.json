@@ -1,0 +1,23 @@
+{
+  "cap": 5,
+  "entries": [
+    {
+      "mob": "mmmo:horned_boar",
+      "weight": 3,
+      "level_min": 5,
+      "level_max": 7,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:plains_wolf",
+      "weight": 1,
+      "level_min": 5,
+      "level_max": 6,
+      "group_min": 2,
+      "group_max": 3
+    }
+  ],
+  "elite": "mmmo:crystal_bison",
+  "elite_level": 7
+}

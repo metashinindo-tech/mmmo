@@ -1,0 +1,36 @@
+{
+  "loved": [
+    "mmmo:quartz_gem"
+  ],
+  "liked": [
+    "mmmo:grilled_meat",
+    "mmmo:grilled_fish",
+    "mmmo:mushroom_soup",
+    "mmmo:herb_porridge",
+    "mmmo:herb_tea",
+    "mmmo:mushroom_cookie"
+  ],
+  "disliked": [
+    "mmmo:wolf_fang",
+    "mmmo:moss_pelt",
+    "mmmo:deer_antler"
+  ],
+  "returns": [
+    {
+      "item": "mmmo:heal_tonic",
+      "count": 2
+    },
+    {
+      "item": "mmmo:enhance_stone",
+      "count": 1
+    },
+    {
+      "item": "mmmo:card_pack",
+      "count": 1
+    },
+    {
+      "item": "mmmo:card_pack",
+      "count": 2
+    }
+  ]
+}

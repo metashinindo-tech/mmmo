@@ -1,0 +1,11 @@
+{
+  "textures": [
+    "mmmo:px_cube_phys_0",
+    "mmmo:px_cube_fire_0",
+    "mmmo:px_cube_ice_0",
+    "mmmo:px_cube_thunder_0",
+    "mmmo:px_cube_wind_0",
+    "mmmo:px_cube_dark_0",
+    "mmmo:px_cube_holy_0"
+  ]
+}

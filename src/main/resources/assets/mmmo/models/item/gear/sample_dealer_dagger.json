@@ -1,0 +1,123 @@
+{
+ "loader": "mmmo:lazy_obj",
+ "model": "mmmo:models/item/gear/sample_dealer/dagger.obj",
+ "flip_v": false,
+ "automatic_culling": false,
+ "shade_quads": true,
+ "gui_light": "front",
+ "textures": {
+  "gear": "mmmo:item/gear/sample_dealer",
+  "particle": "mmmo:item/gear/sample_dealer"
+ },
+ "display": {
+  "thirdperson_righthand": {
+   "rotation": [
+    0,
+    -90,
+    45
+   ],
+   "translation": [
+    0,
+    2,
+    0.3
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    0,
+    90,
+    -45
+   ],
+   "translation": [
+    0,
+    2,
+    0.3
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    50,
+    90,
+    0
+   ],
+   "translation": [
+    2,
+    2.5,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    45,
+    -90,
+    0
+   ],
+   "translation": [
+    2,
+    2.5,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  "ground": {
+   "translation": [
+    0,
+    1.0,
+    0
+   ],
+   "scale": [
+    0.65,
+    0.65,
+    0.65
+   ]
+  },
+  "gui": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    0,
+    0,
+    90
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  }
+ }
+}

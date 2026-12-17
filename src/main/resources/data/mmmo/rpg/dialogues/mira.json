@@ -1,0 +1,30 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.mira.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.mira.idle.c0",
+          "do": [
+            "shop:general__town"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.mira.idle.c1",
+          "do": [
+            "shop:town_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.mira.idle.c3"
+        }
+      ]
+    }
+  }
+}

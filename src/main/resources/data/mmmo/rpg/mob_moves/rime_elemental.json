@@ -1,0 +1,12 @@
+{
+  "icicle": {
+    "windup": 14,
+    "active": 2,
+    "recover": 12
+  },
+  "frost_ring": {
+    "windup": 24,
+    "active": 4,
+    "recover": 26
+  }
+}

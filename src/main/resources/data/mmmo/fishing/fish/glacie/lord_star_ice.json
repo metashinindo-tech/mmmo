@@ -1,0 +1,36 @@
+{
+  "fish": "mmmo:lord_star_ice",
+  "show_in_journal": true,
+  "selection_weight": 0.0,
+  "strength": 1.0,
+  "speed": 1.4,
+  "behavior": "darts",
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:glacie_mountains"
+      ]
+    }
+  ],
+  "journal_profile": {
+    "description": "journal.description.mmmo.lord_star_ice",
+    "location": "journal.info.location.mmmo.lord_star_ice",
+    "rarity": "legendary"
+  },
+  "size": {
+    "typical_low_cm": 197,
+    "typical_high_cm": 590,
+    "record_high_cm": 722
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:minamo_relic_1"
+      ],
+      "node": "minamo_relic_1_wait"
+    },
+    {
+      "when": [
+        "quest_active:minamo_relic_2"
+      ],
+      "node": "minamo_relic_2_wait"
+    },
+    {
+      "when": [
+        "quest_active:net_menders"
+      ],
+      "node": "net_menders_wait"
+    },
+    {
+      "when": [
+        "quest_active:eyes_in_water"
+      ],
+      "node": "eyes_in_water_wait"
+    },
+    {
+      "when": [
+        "quest_done:minamo_relic_1",
+        "quest_can:minamo_relic_2"
+      ],
+      "node": "minamo_relic_1_after"
+    },
+    {
+      "when": [
+        "quest_done:minamo_relic_1",
+        "quest_none:minamo_relic_2"
+      ],
+      "node": "minamo_relic_1_after_plain"
+    },
+    {
+      "when": [
+        "quest_can:minamo_relic_1"
+      ],
+      "node": "minamo_relic_1_brief"
+    },
+    {
+      "when": [
+        "quest_can:minamo_relic_2"
+      ],
+      "node": "minamo_relic_2_brief"
+    },
+    {
+      "when": [
+        "quest_can:net_menders"
+      ],
+      "node": "net_menders_brief"
+    },
+    {
+      "when": [
+        "quest_can:eyes_in_water"
+      ],
+      "node": "eyes_in_water_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "minamo_relic_1_wait": {
+      "text": "dialogue.mmmo.mio.minamo_relic_1_wait"
+    },
+    "minamo_relic_2_wait": {
+      "text": "dialogue.mmmo.mio.minamo_relic_2_wait"
+    },
+    "net_menders_wait": {
+      "text": "dialogue.mmmo.mio.net_menders_wait"
+    },
+    "eyes_in_water_wait": {
+      "text": "dialogue.mmmo.mio.eyes_in_water_wait"
+    },
+    "minamo_relic_1_after": {
+      "text": "dialogue.mmmo.mio.minamo_relic_1_after",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.mio.minamo_relic_1_after.c0",
+          "next": "minamo_relic_2_brief"
+        },
+        {
+          "text": "dialogue.mmmo.mio.minamo_relic_1_after.c1",
+          "when": [
+            "quest_can:net_menders"
+          ],
+          "next": "net_menders_brief"
+        },
+        {
+          "text": "dialogue.mmmo.mio.minamo_relic_1_after.c2",
+          "when": [
+            "quest_can:eyes_in_water"
+          ],
+          "next": "eyes_in_water_brief"
+        },
+        {
+          "text": "dialogue.mmmo.mio.minamo_relic_1_after.c3"
+        }
+      ]
+    },
+    "minamo_relic_1_after_plain": {
+      "text": "dialogue.mmmo.mio.minamo_relic_1_after_plain",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.mio.minamo_relic_1_after_plain.c0",
+          "when": [
+            "quest_can:net_menders"
+          ],
+          "next": "net_menders_brief"
+        },
+        {
+          "text": "dialogue.mmmo.mio.minamo_relic_1_after_plain.c1",
+          "when": [
+            "quest_can:eyes_in_water"
+          ],
+          "next": "eyes_in_water_brief"
+        },
+        {
+          "text": "dialogue.mmmo.mio.minamo_relic_1_after_plain.c2"
+        }
+      ]
+    },
+    "minamo_relic_1_brief": {
+      "text": "dialogue.mmmo.mio.minamo_relic_1_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.mio.minamo_relic_1_brief.c0",
+          "do": [
+            "accept:minamo_relic_1"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.mio.minamo_relic_1_brief.c1"
+        }
+      ]
+    },
+    "minamo_relic_2_brief": {
+      "text": "dialogue.mmmo.mio.minamo_relic_2_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.mio.minamo_relic_2_brief.c0",
+          "do": [
+            "accept:minamo_relic_2"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.mio.minamo_relic_2_brief.c1"
+        }
+      ]
+    },
+    "net_menders_brief": {
+      "text": "dialogue.mmmo.mio.net_menders_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.mio.net_menders_brief.c0",
+          "do": [
+            "accept:net_menders"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.mio.net_menders_brief.c1"
+        }
+      ]
+    },
+    "eyes_in_water_brief": {
+      "text": "dialogue.mmmo.mio.eyes_in_water_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.mio.eyes_in_water_brief.c0",
+          "do": [
+            "accept:eyes_in_water"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.mio.eyes_in_water_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.mio.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.mio.fish_tackle",
+          "do": [
+            "shop:fisher_tackle_nocte"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.mio.fish_board",
+          "do": [
+            "board:fisher_nocte"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.mio.idle.bye"
+        }
+      ]
+    }
+  }
+}

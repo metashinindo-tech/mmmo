@@ -1,0 +1,248 @@
+{
+  "requests": [
+    {
+      "type": "kill",
+      "target": "mmmo:meadow_slime",
+      "count_min": 6,
+      "count_max": 10,
+      "level": 2,
+      "rank": 0
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:plains_wolf",
+      "count_min": 4,
+      "count_max": 7,
+      "level": 4,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:slime_gel",
+      "count_min": 3,
+      "count_max": 5,
+      "level": 2,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:wolf_fang",
+      "count_min": 2,
+      "count_max": 4,
+      "level": 4,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:meadow_herb",
+      "count_min": 4,
+      "count_max": 6,
+      "level": 2,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:oak_timber",
+      "count_min": 4,
+      "count_max": 6,
+      "level": 3,
+      "rank": 0
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:horned_boar",
+      "count_min": 3,
+      "count_max": 5,
+      "level": 6,
+      "rank": 1
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:goblin",
+      "count_min": 4,
+      "count_max": 6,
+      "level": 8,
+      "rank": 1
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:game_meat",
+      "count_min": 3,
+      "count_max": 5,
+      "level": 6,
+      "rank": 1
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:iron_ore",
+      "count_min": 3,
+      "count_max": 5,
+      "level": 5,
+      "rank": 1
+    },
+    {
+      "type": "escort",
+      "target": "mmmo:milfen",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 5,
+      "rank": 1,
+      "mob": "mmmo:plains_wolf"
+    },
+    {
+      "type": "deliver",
+      "target": "tide:bluegill",
+      "count_min": 2,
+      "count_max": 4,
+      "level": 3,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "tide:carp",
+      "count_min": 1,
+      "count_max": 3,
+      "level": 5,
+      "rank": 1
+    },
+    {
+      "type": "deliver",
+      "target": "tide:largemouth_bass",
+      "count_min": 1,
+      "count_max": 2,
+      "level": 7,
+      "rank": 1
+    },
+    {
+      "type": "gather",
+      "target": "mmmo:meadow_herbs",
+      "count_min": 3,
+      "count_max": 5,
+      "level": 2,
+      "rank": 0
+    },
+    {
+      "type": "gather",
+      "target": "mmmo:oak_stump",
+      "count_min": 3,
+      "count_max": 5,
+      "level": 3,
+      "rank": 0
+    },
+    {
+      "type": "gather",
+      "target": "mmmo:iron_vein",
+      "count_min": 2,
+      "count_max": 4,
+      "level": 5,
+      "rank": 1
+    },
+    {
+      "type": "explore",
+      "target": "mmmo:riefe_cape_meadow",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 2,
+      "rank": 0
+    },
+    {
+      "type": "explore",
+      "target": "mmmo:riefe_flower_slope",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 6,
+      "rank": 1
+    },
+    {
+      "type": "explore",
+      "target": "mmmo:riefe_goblin_ridge",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 7,
+      "rank": 1
+    },
+    {
+      "type": "explore",
+      "target": "mmmo:riefe_lakeshore",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 8,
+      "rank": 1
+    },
+    {
+      "type": "urgent",
+      "target": "mmmo:meadow_slime_lord",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 4,
+      "rank": 0
+    },
+    {
+      "type": "urgent",
+      "target": "mmmo:plains_wolf_lord",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 6,
+      "rank": 0
+    },
+    {
+      "type": "urgent",
+      "target": "mmmo:horned_boar_lord",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 7,
+      "rank": 0
+    },
+    {
+      "type": "urgent",
+      "target": "mmmo:star_ram",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 8,
+      "rank": 0
+    }
+  ],
+  "exchange": [
+    {
+      "goods": {
+        "item": "mmmo:heal_tonic",
+        "level": 4
+      },
+      "points": 4,
+      "rank": 0
+    },
+    {
+      "goods": {
+        "item": "mmmo:mana_tonic",
+        "level": 4
+      },
+      "points": 4,
+      "rank": 0
+    },
+    {
+      "goods": {
+        "item": "mmmo:enhance_stone",
+        "level": 5
+      },
+      "points": 10,
+      "rank": 0
+    },
+    {
+      "goods": {
+        "item": "mmmo:card_pack",
+        "level": 5
+      },
+      "points": 25,
+      "rank": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:heal_tonic",
+        "level": 10
+      },
+      "points": 8,
+      "rank": 1
+    }
+  ],
+  "home": "town"
+}

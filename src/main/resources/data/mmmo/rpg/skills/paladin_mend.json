@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/sword_lunge",
+  "effect": "trick",
+  "spell": "paladin_mend",
+  "mana": 25,
+  "cooldown": 300,
+  "scale": 2.2,
+  "radius": 3.0,
+  "angle": 90,
+  "knockback": 0.4,
+  "color": 16115368
+}

@@ -1,0 +1,37 @@
+{
+  "cap": 8,
+  "entries": [
+    {
+      "mob": "mmmo:dust_wraith",
+      "weight": 4,
+      "level_min": 24,
+      "level_max": 26,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:sand_swimmer",
+      "weight": 3,
+      "level_min": 24,
+      "level_max": 26,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:fire_vulture",
+      "weight": 3,
+      "level_min": 24,
+      "level_max": 26,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:manticore",
+      "weight": 1,
+      "level_min": 26,
+      "level_max": 26,
+      "group_min": 1,
+      "group_max": 1
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "level": 8,
+  "requires": [
+    "wolf_fangs"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:goblin",
+      "count": 6,
+      "x": 600,
+      "z": -560,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.04,
+  "turn_in": "wren",
+  "chapter": -1
+}

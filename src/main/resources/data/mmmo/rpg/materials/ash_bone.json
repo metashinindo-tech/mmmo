@@ -1,0 +1,20 @@
+{
+  "item": "mmmo:ash_bone",
+  "role": "supplement",
+  "affix": "max_hp",
+  "buff": "hp",
+  "affixes": {
+    "max_hp": 0.408,
+    "def": 0.255,
+    "walk_speed": -0.255
+  },
+  "level": 56,
+  "stars": 1,
+  "crafts": [
+    "armor"
+  ],
+  "req": {
+    "def": 12
+  },
+  "wear": 0.063
+}

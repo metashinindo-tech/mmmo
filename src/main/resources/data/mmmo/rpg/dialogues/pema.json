@@ -1,0 +1,71 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:recipe_serak"
+      ],
+      "node": "recipe_serak_wait"
+    },
+    {
+      "when": [
+        "quest_can:recipe_serak"
+      ],
+      "node": "recipe_serak_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "recipe_serak_wait": {
+      "text": "dialogue.mmmo.pema.recipe_serak_wait"
+    },
+    "recipe_serak_brief": {
+      "text": "dialogue.mmmo.pema.recipe_serak_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.pema.recipe_serak_brief.c0",
+          "do": [
+            "accept:recipe_serak"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.pema.recipe_serak_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.pema.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.pema.idle.c0",
+          "do": [
+            "shop:serak_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.pema.idle.c1",
+          "do": [
+            "shop:serak_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.pema.idle.c2",
+          "do": [
+            "shop:serak_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.pema.idle.c4",
+          "do": [
+            "shop:glacie_general__serak"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.pema.idle.c5"
+        }
+      ]
+    }
+  }
+}

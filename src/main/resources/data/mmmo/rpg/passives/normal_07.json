@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 6,
+  "effects": [
+    {
+      "type": "affix",
+      "key": "hp_regen",
+      "value": 0.005
+    }
+  ]
+}

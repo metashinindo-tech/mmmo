@@ -1,0 +1,18 @@
+{
+  "tier": "hidden",
+  "level": 1,
+  "effects": [
+    {
+      "type": "stat",
+      "key": "hp",
+      "value": 0.04
+    },
+    {
+      "type": "hit",
+      "key": "crafted",
+      "value": 0.08
+    }
+  ],
+  "counter": "craft_star3",
+  "need": 20
+}

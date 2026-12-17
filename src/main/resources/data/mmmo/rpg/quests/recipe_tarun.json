@@ -1,0 +1,27 @@
+{
+  "level": 34,
+  "requires": [
+    "glacie_call"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:frost_fang",
+      "count": 3,
+      "x": 1550,
+      "z": -3100,
+      "radius": 55
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:snow_herb",
+      "count": 2,
+      "x": 1550,
+      "z": -3100,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.04,
+  "turn_in": "altan",
+  "chapter": -1
+}

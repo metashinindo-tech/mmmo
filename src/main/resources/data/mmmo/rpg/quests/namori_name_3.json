@@ -1,0 +1,27 @@
+{
+  "level": 48,
+  "requires": [
+    "namori_name_2"
+  ],
+  "objectives": [
+    {
+      "type": "talk",
+      "target": "hinoe",
+      "count": 1,
+      "x": 1600,
+      "z": -1238,
+      "radius": 3
+    },
+    {
+      "type": "talk",
+      "target": "houji",
+      "count": 1,
+      "x": 1748,
+      "z": -1954,
+      "radius": 3
+    }
+  ],
+  "exp_ratio": 0.03,
+  "turn_in": "houji",
+  "chapter": -1
+}

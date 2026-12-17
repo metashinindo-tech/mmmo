@@ -1,0 +1,60 @@
+12 13 10 18 0 -7
+43
+minecraft:cut_sandstone
+minecraft:smooth_sandstone
+minecraft:acacia_planks
+minecraft:water
+minecraft:end_stone_bricks
+minecraft:smooth_sandstone_slab[type=bottom,waterlogged=false]
+minecraft:potted_cactus
+minecraft:barrel[facing=up,open=false]
+minecraft:air
+minecraft:composter[level=0]
+handcrafted:acacia_shelf[facing=east,shape=single,type=1]
+handcrafted:acacia_chair[color=green,facing=south,waterlogged=false]
+minecraft:jungle_door[facing=west,half=lower,hinge=left,open=false,powered=false]
+handcrafted:acacia_chair[color=none,facing=east,waterlogged=false]
+handcrafted:acacia_table[color=none,shape=single,waterlogged=false]
+handcrafted:acacia_chair[color=green,facing=west,waterlogged=false]
+handcrafted:acacia_chair[color=red,facing=north,waterlogged=false]
+handcrafted:oven[facing=north,lit=false]
+handcrafted:acacia_counter[counter=smooth_stone,facing=north,type=1]
+handcrafted:acacia_cupboard[facing=north,type=1]
+minecraft:ladder[facing=west,waterlogged=false]
+minecraft:brown_stained_glass
+minecraft:jungle_door[facing=west,half=upper,hinge=left,open=false,powered=false]
+handcrafted:wood_cup[facing=north,pieces=2,waterlogged=false]
+handcrafted:kitchen_hood[facing=north]
+handcrafted:white_cup[facing=north,pieces=2,waterlogged=false]
+handcrafted:white_plate[facing=north,pieces=2,waterlogged=false]
+minecraft:lantern[hanging=false,waterlogged=false]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:spruce_slab[type=bottom,waterlogged=false]
+minecraft:chiseled_sandstone
+minecraft:polished_granite
+minecraft:spruce_planks
+minecraft:bookshelf
+minecraft:red_carpet
+handcrafted:acacia_desk[color=none,facing=east,waterlogged=false]
+handcrafted:acacia_chair[color=none,facing=west,waterlogged=false]
+minecraft:lectern[facing=south,has_book=false,powered=false]
+minecraft:blue_glazed_terracotta[facing=north]
+minecraft:light_blue_glazed_terracotta[facing=north]
+minecraft:calcite
+minecraft:spruce_fence[east=false,north=false,south=false,waterlogged=false,west=false]
+minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]
+1x13 2x2 1 3x7 1x2 2x2 1 3x7 1x2 2x2 1 3x7 1x2 2x2 1 3x7 1x2 2x2 1 3x7 1x2 2 4 1 3x7 1x2 2 4 1 3x7 1x2 2 4 1 3x7 1x13 2x3 1x2 5x2 2x2
+1 2 1x2 6 7 2 8 9x6 2 5 0x2 2 10 9x6 1 0x3 2 11 9x2 12 9x3 5 0x3 13 9x2 14 15 16 9x2 2 0x3 2 9x3 17 9x3 2x2 0x2 2 9x7 2x2
+0x2 2 9x7 2 1 0x2 5 18 19x2 8 20 9 21 2x4 1 2x5 1 2 1x5 22 2 5 22 2 5 22 1x2 0x2 22 9x7 22 1 0x2 2 9x7 2 0x3 2 9x7 2
+0x3 23 9x3 24 9x3 22 0x3 5 9x7 2 1 0x2 2 9x7 2 1 0x2 22 9x7 22 1 0x2 2 25 26 27 9x3 21 5 1x4 22 1 2 22 2 5 22 1 28 0
+2 1x2 2x2 1 2 5x2 1 0x3 2 9x7 5 2 0x2 2 9x7 2 0x3 2 9 29 9x3 29 9 5 0x2 30 31 9x7 1 0x3 2 9x7 2 28 0x2 2 9x7 2 0x3 5
+9 29 9x3 29 9 2x2 0x2 5 9x6 21 2 28 0 2 1 2x2 5 2 5 1 5 1 0x3 32x9 0x3 32 33x7 32 0x3 32 33x7 32 0x3 32 33x7 32 0x3 32 33x7 32
+0x3 32 33x7 32 0x3 32 33x7 32 0x3 32 33x7 32 0x3 32 33x6 21 32 0x3 32x9 0x3 1 2x2 5x2 2 5x2 1 0x3 5 34 9x5 34 5 0x3 5 34 35x5 34 5 0x3 5
+36 37 35x4 34 5 0x3 2 9 35x2 38 35x2 34 2 0x3 2 9 35x5 9 2 0x3 1 9 35x5 9 2 0x3 2 9 35x5 9 2 0x3 2 9x6 21 2 0x3 1 2x4 1
+2x2 1 0x3 1 22 2 5 22 2 5 22 1 0x3 22 9x7 22 0x3 2 9x7 2 0x3 1 9x7 2 0x3 22 9x7 22 0x3 5 9x7 2 0x3 2 9x7 5 0x3 22 9x7 22
+0x3 5 9x6 21 2 0x3 1 22 2x2 22 5 1 22 1 0x3 39 40 39 40 39 40 39 40 39 0x3 40 9x7 40 0x3 39 9x7 39 0x3 40 9 29 9x3 29 9 40
+0x3 39 9x7 39 0x3 40 9x7 40 0x3 39 9x7 39 0x3 40 9 29 9x3 29 9 40 0x3 39 9x6 21 39 0x3 40 39 40 39 40 39 40 39 40 0x3 32x9 0x3 32 2x7
+32 0x3 32 2x7 32 0x3 32 2x7 32 0x3 32 2x7 32 0x3 32 2x7 32 0x3 32 2x7 32 0x3 32 2x7 32 0x3 32 2x6 21 32 0x3 32x9 0x3 41x9 0x3 41 0x7 41 0x3 41
+0x7 41 0x3 41 0x2 42 0 42 0x2 41 0x3 41 0x7 41 0x3 41 0x2 42 0 42 0x2 41 0x3 41 0x7 41 0x3 41 0x7 41 0x3 41 0x6 9 41 0x3 41x9 0x3 1 0
+1 0 1 0 1 0 1 0x15 1 0x7 1 0x6 42 0 42 0x6 1 0x7 1 0x6 42 0 42 0x6 1 0x7 1 0x15 1 0x7 1 0x3 1 0 1 0 1 0 1 0
+1 0x42 42 0 42 0x21 42 0 42 0x93 43x3 0x9 43x3 0x9 43x3 0x51

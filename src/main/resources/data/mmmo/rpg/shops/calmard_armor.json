@@ -1,0 +1,71 @@
+{
+  "items": [
+    {
+      "item": "mmmo:helm",
+      "level": 20
+    },
+    {
+      "item": "mmmo:armor",
+      "level": 20
+    },
+    {
+      "item": "mmmo:greaves",
+      "level": 20
+    },
+    {
+      "item": "mmmo:boots",
+      "level": 20
+    },
+    {
+      "item": "mmmo:helm",
+      "level": 23
+    },
+    {
+      "item": "mmmo:armor",
+      "level": 23
+    },
+    {
+      "item": "mmmo:greaves",
+      "level": 23
+    },
+    {
+      "item": "mmmo:boots",
+      "level": 23
+    },
+    {
+      "item": "mmmo:helm",
+      "level": 26
+    },
+    {
+      "item": "mmmo:armor",
+      "level": 26
+    },
+    {
+      "item": "mmmo:greaves",
+      "level": 26
+    },
+    {
+      "item": "mmmo:boots",
+      "level": 26
+    },
+    {
+      "item": "mmmo:helm",
+      "level": 29
+    },
+    {
+      "item": "mmmo:armor",
+      "level": 29
+    },
+    {
+      "item": "mmmo:greaves",
+      "level": 29
+    },
+    {
+      "item": "mmmo:boots",
+      "level": 29
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

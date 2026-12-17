@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.eyvind.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.eyvind.idle.c0",
+          "do": [
+            "exchange:ice_fortress:open"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.eyvind.idle.c1"
+        }
+      ]
+    }
+  }
+}

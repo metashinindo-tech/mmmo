@@ -1,0 +1,18 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.gaston.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gaston.idle.c0"
+        }
+      ]
+    }
+  }
+}

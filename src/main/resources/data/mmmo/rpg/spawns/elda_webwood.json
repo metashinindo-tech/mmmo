@@ -1,0 +1,29 @@
+{
+  "cap": 8,
+  "entries": [
+    {
+      "mob": "mmmo:thorn_spider",
+      "weight": 4,
+      "level_min": 15,
+      "level_max": 17,
+      "group_min": 2,
+      "group_max": 3
+    },
+    {
+      "mob": "mmmo:queen_spider",
+      "weight": 1,
+      "level_min": 16,
+      "level_max": 17,
+      "group_min": 1,
+      "group_max": 1
+    },
+    {
+      "mob": "mmmo:chimera",
+      "weight": 1,
+      "level_min": 17,
+      "level_max": 17,
+      "group_min": 1,
+      "group_max": 1
+    }
+  ]
+}

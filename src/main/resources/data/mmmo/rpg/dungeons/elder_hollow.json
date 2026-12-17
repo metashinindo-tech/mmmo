@@ -1,0 +1,139 @@
+{
+  "cooldown_ticks": 12000,
+  "reward_level": 22,
+  "stages": [
+    {
+      "room": "hall0",
+      "enter": "hall0_in",
+      "exit": "hall0_out",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:moss_wolf",
+            "count": 3,
+            "level": 20
+          },
+          {
+            "mob": "mmmo:spore_fungus",
+            "count": 2,
+            "level": 20
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:thorn_spider",
+            "count": 3,
+            "level": 20
+          },
+          {
+            "mob": "mmmo:wisp",
+            "count": 2,
+            "level": 20
+          }
+        ]
+      ]
+    },
+    {
+      "room": "hall1",
+      "enter": "hall1_in",
+      "exit": "hall1_out",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:thorn_spider",
+            "count": 3,
+            "level": 21
+          },
+          {
+            "mob": "mmmo:hollow_man",
+            "count": 2,
+            "level": 21
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:sapling_sentinel",
+            "count": 1,
+            "level": 21
+          },
+          {
+            "mob": "mmmo:spore_fungus",
+            "count": 2,
+            "level": 21
+          }
+        ]
+      ]
+    },
+    {
+      "room": "hall2",
+      "enter": "hall2_in",
+      "exit": "hall2_out",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:hollow_man",
+            "count": 3,
+            "level": 21
+          },
+          {
+            "mob": "mmmo:wisp",
+            "count": 2,
+            "level": 21
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:moss_wolf",
+            "count": 3,
+            "level": 21
+          },
+          {
+            "mob": "mmmo:thorn_spider",
+            "count": 2,
+            "level": 21
+          }
+        ]
+      ]
+    },
+    {
+      "room": "hall3",
+      "enter": "hall3_in",
+      "exit": "hall3_out",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:sapling_sentinel",
+            "count": 2,
+            "level": 22
+          },
+          {
+            "mob": "mmmo:thorn_spider",
+            "count": 2,
+            "level": 22
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:rootbound_bear",
+            "count": 1,
+            "level": 22
+          }
+        ]
+      ]
+    },
+    {
+      "room": "boss",
+      "enter": "boss_in",
+      "exit": "reward_in",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:canopy_weaver",
+            "count": 1,
+            "level": 22
+          }
+        ]
+      ]
+    }
+  ]
+}

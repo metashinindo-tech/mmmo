@@ -1,0 +1,23 @@
+{
+  "cap": 4,
+  "entries": [
+    {
+      "mob": "mmmo:spore_fungus",
+      "weight": 3,
+      "level_min": 13,
+      "level_max": 15,
+      "group_min": 2,
+      "group_max": 3
+    },
+    {
+      "mob": "mmmo:wisp",
+      "weight": 2,
+      "level_min": 13,
+      "level_max": 15,
+      "group_min": 1,
+      "group_max": 2
+    }
+  ],
+  "elite": "mmmo:sapling_sentinel",
+  "elite_level": 15
+}

@@ -1,0 +1,3101 @@
+{
+ "version": 1,
+ "ground": "wadia_ground",
+ "buildings": [
+  {
+   "id": "guild",
+   "stamp": "wadia_guild",
+   "kind": "facility",
+   "box": [
+    -6,
+    -35,
+    6,
+    -27
+   ],
+   "top": 8,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     0,
+     -27,
+     0,
+     -26
+    ]
+   ],
+   "spots": {
+    "zayd": [
+     -4,
+     1,
+     -32,
+     0.0
+    ],
+    "farid": [
+     3,
+     1,
+     -32,
+     0.0
+    ]
+   },
+   "rooms": [
+    [
+     "guild",
+     -5,
+     -34,
+     5,
+     -28,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 6
+  },
+  {
+   "id": "tower_round",
+   "stamp": "wadia_tower_round",
+   "kind": "house",
+   "box": [
+    -15,
+    -33,
+    -9,
+    -27
+   ],
+   "top": 9,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -12,
+     -27,
+     -12,
+     -26
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "study",
+     -14,
+     -31,
+     -10,
+     -29,
+     1
+    ],
+    [
+     "bedroom",
+     -14,
+     -31,
+     -10,
+     -29,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "tower_square",
+   "stamp": "wadia_tower_square",
+   "kind": "house",
+   "box": [
+    9,
+    -32,
+    14,
+    -27
+   ],
+   "top": 10,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     11,
+     -27,
+     11,
+     -26
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     10,
+     -31,
+     13,
+     -28,
+     1
+    ],
+    [
+     "bedroom",
+     10,
+     -31,
+     13,
+     -28,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "room_w",
+   "stamp": "wadia_room_w",
+   "kind": "house",
+   "box": [
+    -21,
+    -30,
+    -17,
+    -26
+   ],
+   "top": 6,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -19,
+     -26,
+     -19,
+     -25
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "storage",
+     -20,
+     -29,
+     -18,
+     -27,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4
+  },
+  {
+   "id": "room_e",
+   "stamp": "wadia_room_e",
+   "kind": "house",
+   "box": [
+    16,
+    -30,
+    20,
+    -26
+   ],
+   "top": 6,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     18,
+     -26,
+     18,
+     -25
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     17,
+     -29,
+     19,
+     -27,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4
+  },
+  {
+   "id": "pueblo_w1_0",
+   "stamp": "wadia_pueblo_w1_0",
+   "kind": "house",
+   "box": [
+    -52,
+    -14,
+    -46,
+    -8
+   ],
+   "top": 14,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "bedroom",
+     -51,
+     -13,
+     -47,
+     -9,
+     1
+    ],
+    [
+     "storage",
+     -51,
+     -13,
+     -47,
+     -9,
+     5
+    ],
+    [
+     "workshop",
+     -51,
+     -13,
+     -47,
+     -9,
+     9
+    ]
+   ],
+   "sale": false,
+   "wall_top": 12,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w1_1",
+   "stamp": "wadia_pueblo_w1_1",
+   "kind": "house",
+   "box": [
+    -52,
+    -8,
+    -46,
+    -2
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -51,
+     -7,
+     -47,
+     -3,
+     1
+    ],
+    [
+     "bedroom",
+     -51,
+     -7,
+     -47,
+     -3,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w1_2",
+   "stamp": "wadia_pueblo_w1_2",
+   "kind": "house",
+   "box": [
+    -52,
+    -2,
+    -46,
+    4
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -51,
+     -1,
+     -47,
+     3,
+     1
+    ],
+    [
+     "study",
+     -51,
+     -1,
+     -47,
+     3,
+     5
+    ],
+    [
+     "kitchen",
+     -51,
+     -1,
+     -47,
+     3,
+     9
+    ]
+   ],
+   "sale": false,
+   "wall_top": 12,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w1_3",
+   "stamp": "wadia_pueblo_w1_3",
+   "kind": "house",
+   "box": [
+    -52,
+    4,
+    -46,
+    10
+   ],
+   "top": 14,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "storage",
+     -51,
+     5,
+     -47,
+     9,
+     1
+    ],
+    [
+     "workshop",
+     -51,
+     5,
+     -47,
+     9,
+     5
+    ],
+    [
+     "living",
+     -51,
+     5,
+     -47,
+     9,
+     9
+    ]
+   ],
+   "sale": false,
+   "wall_top": 12,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w1_4",
+   "stamp": "wadia_pueblo_w1_4",
+   "kind": "house",
+   "box": [
+    -52,
+    10,
+    -46,
+    16
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "bedroom",
+     -51,
+     11,
+     -47,
+     15,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w1_5",
+   "stamp": "wadia_pueblo_w1_5",
+   "kind": "house",
+   "box": [
+    -52,
+    16,
+    -46,
+    22
+   ],
+   "top": 4,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -49,
+     22,
+     -49,
+     23
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "study",
+     -51,
+     17,
+     -47,
+     21,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w2_0",
+   "stamp": "wadia_pueblo_w2_0",
+   "kind": "house",
+   "box": [
+    -46,
+    -14,
+    -40,
+    -8
+   ],
+   "top": 16,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "workshop",
+     -45,
+     -13,
+     -41,
+     -9,
+     1
+    ],
+    [
+     "living",
+     -45,
+     -13,
+     -41,
+     -9,
+     5
+    ],
+    [
+     "study",
+     -45,
+     -13,
+     -41,
+     -9,
+     9
+    ]
+   ],
+   "sale": false,
+   "wall_top": 12,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w2_1",
+   "stamp": "wadia_pueblo_w2_1",
+   "kind": "house",
+   "box": [
+    -46,
+    -8,
+    -40,
+    -2
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "bedroom",
+     -45,
+     -7,
+     -41,
+     -3,
+     1
+    ],
+    [
+     "storage",
+     -45,
+     -7,
+     -41,
+     -3,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w2_2",
+   "stamp": "wadia_pueblo_w2_2",
+   "kind": "house",
+   "box": [
+    -46,
+    -2,
+    -40,
+    4
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -45,
+     -1,
+     -41,
+     3,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w2_3",
+   "stamp": "wadia_pueblo_w2_3",
+   "kind": "house",
+   "box": [
+    -46,
+    4,
+    -40,
+    10
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -45,
+     5,
+     -41,
+     9,
+     1
+    ],
+    [
+     "study",
+     -45,
+     5,
+     -41,
+     9,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w2_4",
+   "stamp": "wadia_pueblo_w2_4",
+   "kind": "house",
+   "box": [
+    -46,
+    10,
+    -40,
+    16
+   ],
+   "top": 8,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "storage",
+     -45,
+     11,
+     -41,
+     15,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w2_5",
+   "stamp": "wadia_pueblo_w2_5",
+   "kind": "house",
+   "box": [
+    -46,
+    16,
+    -40,
+    22
+   ],
+   "top": 8,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -43,
+     22,
+     -43,
+     23
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "bedroom",
+     -45,
+     17,
+     -41,
+     21,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w3_0",
+   "stamp": "wadia_pueblo_w3_0",
+   "kind": "house",
+   "box": [
+    -40,
+    -14,
+    -34,
+    -8
+   ],
+   "top": 18,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "study",
+     -39,
+     -13,
+     -35,
+     -9,
+     1
+    ],
+    [
+     "kitchen",
+     -39,
+     -13,
+     -35,
+     -9,
+     5
+    ],
+    [
+     "bedroom",
+     -39,
+     -13,
+     -35,
+     -9,
+     9
+    ],
+    [
+     "bedroom",
+     -39,
+     -13,
+     -35,
+     -9,
+     13
+    ]
+   ],
+   "sale": false,
+   "wall_top": 16,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w3_1",
+   "stamp": "wadia_pueblo_w3_1",
+   "kind": "house",
+   "box": [
+    -40,
+    -8,
+    -34,
+    -2
+   ],
+   "top": 16,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "workshop",
+     -39,
+     -7,
+     -35,
+     -3,
+     1
+    ],
+    [
+     "living",
+     -39,
+     -7,
+     -35,
+     -3,
+     5
+    ],
+    [
+     "study",
+     -39,
+     -7,
+     -35,
+     -3,
+     9
+    ]
+   ],
+   "sale": false,
+   "wall_top": 12,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w3_2",
+   "stamp": "wadia_pueblo_w3_2",
+   "kind": "house",
+   "box": [
+    -40,
+    -2,
+    -34,
+    4
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "bedroom",
+     -39,
+     -1,
+     -35,
+     3,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w3_3",
+   "stamp": "wadia_pueblo_w3_3",
+   "kind": "house",
+   "box": [
+    -40,
+    4,
+    -34,
+    10
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -39,
+     5,
+     -35,
+     9,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w3_4",
+   "stamp": "wadia_pueblo_w3_4",
+   "kind": "house",
+   "box": [
+    -40,
+    10,
+    -34,
+    16
+   ],
+   "top": 8,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -39,
+     11,
+     -35,
+     15,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "pueblo"
+  },
+  {
+   "id": "smith",
+   "stamp": "wadia_smith",
+   "kind": "facility",
+   "box": [
+    -40,
+    16,
+    -28,
+    22
+   ],
+   "top": 11,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -34,
+     22,
+     -34,
+     23
+    ]
+   ],
+   "spots": {
+    "faris": [
+     -33,
+     1,
+     19,
+     0.0
+    ]
+   },
+   "rooms": [
+    [
+     "smithy",
+     -39,
+     17,
+     -29,
+     21,
+     1
+    ],
+    [
+     "storage",
+     -39,
+     17,
+     -29,
+     21,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w4_0",
+   "stamp": "wadia_pueblo_w4_0",
+   "kind": "house",
+   "box": [
+    -34,
+    -14,
+    -28,
+    -8
+   ],
+   "top": 18,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "bedroom",
+     -33,
+     -13,
+     -29,
+     -9,
+     1
+    ],
+    [
+     "bedroom",
+     -33,
+     -13,
+     -29,
+     -9,
+     5
+    ],
+    [
+     "storage",
+     -33,
+     -13,
+     -29,
+     -9,
+     9
+    ],
+    [
+     "workshop",
+     -33,
+     -13,
+     -29,
+     -9,
+     13
+    ]
+   ],
+   "sale": false,
+   "wall_top": 16,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w4_1",
+   "stamp": "wadia_pueblo_w4_1",
+   "kind": "house",
+   "box": [
+    -34,
+    -8,
+    -28,
+    -2
+   ],
+   "top": 16,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "study",
+     -33,
+     -7,
+     -29,
+     -3,
+     1
+    ],
+    [
+     "kitchen",
+     -33,
+     -7,
+     -29,
+     -3,
+     5
+    ],
+    [
+     "bedroom",
+     -33,
+     -7,
+     -29,
+     -3,
+     9
+    ],
+    [
+     "bedroom",
+     -33,
+     -7,
+     -29,
+     -3,
+     13
+    ]
+   ],
+   "sale": false,
+   "wall_top": 16,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w4_2",
+   "stamp": "wadia_pueblo_w4_2",
+   "kind": "house",
+   "box": [
+    -34,
+    -2,
+    -28,
+    4
+   ],
+   "top": 16,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "workshop",
+     -33,
+     -1,
+     -29,
+     3,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w4_3",
+   "stamp": "wadia_pueblo_w4_3",
+   "kind": "house",
+   "box": [
+    -34,
+    4,
+    -28,
+    10
+   ],
+   "top": 14,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "bedroom",
+     -33,
+     5,
+     -29,
+     9,
+     1
+    ],
+    [
+     "storage",
+     -33,
+     5,
+     -29,
+     9,
+     5
+    ],
+    [
+     "workshop",
+     -33,
+     5,
+     -29,
+     9,
+     9
+    ]
+   ],
+   "sale": false,
+   "wall_top": 12,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w4_4",
+   "stamp": "wadia_pueblo_w4_4",
+   "kind": "house",
+   "box": [
+    -34,
+    10,
+    -28,
+    16
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -33,
+     11,
+     -29,
+     15,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w5_0",
+   "stamp": "wadia_pueblo_w5_0",
+   "kind": "house",
+   "box": [
+    -28,
+    -14,
+    -22,
+    -8
+   ],
+   "top": 16,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -27,
+     -13,
+     -23,
+     -9,
+     1
+    ],
+    [
+     "study",
+     -27,
+     -13,
+     -23,
+     -9,
+     5
+    ],
+    [
+     "kitchen",
+     -27,
+     -13,
+     -23,
+     -9,
+     9
+    ],
+    [
+     "bedroom",
+     -27,
+     -13,
+     -23,
+     -9,
+     13
+    ]
+   ],
+   "sale": false,
+   "wall_top": 16,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w5_1",
+   "stamp": "wadia_pueblo_w5_1",
+   "kind": "house",
+   "box": [
+    -28,
+    -8,
+    -22,
+    -2
+   ],
+   "top": 18,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "storage",
+     -27,
+     -7,
+     -23,
+     -3,
+     1
+    ],
+    [
+     "workshop",
+     -27,
+     -7,
+     -23,
+     -3,
+     5
+    ],
+    [
+     "living",
+     -27,
+     -7,
+     -23,
+     -3,
+     9
+    ],
+    [
+     "study",
+     -27,
+     -7,
+     -23,
+     -3,
+     13
+    ]
+   ],
+   "sale": false,
+   "wall_top": 16,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w5_2",
+   "stamp": "wadia_pueblo_w5_2",
+   "kind": "house",
+   "box": [
+    -28,
+    -2,
+    -22,
+    4
+   ],
+   "top": 16,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "bedroom",
+     -27,
+     -1,
+     -23,
+     3,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w5_3",
+   "stamp": "wadia_pueblo_w5_3",
+   "kind": "house",
+   "box": [
+    -28,
+    4,
+    -22,
+    10
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "study",
+     -27,
+     5,
+     -23,
+     9,
+     1
+    ],
+    [
+     "kitchen",
+     -27,
+     5,
+     -23,
+     9,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w5_4",
+   "stamp": "wadia_pueblo_w5_4",
+   "kind": "house",
+   "box": [
+    -28,
+    10,
+    -22,
+    16
+   ],
+   "top": 8,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "workshop",
+     -27,
+     11,
+     -23,
+     15,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "pueblo"
+  },
+  {
+   "id": "shop",
+   "stamp": "wadia_shop",
+   "kind": "facility",
+   "box": [
+    -28,
+    16,
+    -16,
+    22
+   ],
+   "top": 8,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -22,
+     22,
+     -22,
+     23
+    ]
+   ],
+   "spots": {
+    "hala": [
+     -25,
+     1,
+     18,
+     0.0
+    ]
+   },
+   "rooms": [
+    [
+     "shop",
+     -27,
+     17,
+     -17,
+     21,
+     1
+    ],
+    [
+     "bedroom",
+     -27,
+     17,
+     -17,
+     21,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w6_0",
+   "stamp": "wadia_pueblo_w6_0",
+   "kind": "house",
+   "box": [
+    -22,
+    -14,
+    -16,
+    -8
+   ],
+   "top": 16,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -16,
+     -11,
+     -15,
+     -11
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -21,
+     -13,
+     -17,
+     -9,
+     1
+    ],
+    [
+     "bedroom",
+     -21,
+     -13,
+     -17,
+     -9,
+     5
+    ],
+    [
+     "bedroom",
+     -21,
+     -13,
+     -17,
+     -9,
+     9
+    ],
+    [
+     "storage",
+     -21,
+     -13,
+     -17,
+     -9,
+     13
+    ]
+   ],
+   "sale": false,
+   "wall_top": 16,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w6_1",
+   "stamp": "wadia_pueblo_w6_1",
+   "kind": "house",
+   "box": [
+    -22,
+    -8,
+    -16,
+    -2
+   ],
+   "top": 18,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -16,
+     -5,
+     -15,
+     -5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -21,
+     -7,
+     -17,
+     -3,
+     1
+    ],
+    [
+     "study",
+     -21,
+     -7,
+     -17,
+     -3,
+     5
+    ],
+    [
+     "kitchen",
+     -21,
+     -7,
+     -17,
+     -3,
+     9
+    ],
+    [
+     "bedroom",
+     -21,
+     -7,
+     -17,
+     -3,
+     13
+    ]
+   ],
+   "sale": false,
+   "wall_top": 16,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w6_2",
+   "stamp": "wadia_pueblo_w6_2",
+   "kind": "house",
+   "box": [
+    -22,
+    -2,
+    -16,
+    4
+   ],
+   "top": 16,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -16,
+     1,
+     -15,
+     1
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "storage",
+     -21,
+     -1,
+     -17,
+     3,
+     1
+    ],
+    [
+     "workshop",
+     -21,
+     -1,
+     -17,
+     3,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w6_3",
+   "stamp": "wadia_pueblo_w6_3",
+   "kind": "house",
+   "box": [
+    -22,
+    4,
+    -16,
+    10
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -16,
+     7,
+     -15,
+     7
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "bedroom",
+     -21,
+     5,
+     -17,
+     9,
+     1
+    ],
+    [
+     "bedroom",
+     -21,
+     5,
+     -17,
+     9,
+     5
+    ],
+    [
+     "storage",
+     -21,
+     5,
+     -17,
+     9,
+     9
+    ]
+   ],
+   "sale": false,
+   "wall_top": 12,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_w6_4",
+   "stamp": "wadia_pueblo_w6_4",
+   "kind": "house",
+   "box": [
+    -22,
+    10,
+    -16,
+    16
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -16,
+     13,
+     -15,
+     13
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "study",
+     -21,
+     11,
+     -17,
+     15,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e1_0",
+   "stamp": "wadia_pueblo_e1_0",
+   "kind": "house",
+   "box": [
+    46,
+    -14,
+    52,
+    -8
+   ],
+   "top": 16,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "workshop",
+     47,
+     -13,
+     51,
+     -9,
+     1
+    ],
+    [
+     "living",
+     47,
+     -13,
+     51,
+     -9,
+     5
+    ],
+    [
+     "study",
+     47,
+     -13,
+     51,
+     -9,
+     9
+    ],
+    [
+     "kitchen",
+     47,
+     -13,
+     51,
+     -9,
+     13
+    ]
+   ],
+   "sale": false,
+   "wall_top": 16,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e1_1",
+   "stamp": "wadia_pueblo_e1_1",
+   "kind": "house",
+   "box": [
+    46,
+    -8,
+    52,
+    -2
+   ],
+   "top": 16,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "bedroom",
+     47,
+     -7,
+     51,
+     -3,
+     1
+    ],
+    [
+     "storage",
+     47,
+     -7,
+     51,
+     -3,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e1_2",
+   "stamp": "wadia_pueblo_e1_2",
+   "kind": "house",
+   "box": [
+    46,
+    -2,
+    52,
+    4
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     47,
+     -1,
+     51,
+     3,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e1_3",
+   "stamp": "wadia_pueblo_e1_3",
+   "kind": "house",
+   "box": [
+    46,
+    4,
+    52,
+    10
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     47,
+     5,
+     51,
+     9,
+     1
+    ],
+    [
+     "study",
+     47,
+     5,
+     51,
+     9,
+     5
+    ],
+    [
+     "kitchen",
+     47,
+     5,
+     51,
+     9,
+     9
+    ]
+   ],
+   "sale": false,
+   "wall_top": 12,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e1_4",
+   "stamp": "wadia_pueblo_e1_4",
+   "kind": "house",
+   "box": [
+    46,
+    10,
+    52,
+    16
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "storage",
+     47,
+     11,
+     51,
+     15,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e1_5",
+   "stamp": "wadia_pueblo_e1_5",
+   "kind": "house",
+   "box": [
+    46,
+    16,
+    52,
+    22
+   ],
+   "top": 10,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     49,
+     22,
+     49,
+     23
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "bedroom",
+     47,
+     17,
+     51,
+     21,
+     1
+    ],
+    [
+     "bedroom",
+     47,
+     17,
+     51,
+     21,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e2_0",
+   "stamp": "wadia_pueblo_e2_0",
+   "kind": "house",
+   "box": [
+    40,
+    -14,
+    46,
+    -8
+   ],
+   "top": 16,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "study",
+     41,
+     -13,
+     45,
+     -9,
+     1
+    ],
+    [
+     "kitchen",
+     41,
+     -13,
+     45,
+     -9,
+     5
+    ],
+    [
+     "bedroom",
+     41,
+     -13,
+     45,
+     -9,
+     9
+    ],
+    [
+     "bedroom",
+     41,
+     -13,
+     45,
+     -9,
+     13
+    ]
+   ],
+   "sale": false,
+   "wall_top": 16,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e2_1",
+   "stamp": "wadia_pueblo_e2_1",
+   "kind": "house",
+   "box": [
+    40,
+    -8,
+    46,
+    -2
+   ],
+   "top": 16,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "workshop",
+     41,
+     -7,
+     45,
+     -3,
+     1
+    ],
+    [
+     "living",
+     41,
+     -7,
+     45,
+     -3,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e2_2",
+   "stamp": "wadia_pueblo_e2_2",
+   "kind": "house",
+   "box": [
+    40,
+    -2,
+    46,
+    4
+   ],
+   "top": 14,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "bedroom",
+     41,
+     -1,
+     45,
+     3,
+     1
+    ],
+    [
+     "storage",
+     41,
+     -1,
+     45,
+     3,
+     5
+    ],
+    [
+     "workshop",
+     41,
+     -1,
+     45,
+     3,
+     9
+    ]
+   ],
+   "sale": false,
+   "wall_top": 12,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e2_3",
+   "stamp": "wadia_pueblo_e2_3",
+   "kind": "house",
+   "box": [
+    40,
+    4,
+    46,
+    10
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     41,
+     5,
+     45,
+     9,
+     1
+    ],
+    [
+     "bedroom",
+     41,
+     5,
+     45,
+     9,
+     5
+    ],
+    [
+     "bedroom",
+     41,
+     5,
+     45,
+     9,
+     9
+    ]
+   ],
+   "sale": false,
+   "wall_top": 12,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e2_4",
+   "stamp": "wadia_pueblo_e2_4",
+   "kind": "house",
+   "box": [
+    40,
+    10,
+    46,
+    16
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     41,
+     11,
+     45,
+     15,
+     1
+    ],
+    [
+     "study",
+     41,
+     11,
+     45,
+     15,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e2_5",
+   "stamp": "wadia_pueblo_e2_5",
+   "kind": "house",
+   "box": [
+    40,
+    16,
+    46,
+    22
+   ],
+   "top": 10,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     43,
+     22,
+     43,
+     23
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "storage",
+     41,
+     17,
+     45,
+     21,
+     1
+    ],
+    [
+     "workshop",
+     41,
+     17,
+     45,
+     21,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e3_0",
+   "stamp": "wadia_pueblo_e3_0",
+   "kind": "house",
+   "box": [
+    34,
+    -14,
+    40,
+    -8
+   ],
+   "top": 16,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "bedroom",
+     35,
+     -13,
+     39,
+     -9,
+     1
+    ],
+    [
+     "bedroom",
+     35,
+     -13,
+     39,
+     -9,
+     5
+    ],
+    [
+     "storage",
+     35,
+     -13,
+     39,
+     -9,
+     9
+    ],
+    [
+     "workshop",
+     35,
+     -13,
+     39,
+     -9,
+     13
+    ]
+   ],
+   "sale": false,
+   "wall_top": 16,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e3_1",
+   "stamp": "wadia_pueblo_e3_1",
+   "kind": "house",
+   "box": [
+    34,
+    -8,
+    40,
+    -2
+   ],
+   "top": 16,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "study",
+     35,
+     -7,
+     39,
+     -3,
+     1
+    ],
+    [
+     "kitchen",
+     35,
+     -7,
+     39,
+     -3,
+     5
+    ],
+    [
+     "bedroom",
+     35,
+     -7,
+     39,
+     -3,
+     9
+    ]
+   ],
+   "sale": false,
+   "wall_top": 12,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e3_2",
+   "stamp": "wadia_pueblo_e3_2",
+   "kind": "house",
+   "box": [
+    34,
+    -2,
+    40,
+    4
+   ],
+   "top": 14,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "workshop",
+     35,
+     -1,
+     39,
+     3,
+     1
+    ],
+    [
+     "living",
+     35,
+     -1,
+     39,
+     3,
+     5
+    ],
+    [
+     "study",
+     35,
+     -1,
+     39,
+     3,
+     9
+    ]
+   ],
+   "sale": false,
+   "wall_top": 12,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e3_3",
+   "stamp": "wadia_pueblo_e3_3",
+   "kind": "house",
+   "box": [
+    34,
+    4,
+    40,
+    10
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "bedroom",
+     35,
+     5,
+     39,
+     9,
+     1
+    ],
+    [
+     "storage",
+     35,
+     5,
+     39,
+     9,
+     5
+    ],
+    [
+     "workshop",
+     35,
+     5,
+     39,
+     9,
+     9
+    ]
+   ],
+   "sale": false,
+   "wall_top": 12,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e3_4",
+   "stamp": "wadia_pueblo_e3_4",
+   "kind": "house",
+   "box": [
+    34,
+    10,
+    40,
+    16
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     35,
+     11,
+     39,
+     15,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e3_5",
+   "stamp": "wadia_pueblo_e3_5",
+   "kind": "house",
+   "box": [
+    34,
+    16,
+    40,
+    22
+   ],
+   "top": 10,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     37,
+     22,
+     37,
+     23
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     35,
+     17,
+     39,
+     21,
+     1
+    ],
+    [
+     "study",
+     35,
+     17,
+     39,
+     21,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e4_0",
+   "stamp": "wadia_pueblo_e4_0",
+   "kind": "house",
+   "box": [
+    28,
+    -14,
+    34,
+    -8
+   ],
+   "top": 16,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "storage",
+     29,
+     -13,
+     33,
+     -9,
+     1
+    ],
+    [
+     "workshop",
+     29,
+     -13,
+     33,
+     -9,
+     5
+    ],
+    [
+     "living",
+     29,
+     -13,
+     33,
+     -9,
+     9
+    ],
+    [
+     "study",
+     29,
+     -13,
+     33,
+     -9,
+     13
+    ]
+   ],
+   "sale": false,
+   "wall_top": 16,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e4_1",
+   "stamp": "wadia_pueblo_e4_1",
+   "kind": "house",
+   "box": [
+    28,
+    -8,
+    34,
+    -2
+   ],
+   "top": 16,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "bedroom",
+     29,
+     -7,
+     33,
+     -3,
+     1
+    ],
+    [
+     "bedroom",
+     29,
+     -7,
+     33,
+     -3,
+     5
+    ],
+    [
+     "storage",
+     29,
+     -7,
+     33,
+     -3,
+     9
+    ]
+   ],
+   "sale": false,
+   "wall_top": 12,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e4_2",
+   "stamp": "wadia_pueblo_e4_2",
+   "kind": "house",
+   "box": [
+    28,
+    -2,
+    34,
+    4
+   ],
+   "top": 14,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "study",
+     29,
+     -1,
+     33,
+     3,
+     1
+    ],
+    [
+     "kitchen",
+     29,
+     -1,
+     33,
+     3,
+     5
+    ],
+    [
+     "bedroom",
+     29,
+     -1,
+     33,
+     3,
+     9
+    ]
+   ],
+   "sale": false,
+   "wall_top": 12,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e4_3",
+   "stamp": "wadia_pueblo_e4_3",
+   "kind": "house",
+   "box": [
+    28,
+    4,
+    34,
+    10
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "workshop",
+     29,
+     5,
+     33,
+     9,
+     1
+    ],
+    [
+     "living",
+     29,
+     5,
+     33,
+     9,
+     5
+    ],
+    [
+     "study",
+     29,
+     5,
+     33,
+     9,
+     9
+    ]
+   ],
+   "sale": false,
+   "wall_top": 12,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e4_4",
+   "stamp": "wadia_pueblo_e4_4",
+   "kind": "house",
+   "box": [
+    28,
+    10,
+    34,
+    16
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "bedroom",
+     29,
+     11,
+     33,
+     15,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e4_5",
+   "stamp": "wadia_pueblo_e4_5",
+   "kind": "house",
+   "box": [
+    28,
+    16,
+    34,
+    22
+   ],
+   "top": 8,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     31,
+     22,
+     31,
+     23
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     29,
+     17,
+     33,
+     21,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e5_0",
+   "stamp": "wadia_pueblo_e5_0",
+   "kind": "house",
+   "box": [
+    22,
+    -14,
+    28,
+    -8
+   ],
+   "top": 16,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     23,
+     -13,
+     27,
+     -9,
+     1
+    ],
+    [
+     "study",
+     23,
+     -13,
+     27,
+     -9,
+     5
+    ],
+    [
+     "kitchen",
+     23,
+     -13,
+     27,
+     -9,
+     9
+    ],
+    [
+     "bedroom",
+     23,
+     -13,
+     27,
+     -9,
+     13
+    ]
+   ],
+   "sale": false,
+   "wall_top": 16,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e5_1",
+   "stamp": "wadia_pueblo_e5_1",
+   "kind": "house",
+   "box": [
+    22,
+    -8,
+    28,
+    -2
+   ],
+   "top": 16,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "storage",
+     23,
+     -7,
+     27,
+     -3,
+     1
+    ],
+    [
+     "workshop",
+     23,
+     -7,
+     27,
+     -3,
+     5
+    ],
+    [
+     "living",
+     23,
+     -7,
+     27,
+     -3,
+     9
+    ],
+    [
+     "study",
+     23,
+     -7,
+     27,
+     -3,
+     13
+    ]
+   ],
+   "sale": false,
+   "wall_top": 16,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e5_2",
+   "stamp": "wadia_pueblo_e5_2",
+   "kind": "house",
+   "box": [
+    22,
+    -2,
+    28,
+    4
+   ],
+   "top": 16,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "bedroom",
+     23,
+     -1,
+     27,
+     3,
+     1
+    ],
+    [
+     "bedroom",
+     23,
+     -1,
+     27,
+     3,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e5_3",
+   "stamp": "wadia_pueblo_e5_3",
+   "kind": "house",
+   "box": [
+    22,
+    4,
+    28,
+    10
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "study",
+     23,
+     5,
+     27,
+     9,
+     1
+    ],
+    [
+     "kitchen",
+     23,
+     5,
+     27,
+     9,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e5_4",
+   "stamp": "wadia_pueblo_e5_4",
+   "kind": "house",
+   "box": [
+    22,
+    10,
+    28,
+    16
+   ],
+   "top": 8,
+   "base": 0,
+   "facing": "north",
+   "doors": [],
+   "spots": {},
+   "rooms": [
+    [
+     "workshop",
+     23,
+     11,
+     27,
+     15,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "pueblo"
+  },
+  {
+   "id": "inn",
+   "stamp": "wadia_inn",
+   "kind": "facility",
+   "box": [
+    16,
+    16,
+    28,
+    22
+   ],
+   "top": 10,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     22,
+     22,
+     22,
+     23
+    ]
+   ],
+   "spots": {
+    "huda": [
+     25,
+     1,
+     18,
+     0.0
+    ]
+   },
+   "rooms": [
+    [
+     "inn",
+     17,
+     17,
+     27,
+     21,
+     1
+    ],
+    [
+     "bedroom",
+     17,
+     17,
+     27,
+     21,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e6_0",
+   "stamp": "wadia_pueblo_e6_0",
+   "kind": "house",
+   "box": [
+    16,
+    -14,
+    22,
+    -8
+   ],
+   "top": 16,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     16,
+     -11,
+     15,
+     -11
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     17,
+     -13,
+     21,
+     -9,
+     1
+    ],
+    [
+     "bedroom",
+     17,
+     -13,
+     21,
+     -9,
+     5
+    ],
+    [
+     "bedroom",
+     17,
+     -13,
+     21,
+     -9,
+     9
+    ]
+   ],
+   "sale": false,
+   "wall_top": 12,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e6_1",
+   "stamp": "wadia_pueblo_e6_1",
+   "kind": "house",
+   "box": [
+    16,
+    -8,
+    22,
+    -2
+   ],
+   "top": 16,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     16,
+     -5,
+     15,
+     -5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     17,
+     -7,
+     21,
+     -3,
+     1
+    ],
+    [
+     "study",
+     17,
+     -7,
+     21,
+     -3,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e6_2",
+   "stamp": "wadia_pueblo_e6_2",
+   "kind": "house",
+   "box": [
+    16,
+    -2,
+    22,
+    4
+   ],
+   "top": 14,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     16,
+     1,
+     15,
+     1
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "storage",
+     17,
+     -1,
+     21,
+     3,
+     1
+    ],
+    [
+     "workshop",
+     17,
+     -1,
+     21,
+     3,
+     5
+    ],
+    [
+     "living",
+     17,
+     -1,
+     21,
+     3,
+     9
+    ]
+   ],
+   "sale": false,
+   "wall_top": 12,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e6_3",
+   "stamp": "wadia_pueblo_e6_3",
+   "kind": "house",
+   "box": [
+    16,
+    4,
+    22,
+    10
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     16,
+     7,
+     15,
+     7
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "bedroom",
+     17,
+     5,
+     21,
+     9,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "pueblo"
+  },
+  {
+   "id": "pueblo_e6_4",
+   "stamp": "wadia_pueblo_e6_4",
+   "kind": "house",
+   "box": [
+    16,
+    10,
+    22,
+    16
+   ],
+   "top": 8,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     16,
+     13,
+     15,
+     13
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "study",
+     17,
+     11,
+     21,
+     15,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "pueblo"
+  }
+ ]
+}

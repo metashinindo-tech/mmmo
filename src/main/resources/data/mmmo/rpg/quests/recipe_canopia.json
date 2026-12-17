@@ -1,0 +1,27 @@
+{
+  "level": 16,
+  "requires": [
+    "elda_call"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:thorn_spider",
+      "count": 4,
+      "x": -1650,
+      "z": -1930,
+      "radius": 55
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:tree_sap",
+      "count": 2,
+      "x": -1650,
+      "z": -1930,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.045,
+  "turn_in": "willow",
+  "chapter": -1
+}

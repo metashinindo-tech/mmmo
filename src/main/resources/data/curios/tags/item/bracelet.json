@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "mmmo:bracelet",
+    "mmmo:riefe_bracelet",
+    "mmmo:elda_bracelet",
+    "mmmo:calm_bracelet",
+    "mmmo:glacie_bracelet",
+    "mmmo:nocte_bracelet",
+    "mmmo:training_bracelet"
+  ]
+}

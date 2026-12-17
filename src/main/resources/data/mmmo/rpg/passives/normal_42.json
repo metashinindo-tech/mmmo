@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 34,
+  "effects": [
+    {
+      "type": "hit",
+      "key": "airborne",
+      "value": 0.07
+    }
+  ]
+}

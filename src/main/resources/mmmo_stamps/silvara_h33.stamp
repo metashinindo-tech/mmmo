@@ -1,0 +1,55 @@
+10 11 10 -60 0 32
+44
+minecraft:bricks
+minecraft:cobblestone
+minecraft:spruce_planks
+minecraft:stone_brick_slab[type=double,waterlogged=false]
+minecraft:potted_white_tulip
+minecraft:potted_flowering_azalea_bush
+minecraft:spruce_log[axis=y]
+minecraft:campfire[facing=south,lit=true,signal_fire=false,waterlogged=false]
+minecraft:stripped_spruce_wood
+minecraft:air
+handcrafted:spruce_counter[counter=smooth_stone,facing=south,type=1]
+handcrafted:oven[facing=south,lit=false]
+minecraft:potted_azure_bluet
+handcrafted:spruce_chair[color=none,facing=south,waterlogged=false]
+handcrafted:spruce_shelf[facing=east,shape=single,type=1]
+handcrafted:spruce_side_table[color=none,facing=west,waterlogged=false]
+handcrafted:spruce_chair[color=red,facing=east,waterlogged=false]
+handcrafted:spruce_table[color=none,shape=single,waterlogged=false]
+handcrafted:spruce_shelf[facing=west,shape=single,type=1]
+minecraft:potted_allium
+minecraft:bookshelf
+handcrafted:spruce_chair[color=none,facing=north,waterlogged=false]
+minecraft:composter[level=0]
+minecraft:potted_cornflower
+handcrafted:spruce_couch[color=blue,facing=west,shape=single,waterlogged=false]
+minecraft:barrel[facing=up,open=false]
+minecraft:dark_oak_door[facing=north,half=lower,hinge=left,open=false,powered=false]
+minecraft:potted_orange_tulip
+minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]
+minecraft:brick_slab[type=bottom,waterlogged=false]
+handcrafted:white_cup[facing=south,pieces=2,waterlogged=false]
+handcrafted:berry_jam_jar[facing=south,jars=2]
+handcrafted:kitchen_hood[facing=south]
+minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]
+minecraft:lantern[hanging=false,waterlogged=false]
+minecraft:potted_oxeye_daisy
+minecraft:dark_oak_door[facing=north,half=upper,hinge=left,open=false,powered=false]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:spruce_log[axis=x]
+minecraft:spruce_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+minecraft:spruce_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+minecraft:spruce_stairs[facing=north,half=top,shape=straight,waterlogged=false]
+minecraft:spruce_stairs[facing=south,half=top,shape=straight,waterlogged=false]
+minecraft:brick_wall[east=none,north=none,south=none,up=true,waterlogged=false,west=none]
+0x2 1 0x8 2x8 0x2 2 3x6 2 0x2 2 3x6 2 0x2 2 3x6 2 0x2 2 3x6 2 0x2 2 3x6 2 0x2 2 3x6 2 0x2 2x8 0x5 4 0x7 1 5 0x2 6 0x4 7 8
+9 7 9x3 7 0x2 9 10 1 3 11x2 12 9 0 6 9 10x2 3 10x3 9 13 0 7 10x2 3 10 14 10 7 0x2 9 15 16 3 17 18 19 9 0 20 9
+21 10x3 22 23 9 24 0 9 21 25 10x3 26 9 0x2 7 9x2 27 9x3 7 0x7 28 0x5 1 0x8 7 1 29 7 9 29 9 7 0x2 9 10 30 3 31 32 33
+9 0x2 34 10x2 3 10x3 34 0x2 7 10x2 3 10x3 7 0x2 9 10 35 3 10 36 10 9 0x2 34 10x6 34 0x2 9 10x6 9 0x2 7 9x2 37 9 29 9 7 0x13 1
+0x8 7 1 29 7 9 29 9 7 0x2 9 10x2 3 10x3 9 0x2 34 10x2 3 10x3 34 0x2 7 10x2 38x2 10x2 7 0x2 9 10x2 3 10x3 9 0x2 34 10x2 3 10x3 34 0x2
+9 10x2 3 10x3 9 0x2 7 9x2 39 9 29 9 7 0x6 38 0x4 40x2 1 40x7 0 9 39x2 7 39x3 9 0x2 9 10x6 9 0x2 9 10x6 9 0x2 9 10x6 9 0x2 9 10x6
+9 0x2 9 10x6 9 0x2 9 10x6 9 0x2 9 39x2 7 39x3 9 0 41x10 0x2 1 0x7 40x10 0 9 42x6 9 0x2 9 10x6 9 0x2 9 10x6 9 0x2 34 10x6 34 0x2 9 10x6
+9 0x2 9 43x6 9 0 41x10 0x12 1 0x17 40x10 0 9 42x6 9 0x2 9 10x6 9 0x2 9 10x6 9 0x2 9 43x6 9 0 41x10 0x22 1 0x27 40x10 0 9 42x6 9 0x2 9 43x6
+9 0 41x10 0x32 1 0x37 40x10 41x10 0x42 1 0x99 44 0x97

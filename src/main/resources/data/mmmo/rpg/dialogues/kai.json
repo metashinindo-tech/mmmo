@@ -1,0 +1,526 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:shiosaki_slimes"
+      ],
+      "node": "shiosaki_slimes_wait"
+    },
+    {
+      "when": [
+        "quest_active:shiosaki_gel"
+      ],
+      "node": "shiosaki_gel_wait"
+    },
+    {
+      "when": [
+        "quest_active:fish_lord_riefe"
+      ],
+      "node": "fish_lord_riefe_wait"
+    },
+    {
+      "when": [
+        "quest_active:fish_lord_elda"
+      ],
+      "node": "fish_lord_elda_wait"
+    },
+    {
+      "when": [
+        "quest_active:fish_lord_calm"
+      ],
+      "node": "fish_lord_calm_wait"
+    },
+    {
+      "when": [
+        "quest_active:fish_lord_glacie"
+      ],
+      "node": "fish_lord_glacie_wait"
+    },
+    {
+      "when": [
+        "quest_active:fish_lord_nocte"
+      ],
+      "node": "fish_lord_nocte_wait"
+    },
+    {
+      "when": [
+        "quest_can:shiosaki_slimes"
+      ],
+      "node": "shiosaki_slimes_brief"
+    },
+    {
+      "when": [
+        "quest_can:shiosaki_gel"
+      ],
+      "node": "shiosaki_gel_brief"
+    },
+    {
+      "when": [
+        "quest_can:fish_lord_riefe"
+      ],
+      "node": "fish_lord_riefe_brief"
+    },
+    {
+      "when": [
+        "quest_can:fish_lord_elda"
+      ],
+      "node": "fish_lord_elda_brief"
+    },
+    {
+      "when": [
+        "quest_can:fish_lord_calm"
+      ],
+      "node": "fish_lord_calm_brief"
+    },
+    {
+      "when": [
+        "quest_can:fish_lord_glacie"
+      ],
+      "node": "fish_lord_glacie_brief"
+    },
+    {
+      "when": [
+        "quest_can:fish_lord_nocte"
+      ],
+      "node": "fish_lord_nocte_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "shiosaki_slimes_wait": {
+      "text": "dialogue.mmmo.kai.shiosaki_slimes_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kai.shiosaki_slimes_wait.c0",
+          "do": [
+            "shop:fisher_tackle_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_board",
+          "do": [
+            "board:fisher_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.shiosaki_slimes_wait.c1",
+          "do": [
+            "fishlog"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.shiosaki_slimes_wait.c2"
+        }
+      ]
+    },
+    "shiosaki_gel_wait": {
+      "text": "dialogue.mmmo.kai.shiosaki_gel_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kai.shiosaki_gel_wait.c0",
+          "do": [
+            "shop:fisher_tackle_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_board",
+          "do": [
+            "board:fisher_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.shiosaki_gel_wait.c1",
+          "do": [
+            "fishlog"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.shiosaki_gel_wait.c2"
+        }
+      ]
+    },
+    "fish_lord_riefe_wait": {
+      "text": "dialogue.mmmo.kai.fish_lord_riefe_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_riefe_wait.c0",
+          "do": [
+            "shop:fisher_tackle_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_board",
+          "do": [
+            "board:fisher_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_riefe_wait.c1",
+          "do": [
+            "fishlog"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_riefe_wait.c2"
+        }
+      ]
+    },
+    "fish_lord_elda_wait": {
+      "text": "dialogue.mmmo.kai.fish_lord_elda_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_elda_wait.c0",
+          "do": [
+            "shop:fisher_tackle_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_board",
+          "do": [
+            "board:fisher_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_elda_wait.c1",
+          "do": [
+            "fishlog"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_elda_wait.c2"
+        }
+      ]
+    },
+    "fish_lord_calm_wait": {
+      "text": "dialogue.mmmo.kai.fish_lord_calm_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_calm_wait.c0",
+          "do": [
+            "shop:fisher_tackle_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_board",
+          "do": [
+            "board:fisher_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_calm_wait.c1",
+          "do": [
+            "fishlog"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_calm_wait.c2"
+        }
+      ]
+    },
+    "fish_lord_glacie_wait": {
+      "text": "dialogue.mmmo.kai.fish_lord_glacie_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_glacie_wait.c0",
+          "do": [
+            "shop:fisher_tackle_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_board",
+          "do": [
+            "board:fisher_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_glacie_wait.c1",
+          "do": [
+            "fishlog"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_glacie_wait.c2"
+        }
+      ]
+    },
+    "fish_lord_nocte_wait": {
+      "text": "dialogue.mmmo.kai.fish_lord_nocte_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_nocte_wait.c0",
+          "do": [
+            "shop:fisher_tackle_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_board",
+          "do": [
+            "board:fisher_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_nocte_wait.c1",
+          "do": [
+            "fishlog"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_nocte_wait.c2"
+        }
+      ]
+    },
+    "shiosaki_slimes_brief": {
+      "text": "dialogue.mmmo.kai.shiosaki_slimes_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kai.shiosaki_slimes_brief.c0",
+          "do": [
+            "accept:shiosaki_slimes"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.shiosaki_slimes_brief.c1",
+          "do": [
+            "shop:fisher_tackle_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_board",
+          "do": [
+            "board:fisher_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.shiosaki_slimes_brief.c2",
+          "do": [
+            "fishlog"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.shiosaki_slimes_brief.c3"
+        }
+      ]
+    },
+    "shiosaki_gel_brief": {
+      "text": "dialogue.mmmo.kai.shiosaki_gel_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kai.shiosaki_gel_brief.c0",
+          "do": [
+            "accept:shiosaki_gel"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.shiosaki_gel_brief.c1",
+          "do": [
+            "shop:fisher_tackle_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_board",
+          "do": [
+            "board:fisher_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.shiosaki_gel_brief.c2",
+          "do": [
+            "fishlog"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.shiosaki_gel_brief.c3"
+        }
+      ]
+    },
+    "fish_lord_riefe_brief": {
+      "text": "dialogue.mmmo.kai.fish_lord_riefe_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_riefe_brief.c0",
+          "do": [
+            "accept:fish_lord_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_riefe_brief.c1",
+          "do": [
+            "shop:fisher_tackle_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_board",
+          "do": [
+            "board:fisher_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_riefe_brief.c2",
+          "do": [
+            "fishlog"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_riefe_brief.c3"
+        }
+      ]
+    },
+    "fish_lord_elda_brief": {
+      "text": "dialogue.mmmo.kai.fish_lord_elda_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_elda_brief.c0",
+          "do": [
+            "accept:fish_lord_elda"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_elda_brief.c1",
+          "do": [
+            "shop:fisher_tackle_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_board",
+          "do": [
+            "board:fisher_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_elda_brief.c2",
+          "do": [
+            "fishlog"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_elda_brief.c3"
+        }
+      ]
+    },
+    "fish_lord_calm_brief": {
+      "text": "dialogue.mmmo.kai.fish_lord_calm_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_calm_brief.c0",
+          "do": [
+            "accept:fish_lord_calm"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_calm_brief.c1",
+          "do": [
+            "shop:fisher_tackle_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_board",
+          "do": [
+            "board:fisher_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_calm_brief.c2",
+          "do": [
+            "fishlog"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_calm_brief.c3"
+        }
+      ]
+    },
+    "fish_lord_glacie_brief": {
+      "text": "dialogue.mmmo.kai.fish_lord_glacie_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_glacie_brief.c0",
+          "do": [
+            "accept:fish_lord_glacie"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_glacie_brief.c1",
+          "do": [
+            "shop:fisher_tackle_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_board",
+          "do": [
+            "board:fisher_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_glacie_brief.c2",
+          "do": [
+            "fishlog"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_glacie_brief.c3"
+        }
+      ]
+    },
+    "fish_lord_nocte_brief": {
+      "text": "dialogue.mmmo.kai.fish_lord_nocte_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_nocte_brief.c0",
+          "do": [
+            "accept:fish_lord_nocte"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_nocte_brief.c1",
+          "do": [
+            "shop:fisher_tackle_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_board",
+          "do": [
+            "board:fisher_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_nocte_brief.c2",
+          "do": [
+            "fishlog"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_lord_nocte_brief.c3"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.kai.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kai.idle.c0",
+          "do": [
+            "shop:fisher_tackle_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.fish_board",
+          "do": [
+            "board:fisher_riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.idle.c1",
+          "do": [
+            "fishlog"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kai.idle.c2"
+        }
+      ]
+    }
+  }
+}

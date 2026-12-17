@@ -1,0 +1,21 @@
+{
+  "item": "mmmo:bone_quill",
+  "role": "supplement",
+  "affix": "max_mana",
+  "buff": "mana_regen",
+  "affixes": {
+    "max_mana": 0.408,
+    "mana_regen": 0.255,
+    "def": -0.255
+  },
+  "level": 55,
+  "stars": 1,
+  "crafts": [
+    "accessory",
+    "potion"
+  ],
+  "req": {
+    "int": 12
+  },
+  "wear": 0.063
+}

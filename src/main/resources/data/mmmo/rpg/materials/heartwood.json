@@ -1,0 +1,17 @@
+{
+  "item": "mmmo:heartwood",
+  "role": "supplement",
+  "affix": "max_hp",
+  "buff": "hp",
+  "affixes": {
+    "max_hp": 0.48,
+    "hp_regen": 0.3
+  },
+  "level": 17,
+  "stars": 2,
+  "crafts": [
+    "armor",
+    "food"
+  ],
+  "wear": 0.104
+}

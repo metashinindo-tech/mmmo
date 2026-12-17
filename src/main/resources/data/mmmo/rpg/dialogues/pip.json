@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.pip.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.pip.idle.c0",
+          "do": [
+            "shop:noll_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.pip.idle.c1",
+          "do": [
+            "shop:noll_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.pip.idle.c2",
+          "do": [
+            "shop:noll_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.pip.idle.c4",
+          "do": [
+            "shop:elda_general__noll"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.pip.idle.c5"
+        }
+      ]
+    }
+  }
+}

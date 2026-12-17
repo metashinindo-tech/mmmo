@@ -1,0 +1,237 @@
+{
+  "spots": [
+    {
+      "x": -1150,
+      "z": -1100
+    },
+    {
+      "x": -1000,
+      "z": -1250
+    },
+    {
+      "x": -1550,
+      "z": -1200
+    },
+    {
+      "x": -1400,
+      "z": -1600
+    },
+    {
+      "x": -1480,
+      "z": -1950
+    },
+    {
+      "x": -1080,
+      "z": -2100
+    },
+    {
+      "x": -1850,
+      "z": -1350
+    }
+  ],
+  "count": 6,
+  "items": [
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 16,
+        "skill": "sword_lunge"
+      },
+      "weight": 2
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 16,
+        "skill": "sword_rising"
+      },
+      "weight": 2
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 16,
+        "skill": "sword_wave"
+      },
+      "weight": 2
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 16,
+        "skill": "sword_whirl"
+      },
+      "weight": 2
+    },
+    {
+      "goods": {
+        "item": "mmmo:card_pack",
+        "level": 16
+      },
+      "weight": 3
+    },
+    {
+      "goods": {
+        "item": "mmmo:wish_shard",
+        "level": 18
+      },
+      "weight": 2
+    },
+    {
+      "goods": {
+        "item": "mmmo:gale_core",
+        "level": 18
+      },
+      "weight": 2
+    },
+    {
+      "goods": {
+        "item": "mmmo:spirit_seed",
+        "level": 18
+      },
+      "weight": 2
+    },
+    {
+      "goods": {
+        "item": "mmmo:slime_gel",
+        "level": 5
+      },
+      "weight": 2
+    },
+    {
+      "goods": {
+        "item": "mmmo:ring",
+        "level": 16
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:necklace",
+        "level": 16
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:bracelet",
+        "level": 16
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:ring",
+        "level": 18
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:necklace",
+        "level": 18
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:bracelet",
+        "level": 18
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:ring",
+        "level": 20
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:necklace",
+        "level": 20
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:bracelet",
+        "level": 20
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 15,
+        "skill": "rare_02"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 14,
+        "skill": "rare_05"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 17,
+        "skill": "rare_16"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 18,
+        "skill": "rare_17"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 16,
+        "skill": "rare_24"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 19,
+        "skill": "rare_26"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 16,
+        "skill": "clairvoyance"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 18,
+        "skill": "burst_orb"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 20,
+        "skill": "devour_shield"
+      },
+      "weight": 1
+    }
+  ]
+}

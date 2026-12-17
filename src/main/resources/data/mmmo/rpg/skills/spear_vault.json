@@ -1,0 +1,16 @@
+{
+  "motion": "biped/skill/spear_pierce",
+  "effect": "trick",
+  "mana": 20,
+  "cooldown": 360,
+  "scale": 2.0,
+  "radius": 3,
+  "angle": 360,
+  "knockback": 0.8,
+  "color": 12623968,
+  "status": {
+    "effect": "mmmo:stun",
+    "ticks": 20
+  },
+  "spell": "spear_vault"
+}

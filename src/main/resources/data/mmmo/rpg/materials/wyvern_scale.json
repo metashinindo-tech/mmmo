@@ -1,0 +1,19 @@
+{
+  "item": "mmmo:wyvern_scale",
+  "role": "catalyst",
+  "mult": 2.0,
+  "quality": 0.15,
+  "pos": "under",
+  "affixes": {
+    "crit_damage": 0.36
+  },
+  "level": 40,
+  "stars": 3,
+  "crafts": [
+    "weapon",
+    "armor"
+  ],
+  "req": {
+    "dex": 17
+  }
+}

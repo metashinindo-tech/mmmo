@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.saga.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.saga.idle.c0",
+          "do": [
+            "shop:seelinde_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.saga.idle.c1",
+          "do": [
+            "shop:seelinde_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.saga.idle.c2",
+          "do": [
+            "shop:seelinde_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.saga.idle.c4",
+          "do": [
+            "shop:glacie_general__seelinde"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.saga.idle.c5"
+        }
+      ]
+    }
+  }
+}

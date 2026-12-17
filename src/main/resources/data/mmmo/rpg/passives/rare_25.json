@@ -1,0 +1,17 @@
+{
+  "tier": "rare",
+  "level": 36,
+  "effects": [
+    {
+      "type": "hit_free",
+      "key": "always",
+      "value": -0.3
+    },
+    {
+      "type": "special",
+      "key": "cleric",
+      "value": 0.5
+    }
+  ],
+  "quest": "tarun_captain"
+}

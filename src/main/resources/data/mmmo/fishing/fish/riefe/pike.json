@@ -1,0 +1,41 @@
+{
+  "display_data": {
+    "entity": "tide:pike",
+    "x": -0.05,
+    "y": -0.13
+  },
+  "fish": "tide:pike",
+  "journal_profile": {
+    "description": "journal.description.tide.pike",
+    "group": "freshwater",
+    "location": "journal.info.location.freshwater"
+  },
+  "size": {
+    "record_high_cm": 140.0,
+    "typical_high_cm": 80.0,
+    "typical_low_cm": 60.0
+  },
+  "speed": 0.9,
+  "strength": 0.45,
+  "parent": "tide:pike",
+  "show_in_journal": false,
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:riefe_plains"
+      ]
+    }
+  ],
+  "selection_weight": 8.0
+}

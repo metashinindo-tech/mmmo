@@ -1,0 +1,20 @@
+{
+  "item": "mmmo:leopard_pelt",
+  "role": "supplement",
+  "affix": "agi",
+  "buff": "evasion",
+  "affixes": {
+    "agi": 0.408,
+    "walk_speed": 0.255,
+    "def": -0.255
+  },
+  "level": 35,
+  "stars": 1,
+  "crafts": [
+    "armor"
+  ],
+  "req": {
+    "agi": 9
+  },
+  "wear": 0.063
+}

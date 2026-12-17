@@ -1,0 +1,11 @@
+{
+  "line": "cooking",
+  "result": "mmmo:sumika_skewer",
+  "kind": "meal",
+  "group": "meat",
+  "count": 1,
+  "exp": 10,
+  "buff": "cooldown",
+  "unlock": "recipe_sumika",
+  "nutrition": "protein"
+}

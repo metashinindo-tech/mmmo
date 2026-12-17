@@ -1,0 +1,23 @@
+{
+  "cap": 5,
+  "entries": [
+    {
+      "mob": "mmmo:frost_sprite",
+      "weight": 4,
+      "level_min": 35,
+      "level_max": 36,
+      "group_min": 2,
+      "group_max": 3
+    },
+    {
+      "mob": "mmmo:snow_leopard",
+      "weight": 1,
+      "level_min": 35,
+      "level_max": 36,
+      "group_min": 1,
+      "group_max": 1
+    }
+  ],
+  "elite": "mmmo:frozen_keeper",
+  "elite_level": 36
+}

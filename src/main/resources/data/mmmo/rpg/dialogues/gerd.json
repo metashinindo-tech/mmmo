@@ -1,0 +1,71 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:recipe_kaldra"
+      ],
+      "node": "recipe_kaldra_wait"
+    },
+    {
+      "when": [
+        "quest_can:recipe_kaldra"
+      ],
+      "node": "recipe_kaldra_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "recipe_kaldra_wait": {
+      "text": "dialogue.mmmo.gerd.recipe_kaldra_wait"
+    },
+    "recipe_kaldra_brief": {
+      "text": "dialogue.mmmo.gerd.recipe_kaldra_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gerd.recipe_kaldra_brief.c0",
+          "do": [
+            "accept:recipe_kaldra"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.gerd.recipe_kaldra_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.gerd.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gerd.idle.c0",
+          "do": [
+            "shop:kaldra_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.gerd.idle.c1",
+          "do": [
+            "shop:kaldra_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.gerd.idle.c2",
+          "do": [
+            "shop:kaldra_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.gerd.idle.c4",
+          "do": [
+            "shop:glacie_general__kaldra"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.gerd.idle.c5"
+        }
+      ]
+    }
+  }
+}

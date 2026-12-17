@@ -1,0 +1,1013 @@
+{
+ "version": 1,
+ "ground": "grania_ground",
+ "buildings": [
+  {
+   "id": "n1",
+   "stamp": "grania_n1",
+   "kind": "house",
+   "box": [
+    -44,
+    -12,
+    -35,
+    -4
+   ],
+   "top": 17,
+   "base": 5,
+   "facing": "south",
+   "doors": [
+    [
+     -40,
+     -4,
+     -40,
+     -3
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -39,
+     -11,
+     -36,
+     -5,
+     6
+    ],
+    [
+     "living",
+     -43,
+     -11,
+     -41,
+     -5,
+     6
+    ],
+    [
+     "bedroom",
+     -39,
+     -11,
+     -36,
+     -5,
+     10
+    ],
+    [
+     "study",
+     -43,
+     -11,
+     -41,
+     -5,
+     10
+    ]
+   ],
+   "sale": false,
+   "wall_top": 13
+  },
+  {
+   "id": "n2",
+   "stamp": "grania_n2",
+   "kind": "house",
+   "box": [
+    -31,
+    -12,
+    -21,
+    -4
+   ],
+   "top": 17,
+   "base": 5,
+   "facing": "south",
+   "doors": [
+    [
+     -26,
+     -4,
+     -26,
+     -3
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -25,
+     -11,
+     -22,
+     -5,
+     6
+    ],
+    [
+     "living",
+     -30,
+     -11,
+     -27,
+     -5,
+     6
+    ],
+    [
+     "bedroom",
+     -25,
+     -11,
+     -22,
+     -5,
+     10
+    ],
+    [
+     "study",
+     -30,
+     -11,
+     -27,
+     -5,
+     10
+    ]
+   ],
+   "sale": false,
+   "wall_top": 13
+  },
+  {
+   "id": "n3",
+   "stamp": "grania_n3",
+   "kind": "house",
+   "box": [
+    -18,
+    -12,
+    -9,
+    -4
+   ],
+   "top": 17,
+   "base": 5,
+   "facing": "south",
+   "doors": [
+    [
+     -14,
+     -4,
+     -14,
+     -3
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -13,
+     -11,
+     -10,
+     -5,
+     6
+    ],
+    [
+     "living",
+     -17,
+     -11,
+     -15,
+     -5,
+     6
+    ],
+    [
+     "bedroom",
+     -13,
+     -11,
+     -10,
+     -5,
+     10
+    ],
+    [
+     "study",
+     -17,
+     -11,
+     -15,
+     -5,
+     10
+    ]
+   ],
+   "sale": false,
+   "wall_top": 13
+  },
+  {
+   "id": "shop",
+   "stamp": "grania_shop",
+   "kind": "facility",
+   "box": [
+    8,
+    -13,
+    18,
+    -4
+   ],
+   "top": 17,
+   "base": 5,
+   "facing": "south",
+   "doors": [
+    [
+     13,
+     -4,
+     13,
+     -3
+    ]
+   ],
+   "spots": {
+    "petra": [
+     13,
+     6,
+     -9,
+     0.0
+    ]
+   },
+   "rooms": [
+    [
+     "bedroom",
+     14,
+     -12,
+     17,
+     -5,
+     10
+    ],
+    [
+     "living",
+     9,
+     -12,
+     12,
+     -5,
+     10
+    ]
+   ],
+   "sale": false,
+   "wall_top": 13
+  },
+  {
+   "id": "n4",
+   "stamp": "grania_n4",
+   "kind": "house",
+   "box": [
+    22,
+    -12,
+    31,
+    -4
+   ],
+   "top": 17,
+   "base": 5,
+   "facing": "south",
+   "doors": [
+    [
+     26,
+     -4,
+     26,
+     -3
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     27,
+     -11,
+     30,
+     -5,
+     6
+    ],
+    [
+     "living",
+     23,
+     -11,
+     25,
+     -5,
+     6
+    ],
+    [
+     "bedroom",
+     27,
+     -11,
+     30,
+     -5,
+     10
+    ],
+    [
+     "study",
+     23,
+     -11,
+     25,
+     -5,
+     10
+    ]
+   ],
+   "sale": false,
+   "wall_top": 13
+  },
+  {
+   "id": "n5",
+   "stamp": "grania_n5",
+   "kind": "house",
+   "box": [
+    35,
+    -12,
+    44,
+    -4
+   ],
+   "top": 17,
+   "base": 5,
+   "facing": "south",
+   "doors": [
+    [
+     39,
+     -4,
+     39,
+     -3
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     40,
+     -11,
+     43,
+     -5,
+     6
+    ],
+    [
+     "living",
+     36,
+     -11,
+     38,
+     -5,
+     6
+    ],
+    [
+     "bedroom",
+     40,
+     -11,
+     43,
+     -5,
+     10
+    ],
+    [
+     "study",
+     36,
+     -11,
+     38,
+     -5,
+     10
+    ]
+   ],
+   "sale": false,
+   "wall_top": 13
+  },
+  {
+   "id": "s1",
+   "stamp": "grania_s1",
+   "kind": "house",
+   "box": [
+    -44,
+    11,
+    -35,
+    19
+   ],
+   "top": 17,
+   "base": 5,
+   "facing": "north",
+   "doors": [
+    [
+     -39,
+     11,
+     -39,
+     10
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -43,
+     12,
+     -40,
+     18,
+     6
+    ],
+    [
+     "living",
+     -38,
+     12,
+     -36,
+     18,
+     6
+    ],
+    [
+     "bedroom",
+     -43,
+     12,
+     -40,
+     18,
+     10
+    ],
+    [
+     "study",
+     -38,
+     12,
+     -36,
+     18,
+     10
+    ]
+   ],
+   "sale": false,
+   "wall_top": 13
+  },
+  {
+   "id": "smithy",
+   "stamp": "grania_smithy",
+   "kind": "facility",
+   "box": [
+    -30,
+    11,
+    -12,
+    21
+   ],
+   "top": 19,
+   "base": 5,
+   "facing": "north",
+   "doors": [
+    [
+     -25,
+     11,
+     -25,
+     10
+    ]
+   ],
+   "spots": {
+    "gideon": [
+     -15,
+     6,
+     16,
+     180.0
+    ]
+   },
+   "rooms": [
+    [
+     "smith",
+     -19,
+     11,
+     -12,
+     21,
+     6
+    ],
+    [
+     "bedroom",
+     -29,
+     12,
+     -26,
+     20,
+     10
+    ],
+    [
+     "living",
+     -24,
+     12,
+     -21,
+     20,
+     10
+    ]
+   ],
+   "sale": false,
+   "wall_top": 13
+  },
+  {
+   "id": "s2",
+   "stamp": "grania_s2",
+   "kind": "house",
+   "box": [
+    8,
+    11,
+    17,
+    19
+   ],
+   "top": 17,
+   "base": 5,
+   "facing": "north",
+   "doors": [
+    [
+     13,
+     11,
+     13,
+     10
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     9,
+     12,
+     12,
+     18,
+     6
+    ],
+    [
+     "living",
+     14,
+     12,
+     16,
+     18,
+     6
+    ],
+    [
+     "bedroom",
+     9,
+     12,
+     12,
+     18,
+     10
+    ],
+    [
+     "study",
+     14,
+     12,
+     16,
+     18,
+     10
+    ]
+   ],
+   "sale": false,
+   "wall_top": 13
+  },
+  {
+   "id": "s3",
+   "stamp": "grania_s3",
+   "kind": "house",
+   "box": [
+    21,
+    11,
+    30,
+    19
+   ],
+   "top": 17,
+   "base": 5,
+   "facing": "north",
+   "doors": [
+    [
+     26,
+     11,
+     26,
+     10
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     22,
+     12,
+     25,
+     18,
+     6
+    ],
+    [
+     "living",
+     27,
+     12,
+     29,
+     18,
+     6
+    ],
+    [
+     "bedroom",
+     22,
+     12,
+     25,
+     18,
+     10
+    ],
+    [
+     "study",
+     27,
+     12,
+     29,
+     18,
+     10
+    ]
+   ],
+   "sale": false,
+   "wall_top": 13
+  },
+  {
+   "id": "s4",
+   "stamp": "grania_s4",
+   "kind": "house",
+   "box": [
+    34,
+    11,
+    42,
+    19
+   ],
+   "top": 13,
+   "base": 5,
+   "facing": "north",
+   "doors": [
+    [
+     38,
+     11,
+     38,
+     10
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     35,
+     12,
+     37,
+     18,
+     6
+    ],
+    [
+     "living",
+     39,
+     12,
+     41,
+     18,
+     6
+    ]
+   ],
+   "sale": false,
+   "wall_top": 9
+  },
+  {
+   "id": "hall",
+   "stamp": "grania_hall",
+   "kind": "facility",
+   "box": [
+    -21,
+    -36,
+    -5,
+    -26
+   ],
+   "top": 30,
+   "base": 10,
+   "facing": "south",
+   "doors": [
+    [
+     -13,
+     -26,
+     -13,
+     -25
+    ]
+   ],
+   "spots": {
+    "wren": [
+     -11,
+     11,
+     -27,
+     0.0
+    ]
+   },
+   "rooms": [
+    [
+     "study",
+     -12,
+     -35,
+     -6,
+     -27,
+     11
+    ],
+    [
+     "living",
+     -20,
+     -35,
+     -14,
+     -27,
+     11
+    ],
+    [
+     "bedroom",
+     -12,
+     -35,
+     -6,
+     -27,
+     15
+    ],
+    [
+     "storage",
+     -20,
+     -35,
+     -14,
+     -27,
+     15
+    ]
+   ],
+   "sale": false,
+   "wall_top": 18
+  },
+  {
+   "id": "u1",
+   "stamp": "grania_u1",
+   "kind": "house",
+   "box": [
+    4,
+    -36,
+    13,
+    -28
+   ],
+   "top": 22,
+   "base": 10,
+   "facing": "south",
+   "doors": [
+    [
+     8,
+     -28,
+     8,
+     -27
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     9,
+     -35,
+     12,
+     -29,
+     11
+    ],
+    [
+     "living",
+     5,
+     -35,
+     7,
+     -29,
+     11
+    ],
+    [
+     "bedroom",
+     9,
+     -35,
+     12,
+     -29,
+     15
+    ],
+    [
+     "study",
+     5,
+     -35,
+     7,
+     -29,
+     15
+    ]
+   ],
+   "sale": false,
+   "wall_top": 18
+  },
+  {
+   "id": "u2",
+   "stamp": "grania_u2",
+   "kind": "house",
+   "box": [
+    -38,
+    -32,
+    -30,
+    -23
+   ],
+   "top": 22,
+   "base": 10,
+   "facing": "east",
+   "doors": [
+    [
+     -30,
+     -27,
+     -29,
+     -27
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -37,
+     -31,
+     -31,
+     -28,
+     11
+    ],
+    [
+     "living",
+     -37,
+     -26,
+     -31,
+     -24,
+     11
+    ],
+    [
+     "bedroom",
+     -37,
+     -31,
+     -31,
+     -28,
+     15
+    ],
+    [
+     "study",
+     -37,
+     -26,
+     -31,
+     -24,
+     15
+    ]
+   ],
+   "sale": false,
+   "wall_top": 18
+  },
+  {
+   "id": "mansion",
+   "stamp": "grania_mansion",
+   "kind": "facility",
+   "box": [
+    -24,
+    32,
+    -10,
+    42
+   ],
+   "top": 20,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -17,
+     32,
+     -17,
+     31
+    ]
+   ],
+   "spots": {
+    "magnus": [
+     -18,
+     1,
+     33,
+     180.0
+    ]
+   },
+   "rooms": [
+    [
+     "workshop",
+     -23,
+     33,
+     -18,
+     41,
+     1
+    ],
+    [
+     "living",
+     -16,
+     33,
+     -11,
+     41,
+     1
+    ],
+    [
+     "bedroom",
+     -23,
+     32,
+     -18,
+     41,
+     5
+    ],
+    [
+     "study",
+     -16,
+     32,
+     -11,
+     41,
+     5
+    ],
+    [
+     "bedroom",
+     -23,
+     32,
+     -18,
+     41,
+     9
+    ],
+    [
+     "storage",
+     -16,
+     32,
+     -11,
+     41,
+     9
+    ]
+   ],
+   "sale": false,
+   "wall_top": 12
+  },
+  {
+   "id": "d1",
+   "stamp": "grania_d1",
+   "kind": "house",
+   "box": [
+    8,
+    32,
+    17,
+    40
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     13,
+     32,
+     13,
+     31
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     9,
+     33,
+     12,
+     39,
+     1
+    ],
+    [
+     "living",
+     14,
+     33,
+     16,
+     39,
+     1
+    ],
+    [
+     "bedroom",
+     9,
+     33,
+     12,
+     39,
+     5
+    ],
+    [
+     "study",
+     14,
+     33,
+     16,
+     39,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "d2",
+   "stamp": "grania_d2",
+   "kind": "house",
+   "box": [
+    22,
+    31,
+    31,
+    39
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     27,
+     31,
+     27,
+     30
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     23,
+     32,
+     26,
+     38,
+     1
+    ],
+    [
+     "living",
+     28,
+     32,
+     30,
+     38,
+     1
+    ],
+    [
+     "bedroom",
+     23,
+     32,
+     26,
+     38,
+     5
+    ],
+    [
+     "study",
+     28,
+     32,
+     30,
+     38,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  }
+ ]
+}

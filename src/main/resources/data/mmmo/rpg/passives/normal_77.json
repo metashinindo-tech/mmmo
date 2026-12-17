@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 42,
+  "effects": [
+    {
+      "type": "special",
+      "key": "gather_star",
+      "value": 0.05
+    }
+  ]
+}

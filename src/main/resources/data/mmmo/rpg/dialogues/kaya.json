@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.kaya.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kaya.idle.c0",
+          "do": [
+            "shop:reeds_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kaya.idle.c1",
+          "do": [
+            "shop:reeds_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kaya.idle.c2",
+          "do": [
+            "shop:reeds_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kaya.idle.c4",
+          "do": [
+            "shop:general__reeds"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kaya.idle.c5"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_ready:burned_village"
+      ],
+      "node": "burned_village_done"
+    },
+    {
+      "when": [
+        "quest_active:monastery_watch"
+      ],
+      "node": "monastery_watch_wait"
+    },
+    {
+      "when": [
+        "quest_active:pass_hunters"
+      ],
+      "node": "pass_hunters_wait"
+    },
+    {
+      "when": [
+        "quest_active:buyer_coins"
+      ],
+      "node": "buyer_coins_wait"
+    },
+    {
+      "when": [
+        "quest_can:monastery_watch"
+      ],
+      "node": "monastery_watch_brief"
+    },
+    {
+      "when": [
+        "quest_can:pass_hunters"
+      ],
+      "node": "pass_hunters_brief"
+    },
+    {
+      "when": [
+        "quest_can:buyer_coins"
+      ],
+      "node": "buyer_coins_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "burned_village_done": {
+      "text": "dialogue.mmmo.sigrid.burned_village_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sigrid.burned_village_done.c0",
+          "do": [
+            "complete:burned_village"
+          ],
+          "next": "burned_village_thanks"
+        }
+      ]
+    },
+    "burned_village_thanks": {
+      "text": "dialogue.mmmo.sigrid.burned_village_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sigrid.burned_village_thanks.c0",
+          "next": "monastery_watch_brief"
+        }
+      ]
+    },
+    "monastery_watch_wait": {
+      "text": "dialogue.mmmo.sigrid.monastery_watch_wait"
+    },
+    "pass_hunters_wait": {
+      "text": "dialogue.mmmo.sigrid.pass_hunters_wait"
+    },
+    "buyer_coins_wait": {
+      "text": "dialogue.mmmo.sigrid.buyer_coins_wait"
+    },
+    "monastery_watch_brief": {
+      "text": "dialogue.mmmo.sigrid.monastery_watch_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sigrid.monastery_watch_brief.c0",
+          "do": [
+            "accept:monastery_watch"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.sigrid.monastery_watch_brief.c1"
+        }
+      ]
+    },
+    "pass_hunters_brief": {
+      "text": "dialogue.mmmo.sigrid.pass_hunters_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sigrid.pass_hunters_brief.c0",
+          "do": [
+            "accept:pass_hunters"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.sigrid.pass_hunters_brief.c1"
+        }
+      ]
+    },
+    "buyer_coins_brief": {
+      "text": "dialogue.mmmo.sigrid.buyer_coins_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sigrid.buyer_coins_brief.c0",
+          "do": [
+            "accept:buyer_coins"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.sigrid.buyer_coins_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.sigrid.idle"
+    }
+  }
+}

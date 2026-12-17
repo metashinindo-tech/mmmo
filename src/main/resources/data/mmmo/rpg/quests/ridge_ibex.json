@@ -1,0 +1,19 @@
+{
+  "level": 35,
+  "requires": [
+    "coin_buyer"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:ice_ibex",
+      "count": 5,
+      "x": 1500,
+      "z": -2650,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.04,
+  "turn_in": "yrsa",
+  "chapter": -1
+}

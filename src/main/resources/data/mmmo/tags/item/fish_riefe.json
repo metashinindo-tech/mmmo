@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "tide:bluegill",
+      "required": false
+    },
+    {
+      "id": "tide:yellow_perch",
+      "required": false
+    },
+    {
+      "id": "tide:carp",
+      "required": false
+    },
+    {
+      "id": "tide:largemouth_bass",
+      "required": false
+    },
+    {
+      "id": "tide:white_crappie",
+      "required": false
+    },
+    {
+      "id": "tide:mackerel",
+      "required": false
+    }
+  ]
+}

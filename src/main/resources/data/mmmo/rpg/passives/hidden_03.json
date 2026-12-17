@@ -1,0 +1,18 @@
+{
+  "tier": "hidden",
+  "level": 1,
+  "effects": [
+    {
+      "type": "hit",
+      "key": "full_target",
+      "value": 0.25
+    },
+    {
+      "type": "stat",
+      "key": "crit_damage",
+      "value": -0.125
+    }
+  ],
+  "counter": "kill_oneshot",
+  "need": 50
+}

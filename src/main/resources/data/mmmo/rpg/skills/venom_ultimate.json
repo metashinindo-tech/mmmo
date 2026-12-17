@@ -1,0 +1,15 @@
+{
+  "motion": "biped/skill/assassin_ultimate",
+  "effect": "trick",
+  "spell": "venom_plague",
+  "ultimate": true,
+  "scale": 1.0,
+  "radius": 8.0,
+  "angle": 360,
+  "knockback": 0,
+  "color": 8046666,
+  "status": {
+    "effect": "mmmo:poison",
+    "ticks": 100
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_ready:peat_dead"
+      ],
+      "node": "peat_dead_done"
+    },
+    {
+      "when": [
+        "quest_can:grave_names"
+      ],
+      "node": "grave_names_brief"
+    },
+    {
+      "when": [
+        "quest_active:peat_dead"
+      ],
+      "node": "clue_peat_dead"
+    },
+    {
+      "when": [
+        "quest_ready:peat_dead"
+      ],
+      "node": "clue_peat_dead"
+    },
+    {
+      "when": [
+        "quest_active:grave_names"
+      ],
+      "node": "grave_names_wait"
+    },
+    {
+      "when": [
+        "quest_active:oribe_roofs"
+      ],
+      "node": "oribe_roofs_wait"
+    },
+    {
+      "when": [
+        "quest_active:roof_weeds"
+      ],
+      "node": "roof_weeds_wait"
+    },
+    {
+      "when": [
+        "quest_active:sunken_stakes"
+      ],
+      "node": "sunken_stakes_wait"
+    },
+    {
+      "when": [
+        "quest_done:oribe_roofs"
+      ],
+      "node": "oribe_roofs_after"
+    },
+    {
+      "when": [
+        "quest_can:oribe_roofs"
+      ],
+      "node": "oribe_roofs_brief"
+    },
+    {
+      "when": [
+        "quest_can:roof_weeds"
+      ],
+      "node": "roof_weeds_brief"
+    },
+    {
+      "when": [
+        "quest_can:sunken_stakes"
+      ],
+      "node": "sunken_stakes_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "peat_dead_done": {
+      "text": "dialogue.mmmo.yanagi.peat_dead_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yanagi.peat_dead_done.c0",
+          "do": [
+            "complete:peat_dead"
+          ],
+          "next": "peat_dead_thanks"
+        }
+      ]
+    },
+    "peat_dead_thanks": {
+      "text": "dialogue.mmmo.yanagi.peat_dead_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yanagi.peat_dead_thanks.c0",
+          "next": "grave_names_brief"
+        }
+      ]
+    },
+    "grave_names_brief": {
+      "text": "dialogue.mmmo.yanagi.grave_names_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yanagi.grave_names_brief.c0",
+          "do": [
+            "accept:grave_names"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yanagi.grave_names_brief.c1"
+        }
+      ]
+    },
+    "clue_peat_dead": {
+      "text": "dialogue.mmmo.yanagi.clue_peat_dead"
+    },
+    "grave_names_wait": {
+      "text": "dialogue.mmmo.yanagi.grave_names_wait"
+    },
+    "oribe_roofs_wait": {
+      "text": "dialogue.mmmo.yanagi.oribe_roofs_wait"
+    },
+    "roof_weeds_wait": {
+      "text": "dialogue.mmmo.yanagi.roof_weeds_wait"
+    },
+    "sunken_stakes_wait": {
+      "text": "dialogue.mmmo.yanagi.sunken_stakes_wait"
+    },
+    "oribe_roofs_after": {
+      "text": "dialogue.mmmo.yanagi.oribe_roofs_after",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yanagi.oribe_roofs_after.c0",
+          "when": [
+            "quest_can:roof_weeds"
+          ],
+          "next": "roof_weeds_brief"
+        },
+        {
+          "text": "dialogue.mmmo.yanagi.oribe_roofs_after.c1",
+          "when": [
+            "quest_can:sunken_stakes"
+          ],
+          "next": "sunken_stakes_brief"
+        },
+        {
+          "text": "dialogue.mmmo.yanagi.oribe_roofs_after.c2"
+        }
+      ]
+    },
+    "oribe_roofs_brief": {
+      "text": "dialogue.mmmo.yanagi.oribe_roofs_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yanagi.oribe_roofs_brief.c0",
+          "do": [
+            "accept:oribe_roofs"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yanagi.oribe_roofs_brief.c1"
+        }
+      ]
+    },
+    "roof_weeds_brief": {
+      "text": "dialogue.mmmo.yanagi.roof_weeds_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yanagi.roof_weeds_brief.c0",
+          "do": [
+            "accept:roof_weeds"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yanagi.roof_weeds_brief.c1"
+        }
+      ]
+    },
+    "sunken_stakes_brief": {
+      "text": "dialogue.mmmo.yanagi.sunken_stakes_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yanagi.sunken_stakes_brief.c0",
+          "do": [
+            "accept:sunken_stakes"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yanagi.sunken_stakes_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.yanagi.idle"
+    }
+  }
+}

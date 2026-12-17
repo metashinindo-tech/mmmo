@@ -1,0 +1,10 @@
+{
+  "line": "cooking",
+  "result": "mmmo:herb_porridge",
+  "kind": "meal",
+  "group": "herb",
+  "count": 2,
+  "exp": 8,
+  "buff": "hp",
+  "nutrition": "grain"
+}

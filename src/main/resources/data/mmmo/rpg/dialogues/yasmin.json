@@ -1,0 +1,28 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:false_coins"
+      ],
+      "node": "clue_false_coins"
+    },
+    {
+      "when": [
+        "quest_ready:false_coins"
+      ],
+      "node": "clue_false_coins"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "clue_false_coins": {
+      "text": "dialogue.mmmo.yasmin.clue_false_coins"
+    },
+    "idle": {
+      "text": "dialogue.mmmo.yasmin.idle"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "motion": "biped/skill/bone_roar",
+  "effect": "job",
+  "spell": "bone_roar",
+  "mana": 0,
+  "cooldown": 400,
+  "scale": 0.25,
+  "radius": 0,
+  "angle": 360,
+  "knockback": 0,
+  "color": 15261896,
+  "duration": 200,
+  "hp_cost": 0.15
+}

@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/blade_wave",
+  "effect": "job",
+  "spell": "blade_wave",
+  "mana": 20,
+  "cooldown": 160,
+  "scale": 2.5,
+  "radius": 3,
+  "angle": 120,
+  "knockback": 0.3,
+  "color": 11563248
+}

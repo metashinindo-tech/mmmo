@@ -1,0 +1,23 @@
+{
+  "cap": 4,
+  "entries": [
+    {
+      "mob": "mmmo:hollow_man",
+      "weight": 3,
+      "level_min": 15,
+      "level_max": 17,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:wisp",
+      "weight": 2,
+      "level_min": 15,
+      "level_max": 17,
+      "group_min": 1,
+      "group_max": 2
+    }
+  ],
+  "elite": "mmmo:sapling_sentinel",
+  "elite_level": 17
+}

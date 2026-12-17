@@ -1,0 +1,248 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mmmo:item/acc/base_ring"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "mmmo:look": 0.006
+      },
+      "model": "mmmo:item/acc/amethyst_geode_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.008
+      },
+      "model": "mmmo:item/acc/bandit_hideout_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.01
+      },
+      "model": "mmmo:item/acc/bone_cave_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.023
+      },
+      "model": "mmmo:item/acc/catacomb_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.024
+      },
+      "model": "mmmo:item/acc/coffin_vault_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.025
+      },
+      "model": "mmmo:item/acc/coin_pool_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.026
+      },
+      "model": "mmmo:item/acc/crevasse_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.028
+      },
+      "model": "mmmo:item/acc/drip_cavern_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.041
+      },
+      "model": "mmmo:item/acc/ember_cave_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.042
+      },
+      "model": "mmmo:item/acc/falls_cave_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.043
+      },
+      "model": "mmmo:item/acc/firefly_cave_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.044
+      },
+      "model": "mmmo:item/acc/flooded_mine_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.045
+      },
+      "model": "mmmo:item/acc/frost_geode_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.046
+      },
+      "model": "mmmo:item/acc/frozen_lake_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.047
+      },
+      "model": "mmmo:item/acc/frozen_mine_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.06
+      },
+      "model": "mmmo:item/acc/glass_cave_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.061
+      },
+      "model": "mmmo:item/acc/glow_grotto_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.062
+      },
+      "model": "mmmo:item/acc/gold_mine_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.063
+      },
+      "model": "mmmo:item/acc/hot_spring_cave_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.064
+      },
+      "model": "mmmo:item/acc/hunter_hideout_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.066
+      },
+      "model": "mmmo:item/acc/ice_tomb_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.067
+      },
+      "model": "mmmo:item/acc/icicle_grotto_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.068
+      },
+      "model": "mmmo:item/acc/leopard_den_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.069
+      },
+      "model": "mmmo:item/acc/magma_rift_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.07
+      },
+      "model": "mmmo:item/acc/moss_lake_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.071
+      },
+      "model": "mmmo:item/acc/mud_roots_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.08
+      },
+      "model": "mmmo:item/acc/old_mine_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.081
+      },
+      "model": "mmmo:item/acc/ossuary_cave_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.083
+      },
+      "model": "mmmo:item/acc/peat_pit_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.085
+      },
+      "model": "mmmo:item/acc/qanat_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.087
+      },
+      "model": "mmmo:item/acc/root_shaft_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.088
+      },
+      "model": "mmmo:item/acc/salt_grotto_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.089
+      },
+      "model": "mmmo:item/acc/sand_tomb_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.09
+      },
+      "model": "mmmo:item/acc/scorpion_nest_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.091
+      },
+      "model": "mmmo:item/acc/seal_shrine_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.092
+      },
+      "model": "mmmo:item/acc/sludge_pool_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.093
+      },
+      "model": "mmmo:item/acc/spirit_grotto_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.094
+      },
+      "model": "mmmo:item/acc/sunken_chapel_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.095
+      },
+      "model": "mmmo:item/acc/web_hollow_ring"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.097
+      },
+      "model": "mmmo:item/acc/wolf_den_ring"
+    }
+  ]
+}

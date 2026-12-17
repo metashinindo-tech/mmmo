@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 49,
+  "effects": [
+    {
+      "type": "kill",
+      "key": "mana",
+      "value": 0.02
+    }
+  ]
+}

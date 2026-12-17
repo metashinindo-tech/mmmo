@@ -1,0 +1,45 @@
+{
+ "entries": [
+  {
+   "when": [
+    "chara_open"
+   ],
+   "node": "idle"
+  },
+  {
+   "when": [],
+   "node": "first"
+  }
+ ],
+ "nodes": {
+  "first": {
+   "text": "dialogue.mmmo.yura.first",
+   "do": [
+    "chara:unlock"
+   ],
+   "choices": [
+    {
+     "text": "dialogue.mmmo.yura.first.c0",
+     "next": "idle"
+    },
+    {
+     "text": "dialogue.mmmo.yura.first.c1"
+    }
+   ]
+  },
+  "idle": {
+   "text": "dialogue.mmmo.yura.idle",
+   "choices": [
+    {
+     "text": "dialogue.mmmo.yura.idle.c0",
+     "do": [
+      "chara:menu"
+     ]
+    },
+    {
+     "text": "dialogue.mmmo.yura.idle.c1"
+    }
+   ]
+  }
+ }
+}

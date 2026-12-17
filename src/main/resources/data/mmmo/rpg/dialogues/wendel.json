@@ -1,0 +1,33 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.wendel.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.wendel.idle.c0",
+          "do": [
+            "inn:wendel"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.wendel.idle.c2",
+          "when": [
+            "quest_done:secret_inn_regular"
+          ],
+          "do": [
+            "shop:secret_inn"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.wendel.idle.c1"
+        }
+      ]
+    }
+  }
+}

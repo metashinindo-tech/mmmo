@@ -1,0 +1,154 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_ready:lost_wishes"
+      ],
+      "node": "lost_wishes_done"
+    },
+    {
+      "when": [
+        "quest_ready:spore_roots"
+      ],
+      "node": "spore_roots_done"
+    },
+    {
+      "when": [
+        "quest_active:spore_roots"
+      ],
+      "node": "spore_roots_wait"
+    },
+    {
+      "when": [
+        "quest_active:queen_nest"
+      ],
+      "node": "queen_nest_wait"
+    },
+    {
+      "when": [
+        "quest_active:heartwood_tonic"
+      ],
+      "node": "heartwood_tonic_wait"
+    },
+    {
+      "when": [
+        "quest_can:spore_roots"
+      ],
+      "node": "spore_roots_brief"
+    },
+    {
+      "when": [
+        "quest_can:queen_nest"
+      ],
+      "node": "queen_nest_brief"
+    },
+    {
+      "when": [
+        "quest_can:heartwood_tonic"
+      ],
+      "node": "heartwood_tonic_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "lost_wishes_done": {
+      "text": "dialogue.mmmo.pell.lost_wishes_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.pell.lost_wishes_done.c0",
+          "do": [
+            "complete:lost_wishes"
+          ],
+          "next": "lost_wishes_thanks"
+        }
+      ]
+    },
+    "lost_wishes_thanks": {
+      "text": "dialogue.mmmo.pell.lost_wishes_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.pell.lost_wishes_thanks.c0",
+          "next": "spore_roots_brief"
+        }
+      ]
+    },
+    "spore_roots_done": {
+      "text": "dialogue.mmmo.pell.spore_roots_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.pell.spore_roots_done.c0",
+          "do": [
+            "complete:spore_roots"
+          ],
+          "next": "spore_roots_thanks"
+        }
+      ]
+    },
+    "spore_roots_thanks": {
+      "text": "dialogue.mmmo.pell.spore_roots_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.pell.spore_roots_thanks.c0",
+          "next": "queen_nest_brief"
+        }
+      ]
+    },
+    "spore_roots_wait": {
+      "text": "dialogue.mmmo.pell.spore_roots_wait"
+    },
+    "queen_nest_wait": {
+      "text": "dialogue.mmmo.pell.queen_nest_wait"
+    },
+    "heartwood_tonic_wait": {
+      "text": "dialogue.mmmo.pell.heartwood_tonic_wait"
+    },
+    "spore_roots_brief": {
+      "text": "dialogue.mmmo.pell.spore_roots_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.pell.spore_roots_brief.c0",
+          "do": [
+            "accept:spore_roots"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.pell.spore_roots_brief.c1"
+        }
+      ]
+    },
+    "queen_nest_brief": {
+      "text": "dialogue.mmmo.pell.queen_nest_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.pell.queen_nest_brief.c0",
+          "do": [
+            "accept:queen_nest"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.pell.queen_nest_brief.c1"
+        }
+      ]
+    },
+    "heartwood_tonic_brief": {
+      "text": "dialogue.mmmo.pell.heartwood_tonic_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.pell.heartwood_tonic_brief.c0",
+          "do": [
+            "accept:heartwood_tonic"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.pell.heartwood_tonic_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.pell.idle"
+    }
+  }
+}

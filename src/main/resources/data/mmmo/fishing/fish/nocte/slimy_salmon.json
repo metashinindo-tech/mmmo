@@ -1,0 +1,46 @@
+{
+  "display_data": {
+    "entity": "tide:slimy_salmon",
+    "y": -0.1
+  },
+  "fish": "tide:slimy_salmon",
+  "journal_profile": {
+    "description": "journal.description.tide.slimy_salmon",
+    "group": "freshwater",
+    "location": "journal.info.location.swamp",
+    "rarity": "rare"
+  },
+  "selection_quality": 0.5,
+  "size": {
+    "record_high_cm": 145.0,
+    "typical_high_cm": 95.0,
+    "typical_low_cm": 55.0
+  },
+  "speed": 1.4,
+  "strength": 0.5,
+  "parent": "tide:slimy_salmon",
+  "show_in_journal": false,
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:nocte_marsh"
+      ]
+    },
+    {
+      "type": "tide:luck",
+      "min": 2
+    }
+  ],
+  "selection_weight": 8.0
+}

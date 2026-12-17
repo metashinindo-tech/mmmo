@@ -1,0 +1,30 @@
+{
+  "level": 40,
+  "requires": [
+    "climb_route",
+    "boss_snow_leopard_queen",
+    "old_mine_worm",
+    "boss_coin_agent"
+  ],
+  "objectives": [
+    {
+      "type": "reach",
+      "target": "ice_fortress",
+      "count": 1,
+      "x": 705,
+      "z": -3707,
+      "radius": 10
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:ice_ape_king",
+      "count": 1,
+      "x": 711,
+      "z": -3774,
+      "radius": 17
+    }
+  ],
+  "exp_ratio": 0.315,
+  "turn_in": "helga",
+  "chapter": 3
+}

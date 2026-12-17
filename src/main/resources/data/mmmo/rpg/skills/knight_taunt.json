@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/knight_taunt",
+  "effect": "taunt",
+  "mana": 20,
+  "cooldown": 400,
+  "scale": 0.2,
+  "radius": 8,
+  "angle": 360,
+  "knockback": 0,
+  "color": 15260064,
+  "duration": 120
+}

@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.yasu.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yasu.idle.c0",
+          "do": [
+            "shop:noct_smith"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yasu.idle.c1"
+        }
+      ]
+    }
+  }
+}

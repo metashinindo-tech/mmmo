@@ -1,0 +1,17 @@
+{
+  "level": 11,
+  "requires": [],
+  "objectives": [
+    {
+      "type": "talk",
+      "target": "kuro",
+      "count": 1,
+      "x": -1193,
+      "z": -1782,
+      "radius": 3
+    }
+  ],
+  "exp_ratio": 0.03,
+  "turn_in": "hob",
+  "chapter": -1
+}

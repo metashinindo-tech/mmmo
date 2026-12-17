@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/venom_edge",
+  "effect": "trick",
+  "mana": 25,
+  "cooldown": 420,
+  "scale": 1.8,
+  "radius": 4,
+  "angle": 360,
+  "knockback": 0.3,
+  "color": 10111712,
+  "spell": "rift_strike"
+}

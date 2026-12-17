@@ -1,0 +1,20 @@
+{
+  "item": "mmmo:ifrit_ember",
+  "role": "supplement",
+  "affix": "str",
+  "buff": "attack",
+  "affixes": {
+    "melee_pct": 0.408,
+    "exploding": 0.255,
+    "mana_regen": -0.255
+  },
+  "level": 26,
+  "stars": 1,
+  "crafts": [
+    "weapon"
+  ],
+  "req": {
+    "str": 7
+  },
+  "wear": 0.063
+}

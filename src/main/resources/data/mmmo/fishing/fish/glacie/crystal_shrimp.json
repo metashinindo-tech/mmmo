@@ -1,0 +1,44 @@
+{
+  "display_data": {
+    "entity": "tide:crystal_shrimp",
+    "x": -0.05
+  },
+  "fish": "tide:crystal_shrimp",
+  "journal_profile": {
+    "description": "journal.description.tide.crystal_shrimp",
+    "group": "underground",
+    "location": "journal.info.location.underground",
+    "rarity": "uncommon"
+  },
+  "shiny_data": {
+    "sprite": "tide:item/crystal_shrimp_shiny"
+  },
+  "size": {
+    "record_high_cm": 15.0,
+    "typical_high_cm": 8.0,
+    "typical_low_cm": 4.0
+  },
+  "speed": 1.08,
+  "strength": 0.62,
+  "parent": "tide:crystal_shrimp",
+  "show_in_journal": false,
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:glacie_mountains"
+      ]
+    }
+  ],
+  "selection_weight": 30.0
+}

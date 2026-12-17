@@ -1,0 +1,20 @@
+{
+  "item": "mmmo:ape_ice",
+  "role": "supplement",
+  "affix": "max_hp",
+  "buff": "hp",
+  "affixes": {
+    "max_hp": 0.48,
+    "def": 0.3,
+    "walk_speed": -0.3
+  },
+  "level": 39,
+  "stars": 2,
+  "crafts": [
+    "armor"
+  ],
+  "req": {
+    "def": 11
+  },
+  "wear": 0.084
+}

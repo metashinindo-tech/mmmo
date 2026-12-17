@@ -1,0 +1,146 @@
+{
+  "cooldown_ticks": 12000,
+  "reward_level": 15,
+  "stages": [
+    {
+      "room": "colonnade",
+      "enter": "to_colonnade",
+      "exit": "to_court",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:horn_beetle",
+            "count": 3,
+            "level": 13
+          },
+          {
+            "mob": "mmmo:moss_wolf",
+            "count": 2,
+            "level": 13
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:horn_beetle",
+            "count": 2,
+            "level": 14
+          },
+          {
+            "mob": "mmmo:spore_fungus",
+            "count": 2,
+            "level": 14
+          }
+        ]
+      ]
+    },
+    {
+      "room": "court",
+      "enter": "to_court",
+      "exit": "to_vault",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:thorn_spider",
+            "count": 3,
+            "level": 14
+          },
+          {
+            "mob": "mmmo:horn_beetle",
+            "count": 2,
+            "level": 14
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:spore_fungus",
+            "count": 2,
+            "level": 14
+          },
+          {
+            "mob": "mmmo:wisp",
+            "count": 2,
+            "level": 14
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:sapling_sentinel",
+            "count": 1,
+            "level": 15
+          },
+          {
+            "mob": "mmmo:horn_beetle",
+            "count": 2,
+            "level": 15
+          }
+        ]
+      ]
+    },
+    {
+      "room": "vault",
+      "enter": "to_vault",
+      "exit": "to_shadow",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:horn_beetle",
+            "count": 3,
+            "level": 15
+          },
+          {
+            "mob": "mmmo:thorn_spider",
+            "count": 2,
+            "level": 15
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:wisp",
+            "count": 3,
+            "level": 15
+          },
+          {
+            "mob": "mmmo:horn_beetle",
+            "count": 2,
+            "level": 15
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:rootbound_bear",
+            "count": 1,
+            "level": 15
+          }
+        ]
+      ]
+    },
+    {
+      "room": "shadow",
+      "enter": "to_shadow",
+      "exit": "to_boss",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:shadow_puppet",
+            "count": 1,
+            "level": 17
+          }
+        ]
+      ]
+    },
+    {
+      "room": "boss",
+      "enter": "to_boss",
+      "exit": "to_reward",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:beetle_queen",
+            "count": 1,
+            "level": 15
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "motion": "biped/skill/dagger_stabs",
+  "effect": "area",
+  "mana": 15,
+  "cooldown": 140,
+  "scale": 4.5,
+  "radius": 2.5,
+  "angle": 70,
+  "forward": 1.0,
+  "lunge": 0.3,
+  "launch": 0,
+  "knockback": 0.2,
+  "color": 9071304
+}

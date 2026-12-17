@@ -1,0 +1,21 @@
+{
+  "item": "mmmo:peat_lump",
+  "role": "supplement",
+  "affix": "max_hp",
+  "buff": "hp",
+  "affixes": {
+    "max_hp": 0.408,
+    "thorns": 0.255,
+    "walk_speed": -0.255
+  },
+  "level": 43,
+  "stars": 1,
+  "crafts": [
+    "armor",
+    "food"
+  ],
+  "req": {
+    "def": 10
+  },
+  "wear": 0.063
+}

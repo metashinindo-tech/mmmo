@@ -1,0 +1,22 @@
+{
+  "slash": {
+    "windup": 14,
+    "active": 4,
+    "recover": 14
+  },
+  "cleave": {
+    "windup": 27,
+    "active": 4,
+    "recover": 27
+  },
+  "guard": {
+    "windup": 5,
+    "active": 40,
+    "recover": 7
+  },
+  "whistle": {
+    "windup": 14,
+    "active": 20,
+    "recover": 9
+  }
+}

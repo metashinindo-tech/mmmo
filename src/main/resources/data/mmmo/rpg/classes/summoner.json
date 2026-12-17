@@ -1,0 +1,18 @@
+{
+  "weapon": "mmmo:staff",
+  "hp_scale": 0.9,
+  "mana": 150,
+  "mana_per_level": 3,
+  "crit_chance": 0.05,
+  "crit_damage": 1.5,
+  "skills": [
+    "summon_beast",
+    "summon_crystal"
+  ],
+  "ultimate": "summon_charge",
+  "exclusive": [
+    "summon_blade",
+    "summon_shield",
+    "summon_fists"
+  ]
+}

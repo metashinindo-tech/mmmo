@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/desaria_cast",
+  "effect": "rare",
+  "mana": 15,
+  "cooldown": 1200,
+  "scale": 1.0,
+  "radius": 0,
+  "angle": 360,
+  "knockback": 0.4,
+  "color": 11538474,
+  "spell": "madness"
+}

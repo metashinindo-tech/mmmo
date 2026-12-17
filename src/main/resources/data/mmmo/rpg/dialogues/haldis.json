@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.haldis.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.haldis.idle.c0",
+          "do": [
+            "glacie_town:spa"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.haldis.idle.c1"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1845 @@
+{
+ "looks": [
+  {
+   "id": "base",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "mmmo:item/gear/base_staff",
+   "bow": "composite",
+   "armor": {
+    "helm": "great",
+    "armor": "plate",
+    "greaves": "plate",
+    "boots": "sabaton"
+   }
+  },
+  {
+   "id": "craft_riefe",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "mmmo:item/mstaff/modular_staff_custom_crescent_iron",
+   "bow": "long",
+   "armor": {
+    "helm": "kettle",
+    "armor": "brigandine",
+    "greaves": "mail",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "craft_elda",
+   "region": "elda",
+   "motif": "plain",
+   "staff": "mmmo:item/mstaff/modular_staff_custom_treant_oak",
+   "bow": "long",
+   "armor": {
+    "helm": "circlet",
+    "armor": "scale",
+    "greaves": "leather",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "craft_calm",
+   "region": "calm",
+   "motif": "plain",
+   "staff": "mmmo:item/mstaff/modular_staff_lightning_2",
+   "bow": "composite",
+   "armor": {
+    "helm": "turban",
+    "armor": "lamellar",
+    "greaves": "cloth",
+    "boots": "wrap"
+   }
+  },
+  {
+   "id": "craft_glacie",
+   "region": "glacie",
+   "motif": "plain",
+   "staff": "mmmo:item/mstaff/modular_staff_ice_2",
+   "bow": "long",
+   "armor": {
+    "helm": "horned",
+    "armor": "fur_coat",
+    "greaves": "fur",
+    "boots": "fur"
+   }
+  },
+  {
+   "id": "craft_nocte",
+   "region": "nocte",
+   "motif": "plain",
+   "staff": "mmmo:item/mstaff/modular_staff_custom_skull_bone",
+   "bow": "recurve",
+   "armor": {
+    "helm": "barbute",
+    "armor": "robe",
+    "greaves": "cloth",
+    "boots": "greave"
+   }
+  },
+  {
+   "id": "amethyst_geode",
+   "region": "elda",
+   "motif": "crystal",
+   "staff": "mmmo:item/mstaff/modular_staff_custom_crystal_oak",
+   "bow": "long",
+   "armor": {
+    "helm": "hood__crystal",
+    "armor": "leather__crystal",
+    "greaves": "leather",
+    "boots": "leather__crystal"
+   }
+  },
+  {
+   "id": "bandit_fort",
+   "region": "calm",
+   "motif": "rogue",
+   "staff": "mmmo:item/mstaff/modular_staff_lightning_4",
+   "bow": "recurve",
+   "armor": {
+    "helm": "turban__rogue",
+    "armor": "lamellar__rogue",
+    "greaves": "cloth",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "bandit_hideout",
+   "region": "calm",
+   "motif": "rogue",
+   "staff": "mmmo:item/mstaff/modular_staff_lightning_1",
+   "bow": "recurve",
+   "armor": {
+    "helm": "turban__rogue",
+    "armor": "lamellar__rogue",
+    "greaves": "cloth",
+    "boots": "wrap"
+   }
+  },
+  {
+   "id": "bergholm_mine",
+   "region": "glacie",
+   "motif": "miner",
+   "staff": "mmmo:item/mstaff/modular_staff_ice_1",
+   "bow": "long",
+   "armor": {
+    "helm": "fur_hood__miner",
+    "armor": "scale__miner",
+    "greaves": "plate",
+    "boots": "fur"
+   }
+  },
+  {
+   "id": "bone_cave",
+   "region": "calm",
+   "motif": "bone",
+   "staff": "mmmo:item/mstaff/modular_staff_blood_1",
+   "bow": "composite",
+   "armor": {
+    "helm": "skull",
+    "armor": "robe__bone",
+    "greaves": "cloth__bone",
+    "boots": "wrap"
+   }
+  },
+  {
+   "id": "calm_border_dunes",
+   "region": "calm",
+   "motif": "soldier",
+   "staff": "irons_spellbooks:item/artificer_cane",
+   "bow": "composite",
+   "armor": {
+    "helm": "kettle__soldier",
+    "armor": "robe__soldier",
+    "greaves": "mail",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "calm_caravan_track",
+   "region": "calm",
+   "motif": "caravan",
+   "staff": "mmmo:item/mstaff/modular_staff_lightning_3",
+   "bow": "composite",
+   "armor": {
+    "helm": "turban__caravan",
+    "armor": "scale__caravan",
+    "greaves": "cloth",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "calm_dig_outskirts",
+   "region": "calm",
+   "motif": "miner",
+   "staff": "mmmo:item/mstaff/modular_staff_fire_2",
+   "bow": "composite",
+   "armor": {
+    "helm": "kettle__miner",
+    "armor": "scale__miner",
+    "greaves": "cloth",
+    "boots": "wrap"
+   }
+  },
+  {
+   "id": "calm_east_sands",
+   "region": "calm",
+   "motif": "sand",
+   "staff": "mmmo:item/mstaff/modular_staff_custom_crescent_gilded",
+   "bow": "recurve",
+   "armor": {
+    "helm": "turban__sand",
+    "armor": "lamellar__sand",
+    "greaves": "cloth",
+    "boots": "wrap"
+   }
+  },
+  {
+   "id": "calm_grain_road",
+   "region": "calm",
+   "motif": "caravan",
+   "staff": "mmmo:item/mstaff/modular_staff_custom_crescent_amethyst",
+   "bow": "recurve",
+   "armor": {
+    "helm": "turban__caravan",
+    "armor": "scale__caravan",
+    "greaves": "cloth",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "calm_hufra_pans",
+   "region": "calm",
+   "motif": "salt",
+   "staff": "mmmo:item/mstaff/modular_staff_holy_2",
+   "bow": "composite",
+   "armor": {
+    "helm": "turban__crystal",
+    "armor": "lamellar__crystal",
+    "greaves": "mail",
+    "boots": "wrap__crystal"
+   }
+  },
+  {
+   "id": "calm_nomad_dunes",
+   "region": "calm",
+   "motif": "feather",
+   "staff": "irons_spellbooks:item/lightning_rod",
+   "bow": "composite",
+   "armor": {
+    "helm": "spike__feather",
+    "armor": "lamellar__feather",
+    "greaves": "cloth",
+    "boots": "leather__feather"
+   }
+  },
+  {
+   "id": "calm_red_mesa",
+   "region": "calm",
+   "motif": "ruin",
+   "staff": "mmmo:item/mstaff/modular_staff_custom_dragon_bone",
+   "bow": "recurve",
+   "armor": {
+    "helm": "turban",
+    "armor": "lamellar__ruin",
+    "greaves": "mail",
+    "boots": "wrap"
+   }
+  },
+  {
+   "id": "calm_salt_flats",
+   "region": "calm",
+   "motif": "salt",
+   "staff": "mmmo:item/mstaff/modular_staff_custom_crystal_iron",
+   "bow": "recurve",
+   "armor": {
+    "helm": "turban__crystal",
+    "armor": "lamellar__crystal",
+    "greaves": "mail",
+    "boots": "leather__crystal"
+   }
+  },
+  {
+   "id": "calm_sunken_court",
+   "region": "calm",
+   "motif": "water",
+   "staff": "mmmo:item/mstaff/modular_staff_evocation_4",
+   "bow": "composite",
+   "armor": {
+    "helm": "kettle__water",
+    "armor": "lamellar__water",
+    "greaves": "mail__water",
+    "boots": "wrap"
+   }
+  },
+  {
+   "id": "calm_wadi_bed",
+   "region": "calm",
+   "motif": "water",
+   "staff": "mmmo:item/mstaff/modular_staff_ice_3",
+   "bow": "recurve",
+   "armor": {
+    "helm": "kettle__water",
+    "armor": "robe__water",
+    "greaves": "mail__water",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "calm_windward",
+   "region": "calm",
+   "motif": "feather",
+   "staff": "mmmo:item/mstaff/modular_staff_blood_2",
+   "bow": "recurve",
+   "armor": {
+    "helm": "turban__feather",
+    "armor": "robe__feather",
+    "greaves": "cloth",
+    "boots": "leather__feather"
+   }
+  },
+  {
+   "id": "catacomb",
+   "region": "nocte",
+   "motif": "bone",
+   "staff": "mmmo:item/mstaff/modular_staff_blood_4",
+   "bow": "recurve",
+   "armor": {
+    "helm": "skull",
+    "armor": "brigandine__bone",
+    "greaves": "leather__bone",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "coffin_vault",
+   "region": "nocte",
+   "motif": "coffin",
+   "staff": "mmmo:item/mstaff/modular_staff_custom_skull_oak",
+   "bow": "long",
+   "armor": {
+    "helm": "mask__coffin",
+    "armor": "brigandine__coffin",
+    "greaves": "cloth",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "coin_pool",
+   "region": "nocte",
+   "motif": "gold",
+   "staff": "mmmo:item/mstaff/modular_staff_eldritch_4",
+   "bow": "long",
+   "armor": {
+    "helm": "mask__gold",
+    "armor": "robe__gold",
+    "greaves": "cloth__gold",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "crevasse",
+   "region": "glacie",
+   "motif": "ice",
+   "staff": "mmmo:item/mstaff/modular_staff_ice_4",
+   "bow": "composite",
+   "armor": {
+    "helm": "great__ice",
+    "armor": "scale__ice",
+    "greaves": "plate",
+    "boots": "fur__ice"
+   }
+  },
+  {
+   "id": "dead_city",
+   "region": "nocte",
+   "motif": "ruin",
+   "staff": "mmmo:item/mstaff/modular_staff_blood_3",
+   "bow": "recurve",
+   "armor": {
+    "helm": "hood",
+    "armor": "brigandine__ruin",
+    "greaves": "leather",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "drip_cavern",
+   "region": "elda",
+   "motif": "water",
+   "staff": "mmmo:item/mstaff/modular_staff_evocation_1",
+   "bow": "recurve",
+   "armor": {
+    "helm": "circlet__water",
+    "armor": "robe__water",
+    "greaves": "leather__water",
+    "boots": "wrap"
+   }
+  },
+  {
+   "id": "elda_blossom_bank",
+   "region": "elda",
+   "motif": "flower",
+   "staff": "mmmo:item/mstaff/modular_staff_nature_1",
+   "bow": "long",
+   "armor": {
+    "helm": "sallet__flower",
+    "armor": "leather__flower",
+    "greaves": "cloth",
+    "boots": "wrap__flower"
+   }
+  },
+  {
+   "id": "elda_cap_wilds",
+   "region": "elda",
+   "motif": "fungus",
+   "staff": "mmmo:item/mstaff/modular_staff_nature_2",
+   "bow": "recurve",
+   "armor": {
+    "helm": "sallet__fungus",
+    "armor": "scale__fungus",
+    "greaves": "leather",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "elda_divide_foot",
+   "region": "elda",
+   "motif": "soldier",
+   "staff": "mmmo:item/mstaff/modular_staff_nature_3",
+   "bow": "long",
+   "armor": {
+    "helm": "sallet__soldier",
+    "armor": "leather__soldier",
+    "greaves": "cloth",
+    "boots": "wrap"
+   }
+  },
+  {
+   "id": "elda_east_heights",
+   "region": "elda",
+   "motif": "feather",
+   "staff": "mmmo:item/mstaff/modular_staff_nature_4",
+   "bow": "long",
+   "armor": {
+    "helm": "sallet__feather",
+    "armor": "robe__feather",
+    "greaves": "leather",
+    "boots": "leather__feather"
+   }
+  },
+  {
+   "id": "elda_fen_lights",
+   "region": "elda",
+   "motif": "glow",
+   "staff": "irons_spellbooks:item/hither_thither_wand",
+   "bow": "recurve",
+   "armor": {
+    "helm": "sallet__glow",
+    "armor": "robe__glow",
+    "greaves": "cloth",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "elda_hollow_wood",
+   "region": "elda",
+   "motif": "root",
+   "staff": "mmmo:item/mstaff/modular_staff_custom_treant_gilded",
+   "bow": "long",
+   "armor": {
+    "helm": "sallet__root",
+    "armor": "leather__root",
+    "greaves": "leather__root",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "elda_mossy_trail",
+   "region": "elda",
+   "motif": "root",
+   "staff": "mmmo:item/mstaff/modular_staff_custom_treant_iron",
+   "bow": "long",
+   "armor": {
+    "helm": "circlet__root",
+    "armor": "scale__root",
+    "greaves": "leather__root",
+    "boots": "wrap"
+   }
+  },
+  {
+   "id": "elda_rootdeep",
+   "region": "elda",
+   "motif": "root",
+   "staff": "mmmo:item/mstaff/modular_staff_custom_treant_amethyst",
+   "bow": "recurve",
+   "armor": {
+    "helm": "hood__root",
+    "armor": "robe__root",
+    "greaves": "cloth__root",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "elda_spore_hollow",
+   "region": "elda",
+   "motif": "fungus",
+   "staff": "mmmo:item/mstaff/modular_staff_custom_treant_bone",
+   "bow": "long",
+   "armor": {
+    "helm": "circlet__fungus",
+    "armor": "scale__fungus",
+    "greaves": "cloth",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "elda_webwood",
+   "region": "elda",
+   "motif": "web",
+   "staff": "mmmo:item/mstaff/modular_staff_ender_4",
+   "bow": "recurve",
+   "armor": {
+    "helm": "hood__web",
+    "armor": "scale__web",
+    "greaves": "cloth",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "elda_west_glade",
+   "region": "elda",
+   "motif": "flower",
+   "staff": "mmmo:item/mstaff/modular_staff_eldritch_1",
+   "bow": "long",
+   "armor": {
+    "helm": "circlet__flower",
+    "armor": "scale__flower",
+    "greaves": "leather",
+    "boots": "wrap__flower"
+   }
+  },
+  {
+   "id": "elda_wild_caps",
+   "region": "elda",
+   "motif": "fungus",
+   "staff": "mmmo:item/mstaff/modular_staff_eldritch_2",
+   "bow": "recurve",
+   "armor": {
+    "helm": "hood__fungus",
+    "armor": "robe__fungus",
+    "greaves": "leather",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "ember_cave",
+   "region": "calm",
+   "motif": "fire",
+   "staff": "irons_spellbooks:item/pyrium_staff",
+   "bow": "recurve",
+   "armor": {
+    "helm": "kettle__fire",
+    "armor": "lamellar__fire",
+    "greaves": "cloth",
+    "boots": "leather__fire"
+   }
+  },
+  {
+   "id": "falls_cave",
+   "region": "elda",
+   "motif": "water",
+   "staff": "mmmo:item/mstaff/modular_staff_evocation_3",
+   "bow": "long",
+   "armor": {
+    "helm": "sallet__water",
+    "armor": "robe__water",
+    "greaves": "leather__water",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "firefly_cave",
+   "region": "nocte",
+   "motif": "glow",
+   "staff": "mmmo:item/mstaff/modular_staff_eldritch_3",
+   "bow": "recurve",
+   "armor": {
+    "helm": "barbute__glow",
+    "armor": "robe__glow",
+    "greaves": "cloth",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "flooded_mine",
+   "region": "nocte",
+   "motif": "water",
+   "staff": "mmmo:item/mstaff/modular_staff_evocation_2",
+   "bow": "recurve",
+   "armor": {
+    "helm": "mask__water",
+    "armor": "robe__water",
+    "greaves": "leather__water",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "frost_geode",
+   "region": "nocte",
+   "motif": "crystal",
+   "staff": "irons_spellbooks:item/staff_of_the_nines",
+   "bow": "recurve",
+   "armor": {
+    "helm": "hood__crystal",
+    "armor": "leather__crystal",
+    "greaves": "cloth",
+    "boots": "greave__crystal"
+   }
+  },
+  {
+   "id": "frozen_lake",
+   "region": "glacie",
+   "motif": "ice",
+   "staff": "irons_spellbooks:item/ice_staff",
+   "bow": "composite",
+   "armor": {
+    "helm": "great__ice",
+    "armor": "plate__ice",
+    "greaves": "fur",
+    "boots": "sabaton__ice"
+   }
+  },
+  {
+   "id": "frozen_mine",
+   "region": "glacie",
+   "motif": "ice",
+   "staff": "mmmo:item/mstaff/modular_staff_ender_1",
+   "bow": "composite",
+   "armor": {
+    "helm": "fur_hood__ice",
+    "armor": "fur_coat__ice",
+    "greaves": "fur",
+    "boots": "fur__ice"
+   }
+  },
+  {
+   "id": "glacie_bergholm_slopes",
+   "region": "glacie",
+   "motif": "miner",
+   "staff": "mmmo:item/mstaff/modular_staff_fire_3",
+   "bow": "long",
+   "armor": {
+    "helm": "fur_hood__miner",
+    "armor": "scale__miner",
+    "greaves": "fur",
+    "boots": "fur"
+   }
+  },
+  {
+   "id": "glacie_frost_plateau",
+   "region": "glacie",
+   "motif": "ice",
+   "staff": "mmmo:item/mstaff/modular_staff_ender_2",
+   "bow": "long",
+   "armor": {
+    "helm": "great__ice",
+    "armor": "fur_coat__ice",
+    "greaves": "fur",
+    "boots": "sabaton__ice"
+   }
+  },
+  {
+   "id": "glacie_glacion_east",
+   "region": "glacie",
+   "motif": "ice",
+   "staff": "mmmo:item/mstaff/modular_staff_ender_3",
+   "bow": "composite",
+   "armor": {
+    "helm": "great__ice",
+    "armor": "plate__ice",
+    "greaves": "plate",
+    "boots": "sabaton__ice"
+   }
+  },
+  {
+   "id": "glacie_isholt_fields",
+   "region": "glacie",
+   "motif": "fur",
+   "staff": "mmmo:item/mstaff/modular_staff_custom_dragon_oak",
+   "bow": "composite",
+   "armor": {
+    "helm": "fur_hood__fur",
+    "armor": "fur_coat__fur",
+    "greaves": "plate",
+    "boots": "sabaton__fur"
+   }
+  },
+  {
+   "id": "glacie_lake_hills",
+   "region": "glacie",
+   "motif": "water",
+   "staff": "mmmo:item/mstaff/modular_staff_fire_1",
+   "bow": "long",
+   "armor": {
+    "helm": "horned__water",
+    "armor": "scale__water",
+    "greaves": "plate__water",
+    "boots": "sabaton"
+   }
+  },
+  {
+   "id": "glacie_north_cols",
+   "region": "glacie",
+   "motif": "feather",
+   "staff": "mmmo:item/mstaff/modular_staff_fire_4",
+   "bow": "composite",
+   "armor": {
+    "helm": "horned__feather",
+    "armor": "fur_coat__feather",
+    "greaves": "plate",
+    "boots": "sabaton__feather"
+   }
+  },
+  {
+   "id": "glacie_north_plateau",
+   "region": "glacie",
+   "motif": "holy",
+   "staff": "mmmo:item/mstaff/modular_staff_holy_4",
+   "bow": "composite",
+   "armor": {
+    "helm": "fur_hood__holy",
+    "armor": "scale__holy",
+    "greaves": "plate",
+    "boots": "sabaton"
+   }
+  },
+  {
+   "id": "glacie_pass_fields",
+   "region": "glacie",
+   "motif": "soldier",
+   "staff": "mmmo:item/mstaff/modular_staff_holy_1",
+   "bow": "composite",
+   "armor": {
+    "helm": "horned__soldier",
+    "armor": "scale__soldier",
+    "greaves": "fur",
+    "boots": "sabaton"
+   }
+  },
+  {
+   "id": "glacie_south_ridge",
+   "region": "glacie",
+   "motif": "soldier",
+   "staff": "mmmo:item/mstaff/modular_staff_holy_3",
+   "bow": "composite",
+   "armor": {
+    "helm": "fur_hood__soldier",
+    "armor": "scale__soldier",
+    "greaves": "fur",
+    "boots": "sabaton"
+   }
+  },
+  {
+   "id": "glacie_tarun_flats",
+   "region": "glacie",
+   "motif": "caravan",
+   "staff": "mmmo:item/mstaff/modular_staff_custom_crescent_oak",
+   "bow": "composite",
+   "armor": {
+    "helm": "horned__caravan",
+    "armor": "plate__caravan",
+    "greaves": "fur",
+    "boots": "fur"
+   }
+  },
+  {
+   "id": "glacie_valme_moor",
+   "region": "glacie",
+   "motif": "spirit",
+   "staff": "mmmo:item/mstaff/modular_staff_custom_crescent_bone",
+   "bow": "composite",
+   "armor": {
+    "helm": "fur_hood__spirit",
+    "armor": "fur_coat__spirit",
+    "greaves": "fur",
+    "boots": "fur"
+   }
+  },
+  {
+   "id": "glacie_west_ridge",
+   "region": "glacie",
+   "motif": "feather",
+   "staff": "mmmo:item/mstaff/modular_staff_custom_crystal_amethyst",
+   "bow": "long",
+   "armor": {
+    "helm": "sallet__feather",
+    "armor": "plate__feather",
+    "greaves": "plate",
+    "boots": "fur__feather"
+   }
+  },
+  {
+   "id": "glass_cave",
+   "region": "calm",
+   "motif": "crystal",
+   "staff": "mmmo:item/mstaff/modular_staff_custom_crystal_bone",
+   "bow": "composite",
+   "armor": {
+    "helm": "turban__crystal",
+    "armor": "robe__crystal",
+    "greaves": "mail",
+    "boots": "wrap__crystal"
+   }
+  },
+  {
+   "id": "glow_grotto",
+   "region": "elda",
+   "motif": "glow",
+   "staff": "mmmo:item/mstaff/modular_staff_custom_crystal_gilded",
+   "bow": "recurve",
+   "armor": {
+    "helm": "hood__glow",
+    "armor": "robe__glow",
+    "greaves": "leather",
+    "boots": "wrap"
+   }
+  },
+  {
+   "id": "gold_mine",
+   "region": "calm",
+   "motif": "gold",
+   "staff": "mmmo:item/mstaff/modular_staff_custom_dragon_gilded",
+   "bow": "recurve",
+   "armor": {
+    "helm": "kettle__gold",
+    "armor": "lamellar__gold",
+    "greaves": "mail__gold",
+    "boots": "wrap"
+   }
+  },
+  {
+   "id": "hot_spring_cave",
+   "region": "nocte",
+   "motif": "fire",
+   "staff": "mmmo:item/mstaff/modular_staff_custom_dragon_iron",
+   "bow": "recurve",
+   "armor": {
+    "helm": "mask__fire",
+    "armor": "robe__fire",
+    "greaves": "cloth",
+    "boots": "greave__fire"
+   }
+  },
+  {
+   "id": "hunter_hideout",
+   "region": "glacie",
+   "motif": "fur",
+   "staff": "mmmo:item/mstaff/modular_staff_custom_dragon_amethyst",
+   "bow": "long",
+   "armor": {
+    "helm": "fur_hood__fur",
+    "armor": "fur_coat__fur",
+    "greaves": "fur",
+    "boots": "sabaton__fur"
+   }
+  },
+  {
+   "id": "ice_fortress",
+   "region": "glacie",
+   "motif": "ice",
+   "staff": "mmmo:item/mstaff/modular_staff_custom_skull_amethyst",
+   "bow": "long",
+   "armor": {
+    "helm": "fur_hood__ice",
+    "armor": "plate__ice",
+    "greaves": "plate",
+    "boots": "sabaton__ice"
+   }
+  },
+  {
+   "id": "ice_tomb",
+   "region": "glacie",
+   "motif": "bone",
+   "staff": "mmmo:item/mstaff/modular_staff_custom_skull_iron",
+   "bow": "composite",
+   "armor": {
+    "helm": "skull",
+    "armor": "fur_coat__bone",
+    "greaves": "plate__bone",
+    "boots": "sabaton"
+   }
+  },
+  {
+   "id": "icicle_grotto",
+   "region": "glacie",
+   "motif": "ice",
+   "staff": "mmmo:item/mstaff/modular_staff_custom_skull_gilded",
+   "bow": "composite",
+   "armor": {
+    "helm": "fur_hood__ice",
+    "armor": "plate__ice",
+    "greaves": "fur",
+    "boots": "fur__ice"
+   }
+  },
+  {
+   "id": "leopard_den",
+   "region": "glacie",
+   "motif": "fur",
+   "staff": "irons_spellbooks:item/blood_staff",
+   "bow": "long",
+   "armor": {
+    "helm": "fur_hood__fur",
+    "armor": "fur_coat__fur",
+    "greaves": "fur",
+    "boots": "sabaton__fur"
+   }
+  },
+  {
+   "id": "magma_rift",
+   "region": "calm",
+   "motif": "fire",
+   "staff": "mmmo:item/mstaff/modular_staff_fire_4",
+   "bow": "composite",
+   "armor": {
+    "helm": "spike__fire",
+    "armor": "scale__fire",
+    "greaves": "cloth",
+    "boots": "leather__fire"
+   }
+  },
+  {
+   "id": "moss_lake",
+   "region": "elda",
+   "motif": "root",
+   "staff": "mmmo:item/mstaff/modular_staff_nature_4",
+   "bow": "long",
+   "armor": {
+    "helm": "hood__root",
+    "armor": "robe__root",
+    "greaves": "cloth__root",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "mud_roots",
+   "region": "nocte",
+   "motif": "root",
+   "staff": "mmmo:item/mstaff/modular_staff_eldritch_3",
+   "bow": "recurve",
+   "armor": {
+    "helm": "hood__root",
+    "armor": "brigandine__root",
+    "greaves": "cloth__root",
+    "boots": "greave"
+   }
+  },
+  {
+   "id": "noct_boat_graves",
+   "region": "nocte",
+   "motif": "boat",
+   "staff": "mmmo:item/mstaff/modular_staff_blood_4",
+   "bow": "recurve",
+   "armor": {
+    "helm": "mask",
+    "armor": "brigandine__boat",
+    "greaves": "cloth",
+    "boots": "greave"
+   }
+  },
+  {
+   "id": "noct_coffin_marsh",
+   "region": "nocte",
+   "motif": "coffin",
+   "staff": "mmmo:item/mstaff/modular_staff_blood_3",
+   "bow": "recurve",
+   "armor": {
+    "helm": "barbute__coffin",
+    "armor": "brigandine__coffin",
+    "greaves": "leather",
+    "boots": "greave"
+   }
+  },
+  {
+   "id": "noct_grave_flats",
+   "region": "nocte",
+   "motif": "tomb",
+   "staff": "mmmo:item/mstaff/modular_staff_custom_skull_iron",
+   "bow": "long",
+   "armor": {
+    "helm": "wrapped",
+    "armor": "robe__tomb",
+    "greaves": "leather__tomb",
+    "boots": "greave"
+   }
+  },
+  {
+   "id": "noct_peat_moor",
+   "region": "nocte",
+   "motif": "root",
+   "staff": "mmmo:item/mstaff/modular_staff_nature_3",
+   "bow": "long",
+   "armor": {
+    "helm": "barbute__root",
+    "armor": "leather__root",
+    "greaves": "leather__root",
+    "boots": "greave"
+   }
+  },
+  {
+   "id": "noct_puppet_wood",
+   "region": "nocte",
+   "motif": "puppet",
+   "staff": "mmmo:item/mstaff/modular_staff_eldritch_4",
+   "bow": "recurve",
+   "armor": {
+    "helm": "mask__puppet",
+    "armor": "robe__puppet",
+    "greaves": "cloth__puppet",
+    "boots": "greave"
+   }
+  },
+  {
+   "id": "noct_reed_flats",
+   "region": "nocte",
+   "motif": "water",
+   "staff": "mmmo:item/mstaff/modular_staff_blood_2",
+   "bow": "long",
+   "armor": {
+    "helm": "mask__water",
+    "armor": "leather__water",
+    "greaves": "cloth__water",
+    "boots": "greave"
+   }
+  },
+  {
+   "id": "noct_toad_pond",
+   "region": "nocte",
+   "motif": "water",
+   "staff": "mmmo:item/mstaff/modular_staff_eldritch_1",
+   "bow": "long",
+   "armor": {
+    "helm": "barbute__water",
+    "armor": "leather__water",
+    "greaves": "leather__water",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "noct_weed_shallows",
+   "region": "nocte",
+   "motif": "water",
+   "staff": "mmmo:item/mstaff/modular_staff_blood_1",
+   "bow": "recurve",
+   "armor": {
+    "helm": "mask__water",
+    "armor": "leather__water",
+    "greaves": "cloth__water",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "old_mine",
+   "region": "elda",
+   "motif": "miner",
+   "staff": "mmmo:item/mstaff/modular_staff_fire_3",
+   "bow": "recurve",
+   "armor": {
+    "helm": "hood__miner",
+    "armor": "robe__miner",
+    "greaves": "leather",
+    "boots": "wrap"
+   }
+  },
+  {
+   "id": "ossuary_cave",
+   "region": "nocte",
+   "motif": "bone",
+   "staff": "mmmo:item/mstaff/modular_staff_eldritch_3",
+   "bow": "long",
+   "armor": {
+    "helm": "skull",
+    "armor": "leather__bone",
+    "greaves": "cloth__bone",
+    "boots": "greave"
+   }
+  },
+  {
+   "id": "overgrown_temple",
+   "region": "elda",
+   "motif": "root",
+   "staff": "mmmo:item/mstaff/modular_staff_nature_2",
+   "bow": "long",
+   "armor": {
+    "helm": "hood__root",
+    "armor": "scale__root",
+    "greaves": "cloth__root",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "peat_pit",
+   "region": "nocte",
+   "motif": "root",
+   "staff": "mmmo:item/mstaff/modular_staff_eldritch_4",
+   "bow": "long",
+   "armor": {
+    "helm": "hood__root",
+    "armor": "robe__root",
+    "greaves": "leather__root",
+    "boots": "greave"
+   }
+  },
+  {
+   "id": "puppet_manor",
+   "region": "nocte",
+   "motif": "puppet",
+   "staff": "mmmo:item/mstaff/modular_staff_eldritch_2",
+   "bow": "recurve",
+   "armor": {
+    "helm": "mask__puppet",
+    "armor": "brigandine__puppet",
+    "greaves": "leather__puppet",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "qanat",
+   "region": "calm",
+   "motif": "sand",
+   "staff": "mmmo:item/mstaff/modular_staff_custom_crescent_iron",
+   "bow": "recurve",
+   "armor": {
+    "helm": "spike__sand",
+    "armor": "robe__sand",
+    "greaves": "mail",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "root_hollow",
+   "region": "elda",
+   "motif": "root",
+   "staff": "mmmo:item/mstaff/modular_staff_custom_treant_iron",
+   "bow": "recurve",
+   "armor": {
+    "helm": "hood__root",
+    "armor": "robe__root",
+    "greaves": "cloth__root",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "root_shaft",
+   "region": "elda",
+   "motif": "root",
+   "staff": "mmmo:item/mstaff/modular_staff_nature_2",
+   "bow": "recurve",
+   "armor": {
+    "helm": "sallet__root",
+    "armor": "leather__root",
+    "greaves": "cloth__root",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "salt_grotto",
+   "region": "calm",
+   "motif": "salt",
+   "staff": "mmmo:item/mstaff/modular_staff_lightning_2",
+   "bow": "composite",
+   "armor": {
+    "helm": "kettle__crystal",
+    "armor": "robe__crystal",
+    "greaves": "cloth",
+    "boots": "wrap__crystal"
+   }
+  },
+  {
+   "id": "sand_tomb",
+   "region": "calm",
+   "motif": "tomb",
+   "staff": "mmmo:item/mstaff/modular_staff_lightning_4",
+   "bow": "composite",
+   "armor": {
+    "helm": "wrapped",
+    "armor": "robe__tomb",
+    "greaves": "cloth__tomb",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "scorpion_nest",
+   "region": "calm",
+   "motif": "chitin",
+   "staff": "mmmo:item/mstaff/modular_staff_blood_1",
+   "bow": "recurve",
+   "armor": {
+    "helm": "spike__chitin",
+    "armor": "scale__chitin",
+    "greaves": "cloth",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "seal_shrine",
+   "region": "glacie",
+   "motif": "water",
+   "staff": "mmmo:item/mstaff/modular_staff_ice_1",
+   "bow": "long",
+   "armor": {
+    "helm": "fur_hood__water",
+    "armor": "scale__water",
+    "greaves": "fur__water",
+    "boots": "sabaton"
+   }
+  },
+  {
+   "id": "sludge_pool",
+   "region": "nocte",
+   "motif": "water",
+   "staff": "mmmo:item/mstaff/modular_staff_ice_2",
+   "bow": "long",
+   "armor": {
+    "helm": "barbute__water",
+    "armor": "robe__water",
+    "greaves": "leather__water",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "spirit_grotto",
+   "region": "elda",
+   "motif": "spirit",
+   "staff": "mmmo:item/mstaff/modular_staff_nature_1",
+   "bow": "recurve",
+   "armor": {
+    "helm": "sallet__spirit",
+    "armor": "scale__spirit",
+    "greaves": "cloth",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "sunken_chapel",
+   "region": "nocte",
+   "motif": "water",
+   "staff": "irons_spellbooks:item/hither_thither_wand",
+   "bow": "recurve",
+   "armor": {
+    "helm": "mask__water",
+    "armor": "leather__water",
+    "greaves": "cloth__water",
+    "boots": "greave"
+   }
+  },
+  {
+   "id": "web_hollow",
+   "region": "elda",
+   "motif": "web",
+   "staff": "mmmo:item/mstaff/modular_staff_evocation_4",
+   "bow": "long",
+   "armor": {
+    "helm": "sallet__web",
+    "armor": "leather__web",
+    "greaves": "leather",
+    "boots": "wrap"
+   }
+  },
+  {
+   "id": "wish_shrine",
+   "region": "calm",
+   "motif": "spirit",
+   "staff": "mmmo:item/mstaff/modular_staff_eldritch_2",
+   "bow": "recurve",
+   "armor": {
+    "helm": "turban__spirit",
+    "armor": "scale__spirit",
+    "greaves": "cloth",
+    "boots": "leather"
+   }
+  },
+  {
+   "id": "wolf_den",
+   "region": "elda",
+   "motif": "fur",
+   "staff": "mmmo:item/mstaff/modular_staff_nature_2",
+   "bow": "recurve",
+   "armor": {
+    "helm": "fur_hood__fur",
+    "armor": "fur_coat__fur",
+    "greaves": "leather",
+    "boots": "leather__fur"
+   }
+  },
+  {
+   "id": "raid_crater_dragon",
+   "region": "nocte",
+   "motif": "plain",
+   "staff": "mmmo:item/gear/raid_crater_dragon_staff",
+   "bow": "recurve",
+   "armor": {
+    "helm": "great",
+    "armor": "plate",
+    "greaves": "plate",
+    "boots": "sabaton"
+   }
+  },
+  {
+   "id": "raid_star_ram",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "mmmo:item/gear/raid_star_ram_staff",
+   "bow": "long",
+   "armor": {
+    "helm": "great",
+    "armor": "plate",
+    "greaves": "plate",
+    "boots": "sabaton"
+   }
+  },
+  {
+   "id": "raid_mask_owl",
+   "region": "elda",
+   "motif": "plain",
+   "staff": "mmmo:item/gear/raid_mask_owl_staff",
+   "bow": "long",
+   "armor": {
+    "helm": "great",
+    "armor": "plate",
+    "greaves": "plate",
+    "boots": "sabaton"
+   }
+  },
+  {
+   "id": "raid_vessel_colossus",
+   "region": "calm",
+   "motif": "plain",
+   "staff": "mmmo:item/gear/raid_vessel_colossus_staff",
+   "bow": "composite",
+   "armor": {
+    "helm": "great",
+    "armor": "plate",
+    "greaves": "plate",
+    "boots": "sabaton"
+   }
+  },
+  {
+   "id": "raid_frost_wyvern",
+   "region": "glacie",
+   "motif": "plain",
+   "staff": "mmmo:item/gear/raid_frost_wyvern_staff",
+   "bow": "recurve",
+   "armor": {
+    "helm": "great",
+    "armor": "plate",
+    "greaves": "plate",
+    "boots": "sabaton"
+   }
+  },
+  {
+   "id": "raid_grudge_whale",
+   "region": "nocte",
+   "motif": "plain",
+   "staff": "mmmo:item/gear/raid_grudge_whale_staff",
+   "bow": "recurve",
+   "armor": {
+    "helm": "great",
+    "armor": "plate",
+    "greaves": "plate",
+    "boots": "sabaton"
+   }
+  },
+  {
+   "id": "sample_ember",
+   "region": "nocte",
+   "motif": "plain",
+   "staff": "mmmo:item/gear/sample_ember_staff",
+   "bow": "recurve"
+  },
+  {
+   "id": "sample_saint",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "mmmo:item/gear/sample_saint_staff",
+   "bow": "long"
+  },
+  {
+   "id": "sample_amethyst",
+   "region": "glacie",
+   "motif": "plain",
+   "staff": "mmmo:item/gear/sample_amethyst_staff",
+   "bow": "recurve"
+  },
+  {
+   "id": "sample_dealer",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "mmmo:item/gear/sample_dealer_staff",
+   "bow": "recurve"
+  },
+  {
+   "id": "sample_monarch",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "mmmo:item/gear/sample_monarch_staff",
+   "bow": "long"
+  },
+  {
+   "id": "sample_masque",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "mmmo:item/gear/sample_masque_staff",
+   "bow": "recurve"
+  },
+  {
+   "id": "sample_dice",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "mmmo:item/gear/sample_dice_staff",
+   "bow": "long"
+  },
+  {
+   "id": "sample_jester",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "mmmo:item/gear/sample_jester_staff",
+   "bow": "recurve"
+  },
+  {
+   "id": "sample_gale",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "mmmo:item/gear/sample_gale_staff",
+   "bow": "recurve"
+  },
+  {
+   "id": "sample_root",
+   "region": "elda",
+   "motif": "plain",
+   "staff": "mmmo:item/gear/sample_root_staff",
+   "bow": "long"
+  },
+  {
+   "id": "sample_gladiator",
+   "region": "calm",
+   "motif": "plain",
+   "staff": "mmmo:item/gear/sample_gladiator_staff",
+   "bow": "recurve"
+  },
+  {
+   "id": "sample_champion",
+   "region": "calm",
+   "motif": "plain",
+   "staff": "mmmo:item/gear/sample_champion_staff",
+   "bow": "long"
+  },
+  {
+   "id": "sample_verdigris",
+   "region": "calm",
+   "motif": "plain",
+   "staff": "mmmo:item/gear/sample_verdigris_staff",
+   "bow": "recurve"
+  },
+  {
+   "id": "sample_koi",
+   "region": "glacie",
+   "motif": "plain",
+   "staff": "mmmo:item/gear/sample_koi_staff",
+   "bow": "long"
+  },
+  {
+   "id": "sample_bones",
+   "region": "nocte",
+   "motif": "plain",
+   "staff": "mmmo:item/gear/sample_bones_staff",
+   "bow": "recurve"
+  },
+  {
+   "id": "sample_elder",
+   "region": "elda",
+   "motif": "plain",
+   "staff": "mmmo:item/gear/sample_elder_staff",
+   "bow": "long"
+  },
+  {
+   "id": "sample_warden",
+   "region": "nocte",
+   "motif": "plain",
+   "staff": "mmmo:item/gear/sample_warden_staff",
+   "bow": "recurve"
+  },
+  {
+   "id": "sample_hat_cavalier",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "helm"
+   ]
+  },
+  {
+   "id": "sample_hat_witch",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "helm"
+   ]
+  },
+  {
+   "id": "sample_hat_top",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "helm"
+   ]
+  },
+  {
+   "id": "sample_hat_crown",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "helm"
+   ]
+  },
+  {
+   "id": "sample_cloak_hooded",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "armor"
+   ]
+  },
+  {
+   "id": "sample_cloak_half",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "armor"
+   ]
+  },
+  {
+   "id": "sample_cloak_casino",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "armor"
+   ]
+  },
+  {
+   "id": "sample_hat_tricorne",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "helm"
+   ]
+  },
+  {
+   "id": "sample_hat_beret",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "helm"
+   ]
+  },
+  {
+   "id": "sample_hat_fox_mask",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "helm"
+   ]
+  },
+  {
+   "id": "sample_hat_horns",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "helm"
+   ]
+  },
+  {
+   "id": "sample_hat_halo",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "helm"
+   ]
+  },
+  {
+   "id": "sample_cloak_raven",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "armor"
+   ]
+  },
+  {
+   "id": "sample_cloak_royal",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "armor"
+   ]
+  },
+  {
+   "id": "sample_cloak_scarf",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "armor"
+   ]
+  },
+  {
+   "id": "sample_cloak_star",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "armor"
+   ]
+  },
+  {
+   "id": "sample_hat_laurel",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "helm"
+   ]
+  },
+  {
+   "id": "sample_cloak_lion",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "armor"
+   ]
+  },
+  {
+   "id": "sample_wing_mech",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "armor"
+   ]
+  },
+  {
+   "id": "sample_wing_dragon",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "armor"
+   ]
+  },
+  {
+   "id": "sample_wing_angel",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "armor"
+   ]
+  },
+  {
+   "id": "sample_back_pack",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "armor"
+   ]
+  },
+  {
+   "id": "sample_back_quiver",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "armor"
+   ]
+  },
+  {
+   "id": "sample_tail_fox",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "armor"
+   ]
+  },
+  {
+   "id": "sample_tail_dragon",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "armor"
+   ]
+  },
+  {
+   "id": "sample_pants_sailor",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "greaves"
+   ]
+  },
+  {
+   "id": "sample_pants_hakama",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "greaves"
+   ]
+  },
+  {
+   "id": "sample_pants_jester",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "greaves"
+   ]
+  },
+  {
+   "id": "sample_pants_loin",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "greaves"
+   ]
+  },
+  {
+   "id": "sample_shoes_curl",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "boots"
+   ]
+  },
+  {
+   "id": "sample_shoes_geta",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "boots"
+   ]
+  },
+  {
+   "id": "sample_shoes_beast",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "boots"
+   ]
+  },
+  {
+   "id": "sample_hat_fox_ears",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "helm"
+   ]
+  },
+  {
+   "id": "sample_hat_cat_ears",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "helm"
+   ]
+  },
+  {
+   "id": "sample_hat_pirate",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "helm"
+   ]
+  },
+  {
+   "id": "sample_hat_mage",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "helm"
+   ]
+  },
+  {
+   "id": "sample_hat_kasa",
+   "region": "riefe",
+   "motif": "plain",
+   "staff": "irons_spellbooks:item/graybeard_staff",
+   "bow": "composite",
+   "slots": [
+    "helm"
+   ]
+  }
+ ]
+}

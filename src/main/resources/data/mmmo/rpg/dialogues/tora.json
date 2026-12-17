@@ -1,0 +1,53 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:sky_herbs"
+      ],
+      "node": "sky_herbs_wait"
+    },
+    {
+      "when": [
+        "quest_can:sky_herbs"
+      ],
+      "node": "sky_herbs_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "sky_herbs_wait": {
+      "text": "dialogue.mmmo.tora.sky_herbs_wait"
+    },
+    "sky_herbs_brief": {
+      "text": "dialogue.mmmo.tora.sky_herbs_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tora.sky_herbs_brief.c0",
+          "do": [
+            "accept:sky_herbs"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tora.sky_herbs_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.tora.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tora.idle.c0",
+          "do": [
+            "shop:sky_village"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tora.idle.c1"
+        }
+      ]
+    }
+  }
+}

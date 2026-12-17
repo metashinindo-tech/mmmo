@@ -1,0 +1,27 @@
+{
+  "level": 31,
+  "requires": [
+    "glacie_call"
+  ],
+  "objectives": [
+    {
+      "type": "talk",
+      "target": "gunnar",
+      "count": 1,
+      "x": 304,
+      "z": -3333,
+      "radius": 3
+    },
+    {
+      "type": "talk",
+      "target": "liv",
+      "count": 1,
+      "x": 575,
+      "z": -3077,
+      "radius": 3
+    }
+  ],
+  "exp_ratio": 0.286,
+  "turn_in": "helga",
+  "chapter": 3
+}

@@ -1,0 +1,175 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:plateau_apes"
+      ],
+      "node": "plateau_apes_wait"
+    },
+    {
+      "when": [
+        "quest_active:ape_ice"
+      ],
+      "node": "ape_ice_wait"
+    },
+    {
+      "when": [
+        "quest_can:plateau_apes"
+      ],
+      "node": "plateau_apes_brief"
+    },
+    {
+      "when": [
+        "quest_can:ape_ice"
+      ],
+      "node": "ape_ice_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "plateau_apes_wait": {
+      "text": "dialogue.mmmo.maren.plateau_apes_wait"
+    },
+    "ape_ice_wait": {
+      "text": "dialogue.mmmo.maren.ape_ice_wait"
+    },
+    "plateau_apes_brief": {
+      "text": "dialogue.mmmo.maren.plateau_apes_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.maren.plateau_apes_brief.c0",
+          "do": [
+            "accept:plateau_apes"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.maren.plateau_apes_brief.c1"
+        }
+      ]
+    },
+    "ape_ice_brief": {
+      "text": "dialogue.mmmo.maren.ape_ice_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.maren.ape_ice_brief.c0",
+          "do": [
+            "accept:ape_ice"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.maren.ape_ice_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.maren.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.maren.idle.board",
+          "do": [
+            "board:glacie"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.maren.idle.boss",
+          "next": "boss_list"
+        },
+        {
+          "text": "dialogue.mmmo.maren.idle.c0",
+          "when": [
+            "has_class"
+          ],
+          "do": [
+            "respec_quote"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.maren.idle.c1",
+          "when": [
+            "has_class"
+          ],
+          "do": [
+            "respec"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.maren.idle.c2"
+        }
+      ]
+    },
+    "boss_snow_leopard_queen_brief": {
+      "text": "dialogue.mmmo.maren.boss_snow_leopard_queen_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.maren.boss_snow_leopard_queen_brief.c0",
+          "do": [
+            "accept:boss_snow_leopard_queen"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.maren.boss_snow_leopard_queen_brief.c1"
+        }
+      ]
+    },
+    "boss_ice_ape_king_brief": {
+      "text": "dialogue.mmmo.maren.boss_ice_ape_king_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.maren.boss_ice_ape_king_brief.c0",
+          "do": [
+            "accept:boss_ice_ape_king"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.maren.boss_ice_ape_king_brief.c1"
+        }
+      ]
+    },
+    "boss_coin_agent_brief": {
+      "text": "dialogue.mmmo.maren.boss_coin_agent_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.maren.boss_coin_agent_brief.c0",
+          "do": [
+            "accept:boss_coin_agent"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.maren.boss_coin_agent_brief.c1"
+        }
+      ]
+    },
+    "boss_list": {
+      "text": "dialogue.mmmo.maren.boss_list",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.maren.boss_list.c0",
+          "when": [
+            "quest_can:boss_snow_leopard_queen"
+          ],
+          "next": "boss_snow_leopard_queen_brief"
+        },
+        {
+          "text": "dialogue.mmmo.maren.boss_list.c1",
+          "when": [
+            "quest_can:boss_ice_ape_king"
+          ],
+          "next": "boss_ice_ape_king_brief"
+        },
+        {
+          "text": "dialogue.mmmo.maren.boss_list.c2",
+          "when": [
+            "quest_can:boss_coin_agent"
+          ],
+          "next": "boss_coin_agent_brief"
+        },
+        {
+          "text": "dialogue.mmmo.maren.boss_list.c3"
+        }
+      ]
+    }
+  }
+}

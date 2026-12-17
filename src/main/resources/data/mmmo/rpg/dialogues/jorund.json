@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.jorund.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.jorund.idle.c0",
+          "do": [
+            "exchange:bergholm_mine:open"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.jorund.idle.c1"
+        }
+      ]
+    }
+  }
+}

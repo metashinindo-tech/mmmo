@@ -1,0 +1,27 @@
+{
+  "level": 56,
+  "requires": [
+    "sky_isles_pages"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:ash_phoenix",
+      "count": 1,
+      "x": 200,
+      "z": -1675,
+      "radius": 34
+    },
+    {
+      "type": "talk",
+      "target": "uta",
+      "count": 1,
+      "x": 357,
+      "z": -1591,
+      "radius": 3
+    }
+  ],
+  "exp_ratio": 0.546,
+  "turn_in": "uta",
+  "chapter": 5
+}

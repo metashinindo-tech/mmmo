@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "item": "mmmo:skill_book",
+      "level": 3,
+      "skill": "revive"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 4,
+      "skill": "reflect_shield"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 6,
+      "skill": "chain_pull"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 8,
+      "skill": "song_rest"
+    },
+    {
+      "item": "mmmo:card_pack",
+      "level": 5
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

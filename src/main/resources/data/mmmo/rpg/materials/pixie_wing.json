@@ -1,0 +1,17 @@
+{
+  "item": "mmmo:pixie_wing",
+  "role": "supplement",
+  "affix": "max_mana",
+  "buff": "mana_regen",
+  "affixes": {
+    "mana_regen": 0.408,
+    "spell_pct": 0.255
+  },
+  "level": 1,
+  "stars": 1,
+  "crafts": [
+    "potion",
+    "accessory"
+  ],
+  "wear": 0.078
+}

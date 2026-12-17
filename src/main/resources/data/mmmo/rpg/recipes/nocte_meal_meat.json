@@ -1,0 +1,12 @@
+{
+  "line": "cooking",
+  "result": "mmmo:nocte_meal_meat",
+  "kind": "meal",
+  "group": "meat",
+  "count": 1,
+  "exp": 12,
+  "buff": "reduction",
+  "nutrition": "protein",
+  "material": "mmmo:marsh_meat",
+  "book": true
+}

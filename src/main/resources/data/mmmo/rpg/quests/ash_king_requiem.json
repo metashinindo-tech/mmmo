@@ -1,0 +1,27 @@
+{
+  "level": 70,
+  "requires": [
+    "throne_gate"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:sunken_ash_king",
+      "count": 1,
+      "x": -60,
+      "z": -1405,
+      "radius": 40
+    },
+    {
+      "type": "talk",
+      "target": "olven",
+      "count": 1,
+      "x": -35,
+      "z": -1405,
+      "radius": 3
+    }
+  ],
+  "exp_ratio": 0.714,
+  "turn_in": "olven",
+  "chapter": 5
+}

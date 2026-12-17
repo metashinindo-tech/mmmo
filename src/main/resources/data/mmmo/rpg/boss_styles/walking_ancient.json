@@ -1,0 +1,39 @@
+{
+  "style": "術",
+  "weights": {
+    "roots": 1.5,
+    "leaf_storm": 1.4,
+    "vine_lash": 1.3,
+    "smash": 1.1,
+    "guard": 0.7
+  },
+  "combos": [
+    {
+      "from": "vine_lash",
+      "to": "smash",
+      "chance": 0.4,
+      "at": 3
+    },
+    {
+      "from": "seeds",
+      "to": "roots",
+      "chance": 0.3,
+      "at": 3
+    }
+  ],
+  "holds": {
+    "smash": {
+      "chance": 0.4,
+      "min": 8,
+      "max": 16
+    },
+    "stomp": {
+      "chance": 0.35,
+      "min": 8,
+      "max": 14
+    }
+  },
+  "windup": 1.1,
+  "recover": 1.0,
+  "area": 1.1
+}

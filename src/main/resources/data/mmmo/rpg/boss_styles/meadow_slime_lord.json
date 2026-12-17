@@ -1,0 +1,39 @@
+{
+  "style": "跳ね回り",
+  "weights": {
+    "bounce": 1.5,
+    "roll": 1.4,
+    "hops": 1.4,
+    "slam": 1.2,
+    "split": 0.7
+  },
+  "combos": [
+    {
+      "from": "tackle",
+      "to": "slam",
+      "chance": 0.45,
+      "at": 2
+    },
+    {
+      "from": "bounce",
+      "to": "roll",
+      "chance": 0.3,
+      "at": 4
+    }
+  ],
+  "holds": {
+    "slam": {
+      "chance": 0.35,
+      "min": 6,
+      "max": 12
+    },
+    "bounce": {
+      "chance": 0.3,
+      "min": 8,
+      "max": 12
+    }
+  },
+  "windup": 0.9,
+  "recover": 1.1,
+  "area": 1.0
+}

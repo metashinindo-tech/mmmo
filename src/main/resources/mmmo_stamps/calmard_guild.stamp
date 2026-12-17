@@ -1,0 +1,88 @@
+22 22 23 -62 0 -8
+40
+minecraft:smooth_sandstone
+minecraft:sandstone
+minecraft:end_stone_bricks
+minecraft:potted_pink_tulip
+minecraft:air
+minecraft:potted_flowering_azalea_bush
+handcrafted:spruce_chair[color=red,facing=south,waterlogged=false]
+handcrafted:spruce_chair[color=red,facing=east,waterlogged=false]
+handcrafted:spruce_table[color=none,shape=single,waterlogged=false]
+handcrafted:spruce_chair[color=red,facing=west,waterlogged=false]
+handcrafted:jungle_chair[color=blue,facing=east,waterlogged=false]
+handcrafted:jungle_table[color=none,shape=single,waterlogged=false]
+handcrafted:jungle_chair[color=blue,facing=west,waterlogged=false]
+handcrafted:spruce_chair[color=red,facing=north,waterlogged=false]
+minecraft:cut_red_sandstone
+handcrafted:jungle_counter[counter=spruce_planks,facing=east,type=2]
+handcrafted:jungle_counter[counter=spruce_planks,facing=east,type=3]
+minecraft:lectern[facing=east,has_book=false,powered=false]
+handcrafted:jungle_counter[counter=spruce_planks,facing=east,type=1]
+minecraft:bookshelf
+minecraft:potted_blue_orchid
+minecraft:potted_oxeye_daisy
+minecraft:brown_stained_glass
+mmmo:guild_board[facing=south,sheet=1]
+mmmo:guild_board[facing=south,sheet=0]
+mmmo:guild_board[facing=south,sheet=3]
+minecraft:candle[candles=2,lit=true,waterlogged=false]
+handcrafted:wood_cup[facing=north,pieces=2,waterlogged=false]
+handcrafted:wood_plate[facing=north,pieces=1,waterlogged=false]
+mmmo:guild_board[facing=south,sheet=2]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:chain[axis=y,waterlogged=false]
+minecraft:yellow_wool
+minecraft:chiseled_red_sandstone
+minecraft:red_wool
+minecraft:blue_wool
+minecraft:blue_glazed_terracotta[facing=north]
+minecraft:light_blue_glazed_terracotta[facing=north]
+minecraft:packed_mud
+minecraft:cut_sandstone
+1x21 0 1x21 0 1x21 0 1x21 0 1x21 0 1x21 0 1x21 0 1x21 0 1x21 0 1x21 0 1x21 0 1x21 0 1x21 0 1x21 0 1x21 0 1x21 0 1x21 0 1x21 0 1x21 0 1x21 0
+1x21 0 1x21 0 1x21 0 1x2 2 1 2x3 1x2 2 1 2 1x2 2 3 2 1 2 1x2 0 2 4 5x17 6 2 0 2 5x7 7 5x11 1 0 2 5x6 8 9 10 5x6
+11 12 13 5 2 0 1 5x7 14 5x11 1 0 2 5x4 15 5x9 15 5x4 2 0 2 5x13 16 5x5 1 0 2 5x3 7 5x9 17 5x5 2 0 1 18 5 8 9 10
+5x8 19 5x5 2 0 2 20 5x2 14 5x9 16 5x5 1 0 1 20 5x12 17 5x6 0 1 18 5x12 19 5x6 0 2 20 5x12 16 5x6 0 2 20 5x12 17 5x5 2 0 3
+18 5x18 1 0 1 20 5x3 15 5x8 16 15 5x4 2 0 2 20 5x12 17 5x5 1 0 2 18 5x18 2 0 1 20 5x18 2 0 2 20 5x14 11 12 13 5 2 0
+1 18 5x3 15 5x9 15 5x4 2 0 2 21 5x17 22 1 0 1x2 2 1x3 3 1x2 2x4 3 1 2 1 2x2 1x2 0 1 3 23 2 1x2 23 1 2x2 23 1 2 1
+23 1 2 1 23 1x2 0 2 5x2 24 25 26 5x14 2 0 23 5x19 23 0 3 5x7 27 5x8 28 5x2 2 0 1 5x19 2 0 1 5x4 15 5x9 15 5x4 1 0 23
+5x19 23 0 1 5x19 2 0 3 5x3 29 5x15 1 0 1 5x19 2 0 23 5x20 0 3 5x20 0 2 5x20 0 2 5x19 2 0 23 5x19 23 0 1 5x4 15 5x9 15 5x4
+1 0 2 5x19 2 0 2 5x19 2 0 23 5x19 23 0 2 5x16 28 5x2 3 0 2 5x4 15 5x9 15 5x4 2 0 1 5x19 1 0 1x2 23 2x3 23 2x3 23 2 1
+2 23 1 3 2 23 3 1 0 1 3 2 1 3 2 1 2x2 1 3x2 2x2 1 2x3 3 2 1 0 2 5x2 30 24 25 5x14 1 0 1 5x19 1 0 3 5x2
+31 5x4 31 5x3 31 5x4 31 5x2 2 0 1 5x19 1 0 2 5x4 15 5x9 15 5x4 1 0 2 5x19 2 0 2 5x2 31 5x4 31 5x3 31 5x4 31 5x2 1 0 2 5x19
+2 0 2 5x19 2 0 1 5x20 0 3 5x2 31 5x4 31 5x3 31 5x4 31 5x3 0 1 5x20 0 2 5x19 1 0 1 5x19 2 0 2 5x2 31 5 15 5x2 31 5x3 31
+5x2 15 5 31 5x2 1 0 1 5x19 2 0 2 5x19 1 0 2 5x19 1 0 3 5x2 31 5x4 31 5x3 31 5x4 31 5x2 1 0 2 5x4 15 5x9 15 5x4 2 0 2
+5x19 2 0 1 2x4 3 2 1 2 3 2 1 3 2 1x2 3 2 1x3 0 15x21 0 15 5x19 15 0 15 5x19 15 0 15 5x2 32 5x4 32 5x3 32 5x4 32 5x2 15
+0 15 5x19 15 0 15 5x4 15 5x9 15 5x4 15 0 15 5x19 15 0 15 5x2 32 5x4 32 5x3 32 5x4 32 5x2 15 0 15 5x19 15 0 15 5x19 15 0 15 5x20 0
+15 5x2 32 5x4 32 5x3 32 5x4 32 5x3 0 15 5x20 0 15 5x19 15 0 15 5x19 15 0 15 5x2 32 5 15 5x2 32 5x3 32 5x2 15 5 32 5x2 15 0 15 5x19
+15 0 15 5x19 15 0 15 5x19 15 0 15 5x2 32 5x4 32 5x3 32 5x4 32 5x2 15 0 15 5x4 15 5x9 15 5x4 15 0 15 5x19 15 0 15x21 0 1 2x3 1x2 2x2
+3 2x6 1 2x2 1 2 1 0 2 5x19 2 0 2 5x19 1 0 2 5x2 32 5x4 32 5x3 32 5x4 32 5x2 2 0 1 5x19 2 0 2 5x4 15 5x9 15 5x4 2 0
+1 5x19 3 0 3 5x2 32 5x4 32 5x3 32 5x4 32 5x2 1 0 2 5x19 33 0 2 5x19 2 0 2 5x19 34 35 1 5x2 32 5x4 32 5x3 32 5x4 32 5x2 34 35
+2 5x19 34 35 2 5x19 2 0 2 5x19 33 0 2 5x2 32 5 15 5x2 32 5x3 32 5x2 15 5 32 5x2 3 0 2 5x19 2 0 1 5x19 1 0 2 5x19 1 0
+1 5x2 32 5x4 32 5x3 32 5x4 32 5x2 2 0 2 5x4 15 5x9 15 5x4 2 0 2 5x19 1 0 1 3 1 2 1 2 1x2 2x7 3 2 3 1 3 1 0 1
+2 23 3 2x2 23 2x2 1 23 1x2 2 23 2x2 3 23 1x2 0 2 5x19 2 0 23 5x19 23 0 1 5x2 32 5x4 32 5x3 32 5x4 32 5x2 2 0 3 5x19 2 0
+2 5x4 15 5x9 15 5x4 1 0 23 5x19 23 0 2 5x2 32 5x4 32 5x3 32 5x4 32 5x2 2 0 2 5x19 36 0 1 5x19 2 0 23 5x19 23 0 1 5x2 32 5x4
+32 5x3 32 5x4 32 5x2 2 0 2 5x19 1 0 1 5x19 3 0 23 5x19 36 0 2 5x2 32 5 15 5x2 32 5x3 32 5x2 15 5 32 5x2 1 0 2 5x19 2 0
+2 5x19 1 0 23 5x19 23 0 2 5x2 32 5x4 32 5x3 32 5x4 32 5x2 2 0 2 5x4 15 5x9 15 5x4 2 0 3 5x19 2 0 1 2 23 1x2 2 23 1x2 2
+23 1 3x2 23 1 2 1 23 2 1 0 37 38 37 38 37 38 37 38 37 38 37 38 37 38 37 38 37 38 37 38 37 0 38 5x19 38 0 37 5x19 37
+0 38 5x2 32 5x4 32 5x3 32 5x4 32 5x2 38 0 37 5x15 31 5x3 37 0 38 5x4 15 5x9 15 5x4 38 0 37 5x19 37 0 38 5x2 32 5x4 32 5x3 32 5x4 32
+5x2 38 0 37 5x19 37 0 38 5x19 38 0 37 5x3 31 5x15 37 0 38 5x2 32 5x4 32 5x3 32 5x4 32 5x2 38 0 37 5x19 37 0 38 5x19 38 0 37 5x19 37
+0 38 5x2 32 5 15 5x2 32 5x3 32 5x2 15 5 32 5x2 38 0 37 5x19 37 0 38 5x19 38 0 37 5x3 31 5x11 31 5x3 37 0 38 5x2 32 5x4 32 5x3 32
+5x4 32 5x2 38 0 37 5x4 15 5x9 15 5x4 37 0 38 5x19 38 0 37 38 37 38 37 38 37 38 37 38 37 38 37 38 37 38 37 38 37 38 37 0 15x21
+0 15 39x19 15 0 15 39x19 15 0 15 39x19 15 0 15 39x19 15 0 15 39x19 15 0 15 39x19 15 0 15 39x19 15 0 15 39x19 15 0 15 39x19 15 0 15 39x19 15
+0 15 39x19 15 0 15 39x19 15 0 15 39x19 15 0 15 39x19 15 0 15 39x19 15 0 15 39x19 15 0 15 39x19 15 0 15 39x19 15 0 15 39x19 15 0 15 39x19 15
+0 15 39x19 15 0 15x21 0 1 2x5 1 40x14 0 3 0x5 2 0x13 40 0 2 0x5 2 0x13 40 0 2 0x5 2 0x13 40 0 3 0x5 1 0x13 40 0 2 0x5 1 0x13
+40 0 2x3 3 2 1 2 0x13 40 0 40 0x19 40 0 40 0x19 40 0 40 0x19 40 0 40 0x19 40 0 40 0x19 40 0 40 0x19 40 0 40 0x19 40 0 40 0x19
+40 0 40 0x19 40 0 40 0x19 40 0 40 0x19 40 0 40 0x19 40 0 40 0x19 40 0 40 0x19 40 0 40 0x19 40 0 40x21 0 3 2x3 3 1 2 0 40 0
+40 0 40 0 40 0 40 0 40 0 40 0 1 0x5 1 0x15 2 0x5 1 0x13 40 0 2 0x5 1 0x15 3 0x5 1 0x13 40 0 1 0x5 3 0x15 2x2 1 2 1
+2x2 0x13 40 0x23 40 0x19 40 0x23 40 0x19 40 0x23 40 0x19 40 0x23 40 0x19 40 0x23 40 0x19 40 0x23 40 0x19 40 0x23 40 0x19 40 0x23 40 0 40 0 40 0 40 0
+40 0 40 0 40 0 40 0 40 0 40 0 40 0 2 1 2x5 0x15 2 0x5 2 0x15 2 0x5 2 0x15 2 0x5 2 0x15 3 0x5 2 0x15 2 0x5 1 0x15 2 1x2
+3 2x3 0x367 15x7 0x15 15 0x5 15 0x15 15 0x5 15 0x15 15 0x5 15 0x15 15 0x5 15 0x15 15 0x5 15 0x15 15x7 0x367 1 3 2x5 0x15 2 0x5 2 0x15 1 0x5 2 0x15 3
+0x5 1 0x15 2 0x5 2 0x15 1 0x5 1 0x15 2x4 1x2 3 0x367 3 1 2x5 0x15 1 0x5 2 0x15 1 0x5 2 0x15 3 0x5 1 0x15 3 0x5 2 0x15 1 0x5 1 0x15 2x2
+3 2 1 2 1 0x367 3 2 3 1 2 3 2 0x15 3 0x5 1 0x15 2 0x5 1 0x15 1 0x5 2 0x15 2 0x5 2 0x15 3 0x5 2 0x15 1 2 1 3 2x3 0x367
+15x7 0x15 15 0x5 15 0x15 15 0x5 15 0x15 15 0x5 15 0x15 15 0x5 15 0x15 15 0x5 15 0x15 15x7 0x367 2x3 1 2 1 2 0x15 1 0x5 2 0x15 2 0x5 2 0x15 1 0x5
+2 0x15 1 0x5 1 0x15 3 0x5 1 0x15 1x2 2x2 3 2x2 0x367 2 1 2x5 0x15 2 0x5 2 0x15 2 0x5 3 0x15 3 0x5 2 0x15 2 0x5 3 0x15 3 0x5 1 0x15 2
+1 2 3 1x2 2 0x367 37 38 37 38 37 38 37 0x15 38 0x5 38 0x15 37 0x5 37 0x15 38 0x5 38 0x15 37 0x5 37 0x15 38 0x5 38 0x15 37 38 37 38 37 38
+37 0x367 15x7 0x15 15 39x5 15 0x15 15 39x5 15 0x15 15 39x5 15 0x15 15 39x5 15 0x15 15 39x5 15 0x15 15x7 0x367 40x7 0x15 40 0x5 40 0x15 40 0x5 40 0x15 40 0x5 40 0x15
+40 0x5 40 0x15 40 0x5 40 0x15 40x7 0x367

@@ -1,0 +1,115 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:lost_wishes"
+      ],
+      "node": "clue_lost_wishes"
+    },
+    {
+      "when": [
+        "quest_ready:lost_wishes"
+      ],
+      "node": "clue_lost_wishes"
+    },
+    {
+      "when": [
+        "quest_active:web_cut"
+      ],
+      "node": "web_cut_wait"
+    },
+    {
+      "when": [
+        "quest_active:canopy_hunt"
+      ],
+      "node": "canopy_hunt_wait"
+    },
+    {
+      "when": [
+        "quest_active:recipe_canopia"
+      ],
+      "node": "recipe_canopia_wait"
+    },
+    {
+      "when": [
+        "quest_can:web_cut"
+      ],
+      "node": "web_cut_brief"
+    },
+    {
+      "when": [
+        "quest_can:canopy_hunt"
+      ],
+      "node": "canopy_hunt_brief"
+    },
+    {
+      "when": [
+        "quest_can:recipe_canopia"
+      ],
+      "node": "recipe_canopia_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "clue_lost_wishes": {
+      "text": "dialogue.mmmo.willow.clue_lost_wishes"
+    },
+    "web_cut_wait": {
+      "text": "dialogue.mmmo.willow.web_cut_wait"
+    },
+    "canopy_hunt_wait": {
+      "text": "dialogue.mmmo.willow.canopy_hunt_wait"
+    },
+    "recipe_canopia_wait": {
+      "text": "dialogue.mmmo.willow.recipe_canopia_wait"
+    },
+    "web_cut_brief": {
+      "text": "dialogue.mmmo.willow.web_cut_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.willow.web_cut_brief.c0",
+          "do": [
+            "accept:web_cut"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.willow.web_cut_brief.c1"
+        }
+      ]
+    },
+    "canopy_hunt_brief": {
+      "text": "dialogue.mmmo.willow.canopy_hunt_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.willow.canopy_hunt_brief.c0",
+          "do": [
+            "accept:canopy_hunt"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.willow.canopy_hunt_brief.c1"
+        }
+      ]
+    },
+    "recipe_canopia_brief": {
+      "text": "dialogue.mmmo.willow.recipe_canopia_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.willow.recipe_canopia_brief.c0",
+          "do": [
+            "accept:recipe_canopia"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.willow.recipe_canopia_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.willow.idle"
+    }
+  }
+}

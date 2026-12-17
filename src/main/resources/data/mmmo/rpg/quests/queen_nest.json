@@ -1,0 +1,27 @@
+{
+  "level": 16,
+  "requires": [
+    "spore_roots"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:queen_spider",
+      "count": 1,
+      "x": -1650,
+      "z": -1930,
+      "radius": 55
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:thorn_spider",
+      "count": 6,
+      "x": -1650,
+      "z": -1930,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.481,
+  "turn_in": "sena",
+  "chapter": 1
+}

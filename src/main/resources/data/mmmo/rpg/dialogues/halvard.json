@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.halvard.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.halvard.idle.c0",
+          "do": [
+            "shop:frosvale_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.halvard.idle.c1"
+        }
+      ]
+    }
+  }
+}

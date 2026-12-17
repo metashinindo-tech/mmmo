@@ -1,0 +1,16 @@
+{
+  "item": "mmmo:wisp_ember",
+  "role": "catalyst",
+  "mult": 1.3,
+  "quality": 0.05,
+  "pos": "not_touching",
+  "affixes": {
+    "exploding": 0.255
+  },
+  "level": 15,
+  "stars": 1,
+  "crafts": [
+    "weapon",
+    "potion"
+  ]
+}

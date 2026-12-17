@@ -1,0 +1,41 @@
+{
+  "type": "raid",
+  "x": -1062,
+  "z": -1582,
+  "radius": 60,
+  "per_day": 0.15,
+  "duration": 6000,
+  "waves": [
+    [
+      {
+        "mob": "mmmo:moss_wolf",
+        "count": 4,
+        "level": 14
+      }
+    ],
+    [
+      {
+        "mob": "mmmo:thorn_spider",
+        "count": 4,
+        "level": 16
+      },
+      {
+        "mob": "mmmo:moss_wolf",
+        "count": 2,
+        "level": 16
+      }
+    ],
+    [
+      {
+        "mob": "mmmo:hollow_man",
+        "count": 3,
+        "level": 18
+      },
+      {
+        "mob": "mmmo:queen_spider",
+        "count": 1,
+        "level": 18
+      }
+    ]
+  ]
+}

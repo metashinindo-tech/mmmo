@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mmmo:lord_bait_riefe",
+      "required": false
+    },
+    {
+      "id": "mmmo:lord_bait_elda",
+      "required": false
+    },
+    {
+      "id": "mmmo:lord_bait_calm",
+      "required": false
+    },
+    {
+      "id": "mmmo:lord_bait_glacie",
+      "required": false
+    },
+    {
+      "id": "mmmo:lord_bait_nocte",
+      "required": false
+    }
+  ]
+}

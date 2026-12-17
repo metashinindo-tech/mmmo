@@ -1,0 +1,17 @@
+{
+  "tier": "rare",
+  "level": 8,
+  "effects": [
+    {
+      "type": "special",
+      "key": "shop_buy",
+      "value": 0.05
+    },
+    {
+      "type": "special",
+      "key": "shop_sell",
+      "value": 0.1
+    }
+  ],
+  "quest": "ashihara_goblins"
+}

@@ -1,0 +1,37 @@
+14 13 9 -22 0 -10
+27
+minecraft:birch_planks
+minecraft:stone_bricks
+minecraft:grass_block[snowy=false]
+minecraft:dirt_path
+minecraft:mossy_cobblestone
+minecraft:mossy_stone_bricks
+minecraft:air
+minecraft:oak_fence[east=false,north=false,south=false,waterlogged=false,west=false]
+minecraft:dandelion
+minecraft:barrel[facing=up,open=false]
+minecraft:stripped_oak_log[axis=x]
+minecraft:short_grass
+minecraft:composter[level=0]
+handcrafted:birch_shelf[facing=east,shape=single,type=1]
+minecraft:jungle_door[facing=east,half=lower,hinge=left,open=false,powered=false]
+handcrafted:oven[facing=north,lit=false]
+handcrafted:birch_counter[counter=smooth_stone,facing=north,type=1]
+handcrafted:birch_cupboard[facing=north,type=1]
+minecraft:cornflower
+minecraft:lantern[hanging=false,waterlogged=false]
+minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]
+minecraft:jungle_door[facing=east,half=upper,hinge=left,open=false,powered=false]
+handcrafted:kitchen_hood[facing=north]
+handcrafted:berry_jam_jar[facing=north,jars=2]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:cobblestone
+minecraft:cobblestone_wall[east=none,north=none,south=none,up=true,waterlogged=false,west=none]
+0x2 1x5 0x8 1x7 0x2 2 3x3 1x9 0 2 3x3 1x10 2 4x3 1x10 2 4x3 1x10 2 4x3 1x9 0 2 3x3 0 1x7 0x2 2 3x3 0x2 1x5 0x9 1x5 0x4 5 6 5 0 1x2 7x3
+1x2 0x2 1 8 9 7 1x2 10 7x4 1x2 0 11 12 9 7 1 7 13 7x5 1x2 11 7x3 1 7 14 7x7 15 7x3 1 7x7 1x2 11 7x3 1x2 16 17x2 10 18 1x2 0
+11 12 19 7 0 1x2 7x3 1x2 0x2 1 8 9 7 0x2 1x5 0x9 1x5 0x4 6 5x2 0 1x2 7x3 1x2 0x2 1 20 7x2 1x2 7x5 1x2 0 21 7x3 1 7x7 1x3 7x3 1 7x9
+22 7x3 1 7x7 1x3 7x2 0 1x2 23 24x2 7x2 1x2 0 21 7 0x3 1x2 7x3 1x2 0x2 1 20 0x4 1x5 0x9 1x5 0x4 6 5 6 0 1x2 7x3 1x2 0x2 1 7x3 1x2 7x5 1x2
+0 11 7x3 1 7x7 1x3 7x3 1 7x3 25 7x3 1x3 7x3 1 7x7 1x3 7x2 0 1x2 7x5 1x2 0 11 7 0x3 1x2 7x3 1x2 0x2 1 0x5 1x5 0x9 1x5 0x4 6x2 5 0 1x7 0x2
+1 7x3 1x9 0 11 7x3 1x10 11 7x3 1x11 7x3 1x10 11 7x2 0 1x9 0 11 7 0x3 1x7 0x2 1 0x5 1x5 0x18 5x3 0x11 7x3 0x11 7x3 0x11 7x3 0x2 26 0x8 7x3 0x11 7x2 0x54
+5x2 6 0x11 7x3 0x11 7x3 0x11 7x3 0x2 26 0x8 7x2 0x12 7 0x55 6x2 5 0x11 7x3 0x11 7x3 0x11 7x2 0x3 26 0x8 7 0x69 6x2 0x12 7x2 0x12 7x2 0x12 7 0x4 26 0x92 7 0x13
+7 0x18 26 0x125 26 0x125 27 0x125 27 0x67

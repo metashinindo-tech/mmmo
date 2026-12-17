@@ -1,0 +1,33 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.akane.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.akane.idle.c0",
+          "do": [
+            "inn:akane"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.akane.idle.c2",
+          "when": [
+            "quest_done:secret_inn_regular"
+          ],
+          "do": [
+            "shop:secret_inn"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.akane.idle.c1"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "motion": "biped/skill/knight_taunt",
+  "effect": "trick",
+  "mana": 15,
+  "cooldown": 300,
+  "scale": 2.5,
+  "radius": 0,
+  "angle": 360,
+  "knockback": 0.4,
+  "color": 16773296,
+  "duration": 40,
+  "status": {
+    "effect": "mmmo:stun",
+    "ticks": 20
+  },
+  "spell": "riposte"
+}

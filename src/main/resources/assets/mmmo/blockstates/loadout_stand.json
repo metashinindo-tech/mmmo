@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mmmo:block/loadout_stand"
+    },
+    "facing=east": {
+      "model": "mmmo:block/loadout_stand",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mmmo:block/loadout_stand",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mmmo:block/loadout_stand",
+      "y": 270
+    }
+  }
+}

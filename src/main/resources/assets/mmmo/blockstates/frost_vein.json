@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "depleted=false": {
+      "model": "mmmo:block/frost_vein"
+    },
+    "depleted=true": {
+      "model": "mmmo:block/frost_vein_depleted"
+    }
+  }
+}

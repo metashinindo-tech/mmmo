@@ -1,0 +1,35 @@
+{
+  "level": 28,
+  "requires": [
+    "calm_call"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:dust_wraith",
+      "count": 4,
+      "x": -1450,
+      "z": -3775,
+      "radius": 55
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:glass_fin",
+      "count": 1,
+      "x": -1450,
+      "z": -3775,
+      "radius": 55
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:desert_herb",
+      "count": 3,
+      "x": -1450,
+      "z": -3775,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.05,
+  "turn_in": "orhan",
+  "chapter": -1
+}

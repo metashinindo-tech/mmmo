@@ -1,0 +1,11 @@
+{
+  "line": "alchemy",
+  "result": "mmmo:riefe_elixir",
+  "group": "herb",
+  "count": 2,
+  "exp": 12,
+  "material": "mmmo:meadow_herb",
+  "kind": "elixir",
+  "buff": "attack",
+  "book": true
+}

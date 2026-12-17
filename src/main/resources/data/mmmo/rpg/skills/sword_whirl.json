@@ -1,0 +1,14 @@
+{
+  "motion": "biped/skill/sword_whirl",
+  "effect": "area",
+  "mana": 20,
+  "cooldown": 120,
+  "scale": 1.8,
+  "radius": 3.5,
+  "angle": 360,
+  "forward": 0,
+  "lunge": 0,
+  "launch": 0,
+  "knockback": 0.8,
+  "color": 14545663
+}

@@ -1,0 +1,27 @@
+{
+  "level": 46,
+  "requires": [
+    "peat_dead"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:weed_embracer",
+      "count": 4,
+      "x": 1900,
+      "z": -2000,
+      "radius": 60
+    },
+    {
+      "type": "talk",
+      "target": "houji",
+      "count": 1,
+      "x": 1748,
+      "z": -1954,
+      "radius": 3
+    }
+  ],
+  "exp_ratio": 0.252,
+  "turn_in": "houji",
+  "chapter": 4
+}

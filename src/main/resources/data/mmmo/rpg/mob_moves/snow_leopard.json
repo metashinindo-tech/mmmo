@@ -1,0 +1,17 @@
+{
+  "bite": {
+    "windup": 8,
+    "active": 4,
+    "recover": 8
+  },
+  "lunge": {
+    "windup": 16,
+    "active": 6,
+    "recover": 16
+  },
+  "tail_lash": {
+    "windup": 12,
+    "active": 6,
+    "recover": 14
+  }
+}

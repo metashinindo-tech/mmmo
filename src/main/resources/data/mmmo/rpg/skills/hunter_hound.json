@@ -1,0 +1,13 @@
+{
+  "motion": "biped/skill/hunter_hound",
+  "effect": "job",
+  "spell": "hunter_hound",
+  "mana": 25,
+  "cooldown": 1800,
+  "scale": 0.6,
+  "radius": 16,
+  "angle": 360,
+  "knockback": 0,
+  "color": 10535024,
+  "duration": 1200
+}

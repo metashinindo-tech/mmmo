@@ -1,0 +1,47 @@
+{
+  "display_data": {
+    "entity": "tide:frostbite_flounder",
+    "x": 0.05,
+    "z": 0.02
+  },
+  "fish": "tide:frostbite_flounder",
+  "journal_profile": {
+    "description": "journal.description.tide.frostbite_flounder",
+    "group": "freshwater",
+    "location": "journal.info.location.frozen",
+    "rarity": "rare"
+  },
+  "selection_quality": 0.5,
+  "size": {
+    "record_high_cm": 75.0,
+    "typical_high_cm": 55.0,
+    "typical_low_cm": 40.0
+  },
+  "speed": 0.9,
+  "strength": 0.55,
+  "parent": "tide:frostbite_flounder",
+  "show_in_journal": false,
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:glacie_mountains"
+      ]
+    },
+    {
+      "type": "tide:luck",
+      "min": 1
+    }
+  ],
+  "selection_weight": 8.0
+}

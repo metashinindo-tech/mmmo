@@ -1,0 +1,18 @@
+{
+  "weapon": "mmmo:sword",
+  "hp_scale": 1.15,
+  "mana": 100,
+  "mana_per_level": 2,
+  "crit_chance": 0.05,
+  "crit_damage": 1.5,
+  "skills": [
+    "shield_bash",
+    "knight_taunt"
+  ],
+  "ultimate": "sword_ultimate",
+  "offhand": "minecraft:shield",
+  "exclusive": [
+    "shield_charge",
+    "riposte"
+  ]
+}

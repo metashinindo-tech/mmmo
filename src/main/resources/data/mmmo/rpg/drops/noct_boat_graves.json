@@ -1,0 +1,367 @@
+{
+  "x": 1100,
+  "z": -2400,
+  "radius": 70,
+  "entries": [
+    {
+      "item": "mmmo:sword",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "uncommon",
+      "affixes": [
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "uncommon",
+      "affixes": [
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "uncommon",
+      "affixes": [
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "uncommon",
+      "affixes": [
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "uncommon",
+      "affixes": [
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "uncommon",
+      "affixes": [
+        "thorns"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "uncommon",
+      "affixes": [
+        "thorns"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "uncommon",
+      "affixes": [
+        "thorns"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "uncommon",
+      "affixes": [
+        "thorns"
+      ]
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "rare",
+      "affixes": [
+        "crit_damage",
+        "exploding"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "rare",
+      "affixes": [
+        "crit_damage",
+        "exploding"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "rare",
+      "affixes": [
+        "crit_damage",
+        "exploding"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "rare",
+      "affixes": [
+        "crit_damage",
+        "exploding"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "rare",
+      "affixes": [
+        "crit_damage",
+        "exploding"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "rare",
+      "affixes": [
+        "thorns",
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "rare",
+      "affixes": [
+        "thorns",
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "rare",
+      "affixes": [
+        "thorns",
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "rare",
+      "affixes": [
+        "thorns",
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "epic",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "exploding"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "epic",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "exploding"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "epic",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "exploding"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "epic",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "exploding"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "epic",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "exploding"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "epic",
+      "affixes": [
+        "thorns",
+        "str",
+        "melee_pct",
+        "crit_damage"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "epic",
+      "affixes": [
+        "thorns",
+        "str",
+        "melee_pct",
+        "crit_damage"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "epic",
+      "affixes": [
+        "thorns",
+        "str",
+        "melee_pct",
+        "crit_damage"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "epic",
+      "affixes": [
+        "thorns",
+        "str",
+        "melee_pct",
+        "crit_damage"
+      ]
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "exploding",
+        "thorns"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "exploding",
+        "thorns"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "exploding",
+        "thorns"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "exploding",
+        "thorns"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "exploding",
+        "thorns"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "exploding",
+        "thorns"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "exploding",
+        "thorns"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "exploding",
+        "thorns"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "exploding",
+        "thorns"
+      ]
+    }
+  ]
+}

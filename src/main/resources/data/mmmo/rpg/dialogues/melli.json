@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.melli.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.melli.idle.c0",
+          "do": [
+            "shop:apiary_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.melli.idle.c1",
+          "do": [
+            "shop:apiary_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.melli.idle.c2",
+          "do": [
+            "shop:apiary_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.melli.idle.c4",
+          "do": [
+            "shop:general__apiary"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.melli.idle.c5"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/desaria_cast",
+  "effect": "familiar",
+  "spell": "fists",
+  "mana": 0,
+  "cooldown": 600,
+  "scale": 1.0,
+  "radius": 0,
+  "angle": 360,
+  "knockback": 0,
+  "color": 16740300
+}

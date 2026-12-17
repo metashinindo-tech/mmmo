@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.vera.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.vera.idle.c0",
+          "do": [
+            "glacie_town:bestiary"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.vera.idle.c1"
+        }
+      ]
+    }
+  }
+}

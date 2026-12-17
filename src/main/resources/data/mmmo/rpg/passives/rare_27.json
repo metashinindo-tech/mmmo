@@ -1,0 +1,12 @@
+{
+  "tier": "rare",
+  "level": 27,
+  "effects": [
+    {
+      "type": "special",
+      "key": "sword_dance",
+      "value": 0.05
+    }
+  ],
+  "quest": "calm_mirage_fur"
+}

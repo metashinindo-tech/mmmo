@@ -1,0 +1,32 @@
+9 12 8 -20 -4 -13
+23
+minecraft:mangrove_log[axis=y]
+minecraft:spruce_planks
+minecraft:oak_planks
+handcrafted:oak_couch[color=green,facing=east,shape=single,waterlogged=false]
+minecraft:air
+handcrafted:oak_chair[color=none,facing=south,waterlogged=false]
+minecraft:bookshelf
+handcrafted:oak_side_table[color=none,facing=east,waterlogged=false]
+handcrafted:oak_chair[color=red,facing=east,waterlogged=false]
+handcrafted:oak_table[color=none,shape=single,waterlogged=false]
+handcrafted:oak_chair[color=green,facing=west,waterlogged=false]
+minecraft:brown_carpet
+handcrafted:oak_shelf[facing=west,shape=single,type=1]
+minecraft:oak_door[facing=south,half=lower,hinge=left,open=false,powered=false]
+minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]
+minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]
+handcrafted:white_plate[facing=north,pieces=1,waterlogged=false]
+minecraft:oak_door[facing=south,half=upper,hinge=left,open=false,powered=false]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:dark_oak_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+minecraft:chain[axis=y,waterlogged=false]
+minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+minecraft:dark_oak_planks
+0x10 1 0x2 1 0x2 1 0x20 1 0x5 1 0x11 1 0x2 1 0x2 1 0x20 1 0x2 1 0x2 1 0x20 1 0x5 1 0x11 1 0x2 1 0x2 1 0x20 1 0x2 1 0x2 1 0x20 1
+0x5 1 0x11 1 0x2 1 0x2 1 0x20 1 0x2 1 0x2 1 0x20 1 0x5 1 0x11 1 0x2 1 0x2 1 0x20 2x7 0x2 2x7 0x2 2x7 0x2 2x7 0x2 2x7 0x2 2x7 0x20 1 3x5 1
+0x2 3 4 5 6 5 7 3 0x2 3 8 9 10 11 7 3 0x2 3 5 12 5 12 13 3 0x2 3 5x5 3 0x2 1 3x2 14 3x2 1 0x20 1 15 3x2 15 3
+1 0x2 16 5x5 16 0x2 3 5x2 17 5x2 3 0x2 3 5x5 3 0x2 16 5x5 16 0x2 1 15 3 18 15 3 1 0x20 1 3x5 1 0x2 3 5x5 3 0x2 3 5x5 3 0x2
+3 5x2 19 5x2 3 0x2 3 5x5 3 0x2 1 3x5 1 0x10 20x9 0 1 3x5 1 0x2 3 5x5 3 0x2 3 5x5 3 0x2 3 5x2 21 5x2 3 0x2 3 5x5 3 0x2 1 3x5
+1 0 22x9 0x9 23x9 0 3 5x5 3 0x2 3 5x5 3 0x2 3 5x2 21 5x2 3 0x2 3 5x5 3 0 23x9 0x27 23x9 0 3 5x5 3 0x2 3 5x2 21 5x2 3 0 23x9 0x45
+23x18 0x27

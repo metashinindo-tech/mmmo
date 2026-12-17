@@ -1,0 +1,37 @@
+{
+  "cap": 8,
+  "entries": [
+    {
+      "mob": "mmmo:urn_guard",
+      "weight": 4,
+      "level_min": 28,
+      "level_max": 30,
+      "group_min": 1,
+      "group_max": 1
+    },
+    {
+      "mob": "mmmo:dust_wraith",
+      "weight": 4,
+      "level_min": 28,
+      "level_max": 30,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:great_salt_scorpion",
+      "weight": 1,
+      "level_min": 30,
+      "level_max": 30,
+      "group_min": 1,
+      "group_max": 1
+    },
+    {
+      "mob": "mmmo:ash_ifrit",
+      "weight": 2,
+      "level_min": 28,
+      "level_max": 30,
+      "group_min": 1,
+      "group_max": 2
+    }
+  ]
+}

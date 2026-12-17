@@ -1,0 +1,17 @@
+{
+  "tongue": {
+    "windup": 12,
+    "active": 3,
+    "recover": 12
+  },
+  "stomp": {
+    "windup": 20,
+    "active": 10,
+    "recover": 20
+  },
+  "gaze": {
+    "windup": 24,
+    "active": 10,
+    "recover": 20
+  }
+}

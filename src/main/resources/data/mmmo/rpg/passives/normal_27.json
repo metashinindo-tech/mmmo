@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 22,
+  "effects": [
+    {
+      "type": "affix",
+      "key": "spell_cost_1",
+      "value": 0.05
+    }
+  ]
+}

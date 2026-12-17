@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.nemu.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.nemu.idle.c0",
+          "do": [
+            "shop:noctia_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.nemu.idle.c1"
+        }
+      ]
+    }
+  }
+}

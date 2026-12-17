@@ -1,0 +1,36 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.aldric.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.aldric.idle.c0",
+          "when": [
+            "has_class"
+          ],
+          "do": [
+            "respec_quote"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.aldric.idle.c1",
+          "when": [
+            "has_class"
+          ],
+          "do": [
+            "respec"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.aldric.idle.c2"
+        }
+      ]
+    }
+  }
+}

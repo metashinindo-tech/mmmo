@@ -1,0 +1,14 @@
+{
+  "motion": "biped/skill/dual_parry",
+  "effect": "area",
+  "mana": 15,
+  "cooldown": 180,
+  "scale": 3.5,
+  "radius": 3.0,
+  "angle": 110,
+  "forward": 1.0,
+  "lunge": 0.6,
+  "launch": 0,
+  "knockback": 0.3,
+  "color": 12114175
+}

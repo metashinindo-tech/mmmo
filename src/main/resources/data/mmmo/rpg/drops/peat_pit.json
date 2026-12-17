@@ -1,0 +1,488 @@
+{
+  "x": 1230,
+  "z": -1015,
+  "radius": 61,
+  "underground": true,
+  "entries": [
+    {
+      "item": "mmmo:sword",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:ring",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:necklace",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:bracelet",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "uncommon",
+      "affixes": [
+        "hp_regen"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "uncommon",
+      "affixes": [
+        "hp_regen"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "uncommon",
+      "affixes": [
+        "hp_regen"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "uncommon",
+      "affixes": [
+        "hp_regen"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "uncommon",
+      "affixes": [
+        "hp_regen"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "uncommon",
+      "affixes": [
+        "hp_regen"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "uncommon",
+      "affixes": [
+        "hp_regen"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "uncommon",
+      "affixes": [
+        "hp_regen"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "uncommon",
+      "affixes": [
+        "hp_regen"
+      ]
+    },
+    {
+      "item": "mmmo:ring",
+      "rarity": "uncommon",
+      "affixes": [
+        "hp_regen"
+      ]
+    },
+    {
+      "item": "mmmo:necklace",
+      "rarity": "uncommon",
+      "affixes": [
+        "hp_regen"
+      ]
+    },
+    {
+      "item": "mmmo:bracelet",
+      "rarity": "uncommon",
+      "affixes": [
+        "hp_regen"
+      ]
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "rare",
+      "affixes": [
+        "hp_regen",
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "rare",
+      "affixes": [
+        "hp_regen",
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "rare",
+      "affixes": [
+        "hp_regen",
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "rare",
+      "affixes": [
+        "hp_regen",
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "rare",
+      "affixes": [
+        "hp_regen",
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "rare",
+      "affixes": [
+        "hp_regen",
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "rare",
+      "affixes": [
+        "hp_regen",
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "rare",
+      "affixes": [
+        "hp_regen",
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "rare",
+      "affixes": [
+        "hp_regen",
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:ring",
+      "rarity": "rare",
+      "affixes": [
+        "hp_regen",
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:necklace",
+      "rarity": "rare",
+      "affixes": [
+        "hp_regen",
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:bracelet",
+      "rarity": "rare",
+      "affixes": [
+        "hp_regen",
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "epic",
+      "affixes": [
+        "hp_regen",
+        "max_hp",
+        "def",
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "epic",
+      "affixes": [
+        "hp_regen",
+        "max_hp",
+        "def",
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "epic",
+      "affixes": [
+        "hp_regen",
+        "max_hp",
+        "def",
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "epic",
+      "affixes": [
+        "hp_regen",
+        "max_hp",
+        "def",
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "epic",
+      "affixes": [
+        "hp_regen",
+        "max_hp",
+        "def",
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "epic",
+      "affixes": [
+        "hp_regen",
+        "max_hp",
+        "def",
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "epic",
+      "affixes": [
+        "hp_regen",
+        "max_hp",
+        "def",
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "epic",
+      "affixes": [
+        "hp_regen",
+        "max_hp",
+        "def",
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "epic",
+      "affixes": [
+        "hp_regen",
+        "max_hp",
+        "def",
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:ring",
+      "rarity": "epic",
+      "affixes": [
+        "hp_regen",
+        "max_hp",
+        "def",
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:necklace",
+      "rarity": "epic",
+      "affixes": [
+        "hp_regen",
+        "max_hp",
+        "def",
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:bracelet",
+      "rarity": "epic",
+      "affixes": [
+        "hp_regen",
+        "max_hp",
+        "def",
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "legend",
+      "affixes": [
+        "hp_regen",
+        "max_hp",
+        "def",
+        "str",
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "legend",
+      "affixes": [
+        "hp_regen",
+        "max_hp",
+        "def",
+        "str",
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "legend",
+      "affixes": [
+        "hp_regen",
+        "max_hp",
+        "def",
+        "str",
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "legend",
+      "affixes": [
+        "hp_regen",
+        "max_hp",
+        "def",
+        "str",
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "legend",
+      "affixes": [
+        "hp_regen",
+        "max_hp",
+        "def",
+        "str",
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "legend",
+      "affixes": [
+        "hp_regen",
+        "max_hp",
+        "def",
+        "str",
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "legend",
+      "affixes": [
+        "hp_regen",
+        "max_hp",
+        "def",
+        "str",
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "legend",
+      "affixes": [
+        "hp_regen",
+        "max_hp",
+        "def",
+        "str",
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "legend",
+      "affixes": [
+        "hp_regen",
+        "max_hp",
+        "def",
+        "str",
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:ring",
+      "rarity": "legend",
+      "affixes": [
+        "hp_regen",
+        "max_hp",
+        "def",
+        "str",
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:necklace",
+      "rarity": "legend",
+      "affixes": [
+        "hp_regen",
+        "max_hp",
+        "def",
+        "str",
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:bracelet",
+      "rarity": "legend",
+      "affixes": [
+        "hp_regen",
+        "max_hp",
+        "def",
+        "str",
+        "melee_raw"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "item": "mmmo:ember_page",
+  "role": "supplement",
+  "affix": "int",
+  "buff": "spell",
+  "affixes": {
+    "int": 0.408,
+    "spell_pct": 0.255,
+    "max_hp": -0.255
+  },
+  "level": 52,
+  "stars": 1,
+  "crafts": [
+    "weapon",
+    "accessory"
+  ],
+  "req": {
+    "int": 11
+  },
+  "wear": 0.063
+}

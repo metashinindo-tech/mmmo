@@ -1,0 +1,35 @@
+{
+  "level": 43,
+  "requires": [
+    "black_coins"
+  ],
+  "objectives": [
+    {
+      "type": "reach",
+      "target": "minamo_net_a",
+      "count": 1,
+      "x": 1256,
+      "z": -1229,
+      "radius": 6
+    },
+    {
+      "type": "reach",
+      "target": "minamo_net_b",
+      "count": 1,
+      "x": 1236,
+      "z": -1149,
+      "radius": 6
+    },
+    {
+      "type": "reach",
+      "target": "minamo_net_c",
+      "count": 1,
+      "x": 1386,
+      "z": -1199,
+      "radius": 6
+    }
+  ],
+  "exp_ratio": 0.024,
+  "turn_in": "mio",
+  "chapter": -1
+}

@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "tide:brook_trout",
+      "required": false
+    },
+    {
+      "id": "tide:smallmouth_bass",
+      "required": false
+    },
+    {
+      "id": "tide:black_crappie",
+      "required": false
+    },
+    {
+      "id": "tide:guppy",
+      "required": false
+    },
+    {
+      "id": "tide:walleye",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "item": "mmmo:manticore_stinger",
+  "role": "catalyst",
+  "mult": 1.6,
+  "quality": 0.1,
+  "pos": "right",
+  "affixes": {
+    "poison": 0.3
+  },
+  "level": 23,
+  "stars": 2,
+  "crafts": [
+    "weapon"
+  ]
+}

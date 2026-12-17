@@ -1,0 +1,52 @@
+{
+  "bite": {
+    "windup": 15,
+    "active": 4,
+    "recover": 17
+  },
+  "tail": {
+    "windup": 20,
+    "active": 5,
+    "recover": 20
+  },
+  "rush": {
+    "windup": 22,
+    "active": 22,
+    "recover": 34
+  },
+  "coil": {
+    "windup": 17,
+    "active": 40,
+    "recover": 24
+  },
+  "scatter": {
+    "windup": 20,
+    "active": 6,
+    "recover": 17
+  },
+  "toll": {
+    "windup": 24,
+    "active": 10,
+    "recover": 22
+  },
+  "guard": {
+    "windup": 7,
+    "active": 60,
+    "recover": 10
+  },
+  "breath": {
+    "windup": 20,
+    "active": 12,
+    "recover": 15
+  },
+  "souls": {
+    "windup": 29,
+    "active": 20,
+    "recover": 29
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 12
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "item": "tide:sand_tiger_shark",
+  "role": "supplement",
+  "affix": "crit_damage",
+  "buff": "crit_damage",
+  "affixes": {
+    "crit_damage": 0.48,
+    "melee_pct": 0.3,
+    "def": -0.3
+  },
+  "level": 25,
+  "stars": 2,
+  "crafts": [
+    "weapon",
+    "food"
+  ],
+  "req": {
+    "dex": 8
+  },
+  "wear": 0.084
+}

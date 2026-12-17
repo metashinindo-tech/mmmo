@@ -1,0 +1,33 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.elsa.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.elsa.idle.c0",
+          "do": [
+            "inn:elsa"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.elsa.idle.c2",
+          "when": [
+            "quest_done:secret_inn_regular"
+          ],
+          "do": [
+            "shop:secret_inn"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.elsa.idle.c1"
+        }
+      ]
+    }
+  }
+}

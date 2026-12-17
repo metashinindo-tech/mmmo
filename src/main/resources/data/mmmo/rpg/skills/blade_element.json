@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/blade_element",
+  "effect": "job",
+  "spell": "blade_element",
+  "mana": 0,
+  "cooldown": 20,
+  "scale": 1.0,
+  "radius": 0,
+  "angle": 360,
+  "knockback": 0,
+  "color": 11563248
+}

@@ -1,0 +1,1169 @@
+{
+ "$comment": "tools/gen_diegesis_cook.py が書く。手で直さない",
+ "camera": {
+  "position": [
+   8,
+   37,
+   -9
+  ],
+  "target": [
+   8,
+   16.5,
+   8
+  ],
+  "fov": 50
+ },
+ "idle_visible": false,
+ "work_plane": 17,
+ "interface": {
+  "inventory_panel": false,
+  "hover_outline": true
+ },
+ "captions": {
+  "edge": "top"
+ },
+ "nodes": [
+  {
+   "id": "burner",
+   "pos": [
+    9.5,
+    16,
+    9
+   ],
+   "visual": {
+    "model": "mmmo:diegesis/cook/burner"
+   },
+   "pickable": false
+  },
+  {
+   "id": "flame",
+   "pos": [
+    9.5,
+    16.1,
+    9
+   ],
+   "pickable": false,
+   "emitter": {
+    "particle": "diegesis:flame",
+    "rate": 20,
+    "spread": 6.5,
+    "velocity": [
+     0,
+     1,
+     0
+    ],
+    "scale": 1.8
+   },
+   "light": {
+    "level": 10,
+    "radius": 14,
+    "color": "#60FF9A40",
+    "flicker": 0.3
+   }
+  },
+  {
+   "id": "knob_base",
+   "pos": [
+    14.3,
+    16,
+    1.6
+   ],
+   "scale": 0.3,
+   "pickable": false,
+   "visual": {
+    "model": "diegesis:diegesis/control/knob_base"
+   }
+  },
+  {
+   "id": "knob",
+   "pos": [
+    14.3,
+    16,
+    1.6
+   ],
+   "scale": 0.3,
+   "visual": {
+    "model": "diegesis:diegesis/control/knob"
+   },
+   "collider": {
+    "from": [
+     -5,
+     0,
+     -5
+    ],
+    "to": [
+     5,
+     6,
+     5
+    ]
+   },
+   "tooltip": "mmmo.cook3d.knob"
+  },
+  {
+   "id": "board",
+   "pos": [
+    2.2,
+    16,
+    8
+   ],
+   "visual": {
+    "model": "mmmo:diegesis/cook/board"
+   },
+   "collider": {
+    "from": [
+     -1.8,
+     0,
+     -6.6
+    ],
+    "to": [
+     1.8,
+     1.2,
+     6.6
+    ]
+   },
+   "tooltip": "mmmo.cook3d.board"
+  },
+  {
+   "id": "pan",
+   "pos": [
+    9.5,
+    17,
+    9
+   ],
+   "visual": {
+    "model": "mmmo:diegesis/cook/pan"
+   },
+   "collider": {
+    "from": [
+     -0.8,
+     1.2,
+     -14
+    ],
+    "to": [
+     0.8,
+     2.4,
+     -5.5
+    ]
+   },
+   "tooltip": "mmmo.cook3d.pan"
+  },
+  {
+   "id": "sizzle",
+   "pos": [
+    9.5,
+    17.7,
+    9
+   ],
+   "pickable": false,
+   "emitter": {
+    "particle": "diegesis:spark",
+    "rate": 0,
+    "spread": 4.5,
+    "velocity": [
+     0,
+     6,
+     0
+    ],
+    "color": "#FFF0D070",
+    "scale": 0.8
+   }
+  },
+  {
+   "id": "pot",
+   "pos": [
+    9.5,
+    17,
+    9
+   ],
+   "hidden": true,
+   "visual": {
+    "model": "mmmo:diegesis/cook/pot"
+   },
+   "tank": {
+    "tank": "soup",
+    "inner": {
+     "from": [
+      -4,
+      1,
+      -4
+     ],
+     "to": [
+      4,
+      6.4,
+      4
+     ]
+    },
+    "round": false,
+    "inset": 0.05
+   },
+   "emitter": {
+    "particle": "diegesis:bubble",
+    "rate": 0,
+    "in_liquid": true
+   }
+  },
+  {
+   "id": "steam",
+   "pos": [
+    9.5,
+    24.0,
+    9
+   ],
+   "pickable": false,
+   "emitter": {
+    "particle": "diegesis:steam",
+    "rate": 0,
+    "spread": 3,
+    "velocity": [
+     0,
+     4,
+     0
+    ],
+    "scale": 1.6
+   }
+  },
+  {
+   "id": "plate",
+   "pos": [
+    9.5,
+    17,
+    9
+   ],
+   "hidden": true,
+   "visual": {
+    "model": "mmmo:diegesis/cook/plate"
+   },
+   "collider": {
+    "from": [
+     -5.5,
+     0,
+     -5
+    ],
+    "to": [
+     5.5,
+     2,
+     5
+    ]
+   }
+  },
+  {
+   "id": "dish",
+   "pos": [
+    9.5,
+    17.5,
+    9
+   ],
+   "hidden": true,
+   "pickable": false,
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": 0.7,
+   "visual": {
+    "item": "minecraft:bowl"
+   }
+  },
+  {
+   "id": "piece_0",
+   "pos": [
+    9.5,
+    17.950000000000003,
+    9
+   ],
+   "hidden": true,
+   "collider": {
+    "from": [
+     -1.3,
+     -0.55,
+     -1.3
+    ],
+    "to": [
+     1.3,
+     0.55,
+     1.3
+    ]
+   },
+   "children": [
+    {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rotation": [
+      -90,
+      0,
+      0
+     ],
+     "scale": [
+      0.1625,
+      0.1625,
+      0.7
+     ],
+     "pickable": false,
+     "id": "piece_0_raw",
+     "visual": {
+      "item": "minecraft:beef",
+      "item_display": "none",
+      "anchor": [
+       8,
+       8,
+       8
+      ]
+     }
+    },
+    {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rotation": [
+      -90,
+      0,
+      0
+     ],
+     "scale": [
+      0.1625,
+      0.1625,
+      0.7
+     ],
+     "pickable": false,
+     "id": "piece_0_ck",
+     "hidden": true,
+     "visual": {
+      "item": "minecraft:cooked_beef",
+      "item_display": "none",
+      "anchor": [
+       8,
+       8,
+       8
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "smoke_0",
+   "pos": [
+    9.5,
+    18.3,
+    9
+   ],
+   "pickable": false,
+   "emitter": {
+    "particle": "diegesis:smoke",
+    "rate": 0,
+    "spread": 0.5,
+    "velocity": [
+     0,
+     3,
+     0
+    ],
+    "scale": 0.9
+   }
+  },
+  {
+   "id": "piece_1",
+   "pos": [
+    9.5,
+    17.950000000000003,
+    9
+   ],
+   "hidden": true,
+   "collider": {
+    "from": [
+     -1.3,
+     -0.55,
+     -1.3
+    ],
+    "to": [
+     1.3,
+     0.55,
+     1.3
+    ]
+   },
+   "children": [
+    {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rotation": [
+      -90,
+      0,
+      0
+     ],
+     "scale": [
+      0.1625,
+      0.1625,
+      0.7
+     ],
+     "pickable": false,
+     "id": "piece_1_raw",
+     "visual": {
+      "item": "minecraft:beef",
+      "item_display": "none",
+      "anchor": [
+       8,
+       8,
+       8
+      ]
+     }
+    },
+    {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rotation": [
+      -90,
+      0,
+      0
+     ],
+     "scale": [
+      0.1625,
+      0.1625,
+      0.7
+     ],
+     "pickable": false,
+     "id": "piece_1_ck",
+     "hidden": true,
+     "visual": {
+      "item": "minecraft:cooked_beef",
+      "item_display": "none",
+      "anchor": [
+       8,
+       8,
+       8
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "smoke_1",
+   "pos": [
+    9.5,
+    18.3,
+    9
+   ],
+   "pickable": false,
+   "emitter": {
+    "particle": "diegesis:smoke",
+    "rate": 0,
+    "spread": 0.5,
+    "velocity": [
+     0,
+     3,
+     0
+    ],
+    "scale": 0.9
+   }
+  },
+  {
+   "id": "piece_2",
+   "pos": [
+    9.5,
+    17.950000000000003,
+    9
+   ],
+   "hidden": true,
+   "collider": {
+    "from": [
+     -1.3,
+     -0.55,
+     -1.3
+    ],
+    "to": [
+     1.3,
+     0.55,
+     1.3
+    ]
+   },
+   "children": [
+    {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rotation": [
+      -90,
+      0,
+      0
+     ],
+     "scale": [
+      0.1625,
+      0.1625,
+      0.7
+     ],
+     "pickable": false,
+     "id": "piece_2_raw",
+     "visual": {
+      "item": "minecraft:beef",
+      "item_display": "none",
+      "anchor": [
+       8,
+       8,
+       8
+      ]
+     }
+    },
+    {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rotation": [
+      -90,
+      0,
+      0
+     ],
+     "scale": [
+      0.1625,
+      0.1625,
+      0.7
+     ],
+     "pickable": false,
+     "id": "piece_2_ck",
+     "hidden": true,
+     "visual": {
+      "item": "minecraft:cooked_beef",
+      "item_display": "none",
+      "anchor": [
+       8,
+       8,
+       8
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "smoke_2",
+   "pos": [
+    9.5,
+    18.3,
+    9
+   ],
+   "pickable": false,
+   "emitter": {
+    "particle": "diegesis:smoke",
+    "rate": 0,
+    "spread": 0.5,
+    "velocity": [
+     0,
+     3,
+     0
+    ],
+    "scale": 0.9
+   }
+  },
+  {
+   "id": "piece_3",
+   "pos": [
+    9.5,
+    17.950000000000003,
+    9
+   ],
+   "hidden": true,
+   "collider": {
+    "from": [
+     -1.3,
+     -0.55,
+     -1.3
+    ],
+    "to": [
+     1.3,
+     0.55,
+     1.3
+    ]
+   },
+   "children": [
+    {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rotation": [
+      -90,
+      0,
+      0
+     ],
+     "scale": [
+      0.1625,
+      0.1625,
+      0.7
+     ],
+     "pickable": false,
+     "id": "piece_3_raw",
+     "visual": {
+      "item": "minecraft:beef",
+      "item_display": "none",
+      "anchor": [
+       8,
+       8,
+       8
+      ]
+     }
+    },
+    {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rotation": [
+      -90,
+      0,
+      0
+     ],
+     "scale": [
+      0.1625,
+      0.1625,
+      0.7
+     ],
+     "pickable": false,
+     "id": "piece_3_ck",
+     "hidden": true,
+     "visual": {
+      "item": "minecraft:cooked_beef",
+      "item_display": "none",
+      "anchor": [
+       8,
+       8,
+       8
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "smoke_3",
+   "pos": [
+    9.5,
+    18.3,
+    9
+   ],
+   "pickable": false,
+   "emitter": {
+    "particle": "diegesis:smoke",
+    "rate": 0,
+    "spread": 0.5,
+    "velocity": [
+     0,
+     3,
+     0
+    ],
+    "scale": 0.9
+   }
+  },
+  {
+   "id": "piece_4",
+   "pos": [
+    9.5,
+    17.950000000000003,
+    9
+   ],
+   "hidden": true,
+   "collider": {
+    "from": [
+     -1.3,
+     -0.55,
+     -1.3
+    ],
+    "to": [
+     1.3,
+     0.55,
+     1.3
+    ]
+   },
+   "children": [
+    {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rotation": [
+      -90,
+      0,
+      0
+     ],
+     "scale": [
+      0.1625,
+      0.1625,
+      0.7
+     ],
+     "pickable": false,
+     "id": "piece_4_raw",
+     "visual": {
+      "item": "minecraft:beef",
+      "item_display": "none",
+      "anchor": [
+       8,
+       8,
+       8
+      ]
+     }
+    },
+    {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rotation": [
+      -90,
+      0,
+      0
+     ],
+     "scale": [
+      0.1625,
+      0.1625,
+      0.7
+     ],
+     "pickable": false,
+     "id": "piece_4_ck",
+     "hidden": true,
+     "visual": {
+      "item": "minecraft:cooked_beef",
+      "item_display": "none",
+      "anchor": [
+       8,
+       8,
+       8
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "smoke_4",
+   "pos": [
+    9.5,
+    18.3,
+    9
+   ],
+   "pickable": false,
+   "emitter": {
+    "particle": "diegesis:smoke",
+    "rate": 0,
+    "spread": 0.5,
+    "velocity": [
+     0,
+     3,
+     0
+    ],
+    "scale": 0.9
+   }
+  },
+  {
+   "id": "piece_5",
+   "pos": [
+    9.5,
+    17.950000000000003,
+    9
+   ],
+   "hidden": true,
+   "collider": {
+    "from": [
+     -1.3,
+     -0.55,
+     -1.3
+    ],
+    "to": [
+     1.3,
+     0.55,
+     1.3
+    ]
+   },
+   "children": [
+    {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rotation": [
+      -90,
+      0,
+      0
+     ],
+     "scale": [
+      0.1625,
+      0.1625,
+      0.7
+     ],
+     "pickable": false,
+     "id": "piece_5_raw",
+     "visual": {
+      "item": "minecraft:beef",
+      "item_display": "none",
+      "anchor": [
+       8,
+       8,
+       8
+      ]
+     }
+    },
+    {
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rotation": [
+      -90,
+      0,
+      0
+     ],
+     "scale": [
+      0.1625,
+      0.1625,
+      0.7
+     ],
+     "pickable": false,
+     "id": "piece_5_ck",
+     "hidden": true,
+     "visual": {
+      "item": "minecraft:cooked_beef",
+      "item_display": "none",
+      "anchor": [
+       8,
+       8,
+       8
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "smoke_5",
+   "pos": [
+    9.5,
+    18.3,
+    9
+   ],
+   "pickable": false,
+   "emitter": {
+    "particle": "diegesis:smoke",
+    "rate": 0,
+    "spread": 0.5,
+    "velocity": [
+     0,
+     3,
+     0
+    ],
+    "scale": 0.9
+   }
+  },
+  {
+   "id": "scum_0",
+   "pos": [
+    9.5,
+    22.05,
+    9
+   ],
+   "hidden": true,
+   "visual": {
+    "model": "mmmo:diegesis/cook/scum"
+   },
+   "collider": {
+    "from": [
+     -1.3,
+     -0.3,
+     -1.3
+    ],
+    "to": [
+     1.3,
+     0.8,
+     1.3
+    ]
+   },
+   "tooltip": "mmmo.cook3d.scum"
+  },
+  {
+   "id": "scum_1",
+   "pos": [
+    9.5,
+    22.05,
+    9
+   ],
+   "hidden": true,
+   "visual": {
+    "model": "mmmo:diegesis/cook/scum"
+   },
+   "collider": {
+    "from": [
+     -1.3,
+     -0.3,
+     -1.3
+    ],
+    "to": [
+     1.3,
+     0.8,
+     1.3
+    ]
+   },
+   "tooltip": "mmmo.cook3d.scum"
+  },
+  {
+   "id": "scum_2",
+   "pos": [
+    9.5,
+    22.05,
+    9
+   ],
+   "hidden": true,
+   "visual": {
+    "model": "mmmo:diegesis/cook/scum"
+   },
+   "collider": {
+    "from": [
+     -1.3,
+     -0.3,
+     -1.3
+    ],
+    "to": [
+     1.3,
+     0.8,
+     1.3
+    ]
+   },
+   "tooltip": "mmmo.cook3d.scum"
+  },
+  {
+   "id": "scum_3",
+   "pos": [
+    9.5,
+    22.05,
+    9
+   ],
+   "hidden": true,
+   "visual": {
+    "model": "mmmo:diegesis/cook/scum"
+   },
+   "collider": {
+    "from": [
+     -1.3,
+     -0.3,
+     -1.3
+    ],
+    "to": [
+     1.3,
+     0.8,
+     1.3
+    ]
+   },
+   "tooltip": "mmmo.cook3d.scum"
+  },
+  {
+   "id": "scum_4",
+   "pos": [
+    9.5,
+    22.05,
+    9
+   ],
+   "hidden": true,
+   "visual": {
+    "model": "mmmo:diegesis/cook/scum"
+   },
+   "collider": {
+    "from": [
+     -1.3,
+     -0.3,
+     -1.3
+    ],
+    "to": [
+     1.3,
+     0.8,
+     1.3
+    ]
+   },
+   "tooltip": "mmmo.cook3d.scum"
+  },
+  {
+   "id": "scum_5",
+   "pos": [
+    9.5,
+    22.05,
+    9
+   ],
+   "hidden": true,
+   "visual": {
+    "model": "mmmo:diegesis/cook/scum"
+   },
+   "collider": {
+    "from": [
+     -1.3,
+     -0.3,
+     -1.3
+    ],
+    "to": [
+     1.3,
+     0.8,
+     1.3
+    ]
+   },
+   "tooltip": "mmmo.cook3d.scum"
+  },
+  {
+   "id": "scum_6",
+   "pos": [
+    9.5,
+    22.05,
+    9
+   ],
+   "hidden": true,
+   "visual": {
+    "model": "mmmo:diegesis/cook/scum"
+   },
+   "collider": {
+    "from": [
+     -1.3,
+     -0.3,
+     -1.3
+    ],
+    "to": [
+     1.3,
+     0.8,
+     1.3
+    ]
+   },
+   "tooltip": "mmmo.cook3d.scum"
+  },
+  {
+   "id": "scum_7",
+   "pos": [
+    9.5,
+    22.05,
+    9
+   ],
+   "hidden": true,
+   "visual": {
+    "model": "mmmo:diegesis/cook/scum"
+   },
+   "collider": {
+    "from": [
+     -1.3,
+     -0.3,
+     -1.3
+    ],
+    "to": [
+     1.3,
+     0.8,
+     1.3
+    ]
+   },
+   "tooltip": "mmmo.cook3d.scum"
+  },
+  {
+   "id": "scum_8",
+   "pos": [
+    9.5,
+    22.05,
+    9
+   ],
+   "hidden": true,
+   "visual": {
+    "model": "mmmo:diegesis/cook/scum"
+   },
+   "collider": {
+    "from": [
+     -1.3,
+     -0.3,
+     -1.3
+    ],
+    "to": [
+     1.3,
+     0.8,
+     1.3
+    ]
+   },
+   "tooltip": "mmmo.cook3d.scum"
+  },
+  {
+   "id": "scum_9",
+   "pos": [
+    9.5,
+    22.05,
+    9
+   ],
+   "hidden": true,
+   "visual": {
+    "model": "mmmo:diegesis/cook/scum"
+   },
+   "collider": {
+    "from": [
+     -1.3,
+     -0.3,
+     -1.3
+    ],
+    "to": [
+     1.3,
+     0.8,
+     1.3
+    ]
+   },
+   "tooltip": "mmmo.cook3d.scum"
+  },
+  {
+   "id": "scum_10",
+   "pos": [
+    9.5,
+    22.05,
+    9
+   ],
+   "hidden": true,
+   "visual": {
+    "model": "mmmo:diegesis/cook/scum"
+   },
+   "collider": {
+    "from": [
+     -1.3,
+     -0.3,
+     -1.3
+    ],
+    "to": [
+     1.3,
+     0.8,
+     1.3
+    ]
+   },
+   "tooltip": "mmmo.cook3d.scum"
+  },
+  {
+   "id": "scum_11",
+   "pos": [
+    9.5,
+    22.05,
+    9
+   ],
+   "hidden": true,
+   "visual": {
+    "model": "mmmo:diegesis/cook/scum"
+   },
+   "collider": {
+    "from": [
+     -1.3,
+     -0.3,
+     -1.3
+    ],
+    "to": [
+     1.3,
+     0.8,
+     1.3
+    ]
+   },
+   "tooltip": "mmmo.cook3d.scum"
+  }
+ ]
+}

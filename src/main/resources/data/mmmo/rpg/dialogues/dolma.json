@@ -1,0 +1,127 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_ready:monastery_watch"
+      ],
+      "node": "monastery_watch_done"
+    },
+    {
+      "when": [
+        "quest_active:three_keys"
+      ],
+      "node": "three_keys_wait"
+    },
+    {
+      "when": [
+        "quest_active:moor_leopards"
+      ],
+      "node": "moor_leopards_wait"
+    },
+    {
+      "when": [
+        "quest_active:leopard_pelts"
+      ],
+      "node": "leopard_pelts_wait"
+    },
+    {
+      "when": [
+        "quest_can:three_keys"
+      ],
+      "node": "three_keys_brief"
+    },
+    {
+      "when": [
+        "quest_can:moor_leopards"
+      ],
+      "node": "moor_leopards_brief"
+    },
+    {
+      "when": [
+        "quest_can:leopard_pelts"
+      ],
+      "node": "leopard_pelts_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "monastery_watch_done": {
+      "text": "dialogue.mmmo.dolma.monastery_watch_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.dolma.monastery_watch_done.c0",
+          "do": [
+            "complete:monastery_watch"
+          ],
+          "next": "monastery_watch_thanks"
+        }
+      ]
+    },
+    "monastery_watch_thanks": {
+      "text": "dialogue.mmmo.dolma.monastery_watch_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.dolma.monastery_watch_thanks.c0",
+          "next": "three_keys_brief"
+        }
+      ]
+    },
+    "three_keys_wait": {
+      "text": "dialogue.mmmo.dolma.three_keys_wait"
+    },
+    "moor_leopards_wait": {
+      "text": "dialogue.mmmo.dolma.moor_leopards_wait"
+    },
+    "leopard_pelts_wait": {
+      "text": "dialogue.mmmo.dolma.leopard_pelts_wait"
+    },
+    "three_keys_brief": {
+      "text": "dialogue.mmmo.dolma.three_keys_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.dolma.three_keys_brief.c0",
+          "do": [
+            "accept:three_keys"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.dolma.three_keys_brief.c1"
+        }
+      ]
+    },
+    "moor_leopards_brief": {
+      "text": "dialogue.mmmo.dolma.moor_leopards_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.dolma.moor_leopards_brief.c0",
+          "do": [
+            "accept:moor_leopards"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.dolma.moor_leopards_brief.c1"
+        }
+      ]
+    },
+    "leopard_pelts_brief": {
+      "text": "dialogue.mmmo.dolma.leopard_pelts_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.dolma.leopard_pelts_brief.c0",
+          "do": [
+            "accept:leopard_pelts"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.dolma.leopard_pelts_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.dolma.idle"
+    }
+  }
+}

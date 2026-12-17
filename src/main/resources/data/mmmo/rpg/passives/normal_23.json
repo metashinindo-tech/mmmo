@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 17,
+  "effects": [
+    {
+      "type": "affix",
+      "key": "loot_bonus",
+      "value": 0.05
+    }
+  ]
+}

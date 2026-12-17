@@ -1,0 +1,164 @@
+{
+  "cooldown_ticks": 0,
+  "reward_level": 57,
+  "stages": [
+    {
+      "room": "hall0",
+      "enter": "hall0_in",
+      "exit": "hall0_out",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:ash_page",
+            "count": 4,
+            "level": 55
+          },
+          {
+            "mob": "mmmo:dust_wraith",
+            "count": 2,
+            "level": 55
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:urn_guard",
+            "count": 2,
+            "level": 55
+          },
+          {
+            "mob": "mmmo:ash_page",
+            "count": 3,
+            "level": 55
+          }
+        ]
+      ]
+    },
+    {
+      "room": "hall1",
+      "enter": "hall1_in",
+      "exit": "hall1_out",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:fire_vulture",
+            "count": 2,
+            "level": 56
+          },
+          {
+            "mob": "mmmo:ash_page",
+            "count": 3,
+            "level": 56
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:dust_wraith",
+            "count": 3,
+            "level": 56
+          },
+          {
+            "mob": "mmmo:urn_guard",
+            "count": 1,
+            "level": 56
+          },
+          {
+            "mob": "mmmo:coin_bone_hound",
+            "count": 2,
+            "level": 56
+          }
+        ]
+      ]
+    },
+    {
+      "room": "hall2",
+      "enter": "hall2_in",
+      "exit": "hall2_out",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:urn_guard",
+            "count": 2,
+            "level": 56
+          },
+          {
+            "mob": "mmmo:fire_vulture",
+            "count": 2,
+            "level": 56
+          },
+          {
+            "mob": "mmmo:page_scribe",
+            "count": 2,
+            "level": 56
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:ash_page",
+            "count": 4,
+            "level": 56
+          },
+          {
+            "mob": "mmmo:dust_wraith",
+            "count": 2,
+            "level": 56
+          }
+        ]
+      ]
+    },
+    {
+      "room": "hall3",
+      "enter": "hall3_in",
+      "exit": "hall3_out",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:fire_vulture",
+            "count": 2,
+            "level": 57
+          },
+          {
+            "mob": "mmmo:dust_wraith",
+            "count": 3,
+            "level": 57
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:wander_knight",
+            "count": 2,
+            "level": 57
+          },
+          {
+            "mob": "mmmo:ash_page",
+            "count": 2,
+            "level": 57
+          },
+          {
+            "mob": "mmmo:coin_bone_hound",
+            "count": 2,
+            "level": 57
+          },
+          {
+            "mob": "mmmo:page_scribe",
+            "count": 1,
+            "level": 57
+          }
+        ]
+      ]
+    },
+    {
+      "room": "boss",
+      "enter": "boss_in",
+      "exit": "reward_in",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:sky_warden",
+            "count": 1,
+            "level": 57
+          }
+        ]
+      ]
+    }
+  ]
+}

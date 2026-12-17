@@ -1,0 +1,12 @@
+{
+  "tackle": {
+    "windup": 12,
+    "active": 4,
+    "recover": 10
+  },
+  "slam": {
+    "windup": 16,
+    "active": 6,
+    "recover": 18
+  }
+}

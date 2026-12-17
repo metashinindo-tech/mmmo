@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.gregor.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gregor.idle.c0",
+          "do": [
+            "exchange:goblin_fort:open"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.gregor.idle.c1"
+        }
+      ]
+    }
+  }
+}

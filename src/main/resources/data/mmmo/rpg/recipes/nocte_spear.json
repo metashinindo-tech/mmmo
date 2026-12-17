@@ -1,0 +1,10 @@
+{
+  "line": "smith",
+  "result": "mmmo:nocte_spear",
+  "kind": "gear",
+  "group": "metal",
+  "count": 3,
+  "exp": 18,
+  "material": "mmmo:bog_iron_ore",
+  "book": true
+}

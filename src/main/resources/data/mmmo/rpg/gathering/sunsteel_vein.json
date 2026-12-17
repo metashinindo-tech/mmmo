@@ -1,0 +1,23 @@
+{
+  "drops": [
+    {
+      "item": "mmmo:sunsteel_ore",
+      "min": 1,
+      "max": 2,
+      "chance": 1.0
+    },
+    {
+      "item": "mmmo:desert_glass",
+      "min": 1,
+      "max": 1,
+      "chance": 0.15
+    },
+    {
+      "item": "mmmo:old_coin",
+      "min": 1,
+      "max": 1,
+      "chance": 0.05
+    }
+  ],
+  "respawn": 1200
+}

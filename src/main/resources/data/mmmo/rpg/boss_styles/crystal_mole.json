@@ -1,0 +1,34 @@
+{
+  "style": "地中",
+  "weights": {
+    "burrow": 1.6,
+    "spikes": 1.4,
+    "charge": 1.2,
+    "spray": 1.2,
+    "bristle": 0.7
+  },
+  "combos": [
+    {
+      "from": "gore",
+      "to": "claw",
+      "chance": 0.5,
+      "at": 2
+    },
+    {
+      "from": "claw",
+      "to": "spray",
+      "chance": 0.35,
+      "at": 3
+    }
+  ],
+  "holds": {
+    "charge": {
+      "chance": 0.3,
+      "min": 8,
+      "max": 12
+    }
+  },
+  "windup": 1.0,
+  "recover": 1.2,
+  "area": 1.05
+}

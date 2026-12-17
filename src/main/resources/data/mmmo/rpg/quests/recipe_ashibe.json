@@ -1,0 +1,27 @@
+{
+  "level": 14,
+  "requires": [
+    "elda_call"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:wisp",
+      "count": 4,
+      "x": -1430,
+      "z": -1740,
+      "radius": 55
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:wisp_ember",
+      "count": 2,
+      "x": -1430,
+      "z": -1740,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.04,
+  "turn_in": "nami",
+  "chapter": -1
+}

@@ -1,0 +1,25 @@
+{
+  "textures": [
+    "mmmo:px_slash_phys_0",
+    "mmmo:px_slash_phys_1",
+    "mmmo:px_slash_phys_2",
+    "mmmo:px_slash_fire_0",
+    "mmmo:px_slash_fire_1",
+    "mmmo:px_slash_fire_2",
+    "mmmo:px_slash_ice_0",
+    "mmmo:px_slash_ice_1",
+    "mmmo:px_slash_ice_2",
+    "mmmo:px_slash_thunder_0",
+    "mmmo:px_slash_thunder_1",
+    "mmmo:px_slash_thunder_2",
+    "mmmo:px_slash_wind_0",
+    "mmmo:px_slash_wind_1",
+    "mmmo:px_slash_wind_2",
+    "mmmo:px_slash_dark_0",
+    "mmmo:px_slash_dark_1",
+    "mmmo:px_slash_dark_2",
+    "mmmo:px_slash_holy_0",
+    "mmmo:px_slash_holy_1",
+    "mmmo:px_slash_holy_2"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "tide:rainbow_trout",
+      "required": false
+    },
+    {
+      "id": "tide:crystal_shrimp",
+      "required": false
+    },
+    {
+      "id": "tide:lapis_lanternfish",
+      "required": false
+    },
+    {
+      "id": "tide:ocean_perch",
+      "required": false
+    },
+    {
+      "id": "tide:glowfish",
+      "required": false
+    },
+    {
+      "id": "tide:cave_eel",
+      "required": false
+    }
+  ]
+}

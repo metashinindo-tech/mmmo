@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mmmo:item/acc/hot_spring_cave_ring"
+  }
+}

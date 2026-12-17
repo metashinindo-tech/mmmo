@@ -1,0 +1,21 @@
+{
+  "item": "tide:chasm_eel",
+  "role": "supplement",
+  "affix": "attack_speed",
+  "buff": "speed",
+  "affixes": {
+    "attack_speed": 0.48,
+    "dex": 0.3,
+    "max_hp": -0.3
+  },
+  "level": 45,
+  "stars": 2,
+  "crafts": [
+    "weapon",
+    "food"
+  ],
+  "req": {
+    "dex": 12
+  },
+  "wear": 0.084
+}

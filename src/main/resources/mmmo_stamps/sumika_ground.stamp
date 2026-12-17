@@ -1,0 +1,5 @@
+1 1 2 -19 1 23
+2
+minecraft:oak_log[axis=y]
+minecraft:grindstone[face=floor,facing=north]
+1 2

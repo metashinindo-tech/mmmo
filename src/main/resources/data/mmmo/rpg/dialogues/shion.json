@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.shion.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.shion.idle.c0",
+          "do": [
+            "exchange:dead_city:open"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.shion.idle.c1"
+        }
+      ]
+    }
+  }
+}

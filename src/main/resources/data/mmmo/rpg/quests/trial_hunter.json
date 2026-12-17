@@ -1,0 +1,31 @@
+{
+  "level": 30,
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:frost_wolf",
+      "count": 8,
+      "x": 500,
+      "z": -3350,
+      "radius": 55
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:ice_ibex",
+      "count": 6,
+      "x": 500,
+      "z": -3350,
+      "radius": 55
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:ibex_horn",
+      "count": 4,
+      "x": 500,
+      "z": -3350,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.05,
+  "turn_in": "rina"
+}

@@ -1,0 +1,11 @@
+{
+  "line": "alchemy",
+  "result": "mmmo:nocte_elixir",
+  "group": "herb",
+  "count": 2,
+  "exp": 12,
+  "material": "mmmo:marsh_herb",
+  "kind": "elixir",
+  "buff": "crit_damage",
+  "book": true
+}

@@ -1,0 +1,27 @@
+{
+  "level": 33,
+  "requires": [
+    "ibex_horns"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:snow_leopard",
+      "count": 3,
+      "x": 1000,
+      "z": -3250,
+      "radius": 55
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:frost_wolf",
+      "count": 3,
+      "x": 1000,
+      "z": -3250,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.04,
+  "turn_in": "astrid",
+  "chapter": -1
+}

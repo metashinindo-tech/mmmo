@@ -1,0 +1,19 @@
+{
+  "level": 14,
+  "requires": [
+    "lost_wishes"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:spore_sac",
+      "count": 5,
+      "x": -1300,
+      "z": -1220,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.407,
+  "turn_in": "pell",
+  "chapter": 1
+}

@@ -1,0 +1,52 @@
+{
+  "thrust": {
+    "windup": 18,
+    "active": 4,
+    "recover": 18
+  },
+  "sweep": {
+    "windup": 21,
+    "active": 5,
+    "recover": 21
+  },
+  "charge": {
+    "windup": 32,
+    "active": 30,
+    "recover": 26
+  },
+  "rear": {
+    "windup": 26,
+    "active": 6,
+    "recover": 26
+  },
+  "lantern": {
+    "windup": 29,
+    "active": 10,
+    "recover": 24
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 13
+  },
+  "foot_thrust": {
+    "windup": 18,
+    "active": 4,
+    "recover": 18
+  },
+  "foot_sweep": {
+    "windup": 21,
+    "active": 5,
+    "recover": 21
+  },
+  "bash": {
+    "windup": 16,
+    "active": 4,
+    "recover": 18
+  },
+  "call": {
+    "windup": 26,
+    "active": 10,
+    "recover": 21
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "level": 47,
+  "requires": [
+    "grave_names"
+  ],
+  "objectives": [
+    {
+      "type": "talk",
+      "target": "sada",
+      "count": 1,
+      "x": 1505,
+      "z": -1921,
+      "radius": 3
+    }
+  ],
+  "exp_ratio": 0.024,
+  "turn_in": "sada",
+  "chapter": -1
+}

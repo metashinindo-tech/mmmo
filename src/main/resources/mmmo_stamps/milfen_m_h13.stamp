@@ -1,0 +1,76 @@
+10 15 12 -47 0 5
+58
+minecraft:bricks
+minecraft:sandstone
+minecraft:birch_planks
+minecraft:stone_brick_slab[type=double,waterlogged=false]
+minecraft:potted_dandelion
+minecraft:potted_orange_tulip
+minecraft:cut_sandstone
+minecraft:campfire[facing=south,lit=true,signal_fire=false,waterlogged=false]
+minecraft:bookshelf
+minecraft:air
+handcrafted:oven[facing=south,lit=false]
+minecraft:potted_red_tulip
+minecraft:potted_azure_bluet
+handcrafted:birch_chair[color=red,facing=south,waterlogged=false]
+minecraft:birch_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+handcrafted:birch_side_table[color=none,facing=west,waterlogged=false]
+handcrafted:birch_chair[color=red,facing=east,waterlogged=false]
+handcrafted:birch_table[color=none,shape=single,waterlogged=false]
+handcrafted:birch_shelf[facing=west,shape=single,type=1]
+minecraft:potted_allium
+handcrafted:birch_chair[color=green,facing=north,waterlogged=false]
+minecraft:composter[level=0]
+minecraft:potted_blue_orchid
+handcrafted:birch_couch[color=red,facing=west,shape=single,waterlogged=false]
+minecraft:barrel[facing=up,open=false]
+minecraft:birch_door[facing=north,half=lower,hinge=left,open=false,powered=false]
+minecraft:potted_cornflower
+minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]
+handcrafted:kitchen_hood[facing=south]
+minecraft:brick_slab[type=bottom,waterlogged=false]
+minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]
+handcrafted:wood_crockery_combo[facing=south,waterlogged=false]
+minecraft:birch_door[facing=north,half=upper,hinge=left,open=false,powered=false]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:birch_log[axis=x]
+minecraft:birch_log[axis=z]
+minecraft:warped_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+minecraft:birch_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]
+minecraft:birch_trapdoor[facing=east,half=bottom,open=true,powered=false,waterlogged=false]
+minecraft:flowering_azalea_leaves[distance=1,persistent=true,waterlogged=false]
+minecraft:birch_trapdoor[facing=west,half=bottom,open=true,powered=false,waterlogged=false]
+minecraft:birch_log[axis=y]
+minecraft:smooth_sandstone
+handcrafted:birch_nightstand[color=none,facing=south,waterlogged=false]
+handcrafted:birch_fancy_bed[color=light_blue,facing=north,occupied=false,part=head,shape=single]
+minecraft:birch_fence[east=false,north=true,south=true,waterlogged=false,west=false]
+minecraft:pink_carpet
+handcrafted:birch_fancy_bed[color=light_blue,facing=north,occupied=false,part=foot,shape=single]
+handcrafted:birch_drawer[facing=north,shape=single,type=1]
+handcrafted:birch_cupboard[facing=north,type=1]
+minecraft:azalea_leaves[distance=1,persistent=true,waterlogged=false]
+minecraft:birch_trapdoor[facing=south,half=bottom,open=true,powered=false,waterlogged=false]
+minecraft:white_candle[candles=1,lit=true,waterlogged=false]
+minecraft:lantern[hanging=false,waterlogged=false]
+minecraft:warped_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+minecraft:warped_stairs[facing=north,half=top,shape=straight,waterlogged=false]
+minecraft:warped_stairs[facing=south,half=top,shape=straight,waterlogged=false]
+minecraft:brick_wall[east=none,north=none,south=none,up=true,waterlogged=false,west=none]
+0x17 1 0x3 2x8 0x2 2 3x6 2 0x2 2 3x6 2 0x2 2 3x6 2 0x2 2 3x6 2 0x2 2 3x6 2 0x2 2 3x6 2 0x2 2x8 0x5 4 0x28 5 0x2 6 1 0x3 2 7x5
+8 2 0x2 7 9 10 3 11 1 10 7 0 12 7 3 10 3 10x3 7 13 0 7 3 10 3 10 14 10 7 0x2 7 15 16 3 17 18 19 7 0 20
+7 10x4 21 22 7 23 0 7 9 24 10x3 25 7 0x2 2 7x2 26 7x3 2 0x7 27 0x30 1 0x3 2 7 28 7x2 28 1 2 0x2 7 10x2 3 29 30 10 7 0x2
+31 3 10 3 10x3 31 0x2 7 15 10 3 10x3 7 0x2 7 10x2 3 10 32 10 7 0x2 31 10x6 31 0x2 7 10x6 7 0x2 2 7x2 33 7 28 7 2 0x38 1 0x3
+2 7 28 7x2 28 1 2 0x2 7 10x2 3 10x3 7 0x2 31 15 34 3 10 34 10 31 0x2 7 10x2 34x2 10x2 7 0x2 7 10x2 3 10x3 7 0x2 31 34 10 3 10
+34 10 31 0x2 7 10x2 3 10x3 7 0x2 2 7x2 35 7 28 7 2 0x6 34 0x31 1 0x3 2 35x6 2 0x2 36 3x6 36 0x2 36 10 3x5 36 0x2 36 10 3x5 36 0x2
+36 10 3x5 36 0x2 36 3x6 36 0x2 36 3x6 36 0x2 2 35x6 2 0x4 37x3 0x17 38 0x2 38 0x5 39 40 41 39 40 1 0x3 42 43x2 42 43x3 42 0x2 43 10x2 3 10
+44 45 43 0x2 43 10 46 3 10 47 48 43 0x2 42 10 46 3 10 47 10 42 0x2 43 9 46 3 10 47 10 43 0x2 43 9 10x3 47 10 43 0x2 43 9x2
+3 10 49 50 43 0x2 42 43x2 42 43x3 42 0x3 39 51 41 39 40 41 0x5 52 0x2 52 0x15 38 0x2 38 0 1 0x3 42 43 28 42 43 28 43 42 0 41 43
+10x2 3 10 53 10 43 39 0 31 10x2 3 10x3 31 0x2 42 10x2 3 10x3 42 0 41 43 10x2 3 10x3 43 39 0 31 10x6 31 0 41 43 10 54 3 10x3 43 39
+0 42 43 28 42 43 28 43 42 0x3 52 0x2 52 0 52 0x24 38 0x2 38 0 1 0x3 42 43 28 42 43 28 43 42 0 41 43 10x2 3 10x3 43 39 0 31
+10x2 3 10x3 31 0x2 42 10x2 34x2 10x2 42 0 41 43 10x2 3 10x3 43 39 0 31 10x2 3 10x3 31 0 41 43 10x2 3 10x3 43 39 0 42 43 28 42 43 28 43
+42 0x3 52 0x2 52 0 52 0x22 55x7 1 55x2 0 43 35x2 42 35x3 43 0x2 43 10x6 43 0x2 43 10x6 43 0x2 43 10x6 43 0x2 43 10x6 43 0x2 43 10x6 43 0x2 43 10x6
+43 0x2 43 35x2 42 35x3 43 0 37x10 0x27 1 0x2 55x10 0 43 56x6 43 0x2 43 10x6 43 0x2 43 10x6 43 0x2 31 10x6 31 0x2 43 10x6 43 0x2 43 57x6 43 0 37x10 0x37
+1 0x12 55x10 0 43 56x6 43 0x2 43 10x6 43 0x2 43 10x6 43 0x2 43 57x6 43 0 37x10 0x47 1 0x22 55x10 0 43 56x6 43 0x2 43 57x6 43 0 37x10 0x57 1 0x32 55x10 37x10
+0x67 1 0x119 58 0x102

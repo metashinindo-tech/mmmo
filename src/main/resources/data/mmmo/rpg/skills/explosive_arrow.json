@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/triple_shot",
+  "effect": "trick",
+  "mana": 20,
+  "cooldown": 300,
+  "scale": 1.2,
+  "radius": 3,
+  "angle": 360,
+  "knockback": 0.4,
+  "color": 16742970,
+  "spell": "explosive_arrow"
+}

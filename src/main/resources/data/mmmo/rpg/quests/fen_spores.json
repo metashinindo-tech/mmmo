@@ -1,0 +1,19 @@
+{
+  "level": 14,
+  "requires": [
+    "fen_lights"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:spore_fungus",
+      "count": 4,
+      "x": -1430,
+      "z": -1740,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.035,
+  "turn_in": "nami",
+  "chapter": -1
+}

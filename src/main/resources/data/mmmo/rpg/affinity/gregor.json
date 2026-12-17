@@ -1,0 +1,36 @@
+{
+  "loved": [
+    "mmmo:sun_petal"
+  ],
+  "liked": [
+    "mmmo:grilled_meat",
+    "mmmo:grilled_fish",
+    "mmmo:mushroom_soup",
+    "mmmo:herb_porridge",
+    "mmmo:meadow_herb",
+    "mmmo:forest_herb"
+  ],
+  "disliked": [
+    "mmmo:wolf_fang",
+    "mmmo:moss_pelt",
+    "mmmo:deer_antler"
+  ],
+  "returns": [
+    {
+      "item": "mmmo:heal_tonic",
+      "count": 1
+    },
+    {
+      "item": "mmmo:mana_tonic",
+      "count": 1
+    },
+    {
+      "item": "mmmo:enhance_stone",
+      "count": 1
+    },
+    {
+      "item": "mmmo:card_pack",
+      "count": 1
+    }
+  ]
+}

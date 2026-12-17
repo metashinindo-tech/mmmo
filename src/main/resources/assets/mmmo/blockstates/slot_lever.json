@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,pulled=false": {
+      "model": "mmmo:block/slot_lever"
+    },
+    "facing=north,pulled=true": {
+      "model": "mmmo:block/slot_lever_pulled"
+    },
+    "facing=east,pulled=false": {
+      "model": "mmmo:block/slot_lever",
+      "y": 90
+    },
+    "facing=east,pulled=true": {
+      "model": "mmmo:block/slot_lever_pulled",
+      "y": 90
+    },
+    "facing=south,pulled=false": {
+      "model": "mmmo:block/slot_lever",
+      "y": 180
+    },
+    "facing=south,pulled=true": {
+      "model": "mmmo:block/slot_lever_pulled",
+      "y": 180
+    },
+    "facing=west,pulled=false": {
+      "model": "mmmo:block/slot_lever",
+      "y": 270
+    },
+    "facing=west,pulled=true": {
+      "model": "mmmo:block/slot_lever_pulled",
+      "y": 270
+    }
+  }
+}

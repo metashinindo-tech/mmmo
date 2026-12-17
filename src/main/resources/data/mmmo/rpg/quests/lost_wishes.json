@@ -1,0 +1,35 @@
+{
+  "level": 13,
+  "requires": [
+    "hollow_village"
+  ],
+  "objectives": [
+    {
+      "type": "talk",
+      "target": "willow",
+      "count": 1,
+      "x": -1717,
+      "z": -2067,
+      "radius": 3
+    },
+    {
+      "type": "talk",
+      "target": "hob",
+      "count": 1,
+      "x": -1857,
+      "z": -1066,
+      "radius": 3
+    },
+    {
+      "type": "talk",
+      "target": "nami",
+      "count": 1,
+      "x": -1577,
+      "z": -1708,
+      "radius": 3
+    }
+  ],
+  "exp_ratio": 0.407,
+  "turn_in": "pell",
+  "chapter": 1
+}

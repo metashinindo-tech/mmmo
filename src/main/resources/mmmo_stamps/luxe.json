@@ -1,0 +1,228 @@
+{
+ "version": 1,
+ "ground": "luxe_ground",
+ "buildings": [
+  {
+   "id": "lighthouse",
+   "stamp": "luxe_lighthouse",
+   "kind": "facility",
+   "box": [
+    -15,
+    -21,
+    19,
+    -8
+   ],
+   "top": 44,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     11,
+     -19,
+     11,
+     -20
+    ]
+   ],
+   "spots": {
+    "lior": [
+     11,
+     14,
+     -14,
+     180.0
+    ]
+   },
+   "rooms": [
+    [
+     "storage",
+     7,
+     -13,
+     15,
+     -11,
+     14
+    ],
+    [
+     "shop",
+     7,
+     -18,
+     15,
+     -15,
+     14
+    ],
+    [
+     "bedroom",
+     7,
+     -18,
+     10,
+     -12,
+     19
+    ],
+    [
+     "study",
+     12,
+     -18,
+     15,
+     -12,
+     19
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "cottage_w",
+   "stamp": "luxe_cottage_w",
+   "kind": "house",
+   "box": [
+    -30,
+    -14,
+    -15,
+    1
+   ],
+   "top": 19,
+   "base": 0,
+   "facing": "east",
+   "doors": [
+    [
+     -20,
+     -5,
+     -19,
+     -5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -27,
+     -11,
+     -21,
+     -7,
+     1
+    ],
+    [
+     "living",
+     -28,
+     -4,
+     -21,
+     -2,
+     1
+    ],
+    [
+     "bedroom",
+     -26,
+     -11,
+     -21,
+     -7,
+     6
+    ],
+    [
+     "study",
+     -28,
+     -5,
+     -21,
+     -2,
+     6
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "cottage_e",
+   "stamp": "luxe_cottage_e",
+   "kind": "house",
+   "box": [
+    13,
+    11,
+    28,
+    26
+   ],
+   "top": 19,
+   "base": 0,
+   "facing": "west",
+   "doors": [
+    [
+     18,
+     17,
+     17,
+     17
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     19,
+     19,
+     25,
+     23,
+     1
+    ],
+    [
+     "living",
+     19,
+     14,
+     26,
+     16,
+     1
+    ],
+    [
+     "bedroom",
+     19,
+     19,
+     24,
+     23,
+     6
+    ],
+    [
+     "study",
+     19,
+     14,
+     26,
+     17,
+     6
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "hut",
+   "stamp": "luxe_hut",
+   "kind": "facility",
+   "box": [
+    -15,
+    23,
+    -6,
+    34
+   ],
+   "top": 14,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -11,
+     26,
+     -11,
+     25
+    ]
+   ],
+   "spots": {
+    "maris": [
+     -12,
+     2,
+     29,
+     180.0
+    ]
+   },
+   "rooms": [
+    [
+     "hut",
+     -13,
+     27,
+     -8,
+     32,
+     2
+    ]
+   ],
+   "sale": false
+  }
+ ]
+}

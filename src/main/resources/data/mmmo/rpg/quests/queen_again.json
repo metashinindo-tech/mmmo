@@ -1,0 +1,27 @@
+{
+  "level": 19,
+  "requires": [
+    "queen_nest"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:queen_spider",
+      "count": 1,
+      "x": -1200,
+      "z": -2360,
+      "radius": 55
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:thorn_spider",
+      "count": 4,
+      "x": -1200,
+      "z": -2360,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.05,
+  "turn_in": "alden",
+  "chapter": -1
+}

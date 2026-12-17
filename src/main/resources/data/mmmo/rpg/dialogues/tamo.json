@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.tamo.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tamo.idle.c0",
+          "do": [
+            "shop:miokuri_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tamo.idle.c1",
+          "do": [
+            "shop:miokuri_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tamo.idle.c2",
+          "do": [
+            "shop:miokuri_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tamo.idle.c4",
+          "do": [
+            "shop:noct_general__miokuri"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tamo.idle.c5"
+        }
+      ]
+    }
+  }
+}

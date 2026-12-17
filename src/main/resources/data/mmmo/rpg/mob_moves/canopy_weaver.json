@@ -1,0 +1,52 @@
+{
+  "bite": {
+    "windup": 15,
+    "active": 4,
+    "recover": 17
+  },
+  "swipe": {
+    "windup": 20,
+    "active": 6,
+    "recover": 22
+  },
+  "silk": {
+    "windup": 22,
+    "active": 6,
+    "recover": 22
+  },
+  "web": {
+    "windup": 24,
+    "active": 6,
+    "recover": 24
+  },
+  "reel": {
+    "windup": 22,
+    "active": 12,
+    "recover": 22
+  },
+  "spin": {
+    "windup": 17,
+    "active": 4,
+    "recover": 20
+  },
+  "drop": {
+    "windup": 27,
+    "active": 18,
+    "recover": 49
+  },
+  "seeds": {
+    "windup": 29,
+    "active": 30,
+    "recover": 24
+  },
+  "bloom": {
+    "windup": 27,
+    "active": 4,
+    "recover": 29
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 12
+  }
+}

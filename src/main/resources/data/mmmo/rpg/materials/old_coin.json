@@ -1,0 +1,15 @@
+{
+  "item": "mmmo:old_coin",
+  "role": "catalyst",
+  "mult": 1.5,
+  "quality": 0.05,
+  "pos": "above",
+  "affixes": {
+    "xp_bonus": 0.255
+  },
+  "level": 23,
+  "stars": 1,
+  "crafts": [
+    "accessory"
+  ]
+}

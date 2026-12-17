@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "depleted=false": {
+      "model": "mmmo:block/bog_iron_vein"
+    },
+    "depleted=true": {
+      "model": "mmmo:block/bog_iron_vein_depleted"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "line": "alchemy",
+  "result": "mmmo:elda_elixir",
+  "group": "herb",
+  "count": 2,
+  "exp": 12,
+  "material": "mmmo:forest_herb",
+  "kind": "elixir",
+  "buff": "spell",
+  "book": true
+}

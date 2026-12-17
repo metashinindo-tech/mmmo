@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/knight_taunt",
+  "effect": "support",
+  "mana": 20,
+  "cooldown": 400,
+  "scale": 1.0,
+  "radius": 6,
+  "angle": 360,
+  "knockback": 0,
+  "color": 15917388,
+  "spell": "paralyze_roar"
+}

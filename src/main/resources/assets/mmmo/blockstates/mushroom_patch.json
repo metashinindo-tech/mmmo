@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "depleted=false": {
+      "model": "mmmo:block/mushroom_patch"
+    },
+    "depleted=true": {
+      "model": "mmmo:block/mushroom_patch_depleted"
+    }
+  }
+}

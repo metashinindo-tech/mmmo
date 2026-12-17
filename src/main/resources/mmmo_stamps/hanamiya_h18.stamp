@@ -1,0 +1,51 @@
+8 12 8 31 5 16
+41
+minecraft:stone_brick_slab[type=double,waterlogged=false]
+minecraft:cobblestone
+minecraft:spruce_planks
+minecraft:spruce_log[axis=y]
+minecraft:white_terracotta
+minecraft:dark_oak_door[facing=south,half=lower,hinge=left,open=false,powered=false]
+handcrafted:dark_oak_couch[color=blue,facing=east,shape=single,waterlogged=false]
+handcrafted:dark_oak_chair[color=none,facing=south,waterlogged=false]
+minecraft:air
+minecraft:spruce_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+minecraft:potted_dandelion
+handcrafted:dark_oak_side_table[color=none,facing=east,waterlogged=false]
+handcrafted:dark_oak_table[color=none,shape=single,waterlogged=false]
+minecraft:potted_azure_bluet
+handcrafted:dark_oak_chair[color=none,facing=north,waterlogged=false]
+minecraft:red_carpet
+minecraft:bookshelf
+minecraft:potted_oxeye_daisy
+minecraft:dark_oak_door[facing=south,half=upper,hinge=left,open=false,powered=false]
+minecraft:spruce_trapdoor[facing=west,half=bottom,open=true,powered=false,waterlogged=false]
+handcrafted:wood_crockery_combo[facing=north,waterlogged=false]
+minecraft:spruce_trapdoor[facing=east,half=bottom,open=true,powered=false,waterlogged=false]
+minecraft:spruce_trapdoor[facing=south,half=bottom,open=true,powered=false,waterlogged=false]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:spruce_log[axis=x]
+minecraft:polished_blackstone_brick_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+minecraft:spruce_log[axis=z]
+handcrafted:dark_oak_cupboard[facing=south,type=1]
+handcrafted:dark_oak_drawer[facing=south,shape=single,type=1]
+minecraft:spruce_fence[east=false,north=true,south=true,waterlogged=false,west=false]
+handcrafted:dark_oak_desk[color=none,facing=south,waterlogged=false]
+minecraft:white_carpet
+handcrafted:dark_oak_fancy_bed[color=red,facing=south,occupied=false,part=foot,shape=single]
+handcrafted:dark_oak_fancy_bed[color=red,facing=south,occupied=false,part=head,shape=single]
+handcrafted:dark_oak_nightstand[color=none,facing=north,waterlogged=false]
+minecraft:spruce_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]
+handcrafted:stackable_book[books=2,facing=south,seed=40]
+minecraft:candle[candles=1,lit=true,waterlogged=false]
+minecraft:polished_blackstone_brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+minecraft:polished_blackstone_brick_stairs[facing=north,half=top,shape=straight,waterlogged=false]
+minecraft:polished_blackstone_brick_stairs[facing=south,half=top,shape=straight,waterlogged=false]
+0x4 1 0x4 2x6 0x2 2 3x4 2 0x2 2 3x4 2 0x2 2 3x4 2 0x2 2 3x4 2 0x2 2x6 0x18 4 5x2 6 5 4 0x2 5 7 8 9 10 5 0 11 5 12 13
+9 3 5 14 0 5 9 15 16 3 5 0x2 5 9x3 17 5 0x2 4 5x4 4 0x4 18 0x13 4 5x2 19 5 4 0x2 5 9x4 5 0x2 20 9 21 9 10 22 0x2
+5 9x3 3 5 0x2 5 9x4 5 0x2 4 5 23 5x2 4 0x12 24 0x5 4 5x2 25 5 4 0x2 5 9x4 5 0x2 20 9x4 22 0x2 5 9 24x2 10 5 0x2 5 9x2 24
+9 5 0x2 4 5 23 5x2 4 0x9 26x8 0 4 25x4 4 0x2 27 3x3 9 27 0x2 27 3x3 9 27 0x2 27 3x3 9 27 0x2 27 3x4 27 0x2 4 25x4 4 0x18 4 5x4
+4 0x2 5 28 29 30 31 5 0x2 5 9 32 30 9 5 0x2 5 33 32 30 9 5 0x2 5 34 35 9x2 5 0x2 4 5x4 4 0x18 4 5 36 5x2 4 0x2 5
+9x3 37 5 0x2 20 9x4 22 0x2 5 9x4 5 0x2 5 9 38 9x2 5 0x2 4 5 23 5x2 4 0x18 4 5 36 5x2 4 0x2 5 9x4 5 0x2 20 9x4 22 0x2 5 9
+24x2 9 5 0x2 5 9x4 5 0x2 4 5 23 5x2 4 0x9 26x8 0 5 25x4 5 0x2 5 9x4 5 0x2 5 9x4 5 0x2 5 9x4 5 0x2 5 9x4 5 0x2 5 25x4 5 0
+39x8 0x8 26x8 0 5 40x4 5 0x2 20 9x4 22 0x2 5 9x4 5 0x2 5 41x4 5 0 39x8 0x24 26x8 0 5 40x4 5 0x2 5 41x4 5 0 39x8 0x40 26x8 39x8 0x24

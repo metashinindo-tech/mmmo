@@ -1,0 +1,14 @@
+{
+  "item": "mmmo:vessel_shard",
+  "role": "catalyst",
+  "mult": 1.9,
+  "pos": "under",
+  "affixes": {
+    "max_mana": 0.255
+  },
+  "level": 24,
+  "stars": 1,
+  "crafts": [
+    "armor"
+  ]
+}

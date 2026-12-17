@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:grania_goblins"
+      ],
+      "node": "grania_goblins_wait"
+    },
+    {
+      "when": [
+        "quest_can:grania_goblins"
+      ],
+      "node": "grania_goblins_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "grania_goblins_wait": {
+      "text": "dialogue.mmmo.wren.grania_goblins_wait"
+    },
+    "grania_goblins_brief": {
+      "text": "dialogue.mmmo.wren.grania_goblins_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.wren.grania_goblins_brief.c0",
+          "do": [
+            "accept:grania_goblins"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.wren.grania_goblins_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.wren.idle"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.greer.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.greer.idle.c0",
+          "do": [
+            "shop:ranch_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.greer.idle.c1",
+          "do": [
+            "shop:ranch_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.greer.idle.c2",
+          "do": [
+            "shop:ranch_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.greer.idle.c4",
+          "do": [
+            "shop:general__ranch"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.greer.idle.c5"
+        }
+      ]
+    }
+  }
+}

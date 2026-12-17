@@ -1,0 +1,523 @@
+{
+  "x": 369,
+  "z": -3995,
+  "radius": 61,
+  "entries": [
+    {
+      "item": "mmmo:sword",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:ring",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:necklace",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:bracelet",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "uncommon",
+      "affixes": [
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "uncommon",
+      "affixes": [
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "uncommon",
+      "affixes": [
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "uncommon",
+      "affixes": [
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "uncommon",
+      "affixes": [
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "uncommon",
+      "affixes": [
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "uncommon",
+      "affixes": [
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "uncommon",
+      "affixes": [
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "uncommon",
+      "affixes": [
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:ring",
+      "rarity": "uncommon",
+      "affixes": [
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:necklace",
+      "rarity": "uncommon",
+      "affixes": [
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:bracelet",
+      "rarity": "uncommon",
+      "affixes": [
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "rare",
+      "affixes": [
+        "str",
+        "melee_pct"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "rare",
+      "affixes": [
+        "str",
+        "melee_pct"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "rare",
+      "affixes": [
+        "str",
+        "melee_pct"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "rare",
+      "affixes": [
+        "str",
+        "melee_pct"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "rare",
+      "affixes": [
+        "str",
+        "melee_pct"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "rare",
+      "affixes": [
+        "str",
+        "melee_pct"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "rare",
+      "affixes": [
+        "str",
+        "melee_pct"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "rare",
+      "affixes": [
+        "str",
+        "melee_pct"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "rare",
+      "affixes": [
+        "str",
+        "melee_pct"
+      ]
+    },
+    {
+      "item": "mmmo:ring",
+      "rarity": "rare",
+      "affixes": [
+        "str",
+        "melee_pct"
+      ]
+    },
+    {
+      "item": "mmmo:necklace",
+      "rarity": "rare",
+      "affixes": [
+        "str",
+        "melee_pct"
+      ]
+    },
+    {
+      "item": "mmmo:bracelet",
+      "rarity": "rare",
+      "affixes": [
+        "str",
+        "melee_pct"
+      ]
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "epic",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "life_steal"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "epic",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "life_steal"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "epic",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "life_steal"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "epic",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "life_steal"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "epic",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "life_steal"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "epic",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "life_steal"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "epic",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "life_steal"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "epic",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "life_steal"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "epic",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "life_steal"
+      ]
+    },
+    {
+      "item": "mmmo:ring",
+      "rarity": "epic",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "life_steal"
+      ]
+    },
+    {
+      "item": "mmmo:necklace",
+      "rarity": "epic",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "life_steal"
+      ]
+    },
+    {
+      "item": "mmmo:bracelet",
+      "rarity": "epic",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "life_steal"
+      ]
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "life_steal",
+        "int"
+      ],
+      "negative": [
+        "int"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "life_steal",
+        "int"
+      ],
+      "negative": [
+        "int"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "life_steal",
+        "int"
+      ],
+      "negative": [
+        "int"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "life_steal",
+        "int"
+      ],
+      "negative": [
+        "int"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "life_steal",
+        "int"
+      ],
+      "negative": [
+        "int"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "life_steal",
+        "int"
+      ],
+      "negative": [
+        "int"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "life_steal",
+        "int"
+      ],
+      "negative": [
+        "int"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "life_steal",
+        "int"
+      ],
+      "negative": [
+        "int"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "life_steal",
+        "int"
+      ],
+      "negative": [
+        "int"
+      ]
+    },
+    {
+      "item": "mmmo:ring",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "life_steal",
+        "int"
+      ],
+      "negative": [
+        "int"
+      ]
+    },
+    {
+      "item": "mmmo:necklace",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "life_steal",
+        "int"
+      ],
+      "negative": [
+        "int"
+      ]
+    },
+    {
+      "item": "mmmo:bracelet",
+      "rarity": "legend",
+      "affixes": [
+        "str",
+        "melee_pct",
+        "crit_damage",
+        "life_steal",
+        "int"
+      ],
+      "negative": [
+        "int"
+      ]
+    }
+  ]
+}

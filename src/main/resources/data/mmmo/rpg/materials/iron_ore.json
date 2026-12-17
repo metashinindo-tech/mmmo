@@ -1,0 +1,7 @@
+{
+  "item": "mmmo:iron_ore",
+  "role": "main",
+  "group": "metal",
+  "level_min": 1,
+  "level_max": 10
+}

@@ -1,0 +1,12 @@
+{
+  "line": "cooking",
+  "result": "mmmo:elda_meal_herb",
+  "kind": "meal",
+  "group": "mushroom",
+  "count": 2,
+  "exp": 12,
+  "buff": "mana_regen",
+  "nutrition": "produce",
+  "material": "mmmo:wild_mushroom",
+  "book": true
+}

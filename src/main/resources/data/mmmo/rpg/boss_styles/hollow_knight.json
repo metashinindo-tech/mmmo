@@ -1,0 +1,45 @@
+{
+  "style": "狩人",
+  "weights": {
+    "combo": 1.4,
+    "slash": 1.3,
+    "thrust": 1.3,
+    "parry": 1.3,
+    "lunge": 1.2
+  },
+  "combos": [
+    {
+      "from": "slash",
+      "to": "thrust",
+      "chance": 0.5,
+      "at": 2
+    },
+    {
+      "from": "thrust",
+      "to": "lunge",
+      "chance": 0.4,
+      "at": 3
+    },
+    {
+      "from": "parry",
+      "to": "cleave",
+      "chance": 0.4,
+      "at": 2
+    }
+  ],
+  "holds": {
+    "cleave": {
+      "chance": 0.45,
+      "min": 8,
+      "max": 16
+    },
+    "lunge": {
+      "chance": 0.3,
+      "min": 6,
+      "max": 10
+    }
+  },
+  "windup": 0.85,
+  "recover": 0.85,
+  "area": 1.0
+}

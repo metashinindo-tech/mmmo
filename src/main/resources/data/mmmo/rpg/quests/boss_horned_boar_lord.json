@@ -1,0 +1,23 @@
+{
+  "level": 7,
+  "requires": [],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:horned_boar_lord",
+      "count": 1,
+      "x": 520,
+      "z": -250,
+      "radius": 80
+    }
+  ],
+  "exp_ratio": 0.35,
+  "turn_in": "rina",
+  "chapter": -1,
+  "items": [
+    "mmmo:card_pack",
+    "mmmo:enhance_stone",
+    "mmmo:enhance_stone",
+    "mmmo:enhance_stone"
+  ]
+}

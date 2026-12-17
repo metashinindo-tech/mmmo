@@ -1,0 +1,19 @@
+{
+  "level": 45,
+  "requires": [
+    "bitter_remedy"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:peat_lump",
+      "count": 4,
+      "x": 1600,
+      "z": -1050,
+      "radius": 60
+    }
+  ],
+  "exp_ratio": 0.024,
+  "turn_in": "yomogi",
+  "chapter": -1
+}

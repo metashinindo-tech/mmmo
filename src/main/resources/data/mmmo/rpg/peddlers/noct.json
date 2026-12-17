@@ -1,0 +1,91 @@
+{
+  "spots": [
+    {
+      "x": 1024,
+      "z": -1886
+    },
+    {
+      "x": 1062,
+      "z": -2234
+    },
+    {
+      "x": 1340,
+      "z": -1171
+    },
+    {
+      "x": 1393,
+      "z": -2336
+    },
+    {
+      "x": 1433,
+      "z": -975
+    },
+    {
+      "x": 1473,
+      "z": -1895
+    },
+    {
+      "x": 1599,
+      "z": -1278
+    },
+    {
+      "x": 1731,
+      "z": -1933
+    },
+    {
+      "x": 1894,
+      "z": -1104
+    }
+  ],
+  "count": 4,
+  "items": [
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 44,
+        "skill": "rare_06"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 42,
+        "skill": "rare_07"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 46,
+        "skill": "rare_10"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 48,
+        "skill": "rare_14"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 47,
+        "skill": "rare_23"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 46,
+        "skill": "madness"
+      },
+      "weight": 1
+    }
+  ]
+}

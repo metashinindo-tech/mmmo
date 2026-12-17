@@ -1,0 +1,71 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:halven_meat"
+      ],
+      "node": "halven_meat_wait"
+    },
+    {
+      "when": [
+        "quest_active:halven_wolves"
+      ],
+      "node": "halven_wolves_wait"
+    },
+    {
+      "when": [
+        "quest_can:halven_meat"
+      ],
+      "node": "halven_meat_brief"
+    },
+    {
+      "when": [
+        "quest_can:halven_wolves"
+      ],
+      "node": "halven_wolves_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "halven_meat_wait": {
+      "text": "dialogue.mmmo.nell.halven_meat_wait"
+    },
+    "halven_wolves_wait": {
+      "text": "dialogue.mmmo.nell.halven_wolves_wait"
+    },
+    "halven_meat_brief": {
+      "text": "dialogue.mmmo.nell.halven_meat_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.nell.halven_meat_brief.c0",
+          "do": [
+            "accept:halven_meat"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.nell.halven_meat_brief.c1"
+        }
+      ]
+    },
+    "halven_wolves_brief": {
+      "text": "dialogue.mmmo.nell.halven_wolves_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.nell.halven_wolves_brief.c0",
+          "do": [
+            "accept:halven_wolves"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.nell.halven_wolves_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.nell.idle"
+    }
+  }
+}

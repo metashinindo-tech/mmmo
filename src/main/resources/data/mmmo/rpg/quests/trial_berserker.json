@@ -1,0 +1,23 @@
+{
+  "level": 30,
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:gold_lion",
+      "count": 3,
+      "x": -925,
+      "z": -3440,
+      "radius": 34
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:urn_guard",
+      "count": 8,
+      "x": -925,
+      "z": -3850,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.05,
+  "turn_in": "rina"
+}

@@ -1,0 +1,27 @@
+{
+  "level": 45,
+  "requires": [
+    "bitter_remedy"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:peat_walker",
+      "count": 4,
+      "x": 1600,
+      "z": -1050,
+      "radius": 60
+    },
+    {
+      "type": "talk",
+      "target": "yanagi",
+      "count": 1,
+      "x": 1871,
+      "z": -1112,
+      "radius": 3
+    }
+  ],
+  "exp_ratio": 0.252,
+  "turn_in": "yanagi",
+  "chapter": 4
+}

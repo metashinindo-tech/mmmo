@@ -1,0 +1,33 @@
+{
+  "style": "行進",
+  "weights": {
+    "march": 1.6,
+    "trample": 1.4,
+    "lanterns": 1.2,
+    "guard": 0.7
+  },
+  "combos": [
+    {
+      "from": "bite",
+      "to": "sweep",
+      "chance": 0.5,
+      "at": 2
+    },
+    {
+      "from": "sweep",
+      "to": "trample",
+      "chance": 0.35,
+      "at": 3
+    }
+  ],
+  "holds": {
+    "trample": {
+      "chance": 0.4,
+      "min": 8,
+      "max": 14
+    }
+  },
+  "windup": 1.05,
+  "recover": 1.1,
+  "area": 1.05
+}

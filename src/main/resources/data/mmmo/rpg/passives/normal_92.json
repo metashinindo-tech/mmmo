@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 37,
+  "effects": [
+    {
+      "type": "special",
+      "key": "dual_cap",
+      "value": 2
+    }
+  ]
+}

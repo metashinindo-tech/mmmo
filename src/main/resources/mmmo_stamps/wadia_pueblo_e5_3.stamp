@@ -1,0 +1,39 @@
+7 13 8 22 0 4
+30
+minecraft:cut_sandstone
+minecraft:spruce_planks
+minecraft:orange_terracotta
+minecraft:smooth_sandstone
+minecraft:sandstone
+minecraft:ladder[facing=south,waterlogged=false]
+minecraft:air
+minecraft:bookshelf
+minecraft:red_carpet
+minecraft:lectern[facing=south,has_book=false,powered=false]
+handcrafted:spruce_desk[color=none,facing=east,waterlogged=false]
+handcrafted:spruce_chair[color=none,facing=west,waterlogged=false]
+minecraft:lantern[hanging=true,waterlogged=false]
+handcrafted:spruce_chair[color=red,facing=south,waterlogged=false]
+minecraft:barrel[facing=up,open=false]
+handcrafted:spruce_chair[color=green,facing=east,waterlogged=false]
+handcrafted:spruce_table[color=none,shape=single,waterlogged=false]
+minecraft:composter[level=0]
+handcrafted:spruce_chair[color=none,facing=north,waterlogged=false]
+handcrafted:oven[facing=north,lit=false]
+handcrafted:spruce_counter[counter=smooth_stone,facing=north,type=1]
+handcrafted:spruce_cupboard[facing=north,type=1]
+minecraft:brown_stained_glass
+minecraft:potted_red_tulip
+handcrafted:kitchen_hood[facing=north]
+handcrafted:white_cup[facing=north,pieces=2,waterlogged=false]
+handcrafted:berry_jam_jar[facing=north,jars=2]
+minecraft:stripped_spruce_log[axis=z]
+minecraft:packed_mud
+minecraft:ladder[facing=west,waterlogged=false]
+1x8 2x5 1x2 2x5 1x2 2x5 1x2 2x5 1x2 2x5 1x8 0x7 3 4x3 5 3 4 3 6 7x3 8 4 5 7 9x3 8 4 5 8 9 10 9 8 3x2 8 9x3 8 4 5 11
+12 7x3 4x3 5x3 4x2 0x7 3x2 4x2 5 4 5x2 6 7x4 5x2 7x5 4 5 7x5 4 5 7x5 5 4 7x5 5x3 4x2 5 4x2 0x7 4x2 5 3 4 3 4 5 6 7x4 5 4
+7x5 3 4 7x2 13 7x2 4x2 7x5 4x2 7x5 4 3 4 5 4x2 3x2 0x7 4 5 3 5 4x3 5 6 2x4 4x2 2x5 5 3 2x5 5x2 2x5 4x2 2x5 5 4x2 5 4 3x3 0x7
+4x2 5 4 5 4x3 6 7x4 4 5 7x2 14 7x2 4x2 15 16 17 12 7 4x2 18 7 19 7x2 4 5 20 21x2 15 22 4x3 3 4x3 3 0x7 4 5 3 5x2 4 5
+23 6 7x4 5 3 7x5 5 4 7x2 24 7x2 4 23 7x5 4x2 25 26 27 7x2 4x2 23 4 3 23 3 4 0x7 4x5 5 4x2 6 7x4 4 3 7x5 4 5 7x2 13 7x2
+3 4 7x5 5 4 7x5 4x2 5 4x5 0 28 0x3 28 0 1 5 4 5 4 5 1x2 6 29x4 5 1 29x5 4 1 29x5 5 1 29x5 3 1 29x5 4 1x7 0x33 30 0x55
+30 0x55 30 0x55 30 0x29

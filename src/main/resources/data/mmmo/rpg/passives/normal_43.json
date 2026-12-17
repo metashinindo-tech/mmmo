@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 34,
+  "effects": [
+    {
+      "type": "affix",
+      "key": "water_defense",
+      "value": 0.1
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+{
+ "version": 1,
+ "ground": "hawa_ground",
+ "buildings": [
+  {
+   "id": "house_0",
+   "stamp": "hawa_house_0",
+   "kind": "house",
+   "box": [
+    -30,
+    -14,
+    -24,
+    -8
+   ],
+   "top": 17,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -24,
+     -11,
+     -23,
+     -11
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -29,
+     -13,
+     -25,
+     -9,
+     1
+    ],
+    [
+     "bedroom",
+     -29,
+     -13,
+     -25,
+     -9,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "house_1",
+   "stamp": "hawa_house_1",
+   "kind": "house",
+   "box": [
+    24,
+    -14,
+    30,
+    -8
+   ],
+   "top": 17,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     24,
+     -11,
+     23,
+     -11
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     25,
+     -13,
+     29,
+     -9,
+     1
+    ],
+    [
+     "study",
+     25,
+     -13,
+     29,
+     -9,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "house_2",
+   "stamp": "hawa_house_2",
+   "kind": "house",
+   "box": [
+    -30,
+    2,
+    -24,
+    8
+   ],
+   "top": 17,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -24,
+     5,
+     -23,
+     5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "workshop",
+     -29,
+     3,
+     -25,
+     7,
+     1
+    ],
+    [
+     "bedroom",
+     -29,
+     3,
+     -25,
+     7,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "house_3",
+   "stamp": "hawa_house_3",
+   "kind": "house",
+   "box": [
+    24,
+    2,
+    30,
+    8
+   ],
+   "top": 17,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     24,
+     5,
+     23,
+     5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     25,
+     3,
+     29,
+     7,
+     1
+    ],
+    [
+     "study",
+     25,
+     3,
+     29,
+     7,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "house_4",
+   "stamp": "hawa_house_4",
+   "kind": "house",
+   "box": [
+    -20,
+    20,
+    -14,
+    26
+   ],
+   "top": 17,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -14,
+     23,
+     -13,
+     23
+    ]
+   ],
+   "spots": {
+    "farah": [
+     -17,
+     1,
+     21,
+     -90.0
+    ]
+   },
+   "rooms": [
+    [
+     "living",
+     -19,
+     21,
+     -15,
+     25,
+     1
+    ],
+    [
+     "bedroom",
+     -19,
+     21,
+     -15,
+     25,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "house_5",
+   "stamp": "hawa_house_5",
+   "kind": "facility",
+   "box": [
+    14,
+    20,
+    20,
+    26
+   ],
+   "top": 17,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     14,
+     23,
+     13,
+     23
+    ]
+   ],
+   "spots": {
+    "sami": [
+     17,
+     1,
+     22,
+     90.0
+    ]
+   },
+   "rooms": [
+    [
+     "bedroom",
+     15,
+     21,
+     19,
+     25,
+     5
+    ],
+    [
+     "shop",
+     15,
+     21,
+     19,
+     25,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "house_6",
+   "stamp": "hawa_house_6",
+   "kind": "house",
+   "box": [
+    -16,
+    -30,
+    -10,
+    -24
+   ],
+   "top": 17,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -13,
+     -24,
+     -13,
+     -23
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "workshop",
+     -15,
+     -29,
+     -11,
+     -25,
+     1
+    ],
+    [
+     "bedroom",
+     -15,
+     -29,
+     -11,
+     -25,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "house_7",
+   "stamp": "hawa_house_7",
+   "kind": "house",
+   "box": [
+    10,
+    -30,
+    16,
+    -24
+   ],
+   "top": 17,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     13,
+     -24,
+     13,
+     -23
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     11,
+     -29,
+     15,
+     -25,
+     1
+    ],
+    [
+     "study",
+     11,
+     -29,
+     15,
+     -25,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  }
+ ]
+}

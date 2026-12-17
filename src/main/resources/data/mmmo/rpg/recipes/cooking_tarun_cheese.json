@@ -1,0 +1,10 @@
+{
+  "line": "cooking",
+  "result": "mmmo:tarun_cheese",
+  "kind": "meal",
+  "group": "herb",
+  "count": 2,
+  "exp": 12,
+  "buff": "crit_damage",
+  "unlock": "recipe_tarun"
+}

@@ -1,0 +1,12 @@
+{
+  "tier": "rare",
+  "level": 18,
+  "effects": [
+    {
+      "type": "affix",
+      "key": "poison",
+      "value": 0.3
+    }
+  ],
+  "quest": "hollow_watch"
+}

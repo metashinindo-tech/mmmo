@@ -1,0 +1,37 @@
+{
+  "loved": [
+    "mmmo:cure_tonic"
+  ],
+  "liked": [
+    "mmmo:grilled_meat",
+    "mmmo:grilled_fish",
+    "mmmo:mushroom_soup",
+    "mmmo:herb_porridge",
+    "mmmo:meadow_herb",
+    "mmmo:forest_herb",
+    "mmmo:sun_petal"
+  ],
+  "disliked": [
+    "mmmo:slime_gel",
+    "mmmo:spore_sac",
+    "mmmo:spider_silk"
+  ],
+  "returns": [
+    {
+      "item": "mmmo:heal_tonic",
+      "count": 1
+    },
+    {
+      "item": "mmmo:mana_tonic",
+      "count": 1
+    },
+    {
+      "item": "mmmo:enhance_stone",
+      "count": 1
+    },
+    {
+      "item": "mmmo:card_pack",
+      "count": 1
+    }
+  ]
+}

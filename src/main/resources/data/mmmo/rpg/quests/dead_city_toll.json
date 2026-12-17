@@ -1,0 +1,31 @@
+{
+  "level": 50,
+  "requires": [
+    "grave_names",
+    "boss_endless_procession",
+    "manor_lady",
+    "boss_bell_hermit",
+    "boss_orchestra_conductor"
+  ],
+  "objectives": [
+    {
+      "type": "reach",
+      "target": "dead_city",
+      "count": 1,
+      "x": 1720,
+      "z": -2120,
+      "radius": 40
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:coin_serpent",
+      "count": 1,
+      "x": 1720,
+      "z": -2194,
+      "radius": 30
+    }
+  ],
+  "exp_ratio": 0.336,
+  "turn_in": "hinoe",
+  "chapter": 4
+}

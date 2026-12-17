@@ -1,0 +1,30 @@
+10 10 9 -18 0 19
+21
+minecraft:spruce_planks
+minecraft:stripped_spruce_log[axis=y]
+minecraft:oak_log[axis=x]
+minecraft:oak_log[axis=z]
+handcrafted:spruce_shelf[facing=east,shape=single,type=1]
+minecraft:air
+handcrafted:spruce_counter[counter=spruce_planks,facing=east,type=1]
+minecraft:potted_orange_tulip
+minecraft:barrel[facing=up,open=false]
+handcrafted:spruce_counter[counter=spruce_planks,facing=east,type=2]
+minecraft:spruce_door[facing=east,half=lower,hinge=left,open=false,powered=false]
+minecraft:potted_azalea_bush
+minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]
+minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]
+handcrafted:berry_jam_jar[facing=north,jars=2]
+minecraft:spruce_door[facing=east,half=upper,hinge=left,open=false,powered=false]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:chain[axis=y,waterlogged=false]
+minecraft:spruce_fence
+minecraft:spruce_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+minecraft:spruce_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+0x11 1x8 0x2 1x8 0x2 1x8 0x2 1x8 0x2 1x8 0x2 1x8 0x2 1x8 0x22 2 3x6 2 0x2 4 5 6x3 7 8 4 0x2 4 9 6x3 10 6 4 0x2 4 5 6x5 11 0x2 4 9
+6x3 7 6 4 0x2 4 5 6x4 12 4 0x2 2 3x6 2 0x22 2 13 3x2 13 3x2 2 0x2 14 6x4 15 6 14 0x2 4 6x6 4 0x2 4 6x6 16 0x2 14 6x4 15 6
+14 0x2 4 6x6 4 9 0 2 13 3x2 13 3x2 2 0x22 2 3x6 2 0x2 4 6x6 4 0x2 4 6x6 4 0x2 4 6 17 6x2 17 6 4 0x2 4 6x6 4 0x2 4 6x6
+4 18 0 2 3x6 2 0x22 2 3x6 2 0x2 4 6x6 4 0x2 4 6x6 4 0x2 4 6 18 6x2 18 6 4 0x2 4 6x6 4 0x2 4 6x6 4 19 0 2 3x6 2 0x11
+20x10 0 4 6x6 4 0x2 4 6x6 4 0x2 4 6x6 4 0x2 4 6 18 6x2 18 6 4 0x2 4 6x6 4 0x2 4 6x6 4 0x2 4 6x6 4 0 21x10 0x10 1x10 0 4 6x6
+4 0x2 4 6x6 4 0x2 4 6 18 6x2 18 6 4 0x2 4 6x6 4 0x2 4 6x6 4 0 1x10 0x30 1x10 0 4 6x6 4 0x2 4 6 18 6x2 18 6 4 0x2 4 6x6
+4 0 1x10 0x50 1x10 0 4 6 18 6x2 18 6 4 0 1x10 0x70 1x10 0x40

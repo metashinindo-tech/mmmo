@@ -1,0 +1,19 @@
+{
+  "level": 9,
+  "requires": [
+    "ranch_trouble"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:bison_crystal",
+      "count": 2,
+      "x": 600,
+      "z": -560,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.045,
+  "turn_in": "magnus",
+  "chapter": -1
+}

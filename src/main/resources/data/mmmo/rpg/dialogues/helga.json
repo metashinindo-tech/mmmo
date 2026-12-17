@@ -1,0 +1,211 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_ready:glacie_call"
+      ],
+      "node": "glacie_call_done"
+    },
+    {
+      "when": [
+        "quest_ready:coin_buyer"
+      ],
+      "node": "coin_buyer_done"
+    },
+    {
+      "when": [
+        "quest_ready:climb_route"
+      ],
+      "node": "climb_route_done"
+    },
+    {
+      "when": [
+        "quest_ready:ice_fortress_key"
+      ],
+      "node": "ice_fortress_key_done"
+    },
+    {
+      "when": [
+        "quest_active:coin_buyer"
+      ],
+      "node": "coin_buyer_wait"
+    },
+    {
+      "when": [
+        "quest_active:burned_village"
+      ],
+      "node": "burned_village_wait"
+    },
+    {
+      "when": [
+        "quest_active:ice_fortress_key"
+      ],
+      "node": "ice_fortress_key_wait"
+    },
+    {
+      "when": [
+        "quest_can:coin_buyer"
+      ],
+      "node": "coin_buyer_brief"
+    },
+    {
+      "when": [
+        "quest_can:burned_village"
+      ],
+      "node": "burned_village_brief"
+    },
+    {
+      "when": [
+        "quest_can:ice_fortress_key"
+      ],
+      "node": "ice_fortress_key_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "glacie_call_done": {
+      "text": "dialogue.mmmo.helga.glacie_call_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.helga.glacie_call_done.c0",
+          "do": [
+            "complete:glacie_call"
+          ],
+          "next": "glacie_call_thanks"
+        }
+      ]
+    },
+    "glacie_call_thanks": {
+      "text": "dialogue.mmmo.helga.glacie_call_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.helga.glacie_call_thanks.c0",
+          "next": "coin_buyer_brief"
+        }
+      ]
+    },
+    "coin_buyer_done": {
+      "text": "dialogue.mmmo.helga.coin_buyer_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.helga.coin_buyer_done.c0",
+          "do": [
+            "complete:coin_buyer"
+          ],
+          "next": "coin_buyer_thanks"
+        }
+      ]
+    },
+    "coin_buyer_thanks": {
+      "text": "dialogue.mmmo.helga.coin_buyer_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.helga.coin_buyer_thanks.c0",
+          "next": "burned_village_brief"
+        }
+      ]
+    },
+    "climb_route_done": {
+      "text": "dialogue.mmmo.helga.climb_route_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.helga.climb_route_done.c0",
+          "do": [
+            "complete:climb_route"
+          ],
+          "next": "climb_route_thanks"
+        }
+      ]
+    },
+    "climb_route_thanks": {
+      "text": "dialogue.mmmo.helga.climb_route_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.helga.climb_route_thanks.c0",
+          "next": "ice_fortress_key_brief",
+          "when": [
+            "quest_can:ice_fortress_key"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.helga.climb_route_thanks.c1",
+          "when": [
+            "quest_locked:ice_fortress_key"
+          ]
+        }
+      ]
+    },
+    "ice_fortress_key_done": {
+      "text": "dialogue.mmmo.helga.ice_fortress_key_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.helga.ice_fortress_key_done.c0",
+          "do": [
+            "complete:ice_fortress_key"
+          ],
+          "next": "ice_fortress_key_thanks"
+        }
+      ]
+    },
+    "ice_fortress_key_thanks": {
+      "text": "dialogue.mmmo.helga.ice_fortress_key_thanks"
+    },
+    "coin_buyer_wait": {
+      "text": "dialogue.mmmo.helga.coin_buyer_wait"
+    },
+    "burned_village_wait": {
+      "text": "dialogue.mmmo.helga.burned_village_wait"
+    },
+    "ice_fortress_key_wait": {
+      "text": "dialogue.mmmo.helga.ice_fortress_key_wait"
+    },
+    "coin_buyer_brief": {
+      "text": "dialogue.mmmo.helga.coin_buyer_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.helga.coin_buyer_brief.c0",
+          "do": [
+            "accept:coin_buyer"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.helga.coin_buyer_brief.c1"
+        }
+      ]
+    },
+    "burned_village_brief": {
+      "text": "dialogue.mmmo.helga.burned_village_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.helga.burned_village_brief.c0",
+          "do": [
+            "accept:burned_village"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.helga.burned_village_brief.c1"
+        }
+      ]
+    },
+    "ice_fortress_key_brief": {
+      "text": "dialogue.mmmo.helga.ice_fortress_key_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.helga.ice_fortress_key_brief.c0",
+          "do": [
+            "accept:ice_fortress_key"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.helga.ice_fortress_key_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.helga.idle"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "level": 43,
+  "requires": [
+    "black_coins"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:coin_loach",
+      "count": 5,
+      "x": 1150,
+      "z": -1250,
+      "radius": 60
+    }
+  ],
+  "exp_ratio": 0.024,
+  "turn_in": "mio",
+  "chapter": -1
+}

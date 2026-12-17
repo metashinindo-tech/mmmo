@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/bard_finale",
+  "effect": "job",
+  "spell": "bard_finale",
+  "ultimate": true,
+  "scale": 0.3,
+  "radius": 12,
+  "angle": 360,
+  "knockback": 0,
+  "color": 16769162,
+  "duration": 300
+}

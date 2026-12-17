@@ -1,0 +1,31 @@
+7 9 7 -37 0 -38
+23
+minecraft:smooth_sandstone
+minecraft:acacia_planks
+minecraft:calcite
+minecraft:ladder[facing=east,waterlogged=false]
+minecraft:air
+minecraft:barrel[facing=up,open=false]
+minecraft:packed_mud
+handcrafted:acacia_shelf[facing=east,shape=single,type=1]
+minecraft:diorite
+minecraft:jungle_door[facing=east,half=lower,hinge=left,open=false,powered=false]
+handcrafted:acacia_shelf[facing=north,shape=single,type=1]
+handcrafted:acacia_cupboard[facing=north,type=1]
+minecraft:brown_stained_glass
+minecraft:jungle_door[facing=east,half=upper,hinge=left,open=false,powered=false]
+minecraft:blue_glazed_terracotta[facing=north]
+minecraft:light_blue_glazed_terracotta[facing=north]
+minecraft:jungle_log[axis=x]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:chiseled_sandstone
+minecraft:spruce_slab[type=bottom,waterlogged=false]
+minecraft:mud_bricks
+minecraft:spruce_fence[east=false,north=false,south=false,waterlogged=false,west=false]
+minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]
+0 1x4 0x2 1 2x4 1 0 1 2x4 1 0 1 2x4 1 0 1 2x4 1 0 1 2x4 1 0x2 1x4 0x3 3x4 0x2 3 4 5x2 6 7 0 7 8 5x2 6 9 0 3
+8 5x3 10 0 3 5x3 6 7 0 7 11x2 12 11 7 0x2 9 3 7x2 0x3 13 7x2 13 0x2 13 4 5x3 13 0 3 5x4 3 0 7 5x4 14 0 13 5x4 13 0
+7 5x4 7 0x2 13 7 9 13 0x3 15 16 15 16 0x2 15 4 5x3 16 0 16 5x4 15 17 15 5x2 18 5 19 20 16 5x4 15 0 15 5x4 16 0x2 15 16 15
+16 0x3 21x4 0x2 21 4 1x3 21 0 21 1x4 21 0 21 1x4 21 0 21 1x4 21 0 21 1x4 21 0x2 21x4 0x3 1x4 0x2 1 5 0x3 1 0 1 0x2 22 0 1 0
+1 0x4 1 0 1 22 0 22 0 1 0 1 0x4 1 0x2 1x4 0x4 1 0 1 0x9 1 0x2 22 0 1 0x8 1 22 0 22 0 1 0x10 1 0 1 0x19 22 0x11
+22 0 22 0x34 23 0x4 23x3 0x4 23x3 0x17

@@ -1,0 +1,164 @@
+{
+  "spots": [
+    {
+      "x": -150,
+      "z": 180
+    },
+    {
+      "x": 150,
+      "z": 100
+    },
+    {
+      "x": -320,
+      "z": -120
+    },
+    {
+      "x": 320,
+      "z": -220
+    },
+    {
+      "x": 40,
+      "z": -170
+    },
+    {
+      "x": -80,
+      "z": 520
+    }
+  ],
+  "count": 6,
+  "items": [
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 8,
+        "skill": "sword_lunge"
+      },
+      "weight": 2
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 8,
+        "skill": "sword_rising"
+      },
+      "weight": 2
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 8,
+        "skill": "sword_wave"
+      },
+      "weight": 2
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 8,
+        "skill": "sword_whirl"
+      },
+      "weight": 2
+    },
+    {
+      "goods": {
+        "item": "mmmo:card_pack",
+        "level": 6
+      },
+      "weight": 3
+    },
+    {
+      "goods": {
+        "item": "mmmo:wisp_ember",
+        "level": 13
+      },
+      "weight": 2
+    },
+    {
+      "goods": {
+        "item": "mmmo:glow_moss",
+        "level": 12
+      },
+      "weight": 2
+    },
+    {
+      "goods": {
+        "item": "mmmo:spirit_seed",
+        "level": 15
+      },
+      "weight": 2
+    },
+    {
+      "goods": {
+        "item": "mmmo:gale_core",
+        "level": 15
+      },
+      "weight": 2
+    },
+    {
+      "goods": {
+        "item": "mmmo:ring",
+        "level": 8
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:necklace",
+        "level": 8
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:bracelet",
+        "level": 8
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:ring",
+        "level": 10
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:necklace",
+        "level": 10
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:bracelet",
+        "level": 10
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 8,
+        "skill": "rare_09"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 6,
+        "skill": "rare_20"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 9,
+        "skill": "rare_28"
+      },
+      "weight": 1
+    }
+  ]
+}

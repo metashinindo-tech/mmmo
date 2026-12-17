@@ -1,0 +1,37 @@
+{
+  "cap": 8,
+  "entries": [
+    {
+      "mob": "mmmo:frost_wolf",
+      "weight": 3,
+      "level_min": 32,
+      "level_max": 33,
+      "group_min": 2,
+      "group_max": 3
+    },
+    {
+      "mob": "mmmo:snow_leopard",
+      "weight": 2,
+      "level_min": 32,
+      "level_max": 33,
+      "group_min": 1,
+      "group_max": 1
+    },
+    {
+      "mob": "mmmo:ice_ibex",
+      "weight": 2,
+      "level_min": 32,
+      "level_max": 33,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:griffon",
+      "weight": 1,
+      "level_min": 33,
+      "level_max": 33,
+      "group_min": 1,
+      "group_max": 1
+    }
+  ]
+}

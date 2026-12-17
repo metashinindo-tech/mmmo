@@ -1,0 +1,523 @@
+{
+  "x": -1735,
+  "z": -3921,
+  "radius": 61,
+  "entries": [
+    {
+      "item": "mmmo:sword",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:ring",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:necklace",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:bracelet",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "uncommon",
+      "affixes": [
+        "xp_bonus"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "uncommon",
+      "affixes": [
+        "xp_bonus"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "uncommon",
+      "affixes": [
+        "xp_bonus"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "uncommon",
+      "affixes": [
+        "xp_bonus"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "uncommon",
+      "affixes": [
+        "xp_bonus"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "uncommon",
+      "affixes": [
+        "xp_bonus"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "uncommon",
+      "affixes": [
+        "xp_bonus"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "uncommon",
+      "affixes": [
+        "xp_bonus"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "uncommon",
+      "affixes": [
+        "xp_bonus"
+      ]
+    },
+    {
+      "item": "mmmo:ring",
+      "rarity": "uncommon",
+      "affixes": [
+        "xp_bonus"
+      ]
+    },
+    {
+      "item": "mmmo:necklace",
+      "rarity": "uncommon",
+      "affixes": [
+        "xp_bonus"
+      ]
+    },
+    {
+      "item": "mmmo:bracelet",
+      "rarity": "uncommon",
+      "affixes": [
+        "xp_bonus"
+      ]
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "rare",
+      "affixes": [
+        "xp_bonus",
+        "int"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "rare",
+      "affixes": [
+        "xp_bonus",
+        "int"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "rare",
+      "affixes": [
+        "xp_bonus",
+        "int"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "rare",
+      "affixes": [
+        "xp_bonus",
+        "int"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "rare",
+      "affixes": [
+        "xp_bonus",
+        "int"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "rare",
+      "affixes": [
+        "xp_bonus",
+        "int"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "rare",
+      "affixes": [
+        "xp_bonus",
+        "int"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "rare",
+      "affixes": [
+        "xp_bonus",
+        "int"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "rare",
+      "affixes": [
+        "xp_bonus",
+        "int"
+      ]
+    },
+    {
+      "item": "mmmo:ring",
+      "rarity": "rare",
+      "affixes": [
+        "xp_bonus",
+        "int"
+      ]
+    },
+    {
+      "item": "mmmo:necklace",
+      "rarity": "rare",
+      "affixes": [
+        "xp_bonus",
+        "int"
+      ]
+    },
+    {
+      "item": "mmmo:bracelet",
+      "rarity": "rare",
+      "affixes": [
+        "xp_bonus",
+        "int"
+      ]
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "epic",
+      "affixes": [
+        "xp_bonus",
+        "int",
+        "spell_raw",
+        "max_mana"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "epic",
+      "affixes": [
+        "xp_bonus",
+        "int",
+        "spell_raw",
+        "max_mana"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "epic",
+      "affixes": [
+        "xp_bonus",
+        "int",
+        "spell_raw",
+        "max_mana"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "epic",
+      "affixes": [
+        "xp_bonus",
+        "int",
+        "spell_raw",
+        "max_mana"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "epic",
+      "affixes": [
+        "xp_bonus",
+        "int",
+        "spell_raw",
+        "max_mana"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "epic",
+      "affixes": [
+        "xp_bonus",
+        "int",
+        "spell_raw",
+        "max_mana"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "epic",
+      "affixes": [
+        "xp_bonus",
+        "int",
+        "spell_raw",
+        "max_mana"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "epic",
+      "affixes": [
+        "xp_bonus",
+        "int",
+        "spell_raw",
+        "max_mana"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "epic",
+      "affixes": [
+        "xp_bonus",
+        "int",
+        "spell_raw",
+        "max_mana"
+      ]
+    },
+    {
+      "item": "mmmo:ring",
+      "rarity": "epic",
+      "affixes": [
+        "xp_bonus",
+        "int",
+        "spell_raw",
+        "max_mana"
+      ]
+    },
+    {
+      "item": "mmmo:necklace",
+      "rarity": "epic",
+      "affixes": [
+        "xp_bonus",
+        "int",
+        "spell_raw",
+        "max_mana"
+      ]
+    },
+    {
+      "item": "mmmo:bracelet",
+      "rarity": "epic",
+      "affixes": [
+        "xp_bonus",
+        "int",
+        "spell_raw",
+        "max_mana"
+      ]
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "legend",
+      "affixes": [
+        "xp_bonus",
+        "int",
+        "spell_raw",
+        "max_mana",
+        "max_hp"
+      ],
+      "negative": [
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "legend",
+      "affixes": [
+        "xp_bonus",
+        "int",
+        "spell_raw",
+        "max_mana",
+        "max_hp"
+      ],
+      "negative": [
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "legend",
+      "affixes": [
+        "xp_bonus",
+        "int",
+        "spell_raw",
+        "max_mana",
+        "max_hp"
+      ],
+      "negative": [
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "legend",
+      "affixes": [
+        "xp_bonus",
+        "int",
+        "spell_raw",
+        "max_mana",
+        "max_hp"
+      ],
+      "negative": [
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "legend",
+      "affixes": [
+        "xp_bonus",
+        "int",
+        "spell_raw",
+        "max_mana",
+        "max_hp"
+      ],
+      "negative": [
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "legend",
+      "affixes": [
+        "xp_bonus",
+        "int",
+        "spell_raw",
+        "max_mana",
+        "max_hp"
+      ],
+      "negative": [
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "legend",
+      "affixes": [
+        "xp_bonus",
+        "int",
+        "spell_raw",
+        "max_mana",
+        "max_hp"
+      ],
+      "negative": [
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "legend",
+      "affixes": [
+        "xp_bonus",
+        "int",
+        "spell_raw",
+        "max_mana",
+        "max_hp"
+      ],
+      "negative": [
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "legend",
+      "affixes": [
+        "xp_bonus",
+        "int",
+        "spell_raw",
+        "max_mana",
+        "max_hp"
+      ],
+      "negative": [
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:ring",
+      "rarity": "legend",
+      "affixes": [
+        "xp_bonus",
+        "int",
+        "spell_raw",
+        "max_mana",
+        "max_hp"
+      ],
+      "negative": [
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:necklace",
+      "rarity": "legend",
+      "affixes": [
+        "xp_bonus",
+        "int",
+        "spell_raw",
+        "max_mana",
+        "max_hp"
+      ],
+      "negative": [
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:bracelet",
+      "rarity": "legend",
+      "affixes": [
+        "xp_bonus",
+        "int",
+        "spell_raw",
+        "max_mana",
+        "max_hp"
+      ],
+      "negative": [
+        "max_hp"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+10 11 9 -38 0 22
+31
+minecraft:cut_sandstone
+minecraft:smooth_sandstone
+minecraft:water
+minecraft:acacia_planks
+minecraft:calcite
+minecraft:smooth_sandstone_slab[type=bottom,waterlogged=false]
+minecraft:potted_cactus
+minecraft:jungle_door[facing=north,half=lower,hinge=left,open=false,powered=false]
+minecraft:barrel[facing=up,open=false]
+minecraft:air
+minecraft:composter[level=0]
+minecraft:ladder[facing=north,waterlogged=false]
+handcrafted:oven[facing=north,lit=false]
+handcrafted:acacia_counter[counter=smooth_stone,facing=north,type=1]
+handcrafted:acacia_cupboard[facing=north,type=1]
+minecraft:brown_stained_glass
+minecraft:jungle_door[facing=north,half=upper,hinge=left,open=false,powered=false]
+handcrafted:kitchen_hood[facing=north]
+handcrafted:berry_jam_jar[facing=north,jars=2]
+handcrafted:white_cup[facing=north,pieces=2,waterlogged=false]
+minecraft:lantern[hanging=false,waterlogged=false]
+minecraft:spruce_slab[type=bottom,waterlogged=false]
+minecraft:chiseled_sandstone
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:polished_granite
+minecraft:spruce_planks
+minecraft:bookshelf
+minecraft:red_carpet
+minecraft:lectern[facing=south,has_book=false,powered=false]
+minecraft:light_blue_glazed_terracotta[facing=north]
+minecraft:blue_glazed_terracotta[facing=north]
+1x11 2x8 1x2 2x5 3x3 1 2x11 4x8 2x2 4x8 2x2 4x8 2x2 4x8 2x14 0x3 2x2 1x2 5 6 0x7 2x2 7 0x7 5 2 5x2 2 8 2x3 5 2 5 9 10x7 2 5 11 10x7 5
+2 10x8 2x2 12 13 14x2 9 15 10x2 2x4 5x2 2x5 1x3 0x3 1x5 0x8 1x2 0x8 1 2 16 2 5 17 2x2 16 5 2 16 10x8 16 1 10x8 5 2 10x8 5 16 12 18
+19 20 10x4 16 2 16 2 5 16 2x2 16 2x2 21 0 2 0x3 21 0 2 0x11 2 0x3 22 0x4 2x2 1 2x2 23 2x3 5 2 5 10x8 2x2 10x8 2 5 10x2 24 10x3
+24 10 2x2 12 10x7 2x4 5x2 2 5 2 5 2 0x30 25x11 26x8 25x2 26x8 25x2 26x8 25x2 12 26x7 25x11 0x30 2x6 5 2x3 1 27 10x6 27 5 2 27 28x2 29 28x3 27 2 5
+10 28x6 27 5 2 12 10x6 27 2x5 1 2x3 1 2 0x30 2 16 2x2 16 2x2 16 2x2 16 10x8 16 5 10x8 2x2 10x8 2 16 12 10x7 16 2 16 2 1 16 5x2 16
+5 2 0x30 30 31 30 31 30 31 30 31 30 31x2 10x8 30x2 10x8 31x2 10x2 24 10x3 24 10 30x2 12 10x7 31x2 30 31 30 31 30 31 30 31 30 0x30 25x11 2x8 25x2 2x8
+25x2 2x8 25x2 12 2x7 25x11 0x30 2x11 0x8 2x2 0x8 2x2 0x8 2x2 10 0x7 2x11 0x30 2 0 2 0 2 0 2 0 2x2 0x10 2 0x8 2 0x10 2 0x8 2x2 0 2 0 2 0
+2 0 2x2

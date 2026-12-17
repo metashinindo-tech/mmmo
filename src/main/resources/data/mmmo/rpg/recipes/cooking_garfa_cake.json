@@ -1,0 +1,11 @@
+{
+  "line": "cooking",
+  "result": "mmmo:garfa_cake",
+  "kind": "meal",
+  "group": "herb",
+  "count": 2,
+  "exp": 12,
+  "buff": "mana",
+  "unlock": "recipe_garfa",
+  "nutrition": "grain"
+}

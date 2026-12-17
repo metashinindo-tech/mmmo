@@ -1,0 +1,12 @@
+{
+  "line": "cooking",
+  "result": "mmmo:glacie_meal_meat",
+  "kind": "meal",
+  "group": "meat",
+  "count": 1,
+  "exp": 12,
+  "buff": "hp",
+  "nutrition": "protein",
+  "material": "mmmo:mountain_meat",
+  "book": true
+}

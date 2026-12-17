@@ -1,0 +1,18 @@
+{
+  "base": "warrior",
+  "advance_level": 30,
+  "trial": "trial_heavy_lancer",
+  "skills": [
+    "lancer_charge",
+    "lancer_brace",
+    "lancer_stake"
+  ],
+  "ultimate": "lancer_ultimate",
+  "stats": {
+    "hp": 0.15,
+    "reduction": 0.08,
+    "attack": 0.0,
+    "speed": -0.2
+  },
+  "trait": "heavy_lancer"
+}

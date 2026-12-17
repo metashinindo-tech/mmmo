@@ -1,0 +1,10 @@
+{
+  "line": "smith",
+  "result": "mmmo:elda_helm",
+  "kind": "gear",
+  "group": "metal",
+  "count": 2,
+  "exp": 14,
+  "material": "mmmo:sylvan_ore",
+  "book": true
+}

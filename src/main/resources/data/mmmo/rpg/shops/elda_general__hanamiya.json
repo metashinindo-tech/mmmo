@@ -1,0 +1,35 @@
+{
+  "items": [
+    {
+      "item": "mmmo:passive_book",
+      "level": 13,
+      "skill": "normal_16"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 12,
+      "skill": "smoke_bomb"
+    },
+    {
+      "item": "mmmo:passive_book",
+      "level": 13,
+      "skill": "normal_17"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 12,
+      "skill": "war_cry"
+    },
+    {
+      "item": "mmmo:card_pack",
+      "level": 15
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 12
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

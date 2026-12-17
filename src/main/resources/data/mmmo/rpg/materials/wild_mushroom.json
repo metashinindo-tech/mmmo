@@ -1,0 +1,7 @@
+{
+  "item": "mmmo:wild_mushroom",
+  "role": "main",
+  "group": "mushroom",
+  "level_min": 10,
+  "level_max": 20
+}

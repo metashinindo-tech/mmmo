@@ -1,0 +1,246 @@
+{
+ "version": 1,
+ "ground": "garfa_ground",
+ "buildings": [
+  {
+   "id": "house_0",
+   "stamp": "garfa_house_0",
+   "kind": "house",
+   "box": [
+    -34,
+    -14,
+    -28,
+    -8
+   ],
+   "top": 6,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -28,
+     -11,
+     -27,
+     -11
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -33,
+     -13,
+     -29,
+     -9,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4
+  },
+  {
+   "id": "house_1",
+   "stamp": "garfa_house_1",
+   "kind": "house",
+   "box": [
+    28,
+    -14,
+    34,
+    -8
+   ],
+   "top": 6,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     28,
+     -11,
+     27,
+     -11
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     29,
+     -13,
+     33,
+     -9,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4
+  },
+  {
+   "id": "house_2",
+   "stamp": "garfa_house_2",
+   "kind": "house",
+   "box": [
+    -24,
+    20,
+    -18,
+    26
+   ],
+   "top": 10,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -18,
+     23,
+     -17,
+     23
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "workshop",
+     -23,
+     21,
+     -19,
+     25,
+     1
+    ],
+    [
+     "bedroom",
+     -23,
+     21,
+     -19,
+     25,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "house_3",
+   "stamp": "garfa_house_3",
+   "kind": "house",
+   "box": [
+    18,
+    20,
+    24,
+    26
+   ],
+   "top": 10,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     18,
+     23,
+     17,
+     23
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     19,
+     21,
+     23,
+     25,
+     1
+    ],
+    [
+     "bedroom",
+     19,
+     21,
+     23,
+     25,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "house_4",
+   "stamp": "garfa_house_4",
+   "kind": "house",
+   "box": [
+    -6,
+    31,
+    0,
+    36
+   ],
+   "top": 6,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -3,
+     31,
+     -3,
+     30
+    ]
+   ],
+   "spots": {
+    "yusuf": [
+     -3,
+     1,
+     34,
+     180.0
+    ]
+   },
+   "rooms": [
+    [
+     "kitchen",
+     -5,
+     32,
+     -1,
+     35,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4
+  },
+  {
+   "id": "house_5",
+   "stamp": "garfa_house_5",
+   "kind": "facility",
+   "box": [
+    6,
+    31,
+    12,
+    36
+   ],
+   "top": 6,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     9,
+     31,
+     9,
+     30
+    ]
+   ],
+   "spots": {
+    "mina": [
+     8,
+     1,
+     34,
+     180.0
+    ]
+   },
+   "rooms": [
+    [
+     "shop",
+     7,
+     32,
+     11,
+     35,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4
+  }
+ ]
+}

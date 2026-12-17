@@ -1,0 +1,17 @@
+{
+  "weapon": "mmmo:spear",
+  "hp_scale": 1.0,
+  "mana": 100,
+  "mana_per_level": 2,
+  "crit_chance": 0.05,
+  "crit_damage": 1.5,
+  "skills": [
+    "spear_pierce",
+    "spear_sweep"
+  ],
+  "ultimate": "spear_ultimate",
+  "exclusive": [
+    "war_cry",
+    "spear_vault"
+  ]
+}

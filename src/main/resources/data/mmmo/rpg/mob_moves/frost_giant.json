@@ -1,0 +1,12 @@
+{
+  "club": {
+    "windup": 16,
+    "active": 4,
+    "recover": 18
+  },
+  "quake": {
+    "windup": 24,
+    "active": 4,
+    "recover": 26
+  }
+}

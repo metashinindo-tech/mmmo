@@ -1,0 +1,17 @@
+{
+  "tier": "rare",
+  "level": 38,
+  "effects": [
+    {
+      "type": "special",
+      "key": "mana_shield",
+      "value": 0.3
+    },
+    {
+      "type": "stat",
+      "key": "mana_regen",
+      "value": -0.3
+    }
+  ],
+  "quest": "isholt_apes"
+}

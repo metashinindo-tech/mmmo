@@ -1,0 +1,47 @@
+10 11 9 27 0 22
+37
+minecraft:cut_sandstone
+minecraft:smooth_sandstone
+minecraft:water
+minecraft:sandstone
+minecraft:acacia_planks
+minecraft:calcite
+minecraft:smooth_sandstone_slab[type=bottom,waterlogged=false]
+minecraft:flowering_azalea_leaves[distance=1,persistent=true,waterlogged=false]
+minecraft:jungle_door[facing=north,half=lower,hinge=left,open=false,powered=false]
+minecraft:end_stone_bricks
+handcrafted:spruce_couch[color=yellow,facing=east,shape=single,waterlogged=false]
+minecraft:air
+minecraft:bookshelf
+handcrafted:spruce_side_table[color=none,facing=east,waterlogged=false]
+minecraft:green_carpet
+handcrafted:spruce_shelf[facing=west,shape=single,type=1]
+minecraft:ladder[facing=north,waterlogged=false]
+minecraft:brown_stained_glass
+minecraft:jungle_door[facing=north,half=upper,hinge=left,open=false,powered=false]
+minecraft:lantern[hanging=false,waterlogged=false]
+minecraft:spruce_slab[type=bottom,waterlogged=false]
+minecraft:chiseled_sandstone
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:polished_granite
+minecraft:spruce_planks
+handcrafted:spruce_cupboard[facing=south,type=1]
+handcrafted:spruce_drawer[facing=south,shape=single,type=1]
+handcrafted:spruce_desk[color=none,facing=south,waterlogged=false]
+minecraft:white_carpet
+handcrafted:spruce_chair[color=none,facing=north,waterlogged=false]
+handcrafted:spruce_fancy_bed[color=blue,facing=south,occupied=false,part=foot,shape=single]
+handcrafted:spruce_fancy_bed[color=blue,facing=south,occupied=false,part=head,shape=single]
+handcrafted:spruce_nightstand[color=none,facing=north,waterlogged=false]
+handcrafted:stackable_book[books=2,facing=south,seed=36]
+minecraft:yellow_candle[candles=1,lit=true,waterlogged=false]
+minecraft:blue_glazed_terracotta[facing=north]
+minecraft:light_blue_glazed_terracotta[facing=north]
+1x11 2x8 1x2 2x5 3x3 1 4x11 5x8 4x2 5x8 4x2 5x8 4x2 5x8 4x11 2 6x2 0x3 2x2 6 2x2 7 0x7 2x2 8 0x7 2 4 6x2 2 9 2x3 6 4 10 11 12x6 13 6x2 14
+15x2 12 15x3 13 2 10 12 15x6 16 10 2 17 12x7 6 4 6 2 10 2x2 6 2x2 4 1x3 0x3 1x5 0x8 1x2 0x8 1 4 18 2x2 19 2x2 18 6 4 18 12x8 18
+2 12x8 2 10 12x8 6 18 17 12x7 18 4 18 2x2 18 2 6 18 2 4 20 0 2 0x3 20 0 2 0x11 2 0x3 21 0x4 2 4 2x3 22 2 6 10x2 4 6
+12x8 10 2 12x8 10x2 12x2 23 12x3 23 12 6 2 17 12x7 2 4 2 6x2 2x5 4 0x30 24x11 25x8 24x2 25x8 24x2 25x8 24x2 17 25x7 24x11 0x30 4 2x3 6 2x4 4 2 26 27
+12 28 12x4 2x2 12 29x2 30 29x3 12 10x2 12 29x2 31 29x2 31 12 2x2 17 12x2 32 33 12 32 33 2 4 10 6 2 10 2x3 6 4 0x30 4 18 2x2 18 10 2
+18 6 4 18 12x3 34 12x4 18 2 12x8 2x2 12x8 6 18 17 12x3 35 12x2 35 18 4 18 2x2 18 2x2 18 6 4 0x30 36 37 36 37 36 37 36 37 36 37x2 12x8
+36x2 12x8 37x2 12x2 23 12x3 23 12 36x2 17 12x7 37x2 36 37 36 37 36 37 36 37 36 0x30 24x11 2x8 24x2 2x8 24x2 2x8 24x2 17 2x7 24x11 0x30 1x11 0x8 1x2 0x8 1x2 0x8 1x2
+12 0x7 1x11 0x30 4 0 4 0 4 0 4 0 4x2 0x10 4 0x8 4 0x10 4 0x8 4x2 0 4 0 4 0 4 0 4x2

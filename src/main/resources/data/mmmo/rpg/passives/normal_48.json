@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 39,
+  "effects": [
+    {
+      "type": "kill",
+      "key": "hp",
+      "value": 0.02
+    }
+  ]
+}

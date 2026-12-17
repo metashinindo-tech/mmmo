@@ -1,0 +1,12 @@
+{
+  "bite": {
+    "windup": 16,
+    "active": 4,
+    "recover": 18
+  },
+  "lunge": {
+    "windup": 18,
+    "active": 12,
+    "recover": 22
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/desaria_cast",
+  "effect": "rare",
+  "mana": 25,
+  "cooldown": 900,
+  "scale": 1.0,
+  "radius": 4,
+  "angle": 360,
+  "knockback": 0.8,
+  "color": 16756800,
+  "spell": "seven_roll"
+}

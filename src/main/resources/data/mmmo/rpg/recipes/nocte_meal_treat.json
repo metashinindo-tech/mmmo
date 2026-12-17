@@ -1,0 +1,12 @@
+{
+  "line": "cooking",
+  "result": "mmmo:nocte_meal_treat",
+  "kind": "meal",
+  "group": "herb",
+  "count": 2,
+  "exp": 12,
+  "buff": "evasion",
+  "nutrition": "treat",
+  "material": "mmmo:marsh_herb",
+  "book": true
+}

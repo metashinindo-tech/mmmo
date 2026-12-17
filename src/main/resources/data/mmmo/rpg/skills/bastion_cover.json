@@ -1,0 +1,13 @@
+{
+  "motion": "biped/skill/bastion_cover",
+  "effect": "job",
+  "spell": "bastion_cover",
+  "mana": 20,
+  "cooldown": 400,
+  "scale": 0,
+  "radius": 0,
+  "angle": 360,
+  "knockback": 0,
+  "color": 12109272,
+  "duration": 100
+}

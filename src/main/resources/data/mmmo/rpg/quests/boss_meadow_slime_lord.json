@@ -1,0 +1,23 @@
+{
+  "level": 4,
+  "requires": [],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:meadow_slime_lord",
+      "count": 1,
+      "x": -300,
+      "z": 380,
+      "radius": 80
+    }
+  ],
+  "exp_ratio": 0.35,
+  "turn_in": "rina",
+  "chapter": -1,
+  "items": [
+    "mmmo:card_pack",
+    "mmmo:enhance_stone",
+    "mmmo:enhance_stone",
+    "mmmo:enhance_stone"
+  ]
+}

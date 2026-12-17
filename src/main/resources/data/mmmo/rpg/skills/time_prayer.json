@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/time_prayer",
+  "effect": "job",
+  "spell": "time_prayer",
+  "mana": 30,
+  "cooldown": 1200,
+  "scale": 1.0,
+  "radius": 12,
+  "angle": 360,
+  "knockback": 0,
+  "color": 13154559
+}

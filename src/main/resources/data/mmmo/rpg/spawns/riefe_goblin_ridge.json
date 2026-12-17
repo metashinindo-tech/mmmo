@@ -1,0 +1,37 @@
+{
+  "cap": 8,
+  "entries": [
+    {
+      "mob": "mmmo:goblin",
+      "weight": 4,
+      "level_min": 7,
+      "level_max": 9,
+      "group_min": 2,
+      "group_max": 3
+    },
+    {
+      "mob": "mmmo:horned_boar",
+      "weight": 1,
+      "level_min": 7,
+      "level_max": 8,
+      "group_min": 1,
+      "group_max": 1
+    },
+    {
+      "mob": "mmmo:goblin_warlord",
+      "weight": 1,
+      "level_min": 8,
+      "level_max": 9,
+      "group_min": 1,
+      "group_max": 1
+    },
+    {
+      "mob": "mmmo:chest_mimic",
+      "weight": 1,
+      "level_min": 9,
+      "level_max": 9,
+      "group_min": 1,
+      "group_max": 1
+    }
+  ]
+}

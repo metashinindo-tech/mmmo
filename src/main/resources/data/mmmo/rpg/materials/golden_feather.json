@@ -1,0 +1,17 @@
+{
+  "item": "mmmo:golden_feather",
+  "role": "supplement",
+  "affix": "agi",
+  "buff": "speed",
+  "affixes": {
+    "loot_bonus": 0.408,
+    "agi": 0.255,
+    "max_hp": -0.255
+  },
+  "level": 1,
+  "stars": 1,
+  "crafts": [
+    "accessory"
+  ],
+  "wear": 0.063
+}

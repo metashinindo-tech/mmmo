@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.ivo.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.ivo.idle.c0",
+          "do": [
+            "exchange:overgrown_temple:open"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.ivo.idle.c1"
+        }
+      ]
+    }
+  }
+}

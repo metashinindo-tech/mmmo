@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:milfen_tusks"
+      ],
+      "node": "milfen_tusks_wait"
+    },
+    {
+      "when": [
+        "quest_can:milfen_tusks"
+      ],
+      "node": "milfen_tusks_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "milfen_tusks_wait": {
+      "text": "dialogue.mmmo.ines.milfen_tusks_wait"
+    },
+    "milfen_tusks_brief": {
+      "text": "dialogue.mmmo.ines.milfen_tusks_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.ines.milfen_tusks_brief.c0",
+          "do": [
+            "accept:milfen_tusks"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.ines.milfen_tusks_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.ines.idle"
+    }
+  }
+}

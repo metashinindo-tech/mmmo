@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.hanna.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.hanna.idle.c0",
+          "do": [
+            "inn:hanna"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.hanna.idle.c1",
+          "when": [
+            "quest_done:secret_inn_regular"
+          ],
+          "do": [
+            "shop:secret_inn"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.hanna.idle.c2",
+          "when": [
+            "quest_done:secret_card_shark"
+          ],
+          "do": [
+            "shop:secret_gambler"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.hanna.idle.c3"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "level": 48,
+  "requires": [
+    "peat_dead"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:puppet_string",
+      "count": 4,
+      "x": 1600,
+      "z": -2400,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.03,
+  "turn_in": "gensai",
+  "chapter": -1
+}

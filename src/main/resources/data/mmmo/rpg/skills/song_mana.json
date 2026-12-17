@@ -1,0 +1,13 @@
+{
+  "motion": "biped/skill/desaria_cast",
+  "effect": "support",
+  "mana": 10,
+  "cooldown": 600,
+  "scale": 1.0,
+  "radius": 8,
+  "angle": 360,
+  "knockback": 0,
+  "color": 8038655,
+  "duration": 200,
+  "spell": "song_mana"
+}

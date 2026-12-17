@@ -1,0 +1,52 @@
+{
+  "bite": {
+    "windup": 15,
+    "active": 4,
+    "recover": 17
+  },
+  "sweep": {
+    "windup": 20,
+    "active": 5,
+    "recover": 20
+  },
+  "swing": {
+    "windup": 27,
+    "active": 14,
+    "recover": 32
+  },
+  "strings": {
+    "windup": 20,
+    "active": 4,
+    "recover": 17
+  },
+  "puppet": {
+    "windup": 29,
+    "active": 12,
+    "recover": 24
+  },
+  "web": {
+    "windup": 20,
+    "active": 6,
+    "recover": 17
+  },
+  "dolls": {
+    "windup": 24,
+    "active": 10,
+    "recover": 22
+  },
+  "guard": {
+    "windup": 7,
+    "active": 60,
+    "recover": 10
+  },
+  "curtain": {
+    "windup": 34,
+    "active": 10,
+    "recover": 32
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 12
+  }
+}

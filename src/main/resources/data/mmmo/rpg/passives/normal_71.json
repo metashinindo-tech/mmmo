@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 22,
+  "effects": [
+    {
+      "type": "special",
+      "key": "rest_mana",
+      "value": 0.02
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "line": "cooking",
+  "result": "mmmo:calm_meal_herb",
+  "kind": "meal",
+  "group": "herb",
+  "count": 2,
+  "exp": 12,
+  "buff": "reduction",
+  "nutrition": "produce",
+  "material": "mmmo:desert_herb",
+  "book": true
+}

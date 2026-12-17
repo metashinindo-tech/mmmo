@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.solveig.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.solveig.idle.c0",
+          "do": [
+            "shop:glacion_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.solveig.idle.c1"
+        }
+      ]
+    }
+  }
+}

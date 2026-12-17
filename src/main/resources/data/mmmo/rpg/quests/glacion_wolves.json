@@ -1,0 +1,19 @@
+{
+  "level": 30,
+  "requires": [
+    "glacie_call"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:frost_wolf",
+      "count": 6,
+      "x": 500,
+      "z": -3350,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.035,
+  "turn_in": "astrid",
+  "chapter": -1
+}

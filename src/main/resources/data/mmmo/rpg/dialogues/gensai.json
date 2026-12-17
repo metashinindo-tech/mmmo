@@ -1,0 +1,631 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:hisoka_q1"
+      ],
+      "node": "hisoka_q1_wait"
+    },
+    {
+      "when": [
+        "quest_active:hisoka_q2"
+      ],
+      "node": "hisoka_q2_wait"
+    },
+    {
+      "when": [
+        "quest_active:hisoka_q3"
+      ],
+      "node": "hisoka_q3_wait"
+    },
+    {
+      "when": [
+        "quest_active:hisoka_q4"
+      ],
+      "node": "hisoka_q4_wait"
+    },
+    {
+      "when": [
+        "quest_active:hisoka_q5"
+      ],
+      "node": "hisoka_q5_wait"
+    },
+    {
+      "when": [
+        "quest_active:hisoka_q6"
+      ],
+      "node": "hisoka_q6_wait"
+    },
+    {
+      "when": [
+        "quest_active:hisoka_q7"
+      ],
+      "node": "hisoka_q7_wait"
+    },
+    {
+      "when": [
+        "quest_active:hisoka_q8"
+      ],
+      "node": "hisoka_q8_wait"
+    },
+    {
+      "when": [
+        "quest_active:hermit_strings"
+      ],
+      "node": "hermit_strings_wait"
+    },
+    {
+      "when": [
+        "quest_done:hisoka_q1",
+        "quest_can:hisoka_q2"
+      ],
+      "node": "hisoka_q1_after"
+    },
+    {
+      "when": [
+        "quest_done:hisoka_q2",
+        "quest_can:hisoka_q3"
+      ],
+      "node": "hisoka_q2_after"
+    },
+    {
+      "when": [
+        "quest_done:hisoka_q3",
+        "quest_can:hisoka_q4"
+      ],
+      "node": "hisoka_q3_after"
+    },
+    {
+      "when": [
+        "quest_done:hisoka_q4",
+        "quest_can:hisoka_q5"
+      ],
+      "node": "hisoka_q4_after"
+    },
+    {
+      "when": [
+        "quest_done:hisoka_q5",
+        "quest_can:hisoka_q6"
+      ],
+      "node": "hisoka_q5_after"
+    },
+    {
+      "when": [
+        "quest_done:hisoka_q6",
+        "quest_can:hisoka_q7"
+      ],
+      "node": "hisoka_q6_after"
+    },
+    {
+      "when": [
+        "quest_done:hisoka_q7",
+        "quest_can:hisoka_q8"
+      ],
+      "node": "hisoka_q7_after"
+    },
+    {
+      "when": [
+        "quest_done:hisoka_q8"
+      ],
+      "node": "hisoka_q8_after"
+    },
+    {
+      "when": [
+        "quest_done:hisoka_q7",
+        "quest_none:hisoka_q8"
+      ],
+      "node": "hisoka_q7_after_plain"
+    },
+    {
+      "when": [
+        "quest_done:hisoka_q6",
+        "quest_none:hisoka_q7"
+      ],
+      "node": "hisoka_q6_after_plain"
+    },
+    {
+      "when": [
+        "quest_done:hisoka_q5",
+        "quest_none:hisoka_q6"
+      ],
+      "node": "hisoka_q5_after_plain"
+    },
+    {
+      "when": [
+        "quest_done:hisoka_q4",
+        "quest_none:hisoka_q5"
+      ],
+      "node": "hisoka_q4_after_plain"
+    },
+    {
+      "when": [
+        "quest_done:hisoka_q3",
+        "quest_none:hisoka_q4"
+      ],
+      "node": "hisoka_q3_after_plain"
+    },
+    {
+      "when": [
+        "quest_done:hisoka_q2",
+        "quest_none:hisoka_q3"
+      ],
+      "node": "hisoka_q2_after_plain"
+    },
+    {
+      "when": [
+        "quest_done:hisoka_q1",
+        "quest_none:hisoka_q2"
+      ],
+      "node": "hisoka_q1_after_plain"
+    },
+    {
+      "when": [
+        "quest_can:hisoka_q1"
+      ],
+      "node": "hisoka_q1_brief"
+    },
+    {
+      "when": [
+        "quest_can:hisoka_q2"
+      ],
+      "node": "hisoka_q2_brief"
+    },
+    {
+      "when": [
+        "quest_can:hisoka_q3"
+      ],
+      "node": "hisoka_q3_brief"
+    },
+    {
+      "when": [
+        "quest_can:hisoka_q4"
+      ],
+      "node": "hisoka_q4_brief"
+    },
+    {
+      "when": [
+        "quest_can:hisoka_q5"
+      ],
+      "node": "hisoka_q5_brief"
+    },
+    {
+      "when": [
+        "quest_can:hisoka_q6"
+      ],
+      "node": "hisoka_q6_brief"
+    },
+    {
+      "when": [
+        "quest_can:hisoka_q7"
+      ],
+      "node": "hisoka_q7_brief"
+    },
+    {
+      "when": [
+        "quest_can:hisoka_q8"
+      ],
+      "node": "hisoka_q8_brief"
+    },
+    {
+      "when": [
+        "quest_can:hermit_strings"
+      ],
+      "node": "hermit_strings_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "hisoka_q1_wait": {
+      "text": "dialogue.mmmo.gensai.hisoka_q1_wait"
+    },
+    "hisoka_q2_wait": {
+      "text": "dialogue.mmmo.gensai.hisoka_q2_wait"
+    },
+    "hisoka_q3_wait": {
+      "text": "dialogue.mmmo.gensai.hisoka_q3_wait"
+    },
+    "hisoka_q4_wait": {
+      "text": "dialogue.mmmo.gensai.hisoka_q4_wait"
+    },
+    "hisoka_q5_wait": {
+      "text": "dialogue.mmmo.gensai.hisoka_q5_wait"
+    },
+    "hisoka_q6_wait": {
+      "text": "dialogue.mmmo.gensai.hisoka_q6_wait"
+    },
+    "hisoka_q7_wait": {
+      "text": "dialogue.mmmo.gensai.hisoka_q7_wait"
+    },
+    "hisoka_q8_wait": {
+      "text": "dialogue.mmmo.gensai.hisoka_q8_wait"
+    },
+    "hermit_strings_wait": {
+      "text": "dialogue.mmmo.gensai.hermit_strings_wait"
+    },
+    "hisoka_q1_after": {
+      "text": "dialogue.mmmo.gensai.hisoka_q1_after",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q1_after.c0",
+          "next": "hisoka_q2_brief"
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q1_after.c1",
+          "when": [
+            "quest_can:hermit_strings"
+          ],
+          "next": "hermit_strings_brief"
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q1_after.c2"
+        }
+      ]
+    },
+    "hisoka_q1_after_plain": {
+      "text": "dialogue.mmmo.gensai.hisoka_q1_after_plain",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q1_after_plain.c0",
+          "when": [
+            "quest_can:hermit_strings"
+          ],
+          "next": "hermit_strings_brief"
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q1_after_plain.c1"
+        }
+      ]
+    },
+    "hisoka_q2_after": {
+      "text": "dialogue.mmmo.gensai.hisoka_q2_after",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q2_after.c0",
+          "next": "hisoka_q3_brief"
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q2_after.c1",
+          "when": [
+            "quest_can:hermit_strings"
+          ],
+          "next": "hermit_strings_brief"
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q2_after.c2"
+        }
+      ]
+    },
+    "hisoka_q2_after_plain": {
+      "text": "dialogue.mmmo.gensai.hisoka_q2_after_plain",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q2_after_plain.c0",
+          "when": [
+            "quest_can:hermit_strings"
+          ],
+          "next": "hermit_strings_brief"
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q2_after_plain.c1"
+        }
+      ]
+    },
+    "hisoka_q3_after": {
+      "text": "dialogue.mmmo.gensai.hisoka_q3_after",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q3_after.c0",
+          "next": "hisoka_q4_brief"
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q3_after.c1",
+          "when": [
+            "quest_can:hermit_strings"
+          ],
+          "next": "hermit_strings_brief"
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q3_after.c2"
+        }
+      ]
+    },
+    "hisoka_q3_after_plain": {
+      "text": "dialogue.mmmo.gensai.hisoka_q3_after_plain",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q3_after_plain.c0",
+          "when": [
+            "quest_can:hermit_strings"
+          ],
+          "next": "hermit_strings_brief"
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q3_after_plain.c1"
+        }
+      ]
+    },
+    "hisoka_q4_after": {
+      "text": "dialogue.mmmo.gensai.hisoka_q4_after",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q4_after.c0",
+          "next": "hisoka_q5_brief"
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q4_after.c1",
+          "when": [
+            "quest_can:hermit_strings"
+          ],
+          "next": "hermit_strings_brief"
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q4_after.c2"
+        }
+      ]
+    },
+    "hisoka_q4_after_plain": {
+      "text": "dialogue.mmmo.gensai.hisoka_q4_after_plain",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q4_after_plain.c0",
+          "when": [
+            "quest_can:hermit_strings"
+          ],
+          "next": "hermit_strings_brief"
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q4_after_plain.c1"
+        }
+      ]
+    },
+    "hisoka_q5_after": {
+      "text": "dialogue.mmmo.gensai.hisoka_q5_after",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q5_after.c0",
+          "next": "hisoka_q6_brief"
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q5_after.c1",
+          "when": [
+            "quest_can:hermit_strings"
+          ],
+          "next": "hermit_strings_brief"
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q5_after.c2"
+        }
+      ]
+    },
+    "hisoka_q5_after_plain": {
+      "text": "dialogue.mmmo.gensai.hisoka_q5_after_plain",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q5_after_plain.c0",
+          "when": [
+            "quest_can:hermit_strings"
+          ],
+          "next": "hermit_strings_brief"
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q5_after_plain.c1"
+        }
+      ]
+    },
+    "hisoka_q6_after": {
+      "text": "dialogue.mmmo.gensai.hisoka_q6_after",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q6_after.c0",
+          "next": "hisoka_q7_brief"
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q6_after.c1",
+          "when": [
+            "quest_can:hermit_strings"
+          ],
+          "next": "hermit_strings_brief"
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q6_after.c2"
+        }
+      ]
+    },
+    "hisoka_q6_after_plain": {
+      "text": "dialogue.mmmo.gensai.hisoka_q6_after_plain",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q6_after_plain.c0",
+          "when": [
+            "quest_can:hermit_strings"
+          ],
+          "next": "hermit_strings_brief"
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q6_after_plain.c1"
+        }
+      ]
+    },
+    "hisoka_q7_after": {
+      "text": "dialogue.mmmo.gensai.hisoka_q7_after",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q7_after.c0",
+          "next": "hisoka_q8_brief"
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q7_after.c1",
+          "when": [
+            "quest_can:hermit_strings"
+          ],
+          "next": "hermit_strings_brief"
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q7_after.c2"
+        }
+      ]
+    },
+    "hisoka_q7_after_plain": {
+      "text": "dialogue.mmmo.gensai.hisoka_q7_after_plain",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q7_after_plain.c0",
+          "when": [
+            "quest_can:hermit_strings"
+          ],
+          "next": "hermit_strings_brief"
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q7_after_plain.c1"
+        }
+      ]
+    },
+    "hisoka_q8_after": {
+      "text": "dialogue.mmmo.gensai.hisoka_q8_after",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q8_after.c0",
+          "when": [
+            "quest_can:hermit_strings"
+          ],
+          "next": "hermit_strings_brief"
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q8_after.c1"
+        }
+      ]
+    },
+    "hisoka_q1_brief": {
+      "text": "dialogue.mmmo.gensai.hisoka_q1_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q1_brief.c0",
+          "do": [
+            "accept:hisoka_q1"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q1_brief.c1"
+        }
+      ]
+    },
+    "hisoka_q2_brief": {
+      "text": "dialogue.mmmo.gensai.hisoka_q2_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q2_brief.c0",
+          "do": [
+            "accept:hisoka_q2"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q2_brief.c1"
+        }
+      ]
+    },
+    "hisoka_q3_brief": {
+      "text": "dialogue.mmmo.gensai.hisoka_q3_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q3_brief.c0",
+          "do": [
+            "accept:hisoka_q3"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q3_brief.c1"
+        }
+      ]
+    },
+    "hisoka_q4_brief": {
+      "text": "dialogue.mmmo.gensai.hisoka_q4_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q4_brief.c0",
+          "do": [
+            "accept:hisoka_q4"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q4_brief.c1"
+        }
+      ]
+    },
+    "hisoka_q5_brief": {
+      "text": "dialogue.mmmo.gensai.hisoka_q5_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q5_brief.c0",
+          "do": [
+            "accept:hisoka_q5"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q5_brief.c1"
+        }
+      ]
+    },
+    "hisoka_q6_brief": {
+      "text": "dialogue.mmmo.gensai.hisoka_q6_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q6_brief.c0",
+          "do": [
+            "accept:hisoka_q6"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q6_brief.c1"
+        }
+      ]
+    },
+    "hisoka_q7_brief": {
+      "text": "dialogue.mmmo.gensai.hisoka_q7_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q7_brief.c0",
+          "do": [
+            "accept:hisoka_q7"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q7_brief.c1"
+        }
+      ]
+    },
+    "hisoka_q8_brief": {
+      "text": "dialogue.mmmo.gensai.hisoka_q8_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q8_brief.c0",
+          "do": [
+            "accept:hisoka_q8"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hisoka_q8_brief.c1"
+        }
+      ]
+    },
+    "hermit_strings_brief": {
+      "text": "dialogue.mmmo.gensai.hermit_strings_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gensai.hermit_strings_brief.c0",
+          "do": [
+            "accept:hermit_strings"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.gensai.hermit_strings_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.gensai.idle"
+    }
+  }
+}

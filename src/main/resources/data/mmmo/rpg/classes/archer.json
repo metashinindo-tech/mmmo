@@ -1,0 +1,19 @@
+{
+  "weapon": "mmmo:bow",
+  "hp_scale": 0.9,
+  "mana": 100,
+  "mana_per_level": 2,
+  "crit_chance": 0.1,
+  "crit_damage": 1.6,
+  "skills": [
+    "triple_shot",
+    "arrow_rain"
+  ],
+  "ultimate": "archer_ultimate",
+  "exclusive": [
+    "explosive_arrow",
+    "backstep_shot",
+    "leap_shot",
+    "hunter_volley"
+  ]
+}

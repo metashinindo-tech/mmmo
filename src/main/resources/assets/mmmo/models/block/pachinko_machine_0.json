@@ -1,0 +1,144 @@
+{
+  "textures": {
+    "all": "mmmo:block/pachinko_machine_0",
+    "particle": "minecraft:block/gold_block"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        3
+      ],
+      "to": [
+        16,
+        16,
+        15
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0.0,
+            0.0,
+            4.0,
+            4.0
+          ],
+          "texture": "#all"
+        },
+        "south": {
+          "uv": [
+            4.0,
+            0.0,
+            8.0,
+            4.0
+          ],
+          "texture": "#all"
+        },
+        "east": {
+          "uv": [
+            8.0,
+            0.0,
+            11.0,
+            4.0
+          ],
+          "texture": "#all"
+        },
+        "west": {
+          "uv": [
+            11.0,
+            0.0,
+            14.0,
+            4.0
+          ],
+          "texture": "#all"
+        },
+        "up": {
+          "uv": [
+            0.0,
+            4.0,
+            4.0,
+            7.0
+          ],
+          "texture": "#all"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            4.0,
+            8.0,
+            7.0
+          ],
+          "texture": "#all"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        3,
+        1
+      ],
+      "to": [
+        14,
+        5,
+        3
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            8.0,
+            4.0,
+            10.75,
+            4.5
+          ],
+          "texture": "#all"
+        },
+        "south": {
+          "uv": [
+            10.75,
+            4.0,
+            13.5,
+            4.5
+          ],
+          "texture": "#all"
+        },
+        "east": {
+          "uv": [
+            13.5,
+            4.0,
+            14.0,
+            4.5
+          ],
+          "texture": "#all"
+        },
+        "west": {
+          "uv": [
+            14.0,
+            4.0,
+            14.5,
+            4.5
+          ],
+          "texture": "#all"
+        },
+        "up": {
+          "uv": [
+            0.0,
+            7.0,
+            2.75,
+            7.5
+          ],
+          "texture": "#all"
+        },
+        "down": {
+          "uv": [
+            2.75,
+            7.0,
+            5.5,
+            7.5
+          ],
+          "texture": "#all"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "level": 31,
+  "requires": [
+    "glacion_wolves"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:ibex_horn",
+      "count": 3,
+      "x": 500,
+      "z": -3350,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.035,
+  "turn_in": "astrid",
+  "chapter": -1
+}

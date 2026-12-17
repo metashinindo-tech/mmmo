@@ -1,0 +1,71 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:wataribe_wolves"
+      ],
+      "node": "wataribe_wolves_wait"
+    },
+    {
+      "when": [
+        "quest_active:wataribe_mill"
+      ],
+      "node": "wataribe_mill_wait"
+    },
+    {
+      "when": [
+        "quest_can:wataribe_wolves"
+      ],
+      "node": "wataribe_wolves_brief"
+    },
+    {
+      "when": [
+        "quest_can:wataribe_mill"
+      ],
+      "node": "wataribe_mill_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "wataribe_wolves_wait": {
+      "text": "dialogue.mmmo.sendo.wataribe_wolves_wait"
+    },
+    "wataribe_mill_wait": {
+      "text": "dialogue.mmmo.sendo.wataribe_mill_wait"
+    },
+    "wataribe_wolves_brief": {
+      "text": "dialogue.mmmo.sendo.wataribe_wolves_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sendo.wataribe_wolves_brief.c0",
+          "do": [
+            "accept:wataribe_wolves"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.sendo.wataribe_wolves_brief.c1"
+        }
+      ]
+    },
+    "wataribe_mill_brief": {
+      "text": "dialogue.mmmo.sendo.wataribe_mill_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sendo.wataribe_mill_brief.c0",
+          "do": [
+            "accept:wataribe_mill"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.sendo.wataribe_mill_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.sendo.idle"
+    }
+  }
+}

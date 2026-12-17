@@ -1,0 +1,115 @@
+{
+  "spots": [
+    {
+      "x": -1993,
+      "z": -3095
+    },
+    {
+      "x": -1925,
+      "z": -3537
+    },
+    {
+      "x": -1685,
+      "z": -3361
+    },
+    {
+      "x": -1669,
+      "z": -3726
+    },
+    {
+      "x": -1478,
+      "z": -3874
+    },
+    {
+      "x": -1392,
+      "z": -3585
+    },
+    {
+      "x": -1322,
+      "z": -3274
+    },
+    {
+      "x": -994,
+      "z": -3175
+    },
+    {
+      "x": -828,
+      "z": -3511
+    }
+  ],
+  "count": 4,
+  "items": [
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 22,
+        "skill": "rare_01"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 25,
+        "skill": "rare_04"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 28,
+        "skill": "rare_11"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 24,
+        "skill": "rare_15"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 29,
+        "skill": "rare_18"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 27,
+        "skill": "rare_22"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 27,
+        "skill": "rare_27"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 26,
+        "skill": "overdrive"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 28,
+        "skill": "blaze_rush"
+      },
+      "weight": 1
+    }
+  ]
+}

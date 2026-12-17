@@ -1,0 +1,12 @@
+{
+  "line": "cooking",
+  "result": "mmmo:riefe_meal_meat",
+  "kind": "meal",
+  "group": "meat",
+  "count": 1,
+  "exp": 12,
+  "buff": "attack",
+  "nutrition": "protein",
+  "material": "mmmo:game_meat",
+  "book": true
+}

@@ -1,0 +1,47 @@
+{
+  "gore": {
+    "windup": 13,
+    "active": 4,
+    "recover": 16
+  },
+  "charge": {
+    "windup": 24,
+    "active": 22,
+    "recover": 40
+  },
+  "bristle": {
+    "windup": 8,
+    "active": 50,
+    "recover": 11
+  },
+  "roll": {
+    "windup": 19,
+    "active": 24,
+    "recover": 30
+  },
+  "tail": {
+    "windup": 19,
+    "active": 4,
+    "recover": 19
+  },
+  "spit": {
+    "windup": 21,
+    "active": 14,
+    "recover": 19
+  },
+  "wail": {
+    "windup": 32,
+    "active": 4,
+    "recover": 27
+  },
+  "souls": {
+    "windup": 30,
+    "active": 26,
+    "recover": 24
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 13
+  }
+}

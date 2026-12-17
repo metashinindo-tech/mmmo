@@ -1,0 +1,19 @@
+{
+  "level": 46,
+  "requires": [
+    "hisoka_q5"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:rotten_boatman",
+      "count": 3,
+      "x": 1100,
+      "z": -2400,
+      "radius": 60
+    }
+  ],
+  "exp_ratio": 0.024,
+  "turn_in": "gensai",
+  "chapter": -1
+}

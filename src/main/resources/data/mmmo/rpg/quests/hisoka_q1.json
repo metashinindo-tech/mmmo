@@ -1,0 +1,19 @@
+{
+  "level": 41,
+  "requires": [
+    "black_coins"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:coffin_turtle",
+      "count": 3,
+      "x": 1100,
+      "z": -2400,
+      "radius": 60
+    }
+  ],
+  "exp_ratio": 0.024,
+  "turn_in": "gensai",
+  "chapter": -1
+}

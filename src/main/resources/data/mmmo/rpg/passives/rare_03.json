@@ -1,0 +1,12 @@
+{
+  "tier": "rare",
+  "level": 33,
+  "effects": [
+    {
+      "type": "hit",
+      "key": "chain",
+      "value": 0.02
+    }
+  ],
+  "quest": "east_road_watch"
+}

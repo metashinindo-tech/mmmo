@@ -1,0 +1,27 @@
+{
+  "level": 32,
+  "requires": [
+    "glacie_call"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:mountain_meat",
+      "count": 3,
+      "x": 500,
+      "z": -3350,
+      "radius": 55
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:fir_timber",
+      "count": 2,
+      "x": 500,
+      "z": -3350,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.04,
+  "turn_in": "arne",
+  "chapter": -1
+}

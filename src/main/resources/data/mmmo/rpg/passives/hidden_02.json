@@ -1,0 +1,13 @@
+{
+  "tier": "hidden",
+  "level": 1,
+  "effects": [
+    {
+      "type": "guard",
+      "key": "guarding",
+      "value": 0.15
+    }
+  ],
+  "counter": "guard_hit",
+  "need": 1000
+}

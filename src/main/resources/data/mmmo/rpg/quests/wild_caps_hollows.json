@@ -1,0 +1,19 @@
+{
+  "level": 18,
+  "requires": [
+    "cap_wilds_cull"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:hollow_man",
+      "count": 3,
+      "x": -1750,
+      "z": -2350,
+      "radius": 60
+    }
+  ],
+  "exp_ratio": 0.045,
+  "turn_in": "moro",
+  "chapter": -1
+}

@@ -1,0 +1,17 @@
+{
+  "tier": "rare",
+  "level": 6,
+  "effects": [
+    {
+      "type": "affix",
+      "key": "loot_bonus",
+      "value": 0.1
+    },
+    {
+      "type": "affix",
+      "key": "xp_bonus",
+      "value": 0.05
+    }
+  ],
+  "quest": "milfen_bees"
+}

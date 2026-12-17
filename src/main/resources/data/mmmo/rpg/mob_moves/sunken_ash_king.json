@@ -1,0 +1,97 @@
+{
+  "sweep": {
+    "windup": 24,
+    "active": 8,
+    "recover": 26
+  },
+  "slam": {
+    "windup": 20,
+    "active": 4,
+    "recover": 32
+  },
+  "pound": {
+    "windup": 18,
+    "active": 42,
+    "recover": 30
+  },
+  "quake": {
+    "windup": 30,
+    "active": 8,
+    "recover": 30
+  },
+  "grab": {
+    "windup": 20,
+    "active": 8,
+    "recover": 70
+  },
+  "beam": {
+    "windup": 32,
+    "active": 40,
+    "recover": 28
+  },
+  "coins": {
+    "windup": 26,
+    "active": 34,
+    "recover": 20
+  },
+  "summon": {
+    "windup": 24,
+    "active": 20,
+    "recover": 24
+  },
+  "chain": {
+    "windup": 22,
+    "active": 10,
+    "recover": 26
+  },
+  "pillars": {
+    "windup": 28,
+    "active": 24,
+    "recover": 26
+  },
+  "flash": {
+    "windup": 26,
+    "active": 6,
+    "recover": 30
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 10
+  },
+  "sink": {
+    "windup": 0,
+    "active": 40,
+    "recover": 12
+  },
+  "doom": {
+    "windup": 110,
+    "active": 6,
+    "recover": 70
+  },
+  "shard": {
+    "windup": 26,
+    "active": 10,
+    "recover": 20
+  },
+  "gaze": {
+    "windup": 30,
+    "active": 60,
+    "recover": 20
+  },
+  "breath": {
+    "windup": 50,
+    "active": 30,
+    "recover": 30
+  },
+  "shadow": {
+    "windup": 20,
+    "active": 8,
+    "recover": 16
+  },
+  "tug": {
+    "windup": 30,
+    "active": 200,
+    "recover": 24
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:coin_buyer"
+      ],
+      "node": "clue_coin_buyer"
+    },
+    {
+      "when": [
+        "quest_ready:coin_buyer"
+      ],
+      "node": "clue_coin_buyer"
+    },
+    {
+      "when": [
+        "quest_active:miners_meat"
+      ],
+      "node": "miners_meat_wait"
+    },
+    {
+      "when": [
+        "quest_active:old_mine_worm"
+      ],
+      "node": "old_mine_worm_wait"
+    },
+    {
+      "when": [
+        "quest_can:miners_meat"
+      ],
+      "node": "miners_meat_brief"
+    },
+    {
+      "when": [
+        "quest_can:old_mine_worm"
+      ],
+      "node": "old_mine_worm_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "clue_coin_buyer": {
+      "text": "dialogue.mmmo.gunnar.clue_coin_buyer"
+    },
+    "miners_meat_wait": {
+      "text": "dialogue.mmmo.gunnar.miners_meat_wait"
+    },
+    "old_mine_worm_wait": {
+      "text": "dialogue.mmmo.gunnar.old_mine_worm_wait"
+    },
+    "miners_meat_brief": {
+      "text": "dialogue.mmmo.gunnar.miners_meat_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gunnar.miners_meat_brief.c0",
+          "do": [
+            "accept:miners_meat"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.gunnar.miners_meat_brief.c1"
+        }
+      ]
+    },
+    "old_mine_worm_brief": {
+      "text": "dialogue.mmmo.gunnar.old_mine_worm_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gunnar.old_mine_worm_brief.c0",
+          "do": [
+            "accept:old_mine_worm"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.gunnar.old_mine_worm_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.gunnar.idle"
+    }
+  }
+}

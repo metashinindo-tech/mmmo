@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.lila.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.lila.idle.c0",
+          "do": [
+            "shop:mycela_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.lila.idle.c1",
+          "do": [
+            "shop:mycela_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.lila.idle.c2",
+          "do": [
+            "shop:mycela_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.lila.idle.c4",
+          "do": [
+            "shop:elda_general__mycela"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.lila.idle.c5"
+        }
+      ]
+    }
+  }
+}

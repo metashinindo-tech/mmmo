@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.liora.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.liora.idle.c0",
+          "do": [
+            "town:bless"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.liora.idle.c1"
+        }
+      ]
+    }
+  }
+}

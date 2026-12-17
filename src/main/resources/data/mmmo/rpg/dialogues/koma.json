@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.koma.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.koma.idle.c0",
+          "do": [
+            "shop:oribe_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.koma.idle.c1",
+          "do": [
+            "shop:oribe_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.koma.idle.c2",
+          "do": [
+            "shop:oribe_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.koma.idle.c4",
+          "do": [
+            "shop:noct_general__oribe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.koma.idle.c5"
+        }
+      ]
+    }
+  }
+}

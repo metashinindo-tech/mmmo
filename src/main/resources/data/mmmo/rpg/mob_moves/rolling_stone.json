@@ -1,0 +1,12 @@
+{
+  "punch": {
+    "windup": 12,
+    "active": 4,
+    "recover": 14
+  },
+  "roll": {
+    "windup": 18,
+    "active": 12,
+    "recover": 22
+  }
+}

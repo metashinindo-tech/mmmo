@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.shiori.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.shiori.idle.c0",
+          "do": [
+            "bank"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.shiori.idle.c1"
+        }
+      ]
+    }
+  }
+}

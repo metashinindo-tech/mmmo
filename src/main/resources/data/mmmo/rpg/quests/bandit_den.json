@@ -1,0 +1,27 @@
+{
+  "level": 23,
+  "requires": [
+    "false_coins"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:bandit",
+      "count": 6,
+      "x": -1525,
+      "z": -3325,
+      "radius": 55
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:bandit_chief",
+      "count": 1,
+      "x": -1525,
+      "z": -3325,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.275,
+  "turn_in": "tariq",
+  "chapter": 2
+}

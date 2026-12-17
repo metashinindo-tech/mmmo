@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 26,
+  "effects": [
+    {
+      "type": "affix",
+      "key": "earth_defense",
+      "value": 0.08
+    }
+  ]
+}

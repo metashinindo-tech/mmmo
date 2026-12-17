@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "tide:cave_crawler",
+      "required": false
+    },
+    {
+      "id": "tide:shadow_snapper",
+      "required": false
+    },
+    {
+      "id": "tide:abyss_angler",
+      "required": false
+    },
+    {
+      "id": "tide:anglerfish",
+      "required": false
+    },
+    {
+      "id": "tide:bedrock_tetra",
+      "required": false
+    }
+  ]
+}

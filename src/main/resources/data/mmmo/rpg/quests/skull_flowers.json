@@ -1,0 +1,19 @@
+{
+  "level": 47,
+  "requires": [
+    "peat_dead"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:drowned_weed",
+      "count": 3,
+      "x": 1900,
+      "z": -2000,
+      "radius": 60
+    }
+  ],
+  "exp_ratio": 0.027,
+  "turn_in": "houji",
+  "chapter": -1
+}

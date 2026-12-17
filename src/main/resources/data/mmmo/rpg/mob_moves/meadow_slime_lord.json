@@ -1,0 +1,47 @@
+{
+  "tackle": {
+    "windup": 24,
+    "active": 4,
+    "recover": 24
+  },
+  "slam": {
+    "windup": 36,
+    "active": 4,
+    "recover": 36
+  },
+  "bounce": {
+    "windup": 36,
+    "active": 8,
+    "recover": 39
+  },
+  "split": {
+    "windup": 32,
+    "active": 20,
+    "recover": 20
+  },
+  "spit": {
+    "windup": 28,
+    "active": 22,
+    "recover": 24
+  },
+  "roll": {
+    "windup": 32,
+    "active": 22,
+    "recover": 47
+  },
+  "hops": {
+    "windup": 28,
+    "active": 30,
+    "recover": 43
+  },
+  "flash": {
+    "windup": 67,
+    "active": 6,
+    "recover": 55
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 20
+  }
+}

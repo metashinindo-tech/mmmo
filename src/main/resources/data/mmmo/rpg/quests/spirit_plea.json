@@ -1,0 +1,27 @@
+{
+  "level": 11,
+  "requires": [
+    "elda_call"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:moss_wolf",
+      "count": 4,
+      "x": -1225,
+      "z": -900,
+      "radius": 60
+    },
+    {
+      "type": "talk",
+      "target": "alden",
+      "count": 1,
+      "x": -1290,
+      "z": -2408,
+      "radius": 3
+    }
+  ],
+  "exp_ratio": 0.37,
+  "turn_in": "alden",
+  "chapter": 1
+}

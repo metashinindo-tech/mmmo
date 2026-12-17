@@ -1,0 +1,309 @@
+{
+  "requests": [
+    {
+      "type": "kill",
+      "target": "mmmo:lantern_heron",
+      "count_min": 6,
+      "count_max": 9,
+      "level": 41,
+      "rank": 5
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:coffin_turtle",
+      "count_min": 5,
+      "count_max": 8,
+      "level": 42,
+      "rank": 5
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:coin_loach",
+      "count_min": 5,
+      "count_max": 8,
+      "level": 42,
+      "rank": 5
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:marsh_meat",
+      "count_min": 3,
+      "count_max": 5,
+      "level": 42,
+      "rank": 5
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:coffin_plank",
+      "count_min": 3,
+      "count_max": 5,
+      "level": 43,
+      "rank": 5
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:bog_iron_ore",
+      "count_min": 3,
+      "count_max": 5,
+      "level": 44,
+      "rank": 5
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:eye_toad",
+      "count_min": 4,
+      "count_max": 6,
+      "level": 44,
+      "rank": 6
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:peat_walker",
+      "count_min": 4,
+      "count_max": 6,
+      "level": 45,
+      "rank": 6
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:weed_embracer",
+      "count_min": 4,
+      "count_max": 6,
+      "level": 46,
+      "rank": 6
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:boat_splinter",
+      "count_min": 3,
+      "count_max": 5,
+      "level": 46,
+      "rank": 6
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:rotten_boatman",
+      "count_min": 3,
+      "count_max": 5,
+      "level": 47,
+      "rank": 6
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:puppet_spider",
+      "count_min": 1,
+      "count_max": 2,
+      "level": 48,
+      "rank": 6
+    },
+    {
+      "type": "escort",
+      "target": "mmmo:shizuku",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 42,
+      "rank": 5,
+      "mob": "mmmo:coin_loach"
+    },
+    {
+      "type": "escort",
+      "target": "mmmo:miokuri",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 42,
+      "rank": 5,
+      "mob": "mmmo:lantern_heron"
+    },
+    {
+      "type": "escort",
+      "target": "mmmo:yoshika",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 45,
+      "rank": 6,
+      "mob": "mmmo:eye_toad"
+    },
+    {
+      "type": "escort",
+      "target": "mmmo:minamo",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 45,
+      "rank": 6,
+      "mob": "mmmo:peat_walker"
+    },
+    {
+      "type": "escort",
+      "target": "mmmo:narikane",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 48,
+      "rank": 6,
+      "mob": "mmmo:weed_embracer"
+    },
+    {
+      "type": "escort",
+      "target": "mmmo:oribe",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 48,
+      "rank": 6,
+      "mob": "mmmo:rotten_boatman"
+    },
+    {
+      "type": "gather",
+      "target": "mmmo:marsh_herbs",
+      "count_min": 3,
+      "count_max": 5,
+      "level": 41,
+      "rank": 5
+    },
+    {
+      "type": "gather",
+      "target": "mmmo:cypress_stump",
+      "count_min": 3,
+      "count_max": 5,
+      "level": 43,
+      "rank": 5
+    },
+    {
+      "type": "gather",
+      "target": "mmmo:bog_iron_vein",
+      "count_min": 2,
+      "count_max": 4,
+      "level": 46,
+      "rank": 6
+    },
+    {
+      "type": "explore",
+      "target": "mmmo:noct_toad_pond",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 43,
+      "rank": 5
+    },
+    {
+      "type": "explore",
+      "target": "mmmo:noct_reed_flats",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 41,
+      "rank": 5
+    },
+    {
+      "type": "explore",
+      "target": "mmmo:noct_boat_graves",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 46,
+      "rank": 6
+    },
+    {
+      "type": "explore",
+      "target": "mmmo:noct_puppet_wood",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 47,
+      "rank": 6
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:ash_page",
+      "count_min": 6,
+      "count_max": 9,
+      "level": 56,
+      "rank": 6
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:coin_bone_hound",
+      "count_min": 5,
+      "count_max": 8,
+      "level": 58,
+      "rank": 6
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:page_scribe",
+      "count_min": 5,
+      "count_max": 8,
+      "level": 60,
+      "rank": 6
+    },
+    {
+      "type": "urgent",
+      "target": "mmmo:endless_procession",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 43,
+      "rank": 5
+    },
+    {
+      "type": "urgent",
+      "target": "mmmo:bell_hermit",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 46,
+      "rank": 5
+    },
+    {
+      "type": "urgent",
+      "target": "mmmo:orchestra_conductor",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 46,
+      "rank": 5
+    },
+    {
+      "type": "urgent",
+      "target": "mmmo:grudge_whale",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 49,
+      "rank": 5
+    }
+  ],
+  "exchange": [
+    {
+      "goods": {
+        "item": "mmmo:heal_tonic",
+        "level": 43
+      },
+      "points": 20,
+      "rank": 5
+    },
+    {
+      "goods": {
+        "item": "mmmo:mana_tonic",
+        "level": 43
+      },
+      "points": 20,
+      "rank": 5
+    },
+    {
+      "goods": {
+        "item": "mmmo:card_pack",
+        "level": 45
+      },
+      "points": 80,
+      "rank": 6
+    },
+    {
+      "goods": {
+        "item": "mmmo:heal_tonic",
+        "level": 49
+      },
+      "points": 26,
+      "rank": 6
+    },
+    {
+      "goods": {
+        "item": "mmmo:mana_tonic",
+        "level": 49
+      },
+      "points": 26,
+      "rank": 6
+    }
+  ],
+  "home": "noctia"
+}

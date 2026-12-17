@@ -1,0 +1,523 @@
+{
+  "x": -1889,
+  "z": -2013,
+  "radius": 50,
+  "entries": [
+    {
+      "item": "mmmo:sword",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:ring",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:necklace",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:bracelet",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "uncommon",
+      "affixes": [
+        "thorns"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "uncommon",
+      "affixes": [
+        "thorns"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "uncommon",
+      "affixes": [
+        "thorns"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "uncommon",
+      "affixes": [
+        "thorns"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "uncommon",
+      "affixes": [
+        "thorns"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "uncommon",
+      "affixes": [
+        "thorns"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "uncommon",
+      "affixes": [
+        "thorns"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "uncommon",
+      "affixes": [
+        "thorns"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "uncommon",
+      "affixes": [
+        "thorns"
+      ]
+    },
+    {
+      "item": "mmmo:ring",
+      "rarity": "uncommon",
+      "affixes": [
+        "thorns"
+      ]
+    },
+    {
+      "item": "mmmo:necklace",
+      "rarity": "uncommon",
+      "affixes": [
+        "thorns"
+      ]
+    },
+    {
+      "item": "mmmo:bracelet",
+      "rarity": "uncommon",
+      "affixes": [
+        "thorns"
+      ]
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "rare",
+      "affixes": [
+        "thorns",
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "rare",
+      "affixes": [
+        "thorns",
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "rare",
+      "affixes": [
+        "thorns",
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "rare",
+      "affixes": [
+        "thorns",
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "rare",
+      "affixes": [
+        "thorns",
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "rare",
+      "affixes": [
+        "thorns",
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "rare",
+      "affixes": [
+        "thorns",
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "rare",
+      "affixes": [
+        "thorns",
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "rare",
+      "affixes": [
+        "thorns",
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:ring",
+      "rarity": "rare",
+      "affixes": [
+        "thorns",
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:necklace",
+      "rarity": "rare",
+      "affixes": [
+        "thorns",
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:bracelet",
+      "rarity": "rare",
+      "affixes": [
+        "thorns",
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "epic",
+      "affixes": [
+        "thorns",
+        "def",
+        "max_hp",
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "epic",
+      "affixes": [
+        "thorns",
+        "def",
+        "max_hp",
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "epic",
+      "affixes": [
+        "thorns",
+        "def",
+        "max_hp",
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "epic",
+      "affixes": [
+        "thorns",
+        "def",
+        "max_hp",
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "epic",
+      "affixes": [
+        "thorns",
+        "def",
+        "max_hp",
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "epic",
+      "affixes": [
+        "thorns",
+        "def",
+        "max_hp",
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "epic",
+      "affixes": [
+        "thorns",
+        "def",
+        "max_hp",
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "epic",
+      "affixes": [
+        "thorns",
+        "def",
+        "max_hp",
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "epic",
+      "affixes": [
+        "thorns",
+        "def",
+        "max_hp",
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:ring",
+      "rarity": "epic",
+      "affixes": [
+        "thorns",
+        "def",
+        "max_hp",
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:necklace",
+      "rarity": "epic",
+      "affixes": [
+        "thorns",
+        "def",
+        "max_hp",
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:bracelet",
+      "rarity": "epic",
+      "affixes": [
+        "thorns",
+        "def",
+        "max_hp",
+        "str"
+      ]
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "legend",
+      "affixes": [
+        "thorns",
+        "def",
+        "max_hp",
+        "str",
+        "agi"
+      ],
+      "negative": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "legend",
+      "affixes": [
+        "thorns",
+        "def",
+        "max_hp",
+        "str",
+        "agi"
+      ],
+      "negative": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "legend",
+      "affixes": [
+        "thorns",
+        "def",
+        "max_hp",
+        "str",
+        "agi"
+      ],
+      "negative": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "legend",
+      "affixes": [
+        "thorns",
+        "def",
+        "max_hp",
+        "str",
+        "agi"
+      ],
+      "negative": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "legend",
+      "affixes": [
+        "thorns",
+        "def",
+        "max_hp",
+        "str",
+        "agi"
+      ],
+      "negative": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "legend",
+      "affixes": [
+        "thorns",
+        "def",
+        "max_hp",
+        "str",
+        "agi"
+      ],
+      "negative": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "legend",
+      "affixes": [
+        "thorns",
+        "def",
+        "max_hp",
+        "str",
+        "agi"
+      ],
+      "negative": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "legend",
+      "affixes": [
+        "thorns",
+        "def",
+        "max_hp",
+        "str",
+        "agi"
+      ],
+      "negative": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "legend",
+      "affixes": [
+        "thorns",
+        "def",
+        "max_hp",
+        "str",
+        "agi"
+      ],
+      "negative": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:ring",
+      "rarity": "legend",
+      "affixes": [
+        "thorns",
+        "def",
+        "max_hp",
+        "str",
+        "agi"
+      ],
+      "negative": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:necklace",
+      "rarity": "legend",
+      "affixes": [
+        "thorns",
+        "def",
+        "max_hp",
+        "str",
+        "agi"
+      ],
+      "negative": [
+        "agi"
+      ]
+    },
+    {
+      "item": "mmmo:bracelet",
+      "rarity": "legend",
+      "affixes": [
+        "thorns",
+        "def",
+        "max_hp",
+        "str",
+        "agi"
+      ],
+      "negative": [
+        "agi"
+      ]
+    }
+  ]
+}

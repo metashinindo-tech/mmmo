@@ -1,0 +1,27 @@
+{
+  "biome": "mmmo:glacie_mountains",
+  "level": 35,
+  "tier": 3,
+  "fish": [
+    "tide:rainbow_trout",
+    "tide:crystal_shrimp",
+    "tide:lapis_lanternfish",
+    "tide:ocean_perch",
+    "tide:glowfish",
+    "tide:cave_eel",
+    "tide:frostbite_flounder",
+    "tide:crystalline_carp"
+  ],
+  "rare": [
+    "tide:frostbite_flounder",
+    "tide:crystalline_carp"
+  ],
+  "lord": "mmmo:lord_star_ice",
+  "materials": [
+    "mmmo:snow_herb",
+    "mmmo:fir_timber",
+    "mmmo:frost_ore",
+    "mmmo:frost_crystal",
+    "mmmo:moss_crystal"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/staff_cast",
+  "effect": "spell",
+  "mana": 15,
+  "cooldown": 100,
+  "spell": "irons_spellbooks:icicle",
+  "spell_level": 6,
+  "status": {
+    "effect": "mmmo:freeze",
+    "ticks": 40
+  }
+}

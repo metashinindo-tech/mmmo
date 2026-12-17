@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/staff_cast",
+  "effect": "spell",
+  "mana": 25,
+  "cooldown": 160,
+  "spell": "irons_spellbooks:ball_lightning",
+  "spell_level": 8,
+  "status": {
+    "effect": "mmmo:shock",
+    "ticks": 60
+  }
+}

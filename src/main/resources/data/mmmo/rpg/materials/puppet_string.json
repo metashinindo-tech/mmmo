@@ -1,0 +1,21 @@
+{
+  "item": "mmmo:puppet_string",
+  "role": "supplement",
+  "affix": "crit_damage",
+  "buff": "crit_damage",
+  "affixes": {
+    "crit_damage": 0.48,
+    "mana_steal": 0.3,
+    "def": -0.3
+  },
+  "level": 48,
+  "stars": 2,
+  "crafts": [
+    "weapon",
+    "accessory"
+  ],
+  "req": {
+    "dex": 12
+  },
+  "wear": 0.084
+}

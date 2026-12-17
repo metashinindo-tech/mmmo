@@ -1,0 +1,76 @@
+{
+  "items": [
+    {
+      "item": "mmmo:passive_book",
+      "level": 35,
+      "skill": "normal_44"
+    },
+    {
+      "item": "mmmo:passive_book",
+      "level": 35,
+      "skill": "normal_91"
+    },
+    {
+      "item": "mmmo:passive_book",
+      "level": 36,
+      "skill": "normal_45"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 34,
+      "skill": "dual_rise"
+    },
+    {
+      "item": "mmmo:card_pack",
+      "level": 35
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 30,
+      "target": "glacion"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 34,
+      "target": "frosvale"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 30,
+      "target": "bergholm"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 32,
+      "target": "seelinde"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 34,
+      "target": "valme"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 32,
+      "target": "findel"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 34,
+      "target": "serak"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 34,
+      "target": "tarun"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 38,
+      "target": "kaldra"
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

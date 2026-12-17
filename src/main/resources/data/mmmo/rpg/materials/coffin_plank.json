@@ -1,0 +1,20 @@
+{
+  "item": "mmmo:coffin_plank",
+  "role": "supplement",
+  "affix": "def",
+  "buff": "reduction",
+  "affixes": {
+    "def": 0.408,
+    "life_steal": 0.255,
+    "hp_regen": -0.255
+  },
+  "level": 40,
+  "stars": 1,
+  "crafts": [
+    "armor"
+  ],
+  "req": {
+    "def": 9
+  },
+  "wear": 0.063
+}

@@ -1,0 +1,42 @@
+10 10 9 9 0 -12
+33
+minecraft:mossy_cobblestone
+minecraft:spruce_planks
+minecraft:dark_oak_log[axis=y]
+minecraft:spruce_fence[east=false,north=false,south=false,waterlogged=false,west=false]
+minecraft:air
+handcrafted:spruce_cupboard[facing=west,type=1]
+minecraft:barrel[facing=up,open=false]
+minecraft:dark_oak_door[facing=west,half=lower,hinge=left,open=false,powered=false]
+handcrafted:spruce_counter[counter=smooth_stone,facing=west,type=1]
+minecraft:composter[level=0]
+handcrafted:spruce_shelf[facing=north,shape=single,type=1]
+handcrafted:oven[facing=west,lit=false]
+minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]
+minecraft:lantern[hanging=false,waterlogged=false]
+minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]
+minecraft:dark_oak_door[facing=west,half=upper,hinge=left,open=false,powered=false]
+handcrafted:white_cup[facing=west,pieces=2,waterlogged=false]
+handcrafted:berry_jam_jar[facing=west,jars=2]
+handcrafted:kitchen_hood[facing=west]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:stripped_dark_oak_log[axis=x]
+minecraft:stripped_dark_oak_log[axis=z]
+minecraft:chain[axis=y,waterlogged=false]
+minecraft:dark_oak_stairs[facing=east,half=bottom,shape=outer_left,waterlogged=false]
+minecraft:dark_oak_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+minecraft:dark_oak_stairs[facing=west,half=bottom,shape=outer_right,waterlogged=false]
+minecraft:dark_oak_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]
+minecraft:dark_oak_planks
+minecraft:dark_oak_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]
+minecraft:dark_oak_stairs[facing=east,half=bottom,shape=outer_right,waterlogged=false]
+minecraft:dark_oak_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+minecraft:dark_oak_stairs[facing=west,half=bottom,shape=outer_left,waterlogged=false]
+minecraft:dark_oak_slab[type=bottom,waterlogged=false]
+0x12 1x7 0x3 1 2x5 1 0x3 1 2x5 1 0x3 1 2x5 1 0x3 1 2x5 1 0x3 1 2x5 1 0x3 1x7 0x23 3 1x5 3 0 4 0 1 5x4 6 1 0x3 1 5x4 7 1
+0x3 8 5x4 9 1 0x3 1 5x4 9 1 0x3 1 7 10 11 5 12 1 0x3 3 1x5 3 0x23 3 2 13 2 13 2 3 0 14 0 2 5x5 2 0x3 15 5x5 15
+0x3 16 5x4 17 2 0x3 15 5x4 18 15 0x3 2 5x4 19 2 0x3 3 2 13 2 13 2 3 0x23 3 2x5 3 0x3 2 5x5 2 0x3 2 5x2 20 5x2 2 0x3 2 5x5
+2 0x3 2 5x5 2 0x3 2 5x5 2 0x3 3 2x5 3 0x23 3 21x5 3 0x3 22 5x5 22 0x3 22 5x2 23 5x2 22 0x3 22 5x5 22 0x3 22 5x5 22 0x3 22 5x5 22 0x3
+3 21x5 3 0x12 24 25x7 26 0 27 28x7 29 0 27 28 5x5 28 29 0 27 28 5x2 23 5x2 28 29 0 27 28 5x5 28 29 0 27 28 5x5 28 29 0 27 28
+5x5 28 29 0 27 28x7 29 0 30 31x7 32 0x12 24 25x5 26 0x3 27 5x5 29 0x3 27 5x2 23 5x2 29 0x3 27 5x5 29 0x3 27 5x5 29 0x3 27 5x5 29 0x3 30 31x5
+32 0x34 24 25x3 26 0x5 27 5 23 5 29 0x5 27 5x3 29 0x5 27 5x3 29 0x5 30 31x3 32 0x56 24 25 26 0x7 27 5 29 0x7 30 31 32 0x78 33 0x44

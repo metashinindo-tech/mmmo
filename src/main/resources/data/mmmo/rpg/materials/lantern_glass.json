@@ -1,0 +1,19 @@
+{
+  "item": "mmmo:lantern_glass",
+  "role": "supplement",
+  "affix": "agi",
+  "buff": "speed",
+  "affixes": {
+    "xp_bonus": 0.408,
+    "agi": 0.255
+  },
+  "level": 41,
+  "stars": 1,
+  "crafts": [
+    "accessory"
+  ],
+  "req": {
+    "agi": 10
+  },
+  "wear": 0.078
+}

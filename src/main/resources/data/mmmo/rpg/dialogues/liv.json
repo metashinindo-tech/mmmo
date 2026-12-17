@@ -1,0 +1,86 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:coin_buyer"
+      ],
+      "node": "clue_coin_buyer"
+    },
+    {
+      "when": [
+        "quest_ready:coin_buyer"
+      ],
+      "node": "clue_coin_buyer"
+    },
+    {
+      "when": [
+        "quest_active:lake_sprites"
+      ],
+      "node": "lake_sprites_wait"
+    },
+    {
+      "when": [
+        "quest_active:frost_petals"
+      ],
+      "node": "frost_petals_wait"
+    },
+    {
+      "when": [
+        "quest_can:lake_sprites"
+      ],
+      "node": "lake_sprites_brief"
+    },
+    {
+      "when": [
+        "quest_can:frost_petals"
+      ],
+      "node": "frost_petals_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "clue_coin_buyer": {
+      "text": "dialogue.mmmo.liv.clue_coin_buyer"
+    },
+    "lake_sprites_wait": {
+      "text": "dialogue.mmmo.liv.lake_sprites_wait"
+    },
+    "frost_petals_wait": {
+      "text": "dialogue.mmmo.liv.frost_petals_wait"
+    },
+    "lake_sprites_brief": {
+      "text": "dialogue.mmmo.liv.lake_sprites_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.liv.lake_sprites_brief.c0",
+          "do": [
+            "accept:lake_sprites"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.liv.lake_sprites_brief.c1"
+        }
+      ]
+    },
+    "frost_petals_brief": {
+      "text": "dialogue.mmmo.liv.frost_petals_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.liv.frost_petals_brief.c0",
+          "do": [
+            "accept:frost_petals"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.liv.frost_petals_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.liv.idle"
+    }
+  }
+}

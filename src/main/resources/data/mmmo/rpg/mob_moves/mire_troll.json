@@ -1,0 +1,12 @@
+{
+  "smash": {
+    "windup": 16,
+    "active": 4,
+    "recover": 18
+  },
+  "pound": {
+    "windup": 24,
+    "active": 4,
+    "recover": 26
+  }
+}

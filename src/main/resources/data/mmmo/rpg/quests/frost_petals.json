@@ -1,0 +1,19 @@
+{
+  "level": 32,
+  "requires": [
+    "lake_sprites"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:frost_petal",
+      "count": 4,
+      "x": 300,
+      "z": -3100,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.035,
+  "turn_in": "liv",
+  "chapter": -1
+}

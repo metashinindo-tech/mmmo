@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "item": "mmmo:skill_book",
+      "level": 40,
+      "skill": "revive"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 42,
+      "skill": "thunder_mark"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 44,
+      "skill": "charged_cannon"
+    },
+    {
+      "item": "mmmo:card_pack",
+      "level": 45
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

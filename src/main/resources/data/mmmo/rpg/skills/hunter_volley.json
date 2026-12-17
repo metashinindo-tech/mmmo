@@ -1,0 +1,19 @@
+{
+  "motion": "biped/skill/bow_flip",
+  "effect": "trick",
+  "mana": 15,
+  "cooldown": 160,
+  "scale": 1.2,
+  "radius": 3,
+  "angle": 120,
+  "knockback": 0.3,
+  "color": 10143850,
+  "status": {
+    "effect": "mmmo:bleed",
+    "ticks": 60
+  },
+  "lunge": -0.9,
+  "count": 3,
+  "spread": 20,
+  "spell": "hunter_volley"
+}

@@ -1,0 +1,52 @@
+{
+  "bite": {
+    "windup": 17,
+    "active": 4,
+    "recover": 17
+  },
+  "sweep": {
+    "windup": 22,
+    "active": 8,
+    "recover": 22
+  },
+  "slam": {
+    "windup": 32,
+    "active": 16,
+    "recover": 37
+  },
+  "breath": {
+    "windup": 29,
+    "active": 30,
+    "recover": 22
+  },
+  "spit": {
+    "windup": 20,
+    "active": 18,
+    "recover": 17
+  },
+  "burrow": {
+    "windup": 29,
+    "active": 50,
+    "recover": 32
+  },
+  "tremor": {
+    "windup": 27,
+    "active": 20,
+    "recover": 22
+  },
+  "charge": {
+    "windup": 22,
+    "active": 24,
+    "recover": 27
+  },
+  "geyser": {
+    "windup": 24,
+    "active": 60,
+    "recover": 32
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 12
+  }
+}

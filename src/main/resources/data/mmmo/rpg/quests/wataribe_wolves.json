@@ -1,0 +1,19 @@
+{
+  "level": 3,
+  "requires": [
+    "slime_trouble"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:plains_wolf",
+      "count": 5,
+      "x": -260,
+      "z": 60,
+      "radius": 70
+    }
+  ],
+  "exp_ratio": 0.03,
+  "turn_in": "sendo",
+  "chapter": -1
+}

@@ -1,0 +1,22 @@
+{
+  "level": 6,
+  "requires": [
+    "shiosaki_gel"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:lord_moon_eye",
+      "count": 1,
+      "x": 0,
+      "z": 0,
+      "radius": 1
+    }
+  ],
+  "exp_ratio": 0.04,
+  "turn_in": "kai",
+  "chapter": -1,
+  "items": [
+    "mmmo:straw_float"
+  ]
+}

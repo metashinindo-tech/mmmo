@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 13,
+  "effects": [
+    {
+      "type": "special",
+      "key": "far_crit",
+      "value": 0.1
+    }
+  ]
+}

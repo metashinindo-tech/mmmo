@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/dragoon_leap",
+  "effect": "trick",
+  "spell": "dragoon_leap",
+  "mana": 20,
+  "cooldown": 200,
+  "scale": 3.04,
+  "radius": 3.0,
+  "angle": 360,
+  "knockback": 0.8,
+  "color": 6986472
+}

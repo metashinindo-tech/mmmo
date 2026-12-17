@@ -1,0 +1,18 @@
+{
+  "motion": "biped/skill/dagger_reverse",
+  "effect": "area",
+  "mana": 15,
+  "cooldown": 120,
+  "scale": 0.3,
+  "radius": 2.2,
+  "angle": 80,
+  "forward": 1.2,
+  "lunge": 0,
+  "launch": 0,
+  "knockback": 0.2,
+  "color": 10477690,
+  "status": {
+    "effect": "mmmo:poison",
+    "ticks": 120
+  }
+}

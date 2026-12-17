@@ -1,0 +1,18 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.renard.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.renard.idle.c0"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 34,
+  "effects": [
+    {
+      "type": "special",
+      "key": "rest_still",
+      "value": 0.025
+    }
+  ]
+}

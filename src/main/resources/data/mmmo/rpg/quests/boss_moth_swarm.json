@@ -1,0 +1,23 @@
+{
+  "level": 27,
+  "requires": [],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:moth_swarm",
+      "count": 1,
+      "x": -1825,
+      "z": -3700,
+      "radius": 110
+    }
+  ],
+  "exp_ratio": 0.35,
+  "turn_in": "laila",
+  "chapter": -1,
+  "items": [
+    "mmmo:card_pack",
+    "mmmo:enhance_stone",
+    "mmmo:enhance_stone",
+    "mmmo:enhance_stone"
+  ]
+}

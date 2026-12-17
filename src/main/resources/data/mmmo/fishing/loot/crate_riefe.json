@@ -1,0 +1,23 @@
+{
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:riefe_plains"
+      ]
+    }
+  ],
+  "loot_table": "mmmo:gameplay/fishing/crate_riefe",
+  "quality": 1.0,
+  "weight": 5.0
+}

@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.nagi.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.nagi.idle.c0",
+          "do": [
+            "shop:hisoka_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.nagi.idle.c1",
+          "do": [
+            "shop:hisoka_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.nagi.idle.c2",
+          "do": [
+            "shop:hisoka_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.nagi.idle.c4",
+          "do": [
+            "shop:noct_general__hisoka"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.nagi.idle.c5"
+        }
+      ]
+    }
+  }
+}

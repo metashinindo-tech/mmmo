@@ -1,0 +1,19 @@
+{
+  "level": 32,
+  "requires": [
+    "coin_buyer"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:frost_sprite",
+      "count": 5,
+      "x": 700,
+      "z": -2850,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.035,
+  "turn_in": "liv",
+  "chapter": -1
+}

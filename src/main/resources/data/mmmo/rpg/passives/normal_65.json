@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 2,
+  "effects": [
+    {
+      "type": "special",
+      "key": "fall",
+      "value": 0.5
+    }
+  ]
+}

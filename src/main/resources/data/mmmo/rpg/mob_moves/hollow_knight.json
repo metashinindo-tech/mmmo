@@ -1,0 +1,47 @@
+{
+  "slash": {
+    "windup": 16,
+    "active": 4,
+    "recover": 16
+  },
+  "combo": {
+    "windup": 14,
+    "active": 30,
+    "recover": 22
+  },
+  "thrust": {
+    "windup": 19,
+    "active": 4,
+    "recover": 16
+  },
+  "lunge": {
+    "windup": 22,
+    "active": 14,
+    "recover": 27
+  },
+  "parry": {
+    "windup": 5,
+    "active": 40,
+    "recover": 8
+  },
+  "cleave": {
+    "windup": 38,
+    "active": 4,
+    "recover": 36
+  },
+  "wave": {
+    "windup": 30,
+    "active": 14,
+    "recover": 25
+  },
+  "blades": {
+    "windup": 36,
+    "active": 26,
+    "recover": 22
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 14
+  }
+}

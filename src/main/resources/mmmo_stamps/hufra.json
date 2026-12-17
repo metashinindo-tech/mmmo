@@ -1,0 +1,125 @@
+{
+ "version": 1,
+ "ground": "hufra_ground",
+ "buildings": [
+  {
+   "id": "shop",
+   "stamp": "hufra_shop",
+   "kind": "facility",
+   "box": [
+    -3,
+    -34,
+    3,
+    -28
+   ],
+   "top": 8,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     0,
+     -28,
+     0,
+     -27
+    ]
+   ],
+   "spots": {
+    "rania": [
+     -1,
+     1,
+     -31,
+     0.0
+    ]
+   },
+   "rooms": [
+    [
+     "shop",
+     -2,
+     -33,
+     2,
+     -29,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4
+  },
+  {
+   "id": "house_0",
+   "stamp": "hufra_house_0",
+   "kind": "house",
+   "box": [
+    -34,
+    -3,
+    -28,
+    3
+   ],
+   "top": 6,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -28,
+     0,
+     -27,
+     0
+    ]
+   ],
+   "spots": {
+    "moussa": [
+     -31,
+     1,
+     -2,
+     -90.0
+    ]
+   },
+   "rooms": [
+    [
+     "living",
+     -33,
+     -2,
+     -29,
+     2,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4
+  },
+  {
+   "id": "house_1",
+   "stamp": "hufra_house_1",
+   "kind": "house",
+   "box": [
+    28,
+    -3,
+    34,
+    3
+   ],
+   "top": 6,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     28,
+     0,
+     27,
+     0
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     29,
+     -2,
+     33,
+     2,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4
+  }
+ ]
+}

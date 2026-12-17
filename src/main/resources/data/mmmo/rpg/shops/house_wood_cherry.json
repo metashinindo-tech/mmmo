@@ -1,0 +1,67 @@
+{
+  "items": [
+    {
+      "item": "handcrafted:cherry_chair",
+      "level": 2
+    },
+    {
+      "item": "handcrafted:cherry_table",
+      "level": 2
+    },
+    {
+      "item": "handcrafted:cherry_side_table",
+      "level": 2
+    },
+    {
+      "item": "handcrafted:cherry_bench",
+      "level": 2
+    },
+    {
+      "item": "handcrafted:cherry_dining_bench",
+      "level": 2
+    },
+    {
+      "item": "handcrafted:cherry_couch",
+      "level": 4
+    },
+    {
+      "item": "handcrafted:cherry_desk",
+      "level": 3
+    },
+    {
+      "item": "handcrafted:cherry_drawer",
+      "level": 3
+    },
+    {
+      "item": "handcrafted:cherry_nightstand",
+      "level": 2
+    },
+    {
+      "item": "handcrafted:cherry_cupboard",
+      "level": 3
+    },
+    {
+      "item": "handcrafted:cherry_shelf",
+      "level": 2
+    },
+    {
+      "item": "handcrafted:cherry_counter",
+      "level": 3
+    },
+    {
+      "item": "handcrafted:cherry_fancy_bed",
+      "level": 5
+    },
+    {
+      "item": "handcrafted:cherry_pillar_trim",
+      "level": 1
+    },
+    {
+      "item": "handcrafted:cherry_corner_trim",
+      "level": 1
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

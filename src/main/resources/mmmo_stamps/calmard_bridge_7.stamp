@@ -1,0 +1,6 @@
+3 3 5 48 23 -27
+3
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:jungle_planks
+minecraft:jungle_fence[east=false,north=true,south=true,waterlogged=false,west=false]
+0x7 1 0x8 2 0x2 2 0x2 2 0x2 2 0x2 2 0 3 0 3x2 0 3x2 0 3x2 0 3x2 0 3

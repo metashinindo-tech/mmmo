@@ -1,0 +1,11 @@
+{
+  "motion": "biped/skill/staff_ultimate",
+  "effect": "summon",
+  "ultimate": true,
+  "scale": 0.5,
+  "radius": 8,
+  "angle": 360,
+  "knockback": 0,
+  "color": 10477823,
+  "duration": 240
+}

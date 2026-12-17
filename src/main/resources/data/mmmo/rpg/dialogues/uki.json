@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.uki.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.uki.idle.c0",
+          "do": [
+            "shop:minamo_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.uki.idle.c1",
+          "do": [
+            "shop:minamo_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.uki.idle.c2",
+          "do": [
+            "shop:minamo_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.uki.idle.c4",
+          "do": [
+            "shop:noct_general__minamo"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.uki.idle.c5"
+        }
+      ]
+    }
+  }
+}

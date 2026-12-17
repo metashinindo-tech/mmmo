@@ -1,0 +1,306 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_can:noct_call"
+      ],
+      "node": "noct_call_brief"
+    },
+    {
+      "when": [
+        "quest_active:noct_call"
+      ],
+      "node": "noct_call_wait"
+    },
+    {
+      "when": [
+        "quest_active:marsh_patrol"
+      ],
+      "node": "marsh_patrol_wait"
+    },
+    {
+      "when": [
+        "quest_active:coffin_planks"
+      ],
+      "node": "coffin_planks_wait"
+    },
+    {
+      "when": [
+        "quest_active:heron_glass"
+      ],
+      "node": "heron_glass_wait"
+    },
+    {
+      "when": [
+        "quest_can:marsh_patrol"
+      ],
+      "node": "marsh_patrol_brief"
+    },
+    {
+      "when": [
+        "quest_can:coffin_planks"
+      ],
+      "node": "coffin_planks_brief"
+    },
+    {
+      "when": [
+        "quest_can:heron_glass"
+      ],
+      "node": "heron_glass_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "noct_call_brief": {
+      "text": "dialogue.mmmo.kanae.noct_call_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kanae.noct_call_brief.c0",
+          "do": [
+            "accept:noct_call"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kanae.noct_call_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.kanae.noct_call_brief.c2",
+          "next": "idle"
+        }
+      ]
+    },
+    "noct_call_wait": {
+      "text": "dialogue.mmmo.kanae.noct_call_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kanae.noct_call_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.kanae.noct_call_wait.c1",
+          "next": "idle"
+        }
+      ]
+    },
+    "marsh_patrol_wait": {
+      "text": "dialogue.mmmo.kanae.marsh_patrol_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kanae.marsh_patrol_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.kanae.marsh_patrol_wait.c1",
+          "next": "idle"
+        }
+      ]
+    },
+    "coffin_planks_wait": {
+      "text": "dialogue.mmmo.kanae.coffin_planks_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kanae.coffin_planks_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.kanae.coffin_planks_wait.c1",
+          "next": "idle"
+        }
+      ]
+    },
+    "heron_glass_wait": {
+      "text": "dialogue.mmmo.kanae.heron_glass_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kanae.heron_glass_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.kanae.heron_glass_wait.c1",
+          "next": "idle"
+        }
+      ]
+    },
+    "marsh_patrol_brief": {
+      "text": "dialogue.mmmo.kanae.marsh_patrol_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kanae.marsh_patrol_brief.c0",
+          "do": [
+            "accept:marsh_patrol"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kanae.marsh_patrol_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.kanae.marsh_patrol_brief.c2",
+          "next": "idle"
+        }
+      ]
+    },
+    "coffin_planks_brief": {
+      "text": "dialogue.mmmo.kanae.coffin_planks_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kanae.coffin_planks_brief.c0",
+          "do": [
+            "accept:coffin_planks"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kanae.coffin_planks_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.kanae.coffin_planks_brief.c2",
+          "next": "idle"
+        }
+      ]
+    },
+    "heron_glass_brief": {
+      "text": "dialogue.mmmo.kanae.heron_glass_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kanae.heron_glass_brief.c0",
+          "do": [
+            "accept:heron_glass"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kanae.heron_glass_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.kanae.heron_glass_brief.c2",
+          "next": "idle"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.kanae.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kanae.idle.board",
+          "do": [
+            "board:noct"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kanae.idle.boss",
+          "next": "boss_list"
+        },
+        {
+          "text": "dialogue.mmmo.kanae.idle.c0",
+          "when": [
+            "has_class"
+          ],
+          "do": [
+            "respec_quote"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kanae.idle.c1",
+          "when": [
+            "has_class"
+          ],
+          "do": [
+            "respec"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kanae.idle.c2"
+        }
+      ]
+    },
+    "boss_endless_procession_brief": {
+      "text": "dialogue.mmmo.kanae.boss_endless_procession_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kanae.boss_endless_procession_brief.c0",
+          "do": [
+            "accept:boss_endless_procession"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kanae.boss_endless_procession_brief.c1"
+        }
+      ]
+    },
+    "boss_bell_hermit_brief": {
+      "text": "dialogue.mmmo.kanae.boss_bell_hermit_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kanae.boss_bell_hermit_brief.c0",
+          "do": [
+            "accept:boss_bell_hermit"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kanae.boss_bell_hermit_brief.c1"
+        }
+      ]
+    },
+    "boss_orchestra_conductor_brief": {
+      "text": "dialogue.mmmo.kanae.boss_orchestra_conductor_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kanae.boss_orchestra_conductor_brief.c0",
+          "do": [
+            "accept:boss_orchestra_conductor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kanae.boss_orchestra_conductor_brief.c1"
+        }
+      ]
+    },
+    "boss_grudge_whale_brief": {
+      "text": "dialogue.mmmo.kanae.boss_grudge_whale_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kanae.boss_grudge_whale_brief.c0",
+          "do": [
+            "accept:boss_grudge_whale"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kanae.boss_grudge_whale_brief.c1"
+        }
+      ]
+    },
+    "boss_list": {
+      "text": "dialogue.mmmo.kanae.boss_list",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kanae.boss_list.c0",
+          "when": [
+            "quest_can:boss_endless_procession"
+          ],
+          "next": "boss_endless_procession_brief"
+        },
+        {
+          "text": "dialogue.mmmo.kanae.boss_list.c1",
+          "when": [
+            "quest_can:boss_bell_hermit"
+          ],
+          "next": "boss_bell_hermit_brief"
+        },
+        {
+          "text": "dialogue.mmmo.kanae.boss_list.c2",
+          "when": [
+            "quest_can:boss_orchestra_conductor"
+          ],
+          "next": "boss_orchestra_conductor_brief"
+        },
+        {
+          "text": "dialogue.mmmo.kanae.boss_list.c3",
+          "when": [
+            "quest_can:boss_grudge_whale"
+          ],
+          "next": "boss_grudge_whale_brief"
+        },
+        {
+          "text": "dialogue.mmmo.kanae.boss_list.c4"
+        }
+      ]
+    }
+  }
+}

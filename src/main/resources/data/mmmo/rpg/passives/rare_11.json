@@ -1,0 +1,12 @@
+{
+  "tier": "rare",
+  "level": 28,
+  "effects": [
+    {
+      "type": "hit",
+      "key": "low_self",
+      "value": 0.12
+    }
+  ],
+  "quest": "calm_dig_raid"
+}

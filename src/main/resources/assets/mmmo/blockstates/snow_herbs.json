@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "depleted=false": {
+      "model": "mmmo:block/snow_herbs"
+    },
+    "depleted=true": {
+      "model": "mmmo:block/snow_herbs_depleted"
+    }
+  }
+}

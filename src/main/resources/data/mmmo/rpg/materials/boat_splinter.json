@@ -1,0 +1,15 @@
+{
+  "item": "mmmo:boat_splinter",
+  "role": "supplement",
+  "affix": "str",
+  "buff": "attack",
+  "affixes": {
+    "str": 0.51
+  },
+  "level": 46,
+  "stars": 1,
+  "crafts": [
+    "weapon"
+  ],
+  "wear": 0.06
+}

@@ -1,0 +1,120 @@
+{
+  "cooldown_ticks": 12000,
+  "reward_level": 45,
+  "stages": [
+    {
+      "room": "garden",
+      "enter": "to_garden",
+      "exit": "to_hall",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:lantern_heron",
+            "count": 3,
+            "level": 43
+          },
+          {
+            "mob": "mmmo:coffin_turtle",
+            "count": 2,
+            "level": 43
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:lantern_heron",
+            "count": 2,
+            "level": 44
+          },
+          {
+            "mob": "mmmo:puppet_spider",
+            "count": 1,
+            "level": 44
+          }
+        ]
+      ]
+    },
+    {
+      "room": "hall",
+      "enter": "to_hall",
+      "exit": "to_gallery",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:peat_walker",
+            "count": 3,
+            "level": 44
+          },
+          {
+            "mob": "mmmo:weed_embracer",
+            "count": 2,
+            "level": 44
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:weed_embracer",
+            "count": 3,
+            "level": 44
+          },
+          {
+            "mob": "mmmo:puppet_spider",
+            "count": 1,
+            "level": 44
+          }
+        ]
+      ]
+    },
+    {
+      "room": "gallery",
+      "enter": "to_gallery",
+      "exit": "to_boss",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:peat_walker",
+            "count": 3,
+            "level": 45
+          },
+          {
+            "mob": "mmmo:rotten_boatman",
+            "count": 2,
+            "level": 45
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:puppet_spider",
+            "count": 2,
+            "level": 45
+          },
+          {
+            "mob": "mmmo:peat_walker",
+            "count": 2,
+            "level": 45
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:soul_crocodile",
+            "count": 1,
+            "level": 45
+          }
+        ]
+      ]
+    },
+    {
+      "room": "boss",
+      "enter": "to_boss",
+      "exit": "to_reward",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:puppet_queen",
+            "count": 1,
+            "level": 45
+          }
+        ]
+      ]
+    }
+  ]
+}

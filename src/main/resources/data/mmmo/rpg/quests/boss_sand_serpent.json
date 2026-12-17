@@ -1,0 +1,23 @@
+{
+  "level": 24,
+  "requires": [],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:sand_serpent",
+      "count": 1,
+      "x": -2260,
+      "z": -3030,
+      "radius": 80
+    }
+  ],
+  "exp_ratio": 0.35,
+  "turn_in": "laila",
+  "chapter": -1,
+  "items": [
+    "mmmo:card_pack",
+    "mmmo:enhance_stone",
+    "mmmo:enhance_stone",
+    "mmmo:enhance_stone"
+  ]
+}

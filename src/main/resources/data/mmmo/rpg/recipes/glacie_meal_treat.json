@@ -1,0 +1,12 @@
+{
+  "line": "cooking",
+  "result": "mmmo:glacie_meal_treat",
+  "kind": "meal",
+  "group": "herb",
+  "count": 2,
+  "exp": 12,
+  "buff": "speed",
+  "nutrition": "treat",
+  "material": "mmmo:snow_herb",
+  "book": true
+}

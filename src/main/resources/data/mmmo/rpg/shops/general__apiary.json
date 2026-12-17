@@ -1,0 +1,35 @@
+{
+  "items": [
+    {
+      "item": "mmmo:passive_book",
+      "level": 7,
+      "skill": "normal_09"
+    },
+    {
+      "item": "mmmo:passive_book",
+      "level": 7,
+      "skill": "normal_64"
+    },
+    {
+      "item": "mmmo:passive_book",
+      "level": 8,
+      "skill": "normal_10"
+    },
+    {
+      "item": "mmmo:passive_book",
+      "level": 7,
+      "skill": "normal_102"
+    },
+    {
+      "item": "mmmo:card_pack",
+      "level": 5
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 7
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

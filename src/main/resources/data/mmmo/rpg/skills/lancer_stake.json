@@ -1,0 +1,13 @@
+{
+  "motion": "biped/skill/lancer_stake",
+  "effect": "job",
+  "spell": "lancer_stake",
+  "mana": 20,
+  "cooldown": 400,
+  "scale": 0,
+  "radius": 6.0,
+  "angle": 360,
+  "knockback": 0,
+  "color": 13146714,
+  "duration": 100
+}

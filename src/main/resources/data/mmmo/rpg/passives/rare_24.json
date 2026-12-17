@@ -1,0 +1,17 @@
+{
+  "tier": "rare",
+  "level": 16,
+  "effects": [
+    {
+      "type": "stat",
+      "key": "speed",
+      "value": -0.15
+    },
+    {
+      "type": "guard_free",
+      "key": "always",
+      "value": 0.15
+    }
+  ],
+  "quest": "sentinel_watch"
+}

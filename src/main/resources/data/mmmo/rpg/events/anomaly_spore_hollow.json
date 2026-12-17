@@ -1,0 +1,17 @@
+{
+  "type": "anomaly",
+  "x": -1300,
+  "z": -1220,
+  "radius": 55,
+  "per_day": 1.0,
+  "duration": 6000,
+  "waves": [
+    [
+      {
+        "mob": "mmmo:spore_fungus",
+        "count": 1,
+        "level": 13
+      }
+    ]
+  ]
+}

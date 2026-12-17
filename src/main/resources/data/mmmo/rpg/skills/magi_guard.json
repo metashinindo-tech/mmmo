@@ -1,0 +1,13 @@
+{
+  "motion": "biped/skill/magi_guard",
+  "effect": "job",
+  "spell": "magi_guard",
+  "mana": 0,
+  "cooldown": 300,
+  "scale": 0,
+  "radius": 0,
+  "angle": 360,
+  "knockback": 0,
+  "color": 6962368,
+  "duration": 100
+}

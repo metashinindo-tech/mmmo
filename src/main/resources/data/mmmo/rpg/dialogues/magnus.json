@@ -1,0 +1,71 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:grania_crystal"
+      ],
+      "node": "grania_crystal_wait"
+    },
+    {
+      "when": [
+        "quest_active:grania_pit"
+      ],
+      "node": "grania_pit_wait"
+    },
+    {
+      "when": [
+        "quest_can:grania_crystal"
+      ],
+      "node": "grania_crystal_brief"
+    },
+    {
+      "when": [
+        "quest_can:grania_pit"
+      ],
+      "node": "grania_pit_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "grania_crystal_wait": {
+      "text": "dialogue.mmmo.magnus.grania_crystal_wait"
+    },
+    "grania_pit_wait": {
+      "text": "dialogue.mmmo.magnus.grania_pit_wait"
+    },
+    "grania_crystal_brief": {
+      "text": "dialogue.mmmo.magnus.grania_crystal_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.magnus.grania_crystal_brief.c0",
+          "do": [
+            "accept:grania_crystal"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.magnus.grania_crystal_brief.c1"
+        }
+      ]
+    },
+    "grania_pit_brief": {
+      "text": "dialogue.mmmo.magnus.grania_pit_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.magnus.grania_pit_brief.c0",
+          "do": [
+            "accept:grania_pit"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.magnus.grania_pit_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.magnus.idle"
+    }
+  }
+}

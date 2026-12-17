@@ -1,0 +1,13 @@
+{
+  "motion": "biped/skill/puppet_burst",
+  "effect": "necro",
+  "spell": "march",
+  "ultimate": true,
+  "mana": 0,
+  "cooldown": 0,
+  "scale": 1.0,
+  "radius": 20.0,
+  "angle": 360,
+  "knockback": 0,
+  "color": 9232584
+}

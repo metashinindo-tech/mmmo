@@ -1,0 +1,49 @@
+9 12 8 23 5 16
+38
+minecraft:stone_brick_slab[type=double,waterlogged=false]
+minecraft:cobblestone
+minecraft:spruce_planks
+minecraft:potted_oxeye_daisy
+minecraft:dark_oak_log[axis=y]
+minecraft:calcite
+minecraft:cherry_door[facing=south,half=lower,hinge=left,open=false,powered=false]
+handcrafted:dark_oak_couch[color=green,facing=east,shape=single,waterlogged=false]
+minecraft:air
+minecraft:spruce_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+minecraft:potted_cornflower
+handcrafted:dark_oak_side_table[color=none,facing=east,waterlogged=false]
+minecraft:red_carpet
+minecraft:bookshelf
+minecraft:potted_pink_tulip
+minecraft:potted_blue_orchid
+minecraft:spruce_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]
+minecraft:cherry_door[facing=south,half=upper,hinge=left,open=false,powered=false]
+minecraft:spruce_trapdoor[facing=west,half=bottom,open=true,powered=false,waterlogged=false]
+minecraft:spruce_trapdoor[facing=east,half=bottom,open=true,powered=false,waterlogged=false]
+minecraft:spruce_trapdoor[facing=south,half=bottom,open=true,powered=false,waterlogged=false]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:dark_oak_log[axis=x]
+minecraft:polished_blackstone_brick_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+minecraft:dark_oak_log[axis=z]
+handcrafted:dark_oak_cupboard[facing=south,type=1]
+handcrafted:dark_oak_drawer[facing=south,shape=single,type=1]
+minecraft:spruce_fence[east=false,north=true,south=true,waterlogged=false,west=false]
+handcrafted:dark_oak_desk[color=none,facing=south,waterlogged=false]
+minecraft:pink_carpet
+handcrafted:dark_oak_fancy_bed[color=light_blue,facing=south,occupied=false,part=foot,shape=single]
+handcrafted:dark_oak_fancy_bed[color=light_blue,facing=south,occupied=false,part=head,shape=single]
+handcrafted:dark_oak_nightstand[color=none,facing=north,waterlogged=false]
+handcrafted:stackable_book[books=2,facing=south,seed=28]
+minecraft:yellow_candle[candles=1,lit=true,waterlogged=false]
+minecraft:polished_blackstone_brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+minecraft:polished_blackstone_brick_stairs[facing=north,half=top,shape=straight,waterlogged=false]
+minecraft:polished_blackstone_brick_stairs[facing=south,half=top,shape=straight,waterlogged=false]
+0x4 1 0x5 2x7 0x2 2 3x5 2 0x2 2 3x5 2 0x2 2 3x5 2 0x2 2 3x5 2 0x2 2x7 0x12 4 0x7 5 6x2 7 6x2 5 0x2 6 8 9x3 10 6 0 11 6 12
+13 9 13 3 6 11 0 6 9 13x3 3 6 0x2 6 9x4 14 6 0x2 5 6x2 5 6x2 5 0x3 15 0x2 16 0x13 5 17 6 18 6x2 5 0x2 6 9x5 6 0x2 19
+9x4 10 20 0x2 6 9x4 3 6 0x2 6 9x5 6 0x2 5 21 6 5 21 6 5 0x13 22 0x6 5 17 6 23 6x2 5 0x2 6 9x5 6 0x2 19 9x5 20 0x2 6 9
+22x3 10 6 0x2 6 9x5 6 0x2 5 21 6 5 21 6 5 0x10 24x9 0 5 23x2 5 23x2 5 0x2 25 3x4 9 25 0x2 25 3x4 9 25 0x2 25 3x4 9 25 0x2 25
+3x5 25 0x2 5 23x2 5 23x2 5 0x20 5 6x2 5 6x2 5 0x2 6 26 27 9 28 29 6 0x2 6 9 30x2 28 9 6 0x2 6 31 30x2 28 9 6 0x2 6 32 33
+9x3 6 0x2 5 6x2 5 6x2 5 0x20 5 17 6 5 17 6 5 0x2 6 9x4 34 6 0x2 19 9x5 20 0x2 6 9x5 6 0x2 6 9 35 9x3 6 0x2 5 21 6 5
+21 6 5 0x20 5 17 6 5 17 6 5 0x2 6 9x5 6 0x2 19 9x5 20 0x2 6 9 22 9 22 9 6 0x2 6 9x5 6 0x2 5 21 6 5 21 6 5 0x10
+24x9 0 6 23x2 5 23x2 6 0x2 6 9x5 6 0x2 6 9x5 6 0x2 6 9x5 6 0x2 6 9x5 6 0x2 6 23x2 5 23x2 6 0 36x9 0x9 24x9 0 6 37x5 6 0x2 19 9x5
+20 0x2 6 9x5 6 0x2 6 38x5 6 0 36x9 0x27 24x9 0 6 37x5 6 0x2 6 38x5 6 0 36x9 0x45 24x9 36x9 0x27

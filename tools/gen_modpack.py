@@ -1,0 +1,108 @@
+"""CurseForge 用のモッドパック(zip)を作る(開発用の道具。jar に入れない)。
+
+依頼者の決定 2026-12-17: CurseForge で出す。必須と推奨の MOD、軽量化の MOD、シェーダー(MMMO Shader)、リソースパック(Excalibur)をまとめる。
+シェーダーは同梱して最初は無効(iris.properties の enableShaders=false)。
+
+使い方: python tools/gen_modpack.py [--shader <MMMO-Shader.zip>] [--with-mmmo-jar]
+  --with-mmmo-jar: MMMO 本体を overrides/mods に入れる(MMMO を CurseForge に載せるまでの試し用。CurseForge には出せない:
+                   載っていない MOD は承認済みの一覧の物しか入れられない)。載せた後は MMMO_PROJECT に projectID と fileID を書く。
+出力: build/modpack/MMMO-<版>.zip(manifest.json・modlist.html・overrides/)
+
+各ファイルの projectID と fileID は CurseForge の一覧で調べ、Curse Maven で落として中の modId と版を確かめた(2026-12-17)。
+"""
+import json
+import shutil
+import sys
+import zipfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+MC = "1.21.1"
+NEOFORGE = "neoforge-21.1.265"
+PACK_NAME = "MMMO"
+AUTHOR = "metashinindo-tech"
+
+# (名前, CurseForge の slug, projectID, fileID, 中の版, 役目)
+FILES = [
+    # 必須(MMMO の neoforge.mods.toml の required と、その前提)
+    ("GeckoLib", "geckolib", 388172, 8893490, "4.9.3", "必須"),
+    ("Epic Fight", "epic-fight-mod", 405076, 8175609, "21.17.3.1", "必須"),
+    ("Iron's Spells 'n Spellbooks", "irons-spells-n-spellbooks", 855414, 8680204, "3.16.3", "必須"),
+    ("Iron's Lib", "irons-lib", 1492763, 9328060, "2.3.0", "必須(Iron's Spells の前提)"),
+    ("Player Animator", "playeranimator", 658587, 7389814, "2.0.4", "必須(Iron's Spells の前提)"),
+    ("Curios API", "curios", 309927, 6529130, "9.5.1", "必須"),
+    ("Handcrafted", "handcrafted", 538214, 6330030, "4.0.3", "必須"),
+    ("Resourceful Lib", "resourceful-lib", 570073, 5973188, "3.0.12", "必須(Handcrafted の前提)"),
+    # 推奨
+    ("Tide 2", "tide", 884685, 8570111, "2.1.1", "推奨(釣り)"),
+    ("Cloth Config API", "cloth-config", 348521, 5729127, "15.0.140", "推奨(Tide の前提)"),
+    ("Hands-On Fishing", "hands-on-fishing", 1845118, 10237359, "1.1.4", "推奨(釣り)"),
+    ("Diegesis", "diegesis", 1790227, 10237194, "1.0.0-beta.25", "推奨(Hands-On Fishing の前提・3D の台)"),
+    ("Sodium", "sodium", 394468, 6382651, "0.6.13", "推奨(描画)"),
+    ("Iris Shaders", "irisshaders", 455508, 6661598, "1.8.12", "推奨(シェーダー)"),
+    ("ImmediatelyFast", "immediatelyfast", 686911, 9165518, "1.6.15", "推奨(描画)"),
+    ("Entity Culling", "entityculling", 448233, 9100286, "1.11.3", "推奨(描画。開発は 1.12.3。CurseForge で 1.12.3 の 1.21.1 NeoForge 版の番号が見つからず 1.11.3)"),
+    # 軽量化(依頼者 2026-12-17)
+    ("Lithium", "lithium", 360438, 8330365, "0.15.4", "軽量化"),
+    ("FerriteCore", "ferritecore", 429235, 7524151, "7.0.3", "軽量化"),
+    ("ModernFix", "modernfix", 790626, 9101836, "5.27.26", "軽量化"),
+    # リソースパック
+    ("Excalibur", "excalibur", 326818, 5710779, "V1.21.1", "推奨(リソースパック。All Rights Reserved。説明ページに元のページへのリンクを書く)"),
+]
+EXCALIBUR_FILE = "Excalibur_V1.21.1.zip"
+# MMMO を CurseForge に載せたら (projectID, fileID) を書く
+MMMO_PROJECT = None
+
+
+def main():
+    args = sys.argv[1:]
+    shader = Path(args[args.index("--shader") + 1]) if "--shader" in args else None
+    with_jar = "--with-mmmo-jar" in args
+    version = next((l.split("=", 1)[1].strip() for l in (ROOT / "gradle.properties").read_text(encoding="utf-8").splitlines() if l.startswith("mod_version=")), "0")
+    out_dir = ROOT / "build/modpack"
+    work = out_dir / "work"
+    if work.exists():
+        shutil.rmtree(work)
+    ov = work / "overrides"
+    (ov / "config").mkdir(parents=True)
+
+    files = [{"projectID": p, "fileID": f, "required": True} for _, _, p, f, _, _ in FILES]
+    if MMMO_PROJECT:
+        files.append({"projectID": MMMO_PROJECT[0], "fileID": MMMO_PROJECT[1], "required": True})
+    elif with_jar:
+        (ov / "mods").mkdir()
+        shutil.copy2(ROOT / "build/libs/mmmo-0.1.0.jar", ov / "mods" / ("mmmo-" + version + ".jar"))
+    manifest = {
+        "minecraft": {"version": MC, "modLoaders": [{"id": NEOFORGE, "primary": True}]},
+        "manifestType": "minecraftModpack",
+        "manifestVersion": 1,
+        "name": PACK_NAME,
+        "version": version,
+        "author": AUTHOR,
+        "files": files,
+        "overrides": "overrides",
+    }
+    (work / "manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8")
+    rows = "".join('<li><a href="https://www.curseforge.com/minecraft/%s/%s">%s</a> (%s)</li>\n'
+                   % ("texture-packs" if s == "excalibur" else "mc-mods", s, n, v) for n, s, _, _, v, _ in FILES)
+    (work / "modlist.html").write_text("<ul>\n" + rows + "</ul>\n", encoding="utf-8")
+
+    # シェーダーは入れて最初は無効(依頼者 2026-12-17)
+    if shader:
+        (ov / "shaderpacks").mkdir()
+        shutil.copy2(shader, ov / "shaderpacks" / shader.name)
+        (ov / "config/iris.properties").write_text("shaderPack=%s\nenableShaders=false\n" % shader.name, encoding="utf-8")
+    # リソースパックは最初から有効(options.txt はこの行だけ。ほかの設定は Minecraft の既定)
+    (ov / "options.txt").write_text('resourcePacks:["vanilla","file/%s"]\n' % EXCALIBUR_FILE, encoding="utf-8")
+
+    out_dir.mkdir(parents=True, exist_ok=True)
+    out = out_dir / ("%s-%s%s.zip" % (PACK_NAME, version, "-test" if with_jar and not MMMO_PROJECT else ""))
+    with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
+        for f in sorted(work.rglob("*")):
+            if f.is_file():
+                z.write(f, f.relative_to(work).as_posix())
+    print(out)
+
+
+if __name__ == "__main__":
+    main()

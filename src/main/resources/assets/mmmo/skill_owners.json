@@ -1,0 +1,359 @@
+{
+  "arcane_burst": [
+    "job:archmage"
+  ],
+  "archer_ultimate": [
+    "class:archer"
+  ],
+  "archmage_ultimate": [
+    "job:archmage"
+  ],
+  "arrow_rain": [
+    "class:archer"
+  ],
+  "assassin_ultimate": [
+    "class:assassin"
+  ],
+  "backstep_shot": [
+    "class:archer"
+  ],
+  "ball_lightning": [
+    "class:mage"
+  ],
+  "bard_calm": [
+    "job:bard"
+  ],
+  "bard_finale": [
+    "job:bard"
+  ],
+  "bard_valor": [
+    "job:bard"
+  ],
+  "bastion_cover": [
+    "job:bastion"
+  ],
+  "bastion_quake": [
+    "job:bastion"
+  ],
+  "bastion_ultimate": [
+    "job:bastion"
+  ],
+  "bastion_wall": [
+    "job:bastion"
+  ],
+  "berserk_frenzy": [
+    "job:berserker"
+  ],
+  "berserk_rage": [
+    "job:berserker"
+  ],
+  "berserk_roar": [
+    "job:berserker"
+  ],
+  "blade_burst": [
+    "job:blade_thrower"
+  ],
+  "blade_release": [
+    "job:spellblade"
+  ],
+  "blade_swap": [
+    "job:blade_thrower"
+  ],
+  "blade_walk": [
+    "job:blade_thrower"
+  ],
+  "blizzard": [
+    "class:mage"
+  ],
+  "bone_roar": [
+    "job:berserker"
+  ],
+  "chain_lightning": [
+    "class:mage"
+  ],
+  "dragon_song": [
+    "job:bard"
+  ],
+  "dragoon_gale": [
+    "job:dragoon"
+  ],
+  "dragoon_wing": [
+    "job:dragoon"
+  ],
+  "dragoon_leap": [
+    "job:dragoon"
+  ],
+  "dragoon_ultimate": [
+    "job:dragoon"
+  ],
+  "dual_cross": [
+    "job:dual_blade"
+  ],
+  "dual_flurry": [
+    "job:dual_blade"
+  ],
+  "dual_parry": [
+    "job:dual_blade"
+  ],
+  "dual_ultimate": [
+    "job:dual_blade"
+  ],
+  "execute": [
+    "class:assassin"
+  ],
+  "explosive_arrow": [
+    "class:archer"
+  ],
+  "firebolt": [
+    "class:mage"
+  ],
+  "firecracker": [
+    "class:mage"
+  ],
+  "frostwave": [
+    "class:mage"
+  ],
+  "gravity_fissure": [
+    "class:mage"
+  ],
+  "gust": [
+    "class:mage"
+  ],
+  "hunter_blast": [
+    "job:hunter"
+  ],
+  "hunter_hound": [
+    "job:hunter"
+  ],
+  "hunter_trap": [
+    "job:hunter"
+  ],
+  "hunter_ultimate": [
+    "job:hunter"
+  ],
+  "hunter_volley": [
+    "class:archer"
+  ],
+  "ice_spikes": [
+    "class:mage"
+  ],
+  "icicle": [
+    "class:mage"
+  ],
+  "knife_rain": [
+    "job:blade_thrower"
+  ],
+  "knight_taunt": [
+    "class:knight"
+  ],
+  "lancer_brace": [
+    "job:heavy_lancer"
+  ],
+  "lancer_charge": [
+    "job:heavy_lancer"
+  ],
+  "lancer_stake": [
+    "job:heavy_lancer"
+  ],
+  "lancer_ultimate": [
+    "job:heavy_lancer"
+  ],
+  "leap_shot": [
+    "class:archer"
+  ],
+  "lightning": [
+    "job:archmage"
+  ],
+  "magi_arm": [
+    "job:spellblade"
+  ],
+  "magi_guard": [
+    "job:spellblade"
+  ],
+  "magi_release": [
+    "job:spellblade"
+  ],
+  "magic_missile": [
+    "class:mage"
+  ],
+  "mana_release": [
+    "job:archmage"
+  ],
+  "mana_shield": [
+    "class:mage"
+  ],
+  "meteor": [
+    "class:mage"
+  ],
+  "necro_burst": [
+    "job:necromancer"
+  ],
+  "necro_eternal": [
+    "job:necromancer"
+  ],
+  "necro_march": [
+    "job:necromancer"
+  ],
+  "necro_raise": [
+    "job:necromancer"
+  ],
+  "paladin_consecrate": [
+    "job:paladin"
+  ],
+  "paladin_mend": [
+    "job:paladin"
+  ],
+  "paladin_smite": [
+    "job:paladin"
+  ],
+  "puppet_burst": [
+    "job:puppeteer"
+  ],
+  "puppet_call": [
+    "job:puppeteer"
+  ],
+  "puppet_mode": [
+    "job:puppeteer"
+  ],
+  "puppet_repair": [
+    "job:puppeteer"
+  ],
+  "ray_of_frost": [
+    "class:mage"
+  ],
+  "rift_strike": [
+    "class:assassin"
+  ],
+  "riposte": [
+    "class:knight"
+  ],
+  "sage_light": [
+    "job:sage"
+  ],
+  "sage_ultimate": [
+    "job:sage"
+  ],
+  "sage_ward": [
+    "job:sage"
+  ],
+  "shade_flurry": [
+    "job:shadow_blade"
+  ],
+  "shade_mark": [
+    "job:shadow_blade"
+  ],
+  "shadow_step": [
+    "class:assassin"
+  ],
+  "shadow_ultimate": [
+    "job:shadow_blade"
+  ],
+  "shadow_veil": [
+    "job:shadow_blade"
+  ],
+  "shield_bash": [
+    "class:knight"
+  ],
+  "shield_charge": [
+    "class:knight"
+  ],
+  "shockwave": [
+    "class:mage"
+  ],
+  "smoke_bomb": [
+    "class:assassin"
+  ],
+  "sniper_quick": [
+    "job:sniper"
+  ],
+  "sniper_shot": [
+    "job:sniper"
+  ],
+  "sniper_ultimate": [
+    "job:sniper"
+  ],
+  "sniper_volley": [
+    "job:sniper"
+  ],
+  "spear_pierce": [
+    "class:warrior"
+  ],
+  "spear_sweep": [
+    "class:warrior"
+  ],
+  "spear_ultimate": [
+    "class:warrior"
+  ],
+  "spear_vault": [
+    "class:warrior"
+  ],
+  "spirit_call": [
+    "job:elementalist"
+  ],
+  "spirit_shield": [
+    "job:elementalist"
+  ],
+  "spirit_shift": [
+    "job:elementalist"
+  ],
+  "spirit_storm": [
+    "job:elementalist"
+  ],
+  "starburst": [
+    "class:mage"
+  ],
+  "summon_beast": [
+    "class:summoner"
+  ],
+  "summon_blade": [
+    "class:summoner"
+  ],
+  "summon_charge": [
+    "class:summoner"
+  ],
+  "summon_crystal": [
+    "class:summoner"
+  ],
+  "summon_fists": [
+    "class:summoner"
+  ],
+  "summon_shield": [
+    "class:summoner"
+  ],
+  "sunbeam": [
+    "class:mage"
+  ],
+  "sword_ultimate": [
+    "class:knight"
+  ],
+  "thunderstorm": [
+    "class:mage"
+  ],
+  "time_prayer": [
+    "job:sage"
+  ],
+  "triple_shot": [
+    "class:archer"
+  ],
+  "ult_field": [
+    "job:paladin"
+  ],
+  "venom_cloud": [
+    "job:venomancer"
+  ],
+  "venom_edge": [
+    "class:assassin"
+  ],
+  "venom_fog": [
+    "job:venomancer"
+  ],
+  "venom_needles": [
+    "job:venomancer"
+  ],
+  "venom_ultimate": [
+    "job:venomancer"
+  ],
+  "war_cry": [
+    "class:warrior"
+  ]
+}

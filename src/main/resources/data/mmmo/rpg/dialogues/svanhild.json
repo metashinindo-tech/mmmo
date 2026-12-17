@@ -1,0 +1,71 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:sky_keepers"
+      ],
+      "node": "sky_keepers_wait"
+    },
+    {
+      "when": [
+        "quest_active:sky_letter"
+      ],
+      "node": "sky_letter_wait"
+    },
+    {
+      "when": [
+        "quest_can:sky_keepers"
+      ],
+      "node": "sky_keepers_brief"
+    },
+    {
+      "when": [
+        "quest_can:sky_letter"
+      ],
+      "node": "sky_letter_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "sky_keepers_wait": {
+      "text": "dialogue.mmmo.svanhild.sky_keepers_wait"
+    },
+    "sky_keepers_brief": {
+      "text": "dialogue.mmmo.svanhild.sky_keepers_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.svanhild.sky_keepers_brief.c0",
+          "do": [
+            "accept:sky_keepers"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.svanhild.sky_keepers_brief.c1"
+        }
+      ]
+    },
+    "sky_letter_wait": {
+      "text": "dialogue.mmmo.svanhild.sky_letter_wait"
+    },
+    "sky_letter_brief": {
+      "text": "dialogue.mmmo.svanhild.sky_letter_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.svanhild.sky_letter_brief.c0",
+          "do": [
+            "accept:sky_letter"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.svanhild.sky_letter_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.svanhild.idle"
+    }
+  }
+}

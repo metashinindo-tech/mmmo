@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/spell_pact",
+  "effect": "job",
+  "spell": "spell_pact",
+  "mana": 0,
+  "cooldown": 20,
+  "scale": 0,
+  "radius": 0,
+  "angle": 360,
+  "knockback": 0,
+  "color": 11546714
+}

@@ -1,0 +1,23 @@
+{
+  "cap": 4,
+  "entries": [
+    {
+      "mob": "mmmo:peat_walker",
+      "weight": 1,
+      "level_min": 48,
+      "level_max": 50,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:rotten_boatman",
+      "weight": 1,
+      "level_min": 48,
+      "level_max": 50,
+      "group_min": 1,
+      "group_max": 2
+    }
+  ],
+  "elite": "mmmo:puppet_spider",
+  "elite_level": 50
+}

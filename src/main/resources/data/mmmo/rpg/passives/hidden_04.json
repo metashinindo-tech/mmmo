@@ -1,0 +1,13 @@
+{
+  "tier": "hidden",
+  "level": 1,
+  "effects": [
+    {
+      "type": "hit",
+      "key": "airborne",
+      "value": 0.15
+    }
+  ],
+  "counter": "kill_airborne",
+  "need": 200
+}

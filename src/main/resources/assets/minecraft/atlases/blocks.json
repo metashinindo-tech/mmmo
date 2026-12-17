@@ -1,0 +1,11 @@
+{
+  "sources": [
+    {
+      "type": "filter",
+      "pattern": {
+        "namespace": "mmmo",
+        "path": "item/gear/.*_glowmask"
+      }
+    }
+  ]
+}

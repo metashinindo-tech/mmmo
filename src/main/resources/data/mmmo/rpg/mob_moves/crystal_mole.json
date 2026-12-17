@@ -1,0 +1,47 @@
+{
+  "gore": {
+    "windup": 14,
+    "active": 4,
+    "recover": 17
+  },
+  "charge": {
+    "windup": 25,
+    "active": 22,
+    "recover": 39
+  },
+  "bristle": {
+    "windup": 8,
+    "active": 50,
+    "recover": 11
+  },
+  "claw": {
+    "windup": 17,
+    "active": 14,
+    "recover": 20
+  },
+  "spray": {
+    "windup": 22,
+    "active": 6,
+    "recover": 22
+  },
+  "burrow": {
+    "windup": 28,
+    "active": 50,
+    "recover": 42
+  },
+  "hum": {
+    "windup": 39,
+    "active": 4,
+    "recover": 31
+  },
+  "spikes": {
+    "windup": 34,
+    "active": 20,
+    "recover": 25
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 14
+  }
+}

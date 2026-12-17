@@ -1,0 +1,4 @@
+# tools/gen_bb_weapons.py が書く
+newmtl weapon
+Kd 1.0 1.0 1.0
+map_Kd #weapon

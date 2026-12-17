@@ -1,0 +1,37 @@
+{
+  "grasp": {
+    "windup": 17,
+    "active": 24,
+    "recover": 15
+  },
+  "stitch": {
+    "windup": 15,
+    "active": 6,
+    "recover": 15
+  },
+  "sweep": {
+    "windup": 22,
+    "active": 8,
+    "recover": 20
+  },
+  "snuff": {
+    "windup": 7,
+    "active": 14,
+    "recover": 10
+  },
+  "beast": {
+    "windup": 20,
+    "active": 10,
+    "recover": 17
+  },
+  "swat": {
+    "windup": 10,
+    "active": 4,
+    "recover": 15
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 12
+  }
+}

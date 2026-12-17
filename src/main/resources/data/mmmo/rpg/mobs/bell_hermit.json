@@ -1,0 +1,15 @@
+{
+  "role": "boss",
+  "level": 46,
+  "tier": "boss",
+  "hp_scale": 1.05,
+  "atk_scale": 1.0,
+  "speed": 0.22,
+  "resist": {
+    "stun": 0.8,
+    "poison": 0.5,
+    "bleed": 0.6,
+    "crit": 0.4,
+    "back": 0.5
+  }
+}

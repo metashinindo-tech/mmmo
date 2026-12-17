@@ -1,0 +1,16 @@
+{
+  "item": "mmmo:unicorn_horn",
+  "role": "catalyst",
+  "mult": 1.7,
+  "quality": 0.1,
+  "pos": "above",
+  "affixes": {
+    "spell_pct": 0.3
+  },
+  "level": 20,
+  "stars": 2,
+  "crafts": [
+    "weapon",
+    "accessory"
+  ]
+}

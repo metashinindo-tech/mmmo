@@ -1,0 +1,11 @@
+{
+  "line": "cooking",
+  "result": "mmmo:hawa_tea",
+  "kind": "meal",
+  "group": "herb",
+  "count": 2,
+  "exp": 12,
+  "buff": "evasion",
+  "unlock": "recipe_hawa",
+  "nutrition": "treat"
+}

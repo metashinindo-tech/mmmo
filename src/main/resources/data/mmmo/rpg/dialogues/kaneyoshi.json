@@ -1,0 +1,199 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:manor_lady"
+      ],
+      "node": "manor_lady_wait"
+    },
+    {
+      "when": [
+        "quest_active:narikane_bell"
+      ],
+      "node": "narikane_bell_wait"
+    },
+    {
+      "when": [
+        "quest_active:bell_mist"
+      ],
+      "node": "bell_mist_wait"
+    },
+    {
+      "when": [
+        "quest_active:string_bell"
+      ],
+      "node": "string_bell_wait"
+    },
+    {
+      "when": [
+        "quest_done:narikane_bell"
+      ],
+      "node": "narikane_bell_after"
+    },
+    {
+      "when": [
+        "quest_done:manor_lady"
+      ],
+      "node": "manor_lady_after"
+    },
+    {
+      "when": [
+        "quest_can:manor_lady"
+      ],
+      "node": "manor_lady_brief"
+    },
+    {
+      "when": [
+        "quest_can:narikane_bell"
+      ],
+      "node": "narikane_bell_brief"
+    },
+    {
+      "when": [
+        "quest_can:bell_mist"
+      ],
+      "node": "bell_mist_brief"
+    },
+    {
+      "when": [
+        "quest_can:string_bell"
+      ],
+      "node": "string_bell_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "manor_lady_wait": {
+      "text": "dialogue.mmmo.kaneyoshi.manor_lady_wait"
+    },
+    "narikane_bell_wait": {
+      "text": "dialogue.mmmo.kaneyoshi.narikane_bell_wait"
+    },
+    "bell_mist_wait": {
+      "text": "dialogue.mmmo.kaneyoshi.bell_mist_wait"
+    },
+    "string_bell_wait": {
+      "text": "dialogue.mmmo.kaneyoshi.string_bell_wait"
+    },
+    "manor_lady_after": {
+      "text": "dialogue.mmmo.kaneyoshi.manor_lady_after",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kaneyoshi.manor_lady_after.c0",
+          "when": [
+            "quest_can:narikane_bell"
+          ],
+          "next": "narikane_bell_brief"
+        },
+        {
+          "text": "dialogue.mmmo.kaneyoshi.manor_lady_after.c1",
+          "when": [
+            "quest_can:bell_mist"
+          ],
+          "next": "bell_mist_brief"
+        },
+        {
+          "text": "dialogue.mmmo.kaneyoshi.manor_lady_after.c2",
+          "when": [
+            "quest_can:string_bell"
+          ],
+          "next": "string_bell_brief"
+        },
+        {
+          "text": "dialogue.mmmo.kaneyoshi.manor_lady_after.c3"
+        }
+      ]
+    },
+    "narikane_bell_after": {
+      "text": "dialogue.mmmo.kaneyoshi.narikane_bell_after",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kaneyoshi.narikane_bell_after.c0",
+          "when": [
+            "quest_can:manor_lady"
+          ],
+          "next": "manor_lady_brief"
+        },
+        {
+          "text": "dialogue.mmmo.kaneyoshi.narikane_bell_after.c1",
+          "when": [
+            "quest_can:bell_mist"
+          ],
+          "next": "bell_mist_brief"
+        },
+        {
+          "text": "dialogue.mmmo.kaneyoshi.narikane_bell_after.c2",
+          "when": [
+            "quest_can:string_bell"
+          ],
+          "next": "string_bell_brief"
+        },
+        {
+          "text": "dialogue.mmmo.kaneyoshi.narikane_bell_after.c3"
+        }
+      ]
+    },
+    "manor_lady_brief": {
+      "text": "dialogue.mmmo.kaneyoshi.manor_lady_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kaneyoshi.manor_lady_brief.c0",
+          "do": [
+            "accept:manor_lady"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kaneyoshi.manor_lady_brief.c1"
+        }
+      ]
+    },
+    "narikane_bell_brief": {
+      "text": "dialogue.mmmo.kaneyoshi.narikane_bell_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kaneyoshi.narikane_bell_brief.c0",
+          "do": [
+            "accept:narikane_bell"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kaneyoshi.narikane_bell_brief.c1"
+        }
+      ]
+    },
+    "bell_mist_brief": {
+      "text": "dialogue.mmmo.kaneyoshi.bell_mist_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kaneyoshi.bell_mist_brief.c0",
+          "do": [
+            "accept:bell_mist"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kaneyoshi.bell_mist_brief.c1"
+        }
+      ]
+    },
+    "string_bell_brief": {
+      "text": "dialogue.mmmo.kaneyoshi.string_bell_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kaneyoshi.string_bell_brief.c0",
+          "do": [
+            "accept:string_bell"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kaneyoshi.string_bell_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.kaneyoshi.idle"
+    }
+  }
+}

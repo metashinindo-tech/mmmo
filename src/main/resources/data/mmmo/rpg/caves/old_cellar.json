@@ -1,0 +1,23 @@
+{
+  "cap": 5,
+  "entries": [
+    {
+      "mob": "mmmo:scarecrow",
+      "weight": 3,
+      "level_min": 3,
+      "level_max": 5,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:goblin",
+      "weight": 2,
+      "level_min": 3,
+      "level_max": 5,
+      "group_min": 1,
+      "group_max": 2
+    }
+  ],
+  "elite": "mmmo:goblin_warlord",
+  "elite_level": 5
+}

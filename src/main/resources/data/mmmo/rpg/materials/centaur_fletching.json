@@ -1,0 +1,16 @@
+{
+  "item": "mmmo:centaur_fletching",
+  "role": "supplement",
+  "affix": "dex",
+  "buff": "crit_chance",
+  "affixes": {
+    "dex": 0.408,
+    "attack_speed": 0.255
+  },
+  "level": 10,
+  "stars": 1,
+  "crafts": [
+    "weapon"
+  ],
+  "wear": 0.078
+}

@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/staff_ultimate",
+  "effect": "area",
+  "ultimate": true,
+  "scale": 6.0,
+  "radius": 6.0,
+  "angle": 360,
+  "forward": 0,
+  "launch": 0.4,
+  "knockback": 1.4,
+  "color": 10466559
+}

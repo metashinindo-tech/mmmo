@@ -1,0 +1,52 @@
+{
+  "gore": {
+    "windup": 17,
+    "active": 4,
+    "recover": 17
+  },
+  "sweep": {
+    "windup": 20,
+    "active": 5,
+    "recover": 20
+  },
+  "charge": {
+    "windup": 22,
+    "active": 22,
+    "recover": 34
+  },
+  "shell": {
+    "windup": 7,
+    "active": 60,
+    "recover": 10
+  },
+  "brood": {
+    "windup": 20,
+    "active": 20,
+    "recover": 12
+  },
+  "spray": {
+    "windup": 20,
+    "active": 12,
+    "recover": 15
+  },
+  "slam": {
+    "windup": 27,
+    "active": 4,
+    "recover": 24
+  },
+  "glide": {
+    "windup": 20,
+    "active": 30,
+    "recover": 29
+  },
+  "dive": {
+    "windup": 29,
+    "active": 12,
+    "recover": 37
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 12
+  }
+}

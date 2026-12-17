@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.ylva.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.ylva.idle.c0",
+          "do": [
+            "market"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.ylva.idle.c1"
+        }
+      ]
+    }
+  }
+}

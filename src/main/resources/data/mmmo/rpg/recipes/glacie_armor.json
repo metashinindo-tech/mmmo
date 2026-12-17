@@ -1,0 +1,10 @@
+{
+  "line": "smith",
+  "result": "mmmo:glacie_armor",
+  "kind": "gear",
+  "group": "metal",
+  "count": 4,
+  "exp": 20,
+  "material": "mmmo:frost_ore",
+  "book": true
+}

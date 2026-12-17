@@ -1,0 +1,41 @@
+{
+  "display_data": {
+    "entity": "tide:largemouth_bass",
+    "x": -0.05,
+    "y": -0.1
+  },
+  "fish": "tide:largemouth_bass",
+  "journal_profile": {
+    "description": "journal.description.tide.largemouth_bass",
+    "group": "freshwater",
+    "location": "journal.info.location.freshwater"
+  },
+  "size": {
+    "record_high_cm": 100.0,
+    "typical_high_cm": 65.0,
+    "typical_low_cm": 35.0
+  },
+  "speed": 0.85,
+  "strength": 0.4,
+  "parent": "tide:largemouth_bass",
+  "show_in_journal": false,
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:riefe_plains"
+      ]
+    }
+  ],
+  "selection_weight": 30.0
+}

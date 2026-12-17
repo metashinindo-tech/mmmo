@@ -1,0 +1,14 @@
+{
+  "motion": "biped/skill/sword_rising",
+  "effect": "area",
+  "mana": 20,
+  "cooldown": 160,
+  "scale": 2.0,
+  "radius": 3.0,
+  "angle": 100,
+  "forward": 1.0,
+  "lunge": 0,
+  "launch": 0.9,
+  "knockback": 0.1,
+  "color": 14545663
+}

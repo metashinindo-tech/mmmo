@@ -1,0 +1,12 @@
+{
+  "tier": "rare",
+  "level": 19,
+  "effects": [
+    {
+      "type": "special",
+      "key": "crit_kill_reset",
+      "value": 15
+    }
+  ],
+  "quest": "queen_again"
+}

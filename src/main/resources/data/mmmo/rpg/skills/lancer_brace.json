@@ -1,0 +1,17 @@
+{
+  "motion": "biped/skill/lancer_brace",
+  "effect": "trick",
+  "spell": "lancer_brace",
+  "mana": 20,
+  "cooldown": 320,
+  "scale": 2.0,
+  "radius": 5.0,
+  "angle": 360,
+  "knockback": 1.2,
+  "color": 13146714,
+  "status": {
+    "effect": "mmmo:bulwark",
+    "ticks": 160
+  },
+  "count": 1
+}

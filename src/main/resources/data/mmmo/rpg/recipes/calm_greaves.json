@@ -1,0 +1,10 @@
+{
+  "line": "smith",
+  "result": "mmmo:calm_greaves",
+  "kind": "gear",
+  "group": "metal",
+  "count": 3,
+  "exp": 16,
+  "material": "mmmo:sunsteel_ore",
+  "book": true
+}

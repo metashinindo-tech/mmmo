@@ -1,0 +1,18 @@
+{
+  "base": "archer",
+  "advance_level": 30,
+  "trial": "trial_sniper",
+  "skills": [
+    "sniper_shot",
+    "sniper_volley",
+    "sniper_quick"
+  ],
+  "ultimate": "sniper_ultimate",
+  "stats": {
+    "attack": 0.0,
+    "crit_damage": 0.3,
+    "hp": -0.1,
+    "speed": -0.05
+  },
+  "trait": "sniper"
+}

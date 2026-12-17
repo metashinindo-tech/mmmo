@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.farid.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.farid.idle.c0",
+          "do": [
+            "town:bestiary:calm"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.farid.idle.c1"
+        }
+      ]
+    }
+  }
+}

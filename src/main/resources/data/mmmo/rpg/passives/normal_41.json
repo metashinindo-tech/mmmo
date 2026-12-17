@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 33,
+  "effects": [
+    {
+      "type": "affix",
+      "key": "elemental_defense",
+      "value": 0.06
+    }
+  ]
+}

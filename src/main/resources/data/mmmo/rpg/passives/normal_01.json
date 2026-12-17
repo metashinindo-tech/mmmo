@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 3,
+  "effects": [
+    {
+      "type": "hit",
+      "key": "normal",
+      "value": 0.04
+    }
+  ]
+}

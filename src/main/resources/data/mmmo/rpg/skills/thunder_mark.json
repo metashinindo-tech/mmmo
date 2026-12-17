@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/staff_raise",
+  "effect": "spell",
+  "mana": 20,
+  "cooldown": 400,
+  "spell": "irons_spellbooks:lightning_bolt",
+  "spell_level": 8,
+  "status": {
+    "effect": "mmmo:shock",
+    "ticks": 60
+  }
+}

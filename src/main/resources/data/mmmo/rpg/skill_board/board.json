@@ -1,0 +1,7650 @@
+{
+ "radius": 16,
+ "nodes": [
+  {
+   "id": "n0_0",
+   "q": 0,
+   "r": 0,
+   "ring": 0,
+   "kind": "path",
+   "value": "",
+   "cost": 0
+  },
+  {
+   "id": "n-1_0",
+   "q": -1,
+   "r": 0,
+   "ring": 1,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-1_1",
+   "q": -1,
+   "r": 1,
+   "ring": 1,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n0_-1",
+   "q": 0,
+   "r": -1,
+   "ring": 1,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n0_1",
+   "q": 0,
+   "r": 1,
+   "ring": 1,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n1_-1",
+   "q": 1,
+   "r": -1,
+   "ring": 1,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n1_0",
+   "q": 1,
+   "r": 0,
+   "ring": 1,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-2_0",
+   "q": -2,
+   "r": 0,
+   "ring": 1,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-2_1",
+   "q": -2,
+   "r": 1,
+   "ring": 1,
+   "kind": "start",
+   "value": "mage",
+   "cost": 0
+  },
+  {
+   "id": "n-2_2",
+   "q": -2,
+   "r": 2,
+   "ring": 1,
+   "kind": "passive",
+   "value": "normal_16",
+   "cost": 3,
+   "stone": "mask_owl"
+  },
+  {
+   "id": "n-1_-1",
+   "q": -1,
+   "r": -1,
+   "ring": 1,
+   "kind": "start",
+   "value": "summoner",
+   "cost": 0
+  },
+  {
+   "id": "n-1_2",
+   "q": -1,
+   "r": 2,
+   "ring": 1,
+   "kind": "start",
+   "value": "assassin",
+   "cost": 0
+  },
+  {
+   "id": "n0_-2",
+   "q": 0,
+   "r": -2,
+   "ring": 1,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n0_2",
+   "q": 0,
+   "r": 2,
+   "ring": 1,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n1_-2",
+   "q": 1,
+   "r": -2,
+   "ring": 1,
+   "kind": "start",
+   "value": "knight",
+   "cost": 0
+  },
+  {
+   "id": "n1_1",
+   "q": 1,
+   "r": 1,
+   "ring": 1,
+   "kind": "start",
+   "value": "archer",
+   "cost": 0
+  },
+  {
+   "id": "n2_-2",
+   "q": 2,
+   "r": -2,
+   "ring": 1,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n2_-1",
+   "q": 2,
+   "r": -1,
+   "ring": 1,
+   "kind": "start",
+   "value": "warrior",
+   "cost": 0
+  },
+  {
+   "id": "n2_0",
+   "q": 2,
+   "r": 0,
+   "ring": 1,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n-3_0",
+   "q": -3,
+   "r": 0,
+   "ring": 1,
+   "kind": "passive",
+   "value": "normal_83",
+   "cost": 3,
+   "stone": "mask_owl"
+  },
+  {
+   "id": "n-3_1",
+   "q": -3,
+   "r": 1,
+   "ring": 1,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-3_2",
+   "q": -3,
+   "r": 2,
+   "ring": 1,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-3_3",
+   "q": -3,
+   "r": 3,
+   "ring": 1,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-2_-1",
+   "q": -2,
+   "r": -1,
+   "ring": 1,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-2_3",
+   "q": -2,
+   "r": 3,
+   "ring": 1,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-1_-2",
+   "q": -1,
+   "r": -2,
+   "ring": 1,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-1_3",
+   "q": -1,
+   "r": 3,
+   "ring": 1,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n0_-3",
+   "q": 0,
+   "r": -3,
+   "ring": 1,
+   "kind": "passive",
+   "value": "normal_15",
+   "cost": 3,
+   "stone": "star_ram"
+  },
+  {
+   "id": "n0_3",
+   "q": 0,
+   "r": 3,
+   "ring": 1,
+   "kind": "passive",
+   "value": "normal_11",
+   "cost": 3,
+   "stone": "star_ram"
+  },
+  {
+   "id": "n1_-3",
+   "q": 1,
+   "r": -3,
+   "ring": 1,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n1_2",
+   "q": 1,
+   "r": 2,
+   "ring": 1,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n2_-3",
+   "q": 2,
+   "r": -3,
+   "ring": 1,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n2_1",
+   "q": 2,
+   "r": 1,
+   "ring": 1,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n3_-3",
+   "q": 3,
+   "r": -3,
+   "ring": 1,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n3_-2",
+   "q": 3,
+   "r": -2,
+   "ring": 1,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n3_-1",
+   "q": 3,
+   "r": -1,
+   "ring": 1,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n3_0",
+   "q": 3,
+   "r": 0,
+   "ring": 1,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-4_0",
+   "q": -4,
+   "r": 0,
+   "ring": 1,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-4_1",
+   "q": -4,
+   "r": 1,
+   "ring": 1,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-4_2",
+   "q": -4,
+   "r": 2,
+   "ring": 1,
+   "kind": "unique",
+   "value": "mage|firebolt|mana",
+   "cost": 10,
+   "stone": "star_ram"
+  },
+  {
+   "id": "n-4_3",
+   "q": -4,
+   "r": 3,
+   "ring": 1,
+   "kind": "passive",
+   "value": "normal_17",
+   "cost": 3,
+   "stone": "star_ram"
+  },
+  {
+   "id": "n-4_4",
+   "q": -4,
+   "r": 4,
+   "ring": 1,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-3_-1",
+   "q": -3,
+   "r": -1,
+   "ring": 1,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-3_4",
+   "q": -3,
+   "r": 4,
+   "ring": 1,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-2_-2",
+   "q": -2,
+   "r": -2,
+   "ring": 1,
+   "kind": "unique",
+   "value": "summoner|summon_beast|mana",
+   "cost": 10,
+   "stone": "star_ram"
+  },
+  {
+   "id": "n-2_4",
+   "q": -2,
+   "r": 4,
+   "ring": 1,
+   "kind": "unique",
+   "value": "assassin|shadow_step|scale",
+   "cost": 10,
+   "stone": "star_ram"
+  },
+  {
+   "id": "n-1_-3",
+   "q": -1,
+   "r": -3,
+   "ring": 1,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-1_4",
+   "q": -1,
+   "r": 4,
+   "ring": 1,
+   "kind": "passive",
+   "value": "normal_19",
+   "cost": 3,
+   "stone": "star_ram"
+  },
+  {
+   "id": "n0_-4",
+   "q": 0,
+   "r": -4,
+   "ring": 1,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n0_4",
+   "q": 0,
+   "r": 4,
+   "ring": 1,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n1_-4",
+   "q": 1,
+   "r": -4,
+   "ring": 1,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n1_3",
+   "q": 1,
+   "r": 3,
+   "ring": 1,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n2_-4",
+   "q": 2,
+   "r": -4,
+   "ring": 1,
+   "kind": "unique",
+   "value": "knight|shield_bash|scale",
+   "cost": 10,
+   "stone": "star_ram"
+  },
+  {
+   "id": "n2_2",
+   "q": 2,
+   "r": 2,
+   "ring": 1,
+   "kind": "unique",
+   "value": "archer|triple_shot|scale",
+   "cost": 10,
+   "stone": "star_ram"
+  },
+  {
+   "id": "n3_-4",
+   "q": 3,
+   "r": -4,
+   "ring": 1,
+   "kind": "passive",
+   "value": "normal_79",
+   "cost": 3,
+   "stone": "mask_owl"
+  },
+  {
+   "id": "n3_1",
+   "q": 3,
+   "r": 1,
+   "ring": 1,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n4_-4",
+   "q": 4,
+   "r": -4,
+   "ring": 1,
+   "kind": "passive",
+   "value": "normal_03",
+   "cost": 3,
+   "stone": "star_ram"
+  },
+  {
+   "id": "n4_-3",
+   "q": 4,
+   "r": -3,
+   "ring": 1,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n4_-2",
+   "q": 4,
+   "r": -2,
+   "ring": 1,
+   "kind": "unique",
+   "value": "warrior|spear_pierce|mana",
+   "cost": 10,
+   "stone": "star_ram"
+  },
+  {
+   "id": "n4_-1",
+   "q": 4,
+   "r": -1,
+   "ring": 1,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n4_0",
+   "q": 4,
+   "r": 0,
+   "ring": 1,
+   "kind": "passive",
+   "value": "normal_01",
+   "cost": 3,
+   "stone": "star_ram"
+  },
+  {
+   "id": "n-5_0",
+   "q": -5,
+   "r": 0,
+   "ring": 1,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-5_1",
+   "q": -5,
+   "r": 1,
+   "ring": 1,
+   "kind": "passive",
+   "value": "normal_02",
+   "cost": 3,
+   "stone": "star_ram"
+  },
+  {
+   "id": "n-5_2",
+   "q": -5,
+   "r": 2,
+   "ring": 1,
+   "kind": "passive",
+   "value": "normal_22",
+   "cost": 3,
+   "stone": "star_ram"
+  },
+  {
+   "id": "n-5_3",
+   "q": -5,
+   "r": 3,
+   "ring": 1,
+   "kind": "unique",
+   "value": "mage|thunderstorm|mana",
+   "cost": 10,
+   "stone": "star_ram"
+  },
+  {
+   "id": "n-5_4",
+   "q": -5,
+   "r": 4,
+   "ring": 1,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-5_5",
+   "q": -5,
+   "r": 5,
+   "ring": 1,
+   "kind": "passive",
+   "value": "normal_05",
+   "cost": 3,
+   "stone": "star_ram"
+  },
+  {
+   "id": "n-4_-1",
+   "q": -4,
+   "r": -1,
+   "ring": 1,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-4_5",
+   "q": -4,
+   "r": 5,
+   "ring": 1,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-3_-2",
+   "q": -3,
+   "r": -2,
+   "ring": 1,
+   "kind": "unique",
+   "value": "summoner|summon_crystal|mana",
+   "cost": 10,
+   "stone": "star_ram"
+  },
+  {
+   "id": "n-3_5",
+   "q": -3,
+   "r": 5,
+   "ring": 1,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-2_-3",
+   "q": -2,
+   "r": -3,
+   "ring": 1,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-2_5",
+   "q": -2,
+   "r": 5,
+   "ring": 1,
+   "kind": "unique",
+   "value": "assassin|venom_edge|mana",
+   "cost": 10,
+   "stone": "star_ram"
+  },
+  {
+   "id": "n-1_-4",
+   "q": -1,
+   "r": -4,
+   "ring": 1,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-1_5",
+   "q": -1,
+   "r": 5,
+   "ring": 1,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n0_-5",
+   "q": 0,
+   "r": -5,
+   "ring": 1,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n0_5",
+   "q": 0,
+   "r": 5,
+   "ring": 1,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n1_-5",
+   "q": 1,
+   "r": -5,
+   "ring": 1,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n1_4",
+   "q": 1,
+   "r": 4,
+   "ring": 1,
+   "kind": "passive",
+   "value": "normal_82",
+   "cost": 3,
+   "stone": "mask_owl"
+  },
+  {
+   "id": "n2_-5",
+   "q": 2,
+   "r": -5,
+   "ring": 1,
+   "kind": "unique",
+   "value": "knight|knight_taunt|mana",
+   "cost": 10,
+   "stone": "star_ram"
+  },
+  {
+   "id": "n2_3",
+   "q": 2,
+   "r": 3,
+   "ring": 1,
+   "kind": "passive",
+   "value": "normal_81",
+   "cost": 3,
+   "stone": "mask_owl"
+  },
+  {
+   "id": "n3_-5",
+   "q": 3,
+   "r": -5,
+   "ring": 1,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n3_2",
+   "q": 3,
+   "r": 2,
+   "ring": 1,
+   "kind": "unique",
+   "value": "archer|arrow_rain|scale",
+   "cost": 10,
+   "stone": "star_ram"
+  },
+  {
+   "id": "n4_-5",
+   "q": 4,
+   "r": -5,
+   "ring": 1,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n4_1",
+   "q": 4,
+   "r": 1,
+   "ring": 1,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n5_-5",
+   "q": 5,
+   "r": -5,
+   "ring": 1,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n5_-4",
+   "q": 5,
+   "r": -4,
+   "ring": 1,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n5_-3",
+   "q": 5,
+   "r": -3,
+   "ring": 1,
+   "kind": "unique",
+   "value": "warrior|spear_sweep|scale",
+   "cost": 10,
+   "stone": "star_ram"
+  },
+  {
+   "id": "n5_-2",
+   "q": 5,
+   "r": -2,
+   "ring": 1,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n5_-1",
+   "q": 5,
+   "r": -1,
+   "ring": 1,
+   "kind": "passive",
+   "value": "normal_80",
+   "cost": 3,
+   "stone": "mask_owl"
+  },
+  {
+   "id": "n5_0",
+   "q": 5,
+   "r": 0,
+   "ring": 1,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-6_0",
+   "q": -6,
+   "r": 0,
+   "ring": 1,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-6_1",
+   "q": -6,
+   "r": 1,
+   "ring": 1,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-6_2",
+   "q": -6,
+   "r": 2,
+   "ring": 1,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-6_3",
+   "q": -6,
+   "r": 3,
+   "ring": 1,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-6_4",
+   "q": -6,
+   "r": 4,
+   "ring": 1,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-6_5",
+   "q": -6,
+   "r": 5,
+   "ring": 1,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-6_6",
+   "q": -6,
+   "r": 6,
+   "ring": 1,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-5_-1",
+   "q": -5,
+   "r": -1,
+   "ring": 1,
+   "kind": "passive",
+   "value": "normal_14",
+   "cost": 3,
+   "stone": "mask_owl"
+  },
+  {
+   "id": "n-5_6",
+   "q": -5,
+   "r": 6,
+   "ring": 1,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-4_-2",
+   "q": -4,
+   "r": -2,
+   "ring": 1,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-4_6",
+   "q": -4,
+   "r": 6,
+   "ring": 1,
+   "kind": "passive",
+   "value": "normal_13",
+   "cost": 3,
+   "stone": "mask_owl"
+  },
+  {
+   "id": "n-3_-3",
+   "q": -3,
+   "r": -3,
+   "ring": 1,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-3_6",
+   "q": -3,
+   "r": 6,
+   "ring": 1,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-2_-4",
+   "q": -2,
+   "r": -4,
+   "ring": 1,
+   "kind": "passive",
+   "value": "normal_84",
+   "cost": 3,
+   "stone": "mask_owl"
+  },
+  {
+   "id": "n-2_6",
+   "q": -2,
+   "r": 6,
+   "ring": 1,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-1_-5",
+   "q": -1,
+   "r": -5,
+   "ring": 1,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-1_6",
+   "q": -1,
+   "r": 6,
+   "ring": 1,
+   "kind": "passive",
+   "value": "normal_09",
+   "cost": 3,
+   "stone": "star_ram"
+  },
+  {
+   "id": "n0_-6",
+   "q": 0,
+   "r": -6,
+   "ring": 1,
+   "kind": "passive",
+   "value": "normal_07",
+   "cost": 3,
+   "stone": "star_ram"
+  },
+  {
+   "id": "n0_6",
+   "q": 0,
+   "r": 6,
+   "ring": 1,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n1_-6",
+   "q": 1,
+   "r": -6,
+   "ring": 1,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n1_5",
+   "q": 1,
+   "r": 5,
+   "ring": 1,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n2_-6",
+   "q": 2,
+   "r": -6,
+   "ring": 1,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n2_4",
+   "q": 2,
+   "r": 4,
+   "ring": 1,
+   "kind": "passive",
+   "value": "normal_21",
+   "cost": 3,
+   "stone": "star_ram"
+  },
+  {
+   "id": "n3_-6",
+   "q": 3,
+   "r": -6,
+   "ring": 1,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n3_3",
+   "q": 3,
+   "r": 3,
+   "ring": 1,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n4_-6",
+   "q": 4,
+   "r": -6,
+   "ring": 1,
+   "kind": "passive",
+   "value": "normal_06",
+   "cost": 3,
+   "stone": "mask_owl"
+  },
+  {
+   "id": "n4_2",
+   "q": 4,
+   "r": 2,
+   "ring": 1,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n5_-6",
+   "q": 5,
+   "r": -6,
+   "ring": 1,
+   "kind": "passive",
+   "value": "normal_64",
+   "cost": 3,
+   "stone": "mask_owl"
+  },
+  {
+   "id": "n5_1",
+   "q": 5,
+   "r": 1,
+   "ring": 1,
+   "kind": "passive",
+   "value": "normal_24",
+   "cost": 3,
+   "stone": "mask_owl"
+  },
+  {
+   "id": "n6_-6",
+   "q": 6,
+   "r": -6,
+   "ring": 1,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n6_-5",
+   "q": 6,
+   "r": -5,
+   "ring": 1,
+   "kind": "passive",
+   "value": "normal_10",
+   "cost": 3,
+   "stone": "mask_owl"
+  },
+  {
+   "id": "n6_-4",
+   "q": 6,
+   "r": -4,
+   "ring": 1,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n6_-3",
+   "q": 6,
+   "r": -3,
+   "ring": 1,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n6_-2",
+   "q": 6,
+   "r": -2,
+   "ring": 1,
+   "kind": "passive",
+   "value": "normal_20",
+   "cost": 3,
+   "stone": "star_ram"
+  },
+  {
+   "id": "n6_-1",
+   "q": 6,
+   "r": -1,
+   "ring": 1,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n6_0",
+   "q": 6,
+   "r": 0,
+   "ring": 1,
+   "kind": "passive",
+   "value": "normal_18",
+   "cost": 3,
+   "stone": "star_ram"
+  },
+  {
+   "id": "n-7_0",
+   "q": -7,
+   "r": 0,
+   "ring": 2,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-7_1",
+   "q": -7,
+   "r": 1,
+   "ring": 2,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-7_2",
+   "q": -7,
+   "r": 2,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-7_3",
+   "q": -7,
+   "r": 3,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-7_4",
+   "q": -7,
+   "r": 4,
+   "ring": 2,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-7_5",
+   "q": -7,
+   "r": 5,
+   "ring": 2,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-7_6",
+   "q": -7,
+   "r": 6,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-7_7",
+   "q": -7,
+   "r": 7,
+   "ring": 2,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-6_-1",
+   "q": -6,
+   "r": -1,
+   "ring": 2,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-6_7",
+   "q": -6,
+   "r": 7,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-5_-2",
+   "q": -5,
+   "r": -2,
+   "ring": 2,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-5_7",
+   "q": -5,
+   "r": 7,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-4_-3",
+   "q": -4,
+   "r": -3,
+   "ring": 2,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-4_7",
+   "q": -4,
+   "r": 7,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-3_-4",
+   "q": -3,
+   "r": -4,
+   "ring": 2,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-3_7",
+   "q": -3,
+   "r": 7,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-2_-5",
+   "q": -2,
+   "r": -5,
+   "ring": 2,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-2_7",
+   "q": -2,
+   "r": 7,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-1_-6",
+   "q": -1,
+   "r": -6,
+   "ring": 2,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-1_7",
+   "q": -1,
+   "r": 7,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n0_-7",
+   "q": 0,
+   "r": -7,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n0_7",
+   "q": 0,
+   "r": 7,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n1_-7",
+   "q": 1,
+   "r": -7,
+   "ring": 2,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n1_6",
+   "q": 1,
+   "r": 6,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n2_-7",
+   "q": 2,
+   "r": -7,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n2_5",
+   "q": 2,
+   "r": 5,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n3_-7",
+   "q": 3,
+   "r": -7,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n3_4",
+   "q": 3,
+   "r": 4,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n4_-7",
+   "q": 4,
+   "r": -7,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n4_3",
+   "q": 4,
+   "r": 3,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n5_-7",
+   "q": 5,
+   "r": -7,
+   "ring": 2,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n5_2",
+   "q": 5,
+   "r": 2,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n6_-7",
+   "q": 6,
+   "r": -7,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n6_1",
+   "q": 6,
+   "r": 1,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n7_-7",
+   "q": 7,
+   "r": -7,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n7_-6",
+   "q": 7,
+   "r": -6,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n7_-5",
+   "q": 7,
+   "r": -5,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n7_-4",
+   "q": 7,
+   "r": -4,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n7_-3",
+   "q": 7,
+   "r": -3,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n7_-2",
+   "q": 7,
+   "r": -2,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n7_-1",
+   "q": 7,
+   "r": -1,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n7_0",
+   "q": 7,
+   "r": 0,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-8_0",
+   "q": -8,
+   "r": 0,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-8_1",
+   "q": -8,
+   "r": 1,
+   "ring": 2,
+   "kind": "unique",
+   "value": "spellblade|magi_arm|cooldown",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-8_2",
+   "q": -8,
+   "r": 2,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-8_3",
+   "q": -8,
+   "r": 3,
+   "ring": 2,
+   "kind": "unique",
+   "value": "sage|sage_light|mana",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-8_4",
+   "q": -8,
+   "r": 4,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-8_5",
+   "q": -8,
+   "r": 5,
+   "ring": 2,
+   "kind": "unique",
+   "value": "mage|firebolt|cooldown",
+   "cost": 15,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n-8_6",
+   "q": -8,
+   "r": 6,
+   "ring": 2,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-8_7",
+   "q": -8,
+   "r": 7,
+   "ring": 2,
+   "kind": "unique",
+   "value": "archmage|lightning|mana",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-8_8",
+   "q": -8,
+   "r": 8,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-7_-1",
+   "q": -7,
+   "r": -1,
+   "ring": 2,
+   "kind": "unique",
+   "value": "elementalist|spirit_call|mana",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-7_8",
+   "q": -7,
+   "r": 8,
+   "ring": 2,
+   "kind": "unique",
+   "value": "venomancer|venom_cloud|mana",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-6_-2",
+   "q": -6,
+   "r": -2,
+   "ring": 2,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-6_8",
+   "q": -6,
+   "r": 8,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-5_-3",
+   "q": -5,
+   "r": -3,
+   "ring": 2,
+   "kind": "unique",
+   "value": "summoner|summon_beast|cooldown",
+   "cost": 15,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n-5_8",
+   "q": -5,
+   "r": 8,
+   "ring": 2,
+   "kind": "unique",
+   "value": "shadow_blade|shade_flurry|scale",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-4_-4",
+   "q": -4,
+   "r": -4,
+   "ring": 2,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-4_8",
+   "q": -4,
+   "r": 8,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_73",
+   "cost": 5,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n-3_-5",
+   "q": -3,
+   "r": -5,
+   "ring": 2,
+   "kind": "unique",
+   "value": "necromancer|necro_raise|mana",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-3_8",
+   "q": -3,
+   "r": 8,
+   "ring": 2,
+   "kind": "unique",
+   "value": "assassin|shadow_step|cooldown",
+   "cost": 15,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n-2_-6",
+   "q": -2,
+   "r": -6,
+   "ring": 2,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-2_8",
+   "q": -2,
+   "r": 8,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-1_-7",
+   "q": -1,
+   "r": -7,
+   "ring": 2,
+   "kind": "unique",
+   "value": "puppeteer|puppet_call|cooldown",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-1_8",
+   "q": -1,
+   "r": 8,
+   "ring": 2,
+   "kind": "unique",
+   "value": "blade_thrower|blade_swap|mana",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n0_-8",
+   "q": 0,
+   "r": -8,
+   "ring": 2,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n0_8",
+   "q": 0,
+   "r": 8,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n1_-8",
+   "q": 1,
+   "r": -8,
+   "ring": 2,
+   "kind": "unique",
+   "value": "bastion|bastion_wall|mana",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n1_7",
+   "q": 1,
+   "r": 7,
+   "ring": 2,
+   "kind": "unique",
+   "value": "sniper|sniper_shot|scale",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n2_-8",
+   "q": 2,
+   "r": -8,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n2_6",
+   "q": 2,
+   "r": 6,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n3_-8",
+   "q": 3,
+   "r": -8,
+   "ring": 2,
+   "kind": "unique",
+   "value": "knight|shield_bash|cooldown",
+   "cost": 15,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n3_5",
+   "q": 3,
+   "r": 5,
+   "ring": 2,
+   "kind": "unique",
+   "value": "hunter|hunter_trap|mana",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n4_-8",
+   "q": 4,
+   "r": -8,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n4_4",
+   "q": 4,
+   "r": 4,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n5_-8",
+   "q": 5,
+   "r": -8,
+   "ring": 2,
+   "kind": "unique",
+   "value": "dual_blade|dual_cross|scale",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n5_3",
+   "q": 5,
+   "r": 3,
+   "ring": 2,
+   "kind": "unique",
+   "value": "archer|triple_shot|cooldown",
+   "cost": 15,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n6_-8",
+   "q": 6,
+   "r": -8,
+   "ring": 2,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n6_2",
+   "q": 6,
+   "r": 2,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n7_-8",
+   "q": 7,
+   "r": -8,
+   "ring": 2,
+   "kind": "unique",
+   "value": "paladin|paladin_smite|scale",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n7_1",
+   "q": 7,
+   "r": 1,
+   "ring": 2,
+   "kind": "unique",
+   "value": "bard|bard_valor|mana",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n8_-8",
+   "q": 8,
+   "r": -8,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n8_-7",
+   "q": 8,
+   "r": -7,
+   "ring": 2,
+   "kind": "unique",
+   "value": "berserker|berserk_roar|cooldown",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n8_-6",
+   "q": 8,
+   "r": -6,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n8_-5",
+   "q": 8,
+   "r": -5,
+   "ring": 2,
+   "kind": "unique",
+   "value": "warrior|spear_pierce|cooldown",
+   "cost": 15,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n8_-4",
+   "q": 8,
+   "r": -4,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n8_-3",
+   "q": 8,
+   "r": -3,
+   "ring": 2,
+   "kind": "unique",
+   "value": "dragoon|dragoon_leap|scale",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n8_-2",
+   "q": 8,
+   "r": -2,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n8_-1",
+   "q": 8,
+   "r": -1,
+   "ring": 2,
+   "kind": "unique",
+   "value": "heavy_lancer|lancer_charge|scale",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n8_0",
+   "q": 8,
+   "r": 0,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n-9_0",
+   "q": -9,
+   "r": 0,
+   "ring": 2,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-9_1",
+   "q": -9,
+   "r": 1,
+   "ring": 2,
+   "kind": "unique",
+   "value": "spellblade|magi_release|scale",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-9_2",
+   "q": -9,
+   "r": 2,
+   "ring": 2,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-9_3",
+   "q": -9,
+   "r": 3,
+   "ring": 2,
+   "kind": "unique",
+   "value": "sage|sage_ward|mana",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-9_4",
+   "q": -9,
+   "r": 4,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-9_5",
+   "q": -9,
+   "r": 5,
+   "ring": 2,
+   "kind": "keystone",
+   "value": "ks_torrent",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-9_6",
+   "q": -9,
+   "r": 6,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-9_7",
+   "q": -9,
+   "r": 7,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_40",
+   "cost": 5,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n-9_8",
+   "q": -9,
+   "r": 8,
+   "ring": 2,
+   "kind": "unique",
+   "value": "archmage|arcane_burst|scale",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-9_9",
+   "q": -9,
+   "r": 9,
+   "ring": 2,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-8_-1",
+   "q": -8,
+   "r": -1,
+   "ring": 2,
+   "kind": "unique",
+   "value": "elementalist|spirit_shift|cooldown",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-8_9",
+   "q": -8,
+   "r": 9,
+   "ring": 2,
+   "kind": "unique",
+   "value": "venomancer|venom_needles|mana",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-7_-2",
+   "q": -7,
+   "r": -2,
+   "ring": 2,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-7_9",
+   "q": -7,
+   "r": 9,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-6_-3",
+   "q": -6,
+   "r": -3,
+   "ring": 2,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-6_9",
+   "q": -6,
+   "r": 9,
+   "ring": 2,
+   "kind": "unique",
+   "value": "shadow_blade|shade_mark|scale",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-5_-4",
+   "q": -5,
+   "r": -4,
+   "ring": 2,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-5_9",
+   "q": -5,
+   "r": 9,
+   "ring": 2,
+   "kind": "keystone",
+   "value": "ks_shadow",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-4_-5",
+   "q": -4,
+   "r": -5,
+   "ring": 2,
+   "kind": "keystone",
+   "value": "ks_horde",
+   "cost": 15,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n-4_9",
+   "q": -4,
+   "r": 9,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-3_-6",
+   "q": -3,
+   "r": -6,
+   "ring": 2,
+   "kind": "unique",
+   "value": "necromancer|necro_burst|scale",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-3_9",
+   "q": -3,
+   "r": 9,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-2_-7",
+   "q": -2,
+   "r": -7,
+   "ring": 2,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-2_9",
+   "q": -2,
+   "r": 9,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-1_-8",
+   "q": -1,
+   "r": -8,
+   "ring": 2,
+   "kind": "unique",
+   "value": "puppeteer|puppet_mode|cooldown",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-1_9",
+   "q": -1,
+   "r": 9,
+   "ring": 2,
+   "kind": "unique",
+   "value": "blade_thrower|blade_burst|scale",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n0_-9",
+   "q": 0,
+   "r": -9,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n0_9",
+   "q": 0,
+   "r": 9,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n1_-9",
+   "q": 1,
+   "r": -9,
+   "ring": 2,
+   "kind": "unique",
+   "value": "bastion|bastion_quake|scale",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n1_8",
+   "q": 1,
+   "r": 8,
+   "ring": 2,
+   "kind": "unique",
+   "value": "sniper|sniper_volley|scale",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n2_-9",
+   "q": 2,
+   "r": -9,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n2_7",
+   "q": 2,
+   "r": 7,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n3_-9",
+   "q": 3,
+   "r": -9,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n3_6",
+   "q": 3,
+   "r": 6,
+   "ring": 2,
+   "kind": "unique",
+   "value": "hunter|hunter_blast|scale",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n4_-9",
+   "q": 4,
+   "r": -9,
+   "ring": 2,
+   "kind": "keystone",
+   "value": "ks_bulwark",
+   "cost": 15,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n4_5",
+   "q": 4,
+   "r": 5,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n5_-9",
+   "q": 5,
+   "r": -9,
+   "ring": 2,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n5_4",
+   "q": 5,
+   "r": 4,
+   "ring": 2,
+   "kind": "keystone",
+   "value": "ks_deadeye",
+   "cost": 15,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n6_-9",
+   "q": 6,
+   "r": -9,
+   "ring": 2,
+   "kind": "unique",
+   "value": "dual_blade|dual_flurry|scale",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n6_3",
+   "q": 6,
+   "r": 3,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n7_-9",
+   "q": 7,
+   "r": -9,
+   "ring": 2,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n7_2",
+   "q": 7,
+   "r": 2,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n8_-9",
+   "q": 8,
+   "r": -9,
+   "ring": 2,
+   "kind": "unique",
+   "value": "paladin|paladin_mend|scale",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n8_1",
+   "q": 8,
+   "r": 1,
+   "ring": 2,
+   "kind": "unique",
+   "value": "bard|bard_calm|mana",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n9_-9",
+   "q": 9,
+   "r": -9,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n9_-8",
+   "q": 9,
+   "r": -8,
+   "ring": 2,
+   "kind": "unique",
+   "value": "berserker|berserk_frenzy|scale",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n9_-7",
+   "q": 9,
+   "r": -7,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n9_-6",
+   "q": 9,
+   "r": -6,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n9_-5",
+   "q": 9,
+   "r": -5,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n9_-4",
+   "q": 9,
+   "r": -4,
+   "ring": 2,
+   "kind": "keystone",
+   "value": "ks_berserk",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n9_-3",
+   "q": 9,
+   "r": -3,
+   "ring": 2,
+   "kind": "unique",
+   "value": "dragoon|dragoon_gale|scale",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n9_-2",
+   "q": 9,
+   "r": -2,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n9_-1",
+   "q": 9,
+   "r": -1,
+   "ring": 2,
+   "kind": "unique",
+   "value": "heavy_lancer|lancer_brace|scale",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n9_0",
+   "q": 9,
+   "r": 0,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-10_0",
+   "q": -10,
+   "r": 0,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-10_1",
+   "q": -10,
+   "r": 1,
+   "ring": 2,
+   "kind": "unique",
+   "value": "spellblade|magi_guard|cooldown",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-10_2",
+   "q": -10,
+   "r": 2,
+   "ring": 2,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-10_3",
+   "q": -10,
+   "r": 3,
+   "ring": 2,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-10_4",
+   "q": -10,
+   "r": 4,
+   "ring": 2,
+   "kind": "unique",
+   "value": "sage|time_prayer|mana",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-10_5",
+   "q": -10,
+   "r": 5,
+   "ring": 2,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-10_6",
+   "q": -10,
+   "r": 6,
+   "ring": 2,
+   "kind": "unique",
+   "value": "mage|thunderstorm|cooldown",
+   "cost": 15,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n-10_7",
+   "q": -10,
+   "r": 7,
+   "ring": 2,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-10_8",
+   "q": -10,
+   "r": 8,
+   "ring": 2,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-10_9",
+   "q": -10,
+   "r": 9,
+   "ring": 2,
+   "kind": "unique",
+   "value": "archmage|mana_release|scale",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-10_10",
+   "q": -10,
+   "r": 10,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-9_-1",
+   "q": -9,
+   "r": -1,
+   "ring": 2,
+   "kind": "unique",
+   "value": "elementalist|spirit_shield|cooldown",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-9_10",
+   "q": -9,
+   "r": 10,
+   "ring": 2,
+   "kind": "unique",
+   "value": "venomancer|venom_fog|mana",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-8_-2",
+   "q": -8,
+   "r": -2,
+   "ring": 2,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-8_10",
+   "q": -8,
+   "r": 10,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-7_-3",
+   "q": -7,
+   "r": -3,
+   "ring": 2,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-7_10",
+   "q": -7,
+   "r": 10,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-6_-4",
+   "q": -6,
+   "r": -4,
+   "ring": 2,
+   "kind": "unique",
+   "value": "summoner|summon_crystal|cooldown",
+   "cost": 15,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n-6_10",
+   "q": -6,
+   "r": 10,
+   "ring": 2,
+   "kind": "unique",
+   "value": "shadow_blade|shadow_veil|mana",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-5_-5",
+   "q": -5,
+   "r": -5,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_89",
+   "cost": 5,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-5_10",
+   "q": -5,
+   "r": 10,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-4_-6",
+   "q": -4,
+   "r": -6,
+   "ring": 2,
+   "kind": "unique",
+   "value": "necromancer|necro_eternal|mana",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-4_10",
+   "q": -4,
+   "r": 10,
+   "ring": 2,
+   "kind": "unique",
+   "value": "assassin|venom_edge|cooldown",
+   "cost": 15,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n-3_-7",
+   "q": -3,
+   "r": -7,
+   "ring": 2,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-3_10",
+   "q": -3,
+   "r": 10,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-2_-8",
+   "q": -2,
+   "r": -8,
+   "ring": 2,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-2_10",
+   "q": -2,
+   "r": 10,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-1_-9",
+   "q": -1,
+   "r": -9,
+   "ring": 2,
+   "kind": "unique",
+   "value": "puppeteer|puppet_repair|mana",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-1_10",
+   "q": -1,
+   "r": 10,
+   "ring": 2,
+   "kind": "unique",
+   "value": "blade_thrower|blade_walk|scale",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n0_-10",
+   "q": 0,
+   "r": -10,
+   "ring": 2,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n0_10",
+   "q": 0,
+   "r": 10,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n1_-10",
+   "q": 1,
+   "r": -10,
+   "ring": 2,
+   "kind": "unique",
+   "value": "bastion|bastion_cover|mana",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n1_9",
+   "q": 1,
+   "r": 9,
+   "ring": 2,
+   "kind": "unique",
+   "value": "sniper|sniper_quick|mana",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n2_-10",
+   "q": 2,
+   "r": -10,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n2_8",
+   "q": 2,
+   "r": 8,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n3_-10",
+   "q": 3,
+   "r": -10,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n3_7",
+   "q": 3,
+   "r": 7,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_91",
+   "cost": 5,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n4_-10",
+   "q": 4,
+   "r": -10,
+   "ring": 2,
+   "kind": "unique",
+   "value": "knight|knight_taunt|cooldown",
+   "cost": 15,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n4_6",
+   "q": 4,
+   "r": 6,
+   "ring": 2,
+   "kind": "unique",
+   "value": "hunter|hunter_hound|mana",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n5_-10",
+   "q": 5,
+   "r": -10,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_41",
+   "cost": 5,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n5_5",
+   "q": 5,
+   "r": 5,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n6_-10",
+   "q": 6,
+   "r": -10,
+   "ring": 2,
+   "kind": "unique",
+   "value": "dual_blade|dual_parry|scale",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n6_4",
+   "q": 6,
+   "r": 4,
+   "ring": 2,
+   "kind": "unique",
+   "value": "archer|arrow_rain|cooldown",
+   "cost": 15,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n7_-10",
+   "q": 7,
+   "r": -10,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_47",
+   "cost": 5,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n7_3",
+   "q": 7,
+   "r": 3,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n8_-10",
+   "q": 8,
+   "r": -10,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_43",
+   "cost": 5,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n8_2",
+   "q": 8,
+   "r": 2,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n9_-10",
+   "q": 9,
+   "r": -10,
+   "ring": 2,
+   "kind": "unique",
+   "value": "paladin|paladin_judge|scale",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n9_1",
+   "q": 9,
+   "r": 1,
+   "ring": 2,
+   "kind": "unique",
+   "value": "bard|dragon_song|mana",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n10_-10",
+   "q": 10,
+   "r": -10,
+   "ring": 2,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n10_-9",
+   "q": 10,
+   "r": -9,
+   "ring": 2,
+   "kind": "unique",
+   "value": "berserker|bone_roar|cooldown",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n10_-8",
+   "q": 10,
+   "r": -8,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n10_-7",
+   "q": 10,
+   "r": -7,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_44",
+   "cost": 5,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n10_-6",
+   "q": 10,
+   "r": -6,
+   "ring": 2,
+   "kind": "unique",
+   "value": "warrior|spear_sweep|cooldown",
+   "cost": 15,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n10_-5",
+   "q": 10,
+   "r": -5,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n10_-4",
+   "q": 10,
+   "r": -4,
+   "ring": 2,
+   "kind": "unique",
+   "value": "dragoon|dragoon_wing|mana",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n10_-3",
+   "q": 10,
+   "r": -3,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n10_-2",
+   "q": 10,
+   "r": -2,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n10_-1",
+   "q": 10,
+   "r": -1,
+   "ring": 2,
+   "kind": "unique",
+   "value": "heavy_lancer|lancer_stake|mana",
+   "cost": 15,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n10_0",
+   "q": 10,
+   "r": 0,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_61",
+   "cost": 5,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-11_0",
+   "q": -11,
+   "r": 0,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_35",
+   "cost": 5,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n-11_1",
+   "q": -11,
+   "r": 1,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-11_2",
+   "q": -11,
+   "r": 2,
+   "ring": 2,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-11_3",
+   "q": -11,
+   "r": 3,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_29",
+   "cost": 5,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-11_4",
+   "q": -11,
+   "r": 4,
+   "ring": 2,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-11_5",
+   "q": -11,
+   "r": 5,
+   "ring": 2,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-11_6",
+   "q": -11,
+   "r": 6,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-11_7",
+   "q": -11,
+   "r": 7,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_38",
+   "cost": 5,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n-11_8",
+   "q": -11,
+   "r": 8,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_27",
+   "cost": 5,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n-11_9",
+   "q": -11,
+   "r": 9,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-11_10",
+   "q": -11,
+   "r": 10,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_45",
+   "cost": 5,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n-11_11",
+   "q": -11,
+   "r": 11,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_30",
+   "cost": 5,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n-10_-1",
+   "q": -10,
+   "r": -1,
+   "ring": 2,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-10_11",
+   "q": -10,
+   "r": 11,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-9_-2",
+   "q": -9,
+   "r": -2,
+   "ring": 2,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-9_11",
+   "q": -9,
+   "r": 11,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_85",
+   "cost": 5,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-8_-3",
+   "q": -8,
+   "r": -3,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_72",
+   "cost": 5,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n-8_11",
+   "q": -8,
+   "r": 11,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_100",
+   "cost": 5,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-7_-4",
+   "q": -7,
+   "r": -4,
+   "ring": 2,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-7_11",
+   "q": -7,
+   "r": 11,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-6_-5",
+   "q": -6,
+   "r": -5,
+   "ring": 2,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-6_11",
+   "q": -6,
+   "r": 11,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-5_-6",
+   "q": -5,
+   "r": -6,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_93",
+   "cost": 5,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-5_11",
+   "q": -5,
+   "r": 11,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-4_-7",
+   "q": -4,
+   "r": -7,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_92",
+   "cost": 5,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-4_11",
+   "q": -4,
+   "r": 11,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-3_-8",
+   "q": -3,
+   "r": -8,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_86",
+   "cost": 5,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n-3_11",
+   "q": -3,
+   "r": 11,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_46",
+   "cost": 5,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-2_-9",
+   "q": -2,
+   "r": -9,
+   "ring": 2,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-2_11",
+   "q": -2,
+   "r": 11,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_87",
+   "cost": 5,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n-1_-10",
+   "q": -1,
+   "r": -10,
+   "ring": 2,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-1_11",
+   "q": -1,
+   "r": 11,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n0_-11",
+   "q": 0,
+   "r": -11,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_39",
+   "cost": 5,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n0_11",
+   "q": 0,
+   "r": 11,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_31",
+   "cost": 5,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n1_-11",
+   "q": 1,
+   "r": -11,
+   "ring": 2,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n1_10",
+   "q": 1,
+   "r": 10,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_90",
+   "cost": 5,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n2_-11",
+   "q": 2,
+   "r": -11,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n2_9",
+   "q": 2,
+   "r": 9,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n3_-11",
+   "q": 3,
+   "r": -11,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_33",
+   "cost": 5,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n3_8",
+   "q": 3,
+   "r": 8,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_63",
+   "cost": 5,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n4_-11",
+   "q": 4,
+   "r": -11,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n4_7",
+   "q": 4,
+   "r": 7,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n5_-11",
+   "q": 5,
+   "r": -11,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n5_6",
+   "q": 5,
+   "r": 6,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n6_-11",
+   "q": 6,
+   "r": -11,
+   "ring": 2,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n6_5",
+   "q": 6,
+   "r": 5,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n7_-11",
+   "q": 7,
+   "r": -11,
+   "ring": 2,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n7_4",
+   "q": 7,
+   "r": 4,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n8_-11",
+   "q": 8,
+   "r": -11,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_26",
+   "cost": 5,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n8_3",
+   "q": 8,
+   "r": 3,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_88",
+   "cost": 5,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n9_-11",
+   "q": 9,
+   "r": -11,
+   "ring": 2,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n9_2",
+   "q": 9,
+   "r": 2,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n10_-11",
+   "q": 10,
+   "r": -11,
+   "ring": 2,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n10_1",
+   "q": 10,
+   "r": 1,
+   "ring": 2,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n11_-11",
+   "q": 11,
+   "r": -11,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_25",
+   "cost": 5,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n11_-10",
+   "q": 11,
+   "r": -10,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n11_-9",
+   "q": 11,
+   "r": -9,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n11_-8",
+   "q": 11,
+   "r": -8,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_32",
+   "cost": 5,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n11_-7",
+   "q": 11,
+   "r": -7,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_48",
+   "cost": 5,
+   "stone": "frost_wyvern"
+  },
+  {
+   "id": "n11_-6",
+   "q": 11,
+   "r": -6,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n11_-5",
+   "q": 11,
+   "r": -5,
+   "ring": 2,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n11_-4",
+   "q": 11,
+   "r": -4,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n11_-3",
+   "q": 11,
+   "r": -3,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_37",
+   "cost": 5,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n11_-2",
+   "q": 11,
+   "r": -2,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n11_-1",
+   "q": 11,
+   "r": -1,
+   "ring": 2,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n11_0",
+   "q": 11,
+   "r": 0,
+   "ring": 2,
+   "kind": "passive",
+   "value": "normal_42",
+   "cost": 5,
+   "stone": "vessel_colossus"
+  },
+  {
+   "id": "n-12_0",
+   "q": -12,
+   "r": 0,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-12_1",
+   "q": -12,
+   "r": 1,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-12_2",
+   "q": -12,
+   "r": 2,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-12_3",
+   "q": -12,
+   "r": 3,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-12_4",
+   "q": -12,
+   "r": 4,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-12_5",
+   "q": -12,
+   "r": 5,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-12_6",
+   "q": -12,
+   "r": 6,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-12_7",
+   "q": -12,
+   "r": 7,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-12_8",
+   "q": -12,
+   "r": 8,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-12_9",
+   "q": -12,
+   "r": 9,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-12_10",
+   "q": -12,
+   "r": 10,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-12_11",
+   "q": -12,
+   "r": 11,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-12_12",
+   "q": -12,
+   "r": 12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-11_-1",
+   "q": -11,
+   "r": -1,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-11_12",
+   "q": -11,
+   "r": 12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-10_-2",
+   "q": -10,
+   "r": -2,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-10_12",
+   "q": -10,
+   "r": 12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-9_-3",
+   "q": -9,
+   "r": -3,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-9_12",
+   "q": -9,
+   "r": 12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-8_-4",
+   "q": -8,
+   "r": -4,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-8_12",
+   "q": -8,
+   "r": 12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-7_-5",
+   "q": -7,
+   "r": -5,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-7_12",
+   "q": -7,
+   "r": 12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-6_-6",
+   "q": -6,
+   "r": -6,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-6_12",
+   "q": -6,
+   "r": 12,
+   "ring": 3,
+   "kind": "passive",
+   "value": "normal_50",
+   "cost": 7,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-5_-7",
+   "q": -5,
+   "r": -7,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-5_12",
+   "q": -5,
+   "r": 12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-4_-8",
+   "q": -4,
+   "r": -8,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-4_12",
+   "q": -4,
+   "r": 12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-3_-9",
+   "q": -3,
+   "r": -9,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-3_12",
+   "q": -3,
+   "r": 12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-2_-10",
+   "q": -2,
+   "r": -10,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-2_12",
+   "q": -2,
+   "r": 12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-1_-11",
+   "q": -1,
+   "r": -11,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-1_12",
+   "q": -1,
+   "r": 12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n0_-12",
+   "q": 0,
+   "r": -12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n0_12",
+   "q": 0,
+   "r": 12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n1_-12",
+   "q": 1,
+   "r": -12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n1_11",
+   "q": 1,
+   "r": 11,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n2_-12",
+   "q": 2,
+   "r": -12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n2_10",
+   "q": 2,
+   "r": 10,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n3_-12",
+   "q": 3,
+   "r": -12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n3_9",
+   "q": 3,
+   "r": 9,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n4_-12",
+   "q": 4,
+   "r": -12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n4_8",
+   "q": 4,
+   "r": 8,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n5_-12",
+   "q": 5,
+   "r": -12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n5_7",
+   "q": 5,
+   "r": 7,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n6_-12",
+   "q": 6,
+   "r": -12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n6_6",
+   "q": 6,
+   "r": 6,
+   "ring": 3,
+   "kind": "passive",
+   "value": "normal_55",
+   "cost": 7,
+   "stone": "grudge_whale"
+  },
+  {
+   "id": "n7_-12",
+   "q": 7,
+   "r": -12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n7_5",
+   "q": 7,
+   "r": 5,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n8_-12",
+   "q": 8,
+   "r": -12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n8_4",
+   "q": 8,
+   "r": 4,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n9_-12",
+   "q": 9,
+   "r": -12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n9_3",
+   "q": 9,
+   "r": 3,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n10_-12",
+   "q": 10,
+   "r": -12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n10_2",
+   "q": 10,
+   "r": 2,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n11_-12",
+   "q": 11,
+   "r": -12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n11_1",
+   "q": 11,
+   "r": 1,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n12_-12",
+   "q": 12,
+   "r": -12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n12_-11",
+   "q": 12,
+   "r": -11,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n12_-10",
+   "q": 12,
+   "r": -10,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n12_-9",
+   "q": 12,
+   "r": -9,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n12_-8",
+   "q": 12,
+   "r": -8,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n12_-7",
+   "q": 12,
+   "r": -7,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n12_-6",
+   "q": 12,
+   "r": -6,
+   "ring": 3,
+   "kind": "passive",
+   "value": "normal_57",
+   "cost": 7,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n12_-5",
+   "q": 12,
+   "r": -5,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n12_-4",
+   "q": 12,
+   "r": -4,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n12_-3",
+   "q": 12,
+   "r": -3,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n12_-2",
+   "q": 12,
+   "r": -2,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n12_-1",
+   "q": 12,
+   "r": -1,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n12_0",
+   "q": 12,
+   "r": 0,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n-13_0",
+   "q": -13,
+   "r": 0,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-13_1",
+   "q": -13,
+   "r": 1,
+   "ring": 3,
+   "kind": "unique",
+   "value": "spellblade|magi_arm|effect",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-13_2",
+   "q": -13,
+   "r": 2,
+   "ring": 3,
+   "kind": "unique",
+   "value": "spellblade|magi_release|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-13_3",
+   "q": -13,
+   "r": 3,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-13_4",
+   "q": -13,
+   "r": 4,
+   "ring": 3,
+   "kind": "unique",
+   "value": "sage|sage_ward|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-13_5",
+   "q": -13,
+   "r": 5,
+   "ring": 3,
+   "kind": "unique",
+   "value": "sage|sage_light|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-13_6",
+   "q": -13,
+   "r": 6,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-13_7",
+   "q": -13,
+   "r": 7,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-13_8",
+   "q": -13,
+   "r": 8,
+   "ring": 3,
+   "kind": "unique",
+   "value": "mage|firebolt|spell",
+   "cost": 25,
+   "stone": "grudge_whale"
+  },
+  {
+   "id": "n-13_9",
+   "q": -13,
+   "r": 9,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-13_10",
+   "q": -13,
+   "r": 10,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-13_11",
+   "q": -13,
+   "r": 11,
+   "ring": 3,
+   "kind": "unique",
+   "value": "archmage|arcane_burst|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-13_12",
+   "q": -13,
+   "r": 12,
+   "ring": 3,
+   "kind": "unique",
+   "value": "archmage|lightning|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-13_13",
+   "q": -13,
+   "r": 13,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-12_-1",
+   "q": -12,
+   "r": -1,
+   "ring": 3,
+   "kind": "unique",
+   "value": "elementalist|spirit_call|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-12_13",
+   "q": -12,
+   "r": 13,
+   "ring": 3,
+   "kind": "unique",
+   "value": "venomancer|venom_cloud|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-11_-2",
+   "q": -11,
+   "r": -2,
+   "ring": 3,
+   "kind": "unique",
+   "value": "elementalist|spirit_shift|weak",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-11_13",
+   "q": -11,
+   "r": 13,
+   "ring": 3,
+   "kind": "unique",
+   "value": "venomancer|venom_needles|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-10_-3",
+   "q": -10,
+   "r": -3,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-10_13",
+   "q": -10,
+   "r": 13,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-9_-4",
+   "q": -9,
+   "r": -4,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-9_13",
+   "q": -9,
+   "r": 13,
+   "ring": 3,
+   "kind": "unique",
+   "value": "shadow_blade|shade_mark|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-8_-5",
+   "q": -8,
+   "r": -5,
+   "ring": 3,
+   "kind": "unique",
+   "value": "summoner|summon_beast|duration",
+   "cost": 25,
+   "stone": "grudge_whale"
+  },
+  {
+   "id": "n-8_13",
+   "q": -8,
+   "r": 13,
+   "ring": 3,
+   "kind": "unique",
+   "value": "shadow_blade|shade_flurry|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-7_-6",
+   "q": -7,
+   "r": -6,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-7_13",
+   "q": -7,
+   "r": 13,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-6_-7",
+   "q": -6,
+   "r": -7,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-6_13",
+   "q": -6,
+   "r": 13,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-5_-8",
+   "q": -5,
+   "r": -8,
+   "ring": 3,
+   "kind": "unique",
+   "value": "necromancer|necro_raise|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-5_13",
+   "q": -5,
+   "r": 13,
+   "ring": 3,
+   "kind": "unique",
+   "value": "assassin|shadow_step|radius",
+   "cost": 25,
+   "stone": "grudge_whale"
+  },
+  {
+   "id": "n-4_-9",
+   "q": -4,
+   "r": -9,
+   "ring": 3,
+   "kind": "unique",
+   "value": "necromancer|necro_burst|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-4_13",
+   "q": -4,
+   "r": 13,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-3_-10",
+   "q": -3,
+   "r": -10,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-3_13",
+   "q": -3,
+   "r": 13,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-2_-11",
+   "q": -2,
+   "r": -11,
+   "ring": 3,
+   "kind": "unique",
+   "value": "puppeteer|puppet_mode|puppet_hp",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-2_13",
+   "q": -2,
+   "r": 13,
+   "ring": 3,
+   "kind": "unique",
+   "value": "blade_thrower|blade_burst|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-1_-12",
+   "q": -1,
+   "r": -12,
+   "ring": 3,
+   "kind": "unique",
+   "value": "puppeteer|puppet_call|puppet_hp",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-1_13",
+   "q": -1,
+   "r": 13,
+   "ring": 3,
+   "kind": "unique",
+   "value": "blade_thrower|blade_swap|blade_time",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n0_-13",
+   "q": 0,
+   "r": -13,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n0_13",
+   "q": 0,
+   "r": 13,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n1_-13",
+   "q": 1,
+   "r": -13,
+   "ring": 3,
+   "kind": "unique",
+   "value": "bastion|bastion_wall|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n1_12",
+   "q": 1,
+   "r": 12,
+   "ring": 3,
+   "kind": "unique",
+   "value": "sniper|sniper_shot|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n2_-13",
+   "q": 2,
+   "r": -13,
+   "ring": 3,
+   "kind": "unique",
+   "value": "bastion|bastion_quake|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n2_11",
+   "q": 2,
+   "r": 11,
+   "ring": 3,
+   "kind": "unique",
+   "value": "sniper|sniper_volley|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n3_-13",
+   "q": 3,
+   "r": -13,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n3_10",
+   "q": 3,
+   "r": 10,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n4_-13",
+   "q": 4,
+   "r": -13,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n4_9",
+   "q": 4,
+   "r": 9,
+   "ring": 3,
+   "kind": "unique",
+   "value": "hunter|hunter_blast|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n5_-13",
+   "q": 5,
+   "r": -13,
+   "ring": 3,
+   "kind": "unique",
+   "value": "knight|shield_bash|status",
+   "cost": 25,
+   "stone": "grudge_whale"
+  },
+  {
+   "id": "n5_8",
+   "q": 5,
+   "r": 8,
+   "ring": 3,
+   "kind": "unique",
+   "value": "hunter|hunter_trap|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n6_-13",
+   "q": 6,
+   "r": -13,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n6_7",
+   "q": 6,
+   "r": 7,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n7_-13",
+   "q": 7,
+   "r": -13,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n7_6",
+   "q": 7,
+   "r": 6,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n8_-13",
+   "q": 8,
+   "r": -13,
+   "ring": 3,
+   "kind": "unique",
+   "value": "dual_blade|dual_cross|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n8_5",
+   "q": 8,
+   "r": 5,
+   "ring": 3,
+   "kind": "unique",
+   "value": "archer|triple_shot|count",
+   "cost": 25,
+   "stone": "grudge_whale"
+  },
+  {
+   "id": "n9_-13",
+   "q": 9,
+   "r": -13,
+   "ring": 3,
+   "kind": "unique",
+   "value": "dual_blade|dual_flurry|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n9_4",
+   "q": 9,
+   "r": 4,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n10_-13",
+   "q": 10,
+   "r": -13,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n10_3",
+   "q": 10,
+   "r": 3,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n11_-13",
+   "q": 11,
+   "r": -13,
+   "ring": 3,
+   "kind": "unique",
+   "value": "paladin|paladin_mend|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n11_2",
+   "q": 11,
+   "r": 2,
+   "ring": 3,
+   "kind": "unique",
+   "value": "bard|bard_calm|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n12_-13",
+   "q": 12,
+   "r": -13,
+   "ring": 3,
+   "kind": "unique",
+   "value": "paladin|paladin_smite|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n12_1",
+   "q": 12,
+   "r": 1,
+   "ring": 3,
+   "kind": "unique",
+   "value": "bard|bard_valor|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n13_-13",
+   "q": 13,
+   "r": -13,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n13_-12",
+   "q": 13,
+   "r": -12,
+   "ring": 3,
+   "kind": "unique",
+   "value": "berserker|berserk_roar|hp_cost",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n13_-11",
+   "q": 13,
+   "r": -11,
+   "ring": 3,
+   "kind": "unique",
+   "value": "berserker|berserk_frenzy|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n13_-10",
+   "q": 13,
+   "r": -10,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n13_-9",
+   "q": 13,
+   "r": -9,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n13_-8",
+   "q": 13,
+   "r": -8,
+   "ring": 3,
+   "kind": "unique",
+   "value": "warrior|spear_pierce|status",
+   "cost": 25,
+   "stone": "grudge_whale"
+  },
+  {
+   "id": "n13_-7",
+   "q": 13,
+   "r": -7,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n13_-6",
+   "q": 13,
+   "r": -6,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n13_-5",
+   "q": 13,
+   "r": -5,
+   "ring": 3,
+   "kind": "unique",
+   "value": "dragoon|dragoon_leap|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n13_-4",
+   "q": 13,
+   "r": -4,
+   "ring": 3,
+   "kind": "unique",
+   "value": "dragoon|dragoon_gale|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n13_-3",
+   "q": 13,
+   "r": -3,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n13_-2",
+   "q": 13,
+   "r": -2,
+   "ring": 3,
+   "kind": "unique",
+   "value": "heavy_lancer|lancer_brace|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n13_-1",
+   "q": 13,
+   "r": -1,
+   "ring": 3,
+   "kind": "unique",
+   "value": "heavy_lancer|lancer_charge|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n13_0",
+   "q": 13,
+   "r": 0,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-14_0",
+   "q": -14,
+   "r": 0,
+   "ring": 3,
+   "kind": "keystone",
+   "value": "ks_instant",
+   "cost": 25,
+   "stone": "grudge_whale"
+  },
+  {
+   "id": "n-14_1",
+   "q": -14,
+   "r": 1,
+   "ring": 3,
+   "kind": "unique",
+   "value": "spellblade|magi_arm|duration",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-14_2",
+   "q": -14,
+   "r": 2,
+   "ring": 3,
+   "kind": "unique",
+   "value": "spellblade|magi_guard|mana_cost",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-14_3",
+   "q": -14,
+   "r": 3,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-14_4",
+   "q": -14,
+   "r": 4,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-14_5",
+   "q": -14,
+   "r": 5,
+   "ring": 3,
+   "kind": "unique",
+   "value": "sage|time_prayer|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-14_6",
+   "q": -14,
+   "r": 6,
+   "ring": 3,
+   "kind": "unique",
+   "value": "sage|sage_light|radius",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-14_7",
+   "q": -14,
+   "r": 7,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-14_8",
+   "q": -14,
+   "r": 8,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-14_9",
+   "q": -14,
+   "r": 9,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-14_10",
+   "q": -14,
+   "r": 10,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-14_11",
+   "q": -14,
+   "r": 11,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-14_12",
+   "q": -14,
+   "r": 12,
+   "ring": 3,
+   "kind": "unique",
+   "value": "archmage|mana_release|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-14_13",
+   "q": -14,
+   "r": 13,
+   "ring": 3,
+   "kind": "unique",
+   "value": "archmage|lightning|spell",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-14_14",
+   "q": -14,
+   "r": 14,
+   "ring": 3,
+   "kind": "keystone",
+   "value": "ks_iron",
+   "cost": 25,
+   "stone": "grudge_whale"
+  },
+  {
+   "id": "n-13_-1",
+   "q": -13,
+   "r": -1,
+   "ring": 3,
+   "kind": "unique",
+   "value": "elementalist|spirit_call|duration",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-13_14",
+   "q": -13,
+   "r": 14,
+   "ring": 3,
+   "kind": "unique",
+   "value": "venomancer|venom_cloud|status",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-12_-2",
+   "q": -12,
+   "r": -2,
+   "ring": 3,
+   "kind": "unique",
+   "value": "elementalist|spirit_shield|guard_after",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-12_14",
+   "q": -12,
+   "r": 14,
+   "ring": 3,
+   "kind": "unique",
+   "value": "venomancer|venom_fog|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-11_-3",
+   "q": -11,
+   "r": -3,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-11_14",
+   "q": -11,
+   "r": 14,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-10_-4",
+   "q": -10,
+   "r": -4,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-10_14",
+   "q": -10,
+   "r": 14,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-9_-5",
+   "q": -9,
+   "r": -5,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-9_14",
+   "q": -9,
+   "r": 14,
+   "ring": 3,
+   "kind": "unique",
+   "value": "shadow_blade|shadow_veil|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-8_-6",
+   "q": -8,
+   "r": -6,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-8_14",
+   "q": -8,
+   "r": 14,
+   "ring": 3,
+   "kind": "unique",
+   "value": "shadow_blade|shade_flurry|radius",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-7_-7",
+   "q": -7,
+   "r": -7,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-7_14",
+   "q": -7,
+   "r": 14,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-6_-8",
+   "q": -6,
+   "r": -8,
+   "ring": 3,
+   "kind": "unique",
+   "value": "necromancer|necro_raise|count",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-6_14",
+   "q": -6,
+   "r": 14,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-5_-9",
+   "q": -5,
+   "r": -9,
+   "ring": 3,
+   "kind": "unique",
+   "value": "necromancer|necro_eternal|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-5_14",
+   "q": -5,
+   "r": 14,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-4_-10",
+   "q": -4,
+   "r": -10,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-4_14",
+   "q": -4,
+   "r": 14,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-3_-11",
+   "q": -3,
+   "r": -11,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-3_14",
+   "q": -3,
+   "r": 14,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-2_-12",
+   "q": -2,
+   "r": -12,
+   "ring": 3,
+   "kind": "unique",
+   "value": "puppeteer|puppet_repair|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-2_14",
+   "q": -2,
+   "r": 14,
+   "ring": 3,
+   "kind": "unique",
+   "value": "blade_thrower|blade_walk|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-1_-13",
+   "q": -1,
+   "r": -13,
+   "ring": 3,
+   "kind": "unique",
+   "value": "puppeteer|puppet_call|puppet_power",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-1_14",
+   "q": -1,
+   "r": 14,
+   "ring": 3,
+   "kind": "unique",
+   "value": "blade_thrower|blade_swap|blade_time",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n0_-14",
+   "q": 0,
+   "r": -14,
+   "ring": 3,
+   "kind": "keystone",
+   "value": "ks_lone",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n0_14",
+   "q": 0,
+   "r": 14,
+   "ring": 3,
+   "kind": "keystone",
+   "value": "ks_blood",
+   "cost": 25,
+   "stone": "grudge_whale"
+  },
+  {
+   "id": "n1_-14",
+   "q": 1,
+   "r": -14,
+   "ring": 3,
+   "kind": "unique",
+   "value": "bastion|bastion_wall|duration",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n1_13",
+   "q": 1,
+   "r": 13,
+   "ring": 3,
+   "kind": "unique",
+   "value": "sniper|sniper_shot|crit",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n2_-14",
+   "q": 2,
+   "r": -14,
+   "ring": 3,
+   "kind": "unique",
+   "value": "bastion|bastion_cover|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n2_12",
+   "q": 2,
+   "r": 12,
+   "ring": 3,
+   "kind": "unique",
+   "value": "sniper|sniper_quick|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n3_-14",
+   "q": 3,
+   "r": -14,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n3_11",
+   "q": 3,
+   "r": 11,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n4_-14",
+   "q": 4,
+   "r": -14,
+   "ring": 3,
+   "kind": "passive",
+   "value": "normal_52",
+   "cost": 7,
+   "stone": "grudge_whale"
+  },
+  {
+   "id": "n4_10",
+   "q": 4,
+   "r": 10,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n5_-14",
+   "q": 5,
+   "r": -14,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n5_9",
+   "q": 5,
+   "r": 9,
+   "ring": 3,
+   "kind": "unique",
+   "value": "hunter|hunter_hound|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n6_-14",
+   "q": 6,
+   "r": -14,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n6_8",
+   "q": 6,
+   "r": 8,
+   "ring": 3,
+   "kind": "unique",
+   "value": "hunter|hunter_trap|duration",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n7_-14",
+   "q": 7,
+   "r": -14,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n7_7",
+   "q": 7,
+   "r": 7,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n8_-14",
+   "q": 8,
+   "r": -14,
+   "ring": 3,
+   "kind": "unique",
+   "value": "dual_blade|dual_cross|radius",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n8_6",
+   "q": 8,
+   "r": 6,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n9_-14",
+   "q": 9,
+   "r": -14,
+   "ring": 3,
+   "kind": "unique",
+   "value": "dual_blade|dual_parry|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n9_5",
+   "q": 9,
+   "r": 5,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n10_-14",
+   "q": 10,
+   "r": -14,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n10_4",
+   "q": 10,
+   "r": 4,
+   "ring": 3,
+   "kind": "passive",
+   "value": "normal_96",
+   "cost": 7,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n11_-14",
+   "q": 11,
+   "r": -14,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n11_3",
+   "q": 11,
+   "r": 3,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n12_-14",
+   "q": 12,
+   "r": -14,
+   "ring": 3,
+   "kind": "unique",
+   "value": "paladin|paladin_judge|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n12_2",
+   "q": 12,
+   "r": 2,
+   "ring": 3,
+   "kind": "unique",
+   "value": "bard|dragon_song|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n13_-14",
+   "q": 13,
+   "r": -14,
+   "ring": 3,
+   "kind": "unique",
+   "value": "paladin|paladin_smite|status",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n13_1",
+   "q": 13,
+   "r": 1,
+   "ring": 3,
+   "kind": "unique",
+   "value": "bard|bard_valor|duration",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n14_-14",
+   "q": 14,
+   "r": -14,
+   "ring": 3,
+   "kind": "keystone",
+   "value": "ks_gamble",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n14_-13",
+   "q": 14,
+   "r": -13,
+   "ring": 3,
+   "kind": "unique",
+   "value": "berserker|berserk_roar|duration",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n14_-12",
+   "q": 14,
+   "r": -12,
+   "ring": 3,
+   "kind": "unique",
+   "value": "berserker|bone_roar|effect",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n14_-11",
+   "q": 14,
+   "r": -11,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n14_-10",
+   "q": 14,
+   "r": -10,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n14_-9",
+   "q": 14,
+   "r": -9,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n14_-8",
+   "q": 14,
+   "r": -8,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n14_-7",
+   "q": 14,
+   "r": -7,
+   "ring": 3,
+   "kind": "keystone",
+   "value": "ks_beast",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n14_-6",
+   "q": 14,
+   "r": -6,
+   "ring": 3,
+   "kind": "unique",
+   "value": "dragoon|dragoon_leap|radius",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n14_-5",
+   "q": 14,
+   "r": -5,
+   "ring": 3,
+   "kind": "unique",
+   "value": "dragoon|dragoon_wing|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n14_-4",
+   "q": 14,
+   "r": -4,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n14_-3",
+   "q": 14,
+   "r": -3,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n14_-2",
+   "q": 14,
+   "r": -2,
+   "ring": 3,
+   "kind": "unique",
+   "value": "heavy_lancer|lancer_stake|cooldown",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n14_-1",
+   "q": 14,
+   "r": -1,
+   "ring": 3,
+   "kind": "unique",
+   "value": "heavy_lancer|lancer_charge|radius",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n14_0",
+   "q": 14,
+   "r": 0,
+   "ring": 3,
+   "kind": "keystone",
+   "value": "ks_sure",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-15_0",
+   "q": -15,
+   "r": 0,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-15_1",
+   "q": -15,
+   "r": 1,
+   "ring": 3,
+   "kind": "unique",
+   "value": "spellblade|magi_guard|duration",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-15_2",
+   "q": -15,
+   "r": 2,
+   "ring": 3,
+   "kind": "unique",
+   "value": "spellblade|magi_release|radius",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-15_3",
+   "q": -15,
+   "r": 3,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-15_4",
+   "q": -15,
+   "r": 4,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-15_5",
+   "q": -15,
+   "r": 5,
+   "ring": 3,
+   "kind": "unique",
+   "value": "sage|time_prayer|radius",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-15_6",
+   "q": -15,
+   "r": 6,
+   "ring": 3,
+   "kind": "unique",
+   "value": "sage|sage_ward|radius",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-15_7",
+   "q": -15,
+   "r": 7,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-15_8",
+   "q": -15,
+   "r": 8,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-15_9",
+   "q": -15,
+   "r": 9,
+   "ring": 3,
+   "kind": "unique",
+   "value": "mage|thunderstorm|spell",
+   "cost": 25,
+   "stone": "grudge_whale"
+  },
+  {
+   "id": "n-15_10",
+   "q": -15,
+   "r": 10,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-15_11",
+   "q": -15,
+   "r": 11,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-15_12",
+   "q": -15,
+   "r": 12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-15_13",
+   "q": -15,
+   "r": 13,
+   "ring": 3,
+   "kind": "unique",
+   "value": "archmage|arcane_burst|radius",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-15_14",
+   "q": -15,
+   "r": 14,
+   "ring": 3,
+   "kind": "unique",
+   "value": "archmage|mana_release|radius",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-15_15",
+   "q": -15,
+   "r": 15,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-14_-1",
+   "q": -14,
+   "r": -1,
+   "ring": 3,
+   "kind": "unique",
+   "value": "elementalist|spirit_shield|guard_after",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-14_15",
+   "q": -14,
+   "r": 15,
+   "ring": 3,
+   "kind": "unique",
+   "value": "venomancer|venom_fog|duration",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-13_-2",
+   "q": -13,
+   "r": -2,
+   "ring": 3,
+   "kind": "unique",
+   "value": "elementalist|spirit_shift|weak",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-13_15",
+   "q": -13,
+   "r": 15,
+   "ring": 3,
+   "kind": "unique",
+   "value": "venomancer|venom_needles|radius",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-12_-3",
+   "q": -12,
+   "r": -3,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-12_15",
+   "q": -12,
+   "r": 15,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-11_-4",
+   "q": -11,
+   "r": -4,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-11_15",
+   "q": -11,
+   "r": 15,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-10_-5",
+   "q": -10,
+   "r": -5,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-10_15",
+   "q": -10,
+   "r": 15,
+   "ring": 3,
+   "kind": "unique",
+   "value": "shadow_blade|shadow_veil|duration",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-9_-6",
+   "q": -9,
+   "r": -6,
+   "ring": 3,
+   "kind": "unique",
+   "value": "summoner|summon_crystal|duration",
+   "cost": 25,
+   "stone": "grudge_whale"
+  },
+  {
+   "id": "n-9_15",
+   "q": -9,
+   "r": 15,
+   "ring": 3,
+   "kind": "unique",
+   "value": "shadow_blade|shade_mark|status",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-8_-7",
+   "q": -8,
+   "r": -7,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-8_15",
+   "q": -8,
+   "r": 15,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-7_-8",
+   "q": -7,
+   "r": -8,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-7_15",
+   "q": -7,
+   "r": 15,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-6_-9",
+   "q": -6,
+   "r": -9,
+   "ring": 3,
+   "kind": "unique",
+   "value": "necromancer|necro_burst|radius",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-6_15",
+   "q": -6,
+   "r": 15,
+   "ring": 3,
+   "kind": "unique",
+   "value": "assassin|venom_edge|status",
+   "cost": 25,
+   "stone": "grudge_whale"
+  },
+  {
+   "id": "n-5_-10",
+   "q": -5,
+   "r": -10,
+   "ring": 3,
+   "kind": "unique",
+   "value": "necromancer|necro_eternal|effect",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-5_15",
+   "q": -5,
+   "r": 15,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-4_-11",
+   "q": -4,
+   "r": -11,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-4_15",
+   "q": -4,
+   "r": 15,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-3_-12",
+   "q": -3,
+   "r": -12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-3_15",
+   "q": -3,
+   "r": 15,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-2_-13",
+   "q": -2,
+   "r": -13,
+   "ring": 3,
+   "kind": "unique",
+   "value": "puppeteer|puppet_mode|puppet_hp",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-2_15",
+   "q": -2,
+   "r": 15,
+   "ring": 3,
+   "kind": "unique",
+   "value": "blade_thrower|blade_burst|radius",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-1_-14",
+   "q": -1,
+   "r": -14,
+   "ring": 3,
+   "kind": "unique",
+   "value": "puppeteer|puppet_repair|effect",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-1_15",
+   "q": -1,
+   "r": 15,
+   "ring": 3,
+   "kind": "unique",
+   "value": "blade_thrower|blade_walk|evade",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n0_-15",
+   "q": 0,
+   "r": -15,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n0_15",
+   "q": 0,
+   "r": 15,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n1_-15",
+   "q": 1,
+   "r": -15,
+   "ring": 3,
+   "kind": "unique",
+   "value": "bastion|bastion_cover|duration",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n1_14",
+   "q": 1,
+   "r": 14,
+   "ring": 3,
+   "kind": "unique",
+   "value": "sniper|sniper_quick|duration",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n2_-15",
+   "q": 2,
+   "r": -15,
+   "ring": 3,
+   "kind": "unique",
+   "value": "bastion|bastion_quake|status",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n2_13",
+   "q": 2,
+   "r": 13,
+   "ring": 3,
+   "kind": "unique",
+   "value": "sniper|sniper_volley|count",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n3_-15",
+   "q": 3,
+   "r": -15,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n3_12",
+   "q": 3,
+   "r": 12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n4_-15",
+   "q": 4,
+   "r": -15,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n4_11",
+   "q": 4,
+   "r": 11,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n5_-15",
+   "q": 5,
+   "r": -15,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n5_10",
+   "q": 5,
+   "r": 10,
+   "ring": 3,
+   "kind": "unique",
+   "value": "hunter|hunter_hound|duration",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n6_-15",
+   "q": 6,
+   "r": -15,
+   "ring": 3,
+   "kind": "unique",
+   "value": "knight|knight_taunt|duration",
+   "cost": 25,
+   "stone": "grudge_whale"
+  },
+  {
+   "id": "n6_9",
+   "q": 6,
+   "r": 9,
+   "ring": 3,
+   "kind": "unique",
+   "value": "hunter|hunter_blast|duration",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n7_-15",
+   "q": 7,
+   "r": -15,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n7_8",
+   "q": 7,
+   "r": 8,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n8_-15",
+   "q": 8,
+   "r": -15,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n8_7",
+   "q": 8,
+   "r": 7,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n9_-15",
+   "q": 9,
+   "r": -15,
+   "ring": 3,
+   "kind": "unique",
+   "value": "dual_blade|dual_flurry|radius",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n9_6",
+   "q": 9,
+   "r": 6,
+   "ring": 3,
+   "kind": "unique",
+   "value": "archer|arrow_rain|radius",
+   "cost": 25,
+   "stone": "grudge_whale"
+  },
+  {
+   "id": "n10_-15",
+   "q": 10,
+   "r": -15,
+   "ring": 3,
+   "kind": "unique",
+   "value": "dual_blade|dual_parry|radius",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n10_5",
+   "q": 10,
+   "r": 5,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n11_-15",
+   "q": 11,
+   "r": -15,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n11_4",
+   "q": 11,
+   "r": 4,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n12_-15",
+   "q": 12,
+   "r": -15,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n12_3",
+   "q": 12,
+   "r": 3,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n13_-15",
+   "q": 13,
+   "r": -15,
+   "ring": 3,
+   "kind": "unique",
+   "value": "paladin|paladin_mend|radius",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n13_2",
+   "q": 13,
+   "r": 2,
+   "ring": 3,
+   "kind": "unique",
+   "value": "bard|bard_calm|duration",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n14_-15",
+   "q": 14,
+   "r": -15,
+   "ring": 3,
+   "kind": "unique",
+   "value": "paladin|paladin_judge|radius",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n14_1",
+   "q": 14,
+   "r": 1,
+   "ring": 3,
+   "kind": "unique",
+   "value": "bard|dragon_song|effect",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n15_-15",
+   "q": 15,
+   "r": -15,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n15_-14",
+   "q": 15,
+   "r": -14,
+   "ring": 3,
+   "kind": "unique",
+   "value": "berserker|bone_roar|duration",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n15_-13",
+   "q": 15,
+   "r": -13,
+   "ring": 3,
+   "kind": "unique",
+   "value": "berserker|berserk_frenzy|radius",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n15_-12",
+   "q": 15,
+   "r": -12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n15_-11",
+   "q": 15,
+   "r": -11,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n15_-10",
+   "q": 15,
+   "r": -10,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n15_-9",
+   "q": 15,
+   "r": -9,
+   "ring": 3,
+   "kind": "unique",
+   "value": "warrior|spear_sweep|radius",
+   "cost": 25,
+   "stone": "grudge_whale"
+  },
+  {
+   "id": "n15_-8",
+   "q": 15,
+   "r": -8,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n15_-7",
+   "q": 15,
+   "r": -7,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n15_-6",
+   "q": 15,
+   "r": -6,
+   "ring": 3,
+   "kind": "unique",
+   "value": "dragoon|dragoon_gale|radius",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n15_-5",
+   "q": 15,
+   "r": -5,
+   "ring": 3,
+   "kind": "unique",
+   "value": "dragoon|dragoon_wing|duration",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n15_-4",
+   "q": 15,
+   "r": -4,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n15_-3",
+   "q": 15,
+   "r": -3,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n15_-2",
+   "q": 15,
+   "r": -2,
+   "ring": 3,
+   "kind": "unique",
+   "value": "heavy_lancer|lancer_brace|status",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n15_-1",
+   "q": 15,
+   "r": -1,
+   "ring": 3,
+   "kind": "unique",
+   "value": "heavy_lancer|lancer_stake|duration",
+   "cost": 25,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n15_0",
+   "q": 15,
+   "r": 0,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-16_0",
+   "q": -16,
+   "r": 0,
+   "ring": 3,
+   "kind": "passive",
+   "value": "normal_54",
+   "cost": 7,
+   "stone": "grudge_whale"
+  },
+  {
+   "id": "n-16_1",
+   "q": -16,
+   "r": 1,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-16_2",
+   "q": -16,
+   "r": 2,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-16_3",
+   "q": -16,
+   "r": 3,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-16_4",
+   "q": -16,
+   "r": 4,
+   "ring": 3,
+   "kind": "passive",
+   "value": "normal_58",
+   "cost": 7,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-16_5",
+   "q": -16,
+   "r": 5,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-16_6",
+   "q": -16,
+   "r": 6,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-16_7",
+   "q": -16,
+   "r": 7,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-16_8",
+   "q": -16,
+   "r": 8,
+   "ring": 3,
+   "kind": "passive",
+   "value": "normal_62",
+   "cost": 7,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-16_9",
+   "q": -16,
+   "r": 9,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-16_10",
+   "q": -16,
+   "r": 10,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-16_11",
+   "q": -16,
+   "r": 11,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-16_12",
+   "q": -16,
+   "r": 12,
+   "ring": 3,
+   "kind": "passive",
+   "value": "normal_60",
+   "cost": 7,
+   "stone": "grudge_whale"
+  },
+  {
+   "id": "n-16_13",
+   "q": -16,
+   "r": 13,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-16_14",
+   "q": -16,
+   "r": 14,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-16_15",
+   "q": -16,
+   "r": 15,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-16_16",
+   "q": -16,
+   "r": 16,
+   "ring": 3,
+   "kind": "passive",
+   "value": "normal_53",
+   "cost": 7,
+   "stone": "grudge_whale"
+  },
+  {
+   "id": "n-15_-1",
+   "q": -15,
+   "r": -1,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-15_16",
+   "q": -15,
+   "r": 16,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-14_-2",
+   "q": -14,
+   "r": -2,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-14_16",
+   "q": -14,
+   "r": 16,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-13_-3",
+   "q": -13,
+   "r": -3,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-13_16",
+   "q": -13,
+   "r": 16,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-12_-4",
+   "q": -12,
+   "r": -4,
+   "ring": 3,
+   "kind": "passive",
+   "value": "normal_97",
+   "cost": 7,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-12_16",
+   "q": -12,
+   "r": 16,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-11_-5",
+   "q": -11,
+   "r": -5,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-11_16",
+   "q": -11,
+   "r": 16,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-10_-6",
+   "q": -10,
+   "r": -6,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-10_16",
+   "q": -10,
+   "r": 16,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-9_-7",
+   "q": -9,
+   "r": -7,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-9_16",
+   "q": -9,
+   "r": 16,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-8_-8",
+   "q": -8,
+   "r": -8,
+   "ring": 3,
+   "kind": "passive",
+   "value": "normal_98",
+   "cost": 7,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n-8_16",
+   "q": -8,
+   "r": 16,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-7_-9",
+   "q": -7,
+   "r": -9,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-7_16",
+   "q": -7,
+   "r": 16,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-6_-10",
+   "q": -6,
+   "r": -10,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-6_16",
+   "q": -6,
+   "r": 16,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-5_-11",
+   "q": -5,
+   "r": -11,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-5_16",
+   "q": -5,
+   "r": 16,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-4_-12",
+   "q": -4,
+   "r": -12,
+   "ring": 3,
+   "kind": "passive",
+   "value": "normal_51",
+   "cost": 7,
+   "stone": "grudge_whale"
+  },
+  {
+   "id": "n-4_16",
+   "q": -4,
+   "r": 16,
+   "ring": 3,
+   "kind": "passive",
+   "value": "normal_49",
+   "cost": 7,
+   "stone": "grudge_whale"
+  },
+  {
+   "id": "n-3_-13",
+   "q": -3,
+   "r": -13,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-3_16",
+   "q": -3,
+   "r": 16,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n-2_-14",
+   "q": -2,
+   "r": -14,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n-2_16",
+   "q": -2,
+   "r": 16,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n-1_-15",
+   "q": -1,
+   "r": -15,
+   "ring": 3,
+   "kind": "stat",
+   "value": "int",
+   "cost": 1
+  },
+  {
+   "id": "n-1_16",
+   "q": -1,
+   "r": 16,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n0_-16",
+   "q": 0,
+   "r": -16,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n0_16",
+   "q": 0,
+   "r": 16,
+   "ring": 3,
+   "kind": "passive",
+   "value": "normal_99",
+   "cost": 7,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n1_-16",
+   "q": 1,
+   "r": -16,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n1_15",
+   "q": 1,
+   "r": 15,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n2_-16",
+   "q": 2,
+   "r": -16,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n2_14",
+   "q": 2,
+   "r": 14,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n3_-16",
+   "q": 3,
+   "r": -16,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n3_13",
+   "q": 3,
+   "r": 13,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n4_-16",
+   "q": 4,
+   "r": -16,
+   "ring": 3,
+   "kind": "passive",
+   "value": "normal_78",
+   "cost": 7,
+   "stone": "grudge_whale"
+  },
+  {
+   "id": "n4_12",
+   "q": 4,
+   "r": 12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n5_-16",
+   "q": 5,
+   "r": -16,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n5_11",
+   "q": 5,
+   "r": 11,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n6_-16",
+   "q": 6,
+   "r": -16,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n6_10",
+   "q": 6,
+   "r": 10,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n7_-16",
+   "q": 7,
+   "r": -16,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n7_9",
+   "q": 7,
+   "r": 9,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n8_-16",
+   "q": 8,
+   "r": -16,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n8_8",
+   "q": 8,
+   "r": 8,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n9_-16",
+   "q": 9,
+   "r": -16,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n9_7",
+   "q": 9,
+   "r": 7,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n10_-16",
+   "q": 10,
+   "r": -16,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n10_6",
+   "q": 10,
+   "r": 6,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n11_-16",
+   "q": 11,
+   "r": -16,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n11_5",
+   "q": 11,
+   "r": 5,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n12_-16",
+   "q": 12,
+   "r": -16,
+   "ring": 3,
+   "kind": "passive",
+   "value": "normal_56",
+   "cost": 7,
+   "stone": "grudge_whale"
+  },
+  {
+   "id": "n12_4",
+   "q": 12,
+   "r": 4,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n13_-16",
+   "q": 13,
+   "r": -16,
+   "ring": 3,
+   "kind": "stat",
+   "value": "def",
+   "cost": 1
+  },
+  {
+   "id": "n13_3",
+   "q": 13,
+   "r": 3,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n14_-16",
+   "q": 14,
+   "r": -16,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n14_2",
+   "q": 14,
+   "r": 2,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n15_-16",
+   "q": 15,
+   "r": -16,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n15_1",
+   "q": 15,
+   "r": 1,
+   "ring": 3,
+   "kind": "stat",
+   "value": "dex",
+   "cost": 1
+  },
+  {
+   "id": "n16_-16",
+   "q": 16,
+   "r": -16,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n16_-15",
+   "q": 16,
+   "r": -15,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n16_-14",
+   "q": 16,
+   "r": -14,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n16_-13",
+   "q": 16,
+   "r": -13,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n16_-12",
+   "q": 16,
+   "r": -12,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n16_-11",
+   "q": 16,
+   "r": -11,
+   "ring": 3,
+   "kind": "passive",
+   "value": "normal_94",
+   "cost": 7,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n16_-10",
+   "q": 16,
+   "r": -10,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n16_-9",
+   "q": 16,
+   "r": -9,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n16_-8",
+   "q": 16,
+   "r": -8,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n16_-7",
+   "q": 16,
+   "r": -7,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n16_-6",
+   "q": 16,
+   "r": -6,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n16_-5",
+   "q": 16,
+   "r": -5,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n16_-4",
+   "q": 16,
+   "r": -4,
+   "ring": 3,
+   "kind": "passive",
+   "value": "normal_95",
+   "cost": 7,
+   "stone": "crater_dragon"
+  },
+  {
+   "id": "n16_-3",
+   "q": 16,
+   "r": -3,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n16_-2",
+   "q": 16,
+   "r": -2,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  },
+  {
+   "id": "n16_-1",
+   "q": 16,
+   "r": -1,
+   "ring": 3,
+   "kind": "stat",
+   "value": "agi",
+   "cost": 1
+  },
+  {
+   "id": "n16_0",
+   "q": 16,
+   "r": 0,
+   "ring": 3,
+   "kind": "stat",
+   "value": "str",
+   "cost": 1
+  }
+ ]
+}

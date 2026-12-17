@@ -1,0 +1,40 @@
+{
+  "behavior": "darts",
+  "display_data": {
+    "entity": "tide:mackerel",
+    "x": -0.05
+  },
+  "fish": "tide:mackerel",
+  "journal_profile": {
+    "description": "journal.description.tide.mackerel",
+    "group": "saltwater",
+    "location": "journal.info.location.saltwater"
+  },
+  "size": {
+    "record_high_cm": 65.0,
+    "typical_high_cm": 45.0,
+    "typical_low_cm": 30.0
+  },
+  "strength": 0.5,
+  "parent": "tide:mackerel",
+  "show_in_journal": false,
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:riefe_plains"
+      ]
+    }
+  ],
+  "selection_weight": 30.0
+}

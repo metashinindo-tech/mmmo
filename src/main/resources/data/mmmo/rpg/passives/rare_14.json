@@ -1,0 +1,12 @@
+{
+  "tier": "rare",
+  "level": 48,
+  "effects": [
+    {
+      "type": "hit",
+      "key": "always",
+      "value": 0.06
+    }
+  ],
+  "quest": "hermit_strings"
+}

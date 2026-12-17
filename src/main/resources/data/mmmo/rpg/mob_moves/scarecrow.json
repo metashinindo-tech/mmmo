@@ -1,0 +1,22 @@
+{
+  "slash": {
+    "windup": 12,
+    "active": 12,
+    "recover": 10
+  },
+  "throw": {
+    "windup": 14,
+    "active": 2,
+    "recover": 10
+  },
+  "guard": {
+    "windup": 2,
+    "active": 40,
+    "recover": 4
+  },
+  "hop": {
+    "windup": 0,
+    "active": 8,
+    "recover": 4
+  }
+}

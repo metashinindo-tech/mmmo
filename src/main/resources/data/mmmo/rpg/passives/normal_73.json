@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 26,
+  "effects": [
+    {
+      "type": "special",
+      "key": "dodge_mana",
+      "value": 0.1
+    }
+  ]
+}

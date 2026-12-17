@@ -1,0 +1,36 @@
+{
+  "fish": "mmmo:lord_glass_spring",
+  "show_in_journal": true,
+  "selection_weight": 0.0,
+  "strength": 1.0,
+  "speed": 1.4,
+  "behavior": "darts",
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:calm_wastes"
+      ]
+    }
+  ],
+  "journal_profile": {
+    "description": "journal.description.mmmo.lord_glass_spring",
+    "location": "journal.info.location.mmmo.lord_glass_spring",
+    "rarity": "legendary"
+  },
+  "size": {
+    "typical_low_cm": 167,
+    "typical_high_cm": 500,
+    "record_high_cm": 612
+  }
+}

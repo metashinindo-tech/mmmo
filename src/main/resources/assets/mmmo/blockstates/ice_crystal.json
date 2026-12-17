@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "depleted=false": {
+      "model": "mmmo:block/ice_crystal"
+    },
+    "depleted=true": {
+      "model": "mmmo:block/ice_crystal_depleted"
+    }
+  }
+}

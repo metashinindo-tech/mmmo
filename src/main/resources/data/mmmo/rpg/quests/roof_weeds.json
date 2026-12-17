@@ -1,0 +1,19 @@
+{
+  "level": 46,
+  "requires": [
+    "bitter_remedy"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:weed_embracer",
+      "count": 4,
+      "x": 1600,
+      "z": -1050,
+      "radius": 60
+    }
+  ],
+  "exp_ratio": 0.027,
+  "turn_in": "yanagi",
+  "chapter": -1
+}

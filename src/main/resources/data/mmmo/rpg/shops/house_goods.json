@@ -1,0 +1,179 @@
+{
+  "items": [
+    {
+      "item": "handcrafted:white_cushion",
+      "level": 1
+    },
+    {
+      "item": "handcrafted:red_cushion",
+      "level": 1
+    },
+    {
+      "item": "handcrafted:blue_cushion",
+      "level": 1
+    },
+    {
+      "item": "handcrafted:green_cushion",
+      "level": 1
+    },
+    {
+      "item": "handcrafted:white_sheet",
+      "level": 1
+    },
+    {
+      "item": "handcrafted:red_sheet",
+      "level": 1
+    },
+    {
+      "item": "handcrafted:blue_sheet",
+      "level": 1
+    },
+    {
+      "item": "handcrafted:wood_crockery_combo",
+      "level": 1
+    },
+    {
+      "item": "handcrafted:white_crockery_combo",
+      "level": 1
+    },
+    {
+      "item": "handcrafted:terracotta_crockery_combo",
+      "level": 1
+    },
+    {
+      "item": "handcrafted:wood_cup",
+      "level": 1
+    },
+    {
+      "item": "handcrafted:white_plate",
+      "level": 1
+    },
+    {
+      "item": "handcrafted:berry_jam_jar",
+      "level": 1
+    },
+    {
+      "item": "handcrafted:stackable_book",
+      "level": 1
+    },
+    {
+      "item": "handcrafted:terracotta_medium_pot",
+      "level": 2
+    },
+    {
+      "item": "handcrafted:white_glazed_wide_pot",
+      "level": 2
+    },
+    {
+      "item": "handcrafted:blue_glazed_thin_pot",
+      "level": 2
+    },
+    {
+      "item": "handcrafted:golden_medium_pot",
+      "level": 3
+    },
+    {
+      "item": "handcrafted:fancy_painting",
+      "level": 4
+    },
+    {
+      "item": "handcrafted:oven",
+      "level": 4
+    },
+    {
+      "item": "handcrafted:kitchen_hood",
+      "level": 3
+    },
+    {
+      "item": "mmmo:trophy_shelf",
+      "level": 3
+    },
+    {
+      "item": "mmmo:mailbox",
+      "level": 2
+    },
+    {
+      "item": "mmmo:loadout_stand",
+      "level": 4
+    },
+    {
+      "item": "mmmo:herb_planter",
+      "level": 3
+    },
+    {
+      "item": "mmmo:home_smith_station",
+      "level": 5
+    },
+    {
+      "item": "mmmo:home_alchemy_station",
+      "level": 5
+    },
+    {
+      "item": "mmmo:home_cooking_station",
+      "level": 5
+    },
+    {
+      "item": "mmmo:home_jewel_station",
+      "level": 5
+    },
+    {
+      "item": "minecraft:lantern",
+      "level": 1
+    },
+    {
+      "item": "minecraft:soul_lantern",
+      "level": 1
+    },
+    {
+      "item": "minecraft:candle",
+      "level": 1
+    },
+    {
+      "item": "minecraft:white_candle",
+      "level": 1
+    },
+    {
+      "item": "minecraft:flower_pot",
+      "level": 1
+    },
+    {
+      "item": "minecraft:poppy",
+      "level": 1
+    },
+    {
+      "item": "minecraft:dandelion",
+      "level": 1
+    },
+    {
+      "item": "minecraft:blue_orchid",
+      "level": 1
+    },
+    {
+      "item": "minecraft:allium",
+      "level": 1
+    },
+    {
+      "item": "minecraft:fern",
+      "level": 1
+    },
+    {
+      "item": "minecraft:painting",
+      "level": 2
+    },
+    {
+      "item": "minecraft:bookshelf",
+      "level": 2
+    },
+    {
+      "item": "minecraft:white_banner",
+      "level": 2
+    },
+    {
+      "item": "minecraft:red_banner",
+      "level": 2
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

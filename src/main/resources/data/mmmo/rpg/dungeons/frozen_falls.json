@@ -1,0 +1,139 @@
+{
+  "cooldown_ticks": 12000,
+  "reward_level": 40,
+  "stages": [
+    {
+      "room": "hall0",
+      "enter": "hall0_in",
+      "exit": "hall0_out",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:frost_wolf",
+            "count": 3,
+            "level": 38
+          },
+          {
+            "mob": "mmmo:frost_sprite",
+            "count": 2,
+            "level": 38
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:snow_leopard",
+            "count": 2,
+            "level": 38
+          },
+          {
+            "mob": "mmmo:frost_wolf",
+            "count": 2,
+            "level": 38
+          }
+        ]
+      ]
+    },
+    {
+      "room": "hall1",
+      "enter": "hall1_in",
+      "exit": "hall1_out",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:frost_sprite",
+            "count": 3,
+            "level": 39
+          },
+          {
+            "mob": "mmmo:snow_leopard",
+            "count": 1,
+            "level": 39
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:frozen_keeper",
+            "count": 2,
+            "level": 39
+          },
+          {
+            "mob": "mmmo:frost_wolf",
+            "count": 2,
+            "level": 39
+          }
+        ]
+      ]
+    },
+    {
+      "room": "hall2",
+      "enter": "hall2_in",
+      "exit": "hall2_out",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:frozen_keeper",
+            "count": 2,
+            "level": 39
+          },
+          {
+            "mob": "mmmo:frost_sprite",
+            "count": 2,
+            "level": 39
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:ice_ape",
+            "count": 1,
+            "level": 39
+          },
+          {
+            "mob": "mmmo:snow_leopard",
+            "count": 2,
+            "level": 39
+          }
+        ]
+      ]
+    },
+    {
+      "room": "hall3",
+      "enter": "hall3_in",
+      "exit": "hall3_out",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:snow_leopard",
+            "count": 2,
+            "level": 40
+          },
+          {
+            "mob": "mmmo:frost_sprite",
+            "count": 3,
+            "level": 40
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:glacier_mammoth",
+            "count": 1,
+            "level": 40
+          }
+        ]
+      ]
+    },
+    {
+      "room": "boss",
+      "enter": "boss_in",
+      "exit": "reward_in",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:frost_koi",
+            "count": 1,
+            "level": 40
+          }
+        ]
+      ]
+    }
+  ]
+}

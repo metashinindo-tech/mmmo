@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.mina.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.mina.idle.c0",
+          "do": [
+            "shop:garfa_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.mina.idle.c1",
+          "do": [
+            "shop:garfa_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.mina.idle.c2",
+          "do": [
+            "shop:garfa_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.mina.idle.c4",
+          "do": [
+            "shop:calm_general__garfa"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.mina.idle.c5"
+        }
+      ]
+    }
+  }
+}

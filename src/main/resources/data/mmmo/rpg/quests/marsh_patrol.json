@@ -1,0 +1,19 @@
+{
+  "level": 40,
+  "requires": [
+    "noct_call"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:coffin_turtle",
+      "count": 6,
+      "x": 1550,
+      "z": -1500,
+      "radius": 60
+    }
+  ],
+  "exp_ratio": 0.021,
+  "turn_in": "kanae",
+  "chapter": -1
+}

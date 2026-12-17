@@ -1,0 +1,13 @@
+{
+  "tier": "hidden",
+  "level": 1,
+  "effects": [
+    {
+      "type": "guard",
+      "key": "low_self",
+      "value": 0.2
+    }
+  ],
+  "counter": "hurt_low",
+  "need": 100
+}

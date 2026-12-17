@@ -1,0 +1,21 @@
+{
+  "item": "mmmo:frost_petal",
+  "role": "supplement",
+  "affix": "max_mana",
+  "buff": "mana_regen",
+  "affixes": {
+    "mana_regen": 0.408,
+    "spell_cost_1": 0.255,
+    "hp_regen": -0.255
+  },
+  "level": 33,
+  "stars": 1,
+  "crafts": [
+    "potion",
+    "accessory"
+  ],
+  "req": {
+    "int": 8
+  },
+  "wear": 0.063
+}

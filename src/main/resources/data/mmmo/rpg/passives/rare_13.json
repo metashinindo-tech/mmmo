@@ -1,0 +1,17 @@
+{
+  "tier": "rare",
+  "level": 36,
+  "effects": [
+    {
+      "type": "stat",
+      "key": "crit_chance",
+      "value": 0.04
+    },
+    {
+      "type": "stat",
+      "key": "crit_damage",
+      "value": 0.05
+    }
+  ],
+  "quest": "old_mine_worm"
+}

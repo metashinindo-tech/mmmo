@@ -1,0 +1,34 @@
+{
+  "loved": [
+    "mmmo:grilled_meat"
+  ],
+  "liked": [
+    "mmmo:iron_ore",
+    "mmmo:sylvan_ore",
+    "mmmo:oak_timber",
+    "mmmo:elder_timber"
+  ],
+  "disliked": [
+    "mmmo:slime_gel",
+    "mmmo:spore_sac",
+    "mmmo:spider_silk"
+  ],
+  "returns": [
+    {
+      "item": "mmmo:enhance_stone",
+      "count": 1
+    },
+    {
+      "item": "mmmo:enhance_stone",
+      "count": 2
+    },
+    {
+      "item": "mmmo:enhance_stone",
+      "count": 3
+    },
+    {
+      "item": "mmmo:card_pack",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "behavior": "plateau",
+  "display_data": {
+    "entity": "tide:carp",
+    "x": -0.05
+  },
+  "fish": "tide:carp",
+  "journal_profile": {
+    "description": "journal.description.tide.carp",
+    "group": "freshwater",
+    "location": "journal.info.location.freshwater"
+  },
+  "size": {
+    "record_high_cm": 120.0,
+    "typical_high_cm": 80.0,
+    "typical_low_cm": 40.0
+  },
+  "speed": 0.6,
+  "strength": 0.4,
+  "parent": "tide:carp",
+  "show_in_journal": false,
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:riefe_plains"
+      ]
+    }
+  ],
+  "selection_weight": 30.0
+}

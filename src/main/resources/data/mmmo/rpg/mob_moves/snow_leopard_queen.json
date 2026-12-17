@@ -1,0 +1,42 @@
+{
+  "bite": {
+    "windup": 16,
+    "active": 4,
+    "recover": 16
+  },
+  "lunge": {
+    "windup": 29,
+    "active": 6,
+    "recover": 29
+  },
+  "tail_lash": {
+    "windup": 22,
+    "active": 6,
+    "recover": 26
+  },
+  "howl": {
+    "windup": 26,
+    "active": 24,
+    "recover": 13
+  },
+  "claw": {
+    "windup": 22,
+    "active": 5,
+    "recover": 22
+  },
+  "twin_lash": {
+    "windup": 35,
+    "active": 6,
+    "recover": 35
+  },
+  "rush": {
+    "windup": 19,
+    "active": 40,
+    "recover": 35
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 16
+  }
+}

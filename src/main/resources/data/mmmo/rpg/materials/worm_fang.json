@@ -1,0 +1,18 @@
+{
+  "item": "mmmo:worm_fang",
+  "role": "catalyst",
+  "mult": 2.0,
+  "quality": 0.15,
+  "pos": "left",
+  "affixes": {
+    "melee_raw": 0.36
+  },
+  "level": 36,
+  "stars": 3,
+  "crafts": [
+    "weapon"
+  ],
+  "req": {
+    "str": 16
+  }
+}

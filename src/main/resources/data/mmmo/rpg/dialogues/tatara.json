@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.tatara.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tatara.idle.c0",
+          "do": [
+            "shop:noct_smith"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tatara.idle.c1"
+        }
+      ]
+    }
+  }
+}

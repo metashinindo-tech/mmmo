@@ -1,0 +1,15 @@
+{
+  "item": "mmmo:seal_key_shard",
+  "role": "catalyst",
+  "mult": 1.9,
+  "pos": "left",
+  "affixes": {
+    "spell_cost_1": 0.3
+  },
+  "level": 38,
+  "stars": 2,
+  "crafts": [
+    "weapon",
+    "accessory"
+  ]
+}

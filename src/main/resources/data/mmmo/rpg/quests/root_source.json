@@ -1,0 +1,46 @@
+{
+  "level": 20,
+  "requires": [
+    "queen_nest",
+    "boss_moss_wolf_king",
+    "boss_walking_ancient",
+    "boss_hollow_knight"
+  ],
+  "objectives": [
+    {
+      "type": "reach",
+      "target": "root_hollow",
+      "count": 1,
+      "x": -1300,
+      "z": -2523,
+      "radius": 10
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:blighted_spirit",
+      "count": 1,
+      "x": -1300,
+      "z": -2473,
+      "radius": 22
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:beetle_queen",
+      "count": 1,
+      "x": -1844,
+      "z": -1630,
+      "radius": 60
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:shadow_puppet",
+      "count": 1,
+      "x": -1844,
+      "z": -1630,
+      "radius": 60
+    }
+  ],
+  "exp_ratio": 0.375,
+  "turn_in": "sena",
+  "chapter": 1
+}

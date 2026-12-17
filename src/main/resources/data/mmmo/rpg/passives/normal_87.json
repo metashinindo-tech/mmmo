@@ -1,0 +1,16 @@
+{
+  "tier": "normal",
+  "level": 25,
+  "effects": [
+    {
+      "type": "special",
+      "key": "prey_crit",
+      "value": 0.15
+    },
+    {
+      "type": "hit_free",
+      "key": "always",
+      "value": -0.075
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "item": "mmmo:spore_sac",
+  "role": "supplement",
+  "affix": "int",
+  "buff": "spell",
+  "affixes": {
+    "int": 0.408,
+    "poison": 0.255,
+    "max_hp": -0.255
+  },
+  "level": 13,
+  "stars": 1,
+  "crafts": [
+    "potion"
+  ],
+  "wear": 0.063
+}

@@ -1,0 +1,19 @@
+{
+  "level": 6,
+  "requires": [
+    "wolf_fangs"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:flower_bee",
+      "count": 5,
+      "x": 220,
+      "z": 480,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.035,
+  "turn_in": "edmund",
+  "chapter": -1
+}

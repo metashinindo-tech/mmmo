@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/desaria_cast",
+  "effect": "trick",
+  "mana": 20,
+  "cooldown": 320,
+  "scale": 1.6,
+  "radius": 8,
+  "angle": 360,
+  "knockback": 0.2,
+  "color": 11569232,
+  "spell": "ground_fissure"
+}

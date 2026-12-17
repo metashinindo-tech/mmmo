@@ -1,0 +1,17 @@
+{
+  "tier": "rare",
+  "level": 14,
+  "effects": [
+    {
+      "type": "hit",
+      "key": "after_dodge",
+      "value": 0.08
+    },
+    {
+      "type": "stat",
+      "key": "speed",
+      "value": 0.04
+    }
+  ],
+  "quest": "canopy_hunt"
+}

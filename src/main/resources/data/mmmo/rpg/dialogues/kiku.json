@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.kiku.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kiku.idle.c0",
+          "do": [
+            "shop:ferry_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kiku.idle.c1",
+          "do": [
+            "shop:ferry_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kiku.idle.c2",
+          "do": [
+            "shop:ferry_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kiku.idle.c4",
+          "do": [
+            "shop:general__ferry"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kiku.idle.c5"
+        }
+      ]
+    }
+  }
+}

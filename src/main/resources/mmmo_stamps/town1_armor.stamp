@@ -1,0 +1,105 @@
+14 17 16 -18 0 18
+78
+minecraft:stone_brick_slab[type=bottom,waterlogged=false]
+minecraft:stone_brick_slab[type=double,waterlogged=false]
+minecraft:cobblestone
+minecraft:spruce_planks
+minecraft:bricks
+minecraft:stone_bricks
+minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]
+minecraft:spruce_door[facing=south,half=lower,hinge=left,open=false,powered=false]
+minecraft:chain[axis=y,waterlogged=false]
+minecraft:air
+minecraft:potted_white_tulip
+minecraft:iron_block
+handcrafted:spruce_table[color=none,shape=single,waterlogged=false]
+handcrafted:spruce_counter[counter=spruce_planks,facing=north,type=2]
+handcrafted:spruce_counter[counter=spruce_planks,facing=north,type=3]
+handcrafted:spruce_counter[counter=spruce_planks,facing=north,type=1]
+minecraft:anvil[facing=north]
+minecraft:spruce_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+minecraft:potted_orange_tulip
+minecraft:potted_azalea_bush
+handcrafted:spruce_shelf[facing=north,shape=middle,type=4]
+handcrafted:spruce_shelf[facing=north,shape=middle,type=1]
+handcrafted:spruce_shelf[facing=north,shape=middle,type=2]
+handcrafted:spruce_shelf[facing=north,shape=middle,type=3]
+handcrafted:spruce_shelf[facing=north,shape=right,type=2]
+minecraft:campfire[facing=north,lit=true,signal_fire=false,waterlogged=false]
+minecraft:potted_oxeye_daisy
+minecraft:potted_cornflower
+minecraft:spruce_door[facing=south,half=upper,hinge=left,open=false,powered=false]
+minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]
+minecraft:iron_bars[east=false,north=true,south=true,waterlogged=false,west=false]
+minecraft:iron_trapdoor[facing=north,half=bottom,open=false,powered=false,waterlogged=false]
+minecraft:chain[axis=x,waterlogged=false]
+minecraft:heavy_weighted_pressure_plate[power=0]
+minecraft:brick_slab[type=bottom,waterlogged=false]
+handcrafted:spruce_shelf[facing=north,shape=right,type=3]
+minecraft:blue_wool
+minecraft:white_wool
+minecraft:spruce_stairs[facing=south,half=top,shape=straight,waterlogged=false]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:spruce_log[axis=x]
+minecraft:spruce_log[axis=z]
+minecraft:spruce_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]
+minecraft:spruce_trapdoor[facing=east,half=bottom,open=true,powered=false,waterlogged=false]
+minecraft:flowering_azalea_leaves[distance=1,persistent=true,waterlogged=false]
+minecraft:spruce_trapdoor[facing=west,half=bottom,open=true,powered=false,waterlogged=false]
+minecraft:azalea_leaves[distance=1,persistent=true,waterlogged=false]
+minecraft:spruce_log[axis=y]
+minecraft:white_terracotta
+handcrafted:spruce_cupboard[facing=south,type=1]
+handcrafted:spruce_drawer[facing=south,shape=single,type=1]
+handcrafted:spruce_desk[color=none,facing=south,waterlogged=false]
+handcrafted:spruce_couch[color=blue,facing=east,shape=single,waterlogged=false]
+minecraft:bookshelf
+minecraft:white_carpet
+handcrafted:spruce_chair[color=none,facing=north,waterlogged=false]
+minecraft:green_carpet
+handcrafted:spruce_side_table[color=none,facing=east,waterlogged=false]
+handcrafted:spruce_shelf[facing=west,shape=single,type=1]
+handcrafted:spruce_chair[color=none,facing=south,waterlogged=false]
+handcrafted:spruce_chair[color=red,facing=east,waterlogged=false]
+handcrafted:spruce_chair[color=red,facing=west,waterlogged=false]
+handcrafted:spruce_chair[color=green,facing=north,waterlogged=false]
+minecraft:spruce_fence[east=false,north=true,south=true,waterlogged=false,west=false]
+handcrafted:spruce_fancy_bed[color=light_blue,facing=south,occupied=false,part=foot,shape=single]
+handcrafted:spruce_fancy_bed[color=light_blue,facing=south,occupied=false,part=head,shape=single]
+handcrafted:spruce_nightstand[color=none,facing=north,waterlogged=false]
+minecraft:spruce_trapdoor[facing=south,half=bottom,open=true,powered=false,waterlogged=false]
+minecraft:dark_oak_fence[east=false,north=false,south=true,waterlogged=false,west=false]
+minecraft:dark_oak_fence[east=false,north=true,south=true,waterlogged=false,west=false]
+handcrafted:stackable_book[books=2,facing=south,seed=32]
+handcrafted:wood_cup[facing=north,pieces=2,waterlogged=false]
+minecraft:candle[candles=1,lit=true,waterlogged=false]
+minecraft:waxed_oxidized_cut_copper_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+minecraft:waxed_oxidized_cut_copper_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+minecraft:waxed_oxidized_cut_copper_stairs[facing=north,half=top,shape=straight,waterlogged=false]
+minecraft:waxed_oxidized_cut_copper_stairs[facing=south,half=top,shape=straight,waterlogged=false]
+minecraft:brick_wall[east=none,north=none,south=none,up=true,waterlogged=false,west=none]
+0x30 1x3 0x2 2 0 1x3 0x3 3x12 0x2 3 4x10 3 0x2 3 4x10 3 0x2 3 4x10 3 0x2 3 4x10 3 0x2 3 4x10 3 0x2 3 4x10 3 0x2 3 4x10 3 0x2 3 4x10 3
+0x2 3 4x10 3 0x2 3x12 0x3 5 0x68 6 7x3 5x2 8 5 7x3 6 0x2 5 9 10x9 5 0 11 5 10x9 12 5 11 0 5 12 13 10x6 13 12 5 0x2 5 14 15
+16 14 15 16 14 15 10 14 5 0x2 5 12 10x9 5 0x2 5 17 10x8 18 5 0 19 5 12 10x8 4 5 20 0 5 10x9 4 5 0x2 5 10 5 21 22 23
+24 21 22 25 10 5 0x2 6 26 5x9 6 0x3 5 27 0x2 11 0x3 28 0x60 6 7x3 5x2 29 5 7x3 6 0x2 5 10x10 5 0x2 30 10x10 30 0x2 5 31 32 10x6 32
+31 5 0x2 5 10 33 10 34 10 34 10 33 10 33 5 0x2 5 31 10x9 5 0x2 5 10x10 5 0x2 30 31 10x8 18 30 0x2 5 10x9 4 5 0x2 5 10 35 22
+23 24 21 22 23 36 10 5 0x2 6 5 7 5x2 7 5x3 7 5 6 0x3 5 0x41 37 38 37 38 37 38 37 38 37 38 0x3 39 0x3 39 40 0 39 0x3 39
+0x2 6 7x3 5x2 41 5 7x3 6 0x2 5 10x10 5 0x2 30 10 40 10x6 40 10 30 0x2 5 10x10 5 0x2 5 10x10 5 0x2 5 10x3 40 10 40x2 10x3 5 0x2 5 10x10 5
+0x2 30 10x10 30 0x2 5 10x9 18 5 0x2 5 10x10 5 0x2 6 5 7 5x2 7 5x3 7 5 6 0x3 5 0x36 12 0x17 41 37 38 37 38 37 38 37 38 37 38 41
+0x2 6 41x3 6 41x2 6 41x3 6 0x2 42 4x10 42 0x2 42 4x10 42 0x2 42 4x10 42 0x2 42 4x10 42 0x2 6 4x10 6 0x2 42 4x9 10 42 0x2 42 4x9 10 42 0x2 42
+4x9 10 42 0x2 42 4x10 42 0x2 6 41x3 6 41x2 6 41x3 6 0x3 5 0x28 43 0x2 43 0x3 43 9 0x4 44 45 46 44 47 46 0 44 47 46 0x3 48 49x3 48 49x2
+48 49x3 48 0x2 48 50 51 10 52 10 4 53 10x2 54 48 0x2 49 10 55x2 56 10x3 57x2 54 49 0x2 49 10 55x3 10 4 58 57x2 59 49 0x2 49 10 55x3 10 4
+10 60 57 10 49 0x2 49 10 55x3 10 4 61 13 62 10 49 0x2 48 10 55x3 10 4 10 63 57 10 48 0x2 49 10 55x3 10 4 10 57 64 10 49 0x2 49
+10 55x3 10 4 10 57 64 10 49 0x2 49 65 55x3 10 4 10 57 64 10 49 0x2 49 66 67 10x3 4 10x4 49 0x2 48 49x3 48 49x2 48 49x3 48 0x3 5 47 46
+44 45 46 0 44 45 46 0x5 68 0x2 68 0x3 68 0x14 69 0x4 43 0 43 0x2 43 0 43 0 70 0x3 48 49 7 49 48 7 49 48 49 7 49 48 0x2 48
+10x3 71 10 4 10x4 48 0 46 49 10x10 49 44 0 30 10x5 4 10x4 30 0 46 49 10x5 4 10x4 49 44 0 49 10x5 4 10 72 10x2 49 0x2 48 10x5 4 10x4 48
+0 46 49 10x5 4 10x4 49 44 0 30 10x5 4 10x4 30 0 46 49 10x5 4 10x4 49 44 0 49 10 73 10x3 4 10x4 49 0x2 48 49 7 49 48 7 49 48 49
+7 49 48 0x3 5 0 68 0x2 68 0 68 0 68 0x32 43 0 43 0x2 43 0 43 0 43 0x3 48 49 7 49 48 7 49 48 49 7 49 48 0x2 48 10x5 4
+10x4 48 0 46 49 10x5 4 10x4 49 44 0 30 10x5 4 10x4 30 0 46 49 10x5 4 10x4 49 44 0 49 10x5 4 10x4 49 0x2 48 10x3 40 10 4 40 10x3 48 0
+46 49 10x5 4 10x4 49 44 0 30 10x5 4 10x4 30 0 46 49 10x5 4 10x4 49 44 0 49 10x5 4 10x4 49 0x2 48 49 7 49 48 7 49 48 49 7 49 48
+0x3 5 0 68 0x2 68 0 68 0 68 0x30 74x14 0 49 41x3 48 41x2 48 41x3 49 0x2 49 10x10 49 0x2 49 10x10 49 0x2 49 10x10 49 0x2 49 10x10 49 0x2 49 10x10 49
+0x2 49 10x10 49 0x2 49 10x10 49 0x2 49 10x10 49 0x2 49 10x10 49 0x2 49 10x10 49 0x2 49 41x3 48 41x2 48 41x3 49 0 75x2 5 75x11 0x42 74x14 0 49 76x10 49 0x2 49
+10x10 49 0x2 49 10x10 49 0x2 49 10x10 49 0x2 30 10x10 30 0x2 49 10x10 49 0x2 49 10x10 49 0x2 49 10x10 49 0x2 49 10x10 49 0x2 49 77x10 49 0 75x14 0x2 5 0x67 74x14
+0 49 76x10 49 0x2 49 10x10 49 0x2 49 10x10 49 0x2 49 10x10 49 0x2 49 10x10 49 0x2 49 10x10 49 0x2 49 10x10 49 0x2 49 77x10 49 0 75x14 0x16 5 0x81 74x14 0 49
+76x10 49 0x2 49 10x10 49 0x2 49 10x10 49 0x2 49 10x10 49 0x2 49 10x10 49 0x2 49 77x10 49 0 75x14 0x30 5 0x95 74x14 0 49 76x10 49 0x2 49 10x10 49 0x2 49 10x10 49
+0x2 49 77x10 49 0 75x14 0x44 5 0x109 74x14 0 49 76x10 49 0x2 49 77x10 49 0 75x14 0x58 5 0x123 74x14 75x14 0x72 5 0x223 5 0x223 78 0x25

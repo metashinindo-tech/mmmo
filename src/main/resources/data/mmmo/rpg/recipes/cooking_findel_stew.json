@@ -1,0 +1,10 @@
+{
+  "line": "cooking",
+  "result": "mmmo:findel_stew",
+  "kind": "meal",
+  "group": "meat",
+  "count": 2,
+  "exp": 12,
+  "buff": "hp",
+  "unlock": "recipe_findel"
+}

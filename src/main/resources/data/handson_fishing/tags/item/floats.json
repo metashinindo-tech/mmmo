@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mmmo:straw_float",
+      "required": false
+    },
+    {
+      "id": "mmmo:moss_float",
+      "required": false
+    },
+    {
+      "id": "mmmo:gold_dust_float",
+      "required": false
+    },
+    {
+      "id": "mmmo:ice_float",
+      "required": false
+    },
+    {
+      "id": "mmmo:wisp_float",
+      "required": false
+    },
+    {
+      "id": "mmmo:coin_float",
+      "required": false
+    }
+  ]
+}

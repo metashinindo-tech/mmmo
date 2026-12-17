@@ -1,0 +1,34 @@
+16 14 11 7 0 -21
+23
+minecraft:oak_planks
+minecraft:grass_block[snowy=false]
+minecraft:stone_bricks
+minecraft:dirt_path
+minecraft:air
+minecraft:cornflower
+minecraft:oak_fence[east=false,north=false,south=false,waterlogged=false,west=false]
+handcrafted:oak_couch[color=green,facing=east,shape=single,waterlogged=false]
+minecraft:bookshelf
+minecraft:dandelion
+minecraft:stripped_oak_log[axis=x]
+handcrafted:oak_side_table[color=none,facing=east,waterlogged=false]
+minecraft:red_carpet
+handcrafted:oak_shelf[facing=west,shape=single,type=1]
+minecraft:jungle_door[facing=west,half=lower,hinge=left,open=false,powered=false]
+minecraft:mossy_stone_bricks
+minecraft:mossy_cobblestone
+minecraft:lantern[hanging=false,waterlogged=false]
+minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]
+minecraft:jungle_door[facing=west,half=upper,hinge=left,open=false,powered=false]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:cobblestone
+minecraft:cobblestone_wall[east=none,north=none,south=none,up=true,waterlogged=false,west=none]
+0x8 1x5 0x10 1x7 0x2 2x3 3 0x2 1x9 0 2x3 3 0 1x11 4x3 3 1x12 4x3 3 1x12 4x3 3 1x12 2x3 3 0 1x11 2x3 3 0x2 1x9 0x8 1x7 0x10 1x5 0x11 1x5 0x10 1 5x5
+1 0x2 5 6 7 1 0x2 1 8 5x5 9 1 0 5 10x2 11 0 1 5 12 13x5 9 5 1 5x3 11 1x2 5x2 13x5 14 5 1 5x3 15 5x4 13x2 5 13x2 5x2 1
+5x3 11 1x2 5x2 13x5 5x2 1 5 6x2 11 0 1 5x2 13x5 5x2 1 5 6 7 1 0x2 1 5x7 1 0 16 17 16 0x4 1 5x5 1 0x10 1x5 0x11 1x5 0x10 1 5x5 1
+0x4 18 1 0x2 1 5x7 1 0x3 5 19 0 1 5x9 1 0 5x2 1x3 5x9 1 5x3 20 5x11 1 5x3 1x3 5x9 1 5x3 19 0 1 5x9 1 5x2 18 1 0x2 1 5x7 1
+0 16x2 17 0x4 1 5x5 1 0x10 1x5 0x11 1x5 0x10 1 5x5 1 0x5 1 0x2 1 5x7 1 0x3 5 11 0 1 5x2 21 5x3 21 5x2 1 0 5x2 1x3 5x9 1 0 5x2 1x3
+5x9 1 5x3 1x3 5x9 1 5x3 11 0 1 5x2 21 5x3 21 5x2 1 5x3 1 0x2 1 5x7 1 0 17x2 16 0x4 1 5x5 1 0x10 1x5 0x11 1x5 0x10 1x7 0x5 1 0x2 1x9 0x3
+5 11 0 1x11 0 5x2 11 1x12 0 5x2 1x13 5x3 11 1x12 5x3 11 0 1x11 5x3 1 0x2 1x9 0 16 17x2 0x4 1x7 0x10 1x5 0x53 5 0x15 5 0x14 5x2 0x9 22 0x4 5x2 0x13
+5x3 0x13 5x3 0x14 17 16 0x95 5 0x15 5 0x9 22 0x4 5x2 0x14 5x2 0x14 5x2 0x14 16 17 0x111 5 0x9 22 0x5 5 0x15 5 0x14 5x2 0x15 16 0x121 22 0x21 5 0x15 5 0x137
+22 0x175 22 0x175 22 0x175 23 0x175 23 0x83

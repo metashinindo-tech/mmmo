@@ -1,0 +1,14 @@
+{
+  "motion": "biped/skill/hunter_blast",
+  "effect": "job",
+  "spell": "blast_trap",
+  "mana": 20,
+  "cooldown": 200,
+  "scale": 1.8,
+  "radius": 3.0,
+  "angle": 360,
+  "forward": 2.0,
+  "knockback": 0.6,
+  "color": 15243850,
+  "duration": 600
+}

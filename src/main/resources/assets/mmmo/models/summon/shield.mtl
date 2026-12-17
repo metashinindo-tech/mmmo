@@ -1,0 +1,4 @@
+# tools/gen_summon_models.py が書く
+newmtl shield
+Kd 1.0 1.0 1.0
+map_Kd #tex

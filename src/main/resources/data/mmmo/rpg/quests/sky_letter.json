@@ -1,0 +1,19 @@
+{
+  "level": 38,
+  "requires": [
+    "glacie_call"
+  ],
+  "objectives": [
+    {
+      "type": "talk",
+      "target": "maren",
+      "count": 1,
+      "x": 1281,
+      "z": -3561,
+      "radius": 3
+    }
+  ],
+  "exp_ratio": 0.03,
+  "turn_in": "svanhild",
+  "chapter": -1
+}

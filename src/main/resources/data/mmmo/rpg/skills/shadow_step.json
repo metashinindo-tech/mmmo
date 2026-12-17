@@ -1,0 +1,16 @@
+{
+  "motion": "biped/skill/dagger_pass",
+  "effect": "trick",
+  "mana": 15,
+  "cooldown": 100,
+  "scale": 3.67,
+  "radius": 8,
+  "angle": 360,
+  "forward": 0,
+  "lunge": 0,
+  "launch": 0,
+  "knockback": 0.3,
+  "color": 13220095,
+  "back_scale": 1.5,
+  "spell": "shadow_step"
+}

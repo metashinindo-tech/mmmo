@@ -1,0 +1,10 @@
+{
+  "motion": "biped/skill/triple_shot",
+  "effect": "projectile",
+  "mana": 22,
+  "cooldown": 140,
+  "scale": 2.0,
+  "color": 15781984,
+  "count": 3,
+  "spread": 18.0
+}

@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.hollis.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.hollis.idle.c0",
+          "do": [
+            "town:bestiary:riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.hollis.idle.c1"
+        }
+      ]
+    }
+  }
+}

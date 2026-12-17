@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.amina.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.amina.idle.c0",
+          "do": [
+            "bank"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.amina.idle.c1"
+        }
+      ]
+    }
+  }
+}

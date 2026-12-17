@@ -1,0 +1,14 @@
+{
+  "motion": "biped/skill/puppet_burst",
+  "effect": "puppet",
+  "spell": "self",
+  "ultimate": true,
+  "mana": 0,
+  "cooldown": 0,
+  "scale": 1.5,
+  "radius": 3.0,
+  "angle": 360,
+  "knockback": 0,
+  "color": 16756832,
+  "duration": 400
+}

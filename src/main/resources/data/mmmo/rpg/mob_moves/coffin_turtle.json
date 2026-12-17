@@ -1,0 +1,17 @@
+{
+  "bite": {
+    "windup": 12,
+    "active": 4,
+    "recover": 12
+  },
+  "lid": {
+    "windup": 22,
+    "active": 6,
+    "recover": 20
+  },
+  "cage": {
+    "windup": 24,
+    "active": 12,
+    "recover": 20
+  }
+}

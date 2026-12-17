@@ -1,0 +1,67 @@
+{
+  "bite": {
+    "windup": 12,
+    "active": 4,
+    "recover": 12
+  },
+  "tail_stab": {
+    "windup": 18,
+    "active": 16,
+    "recover": 14
+  },
+  "tail_sweep": {
+    "windup": 16,
+    "active": 6,
+    "recover": 16
+  },
+  "breath": {
+    "windup": 24,
+    "active": 20,
+    "recover": 16
+  },
+  "sweep_breath": {
+    "windup": 22,
+    "active": 24,
+    "recover": 16
+  },
+  "pillar_ring": {
+    "windup": 20,
+    "active": 30,
+    "recover": 14
+  },
+  "pillar_line": {
+    "windup": 18,
+    "active": 24,
+    "recover": 14
+  },
+  "wing_gust": {
+    "windup": 16,
+    "active": 20,
+    "recover": 14
+  },
+  "glide": {
+    "windup": 16,
+    "active": 26,
+    "recover": 24
+  },
+  "absolute_zero": {
+    "windup": 40,
+    "active": 8,
+    "recover": 36
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 10
+  },
+  "raid_cage": {
+    "windup": 34,
+    "active": 4,
+    "recover": 24
+  },
+  "raid_star": {
+    "windup": 50,
+    "active": 4,
+    "recover": 30
+  }
+}

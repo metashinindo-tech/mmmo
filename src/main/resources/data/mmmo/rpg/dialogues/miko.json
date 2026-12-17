@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.miko.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.miko.idle.c0",
+          "do": [
+            "town:bestiary:elda"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.miko.idle.c1"
+        }
+      ]
+    }
+  }
+}

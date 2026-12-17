@@ -1,0 +1,27 @@
+{
+  "level": 15,
+  "requires": [
+    "elda_call"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:horned_deer",
+      "count": 4,
+      "x": -950,
+      "z": -2050,
+      "radius": 60
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:venison",
+      "count": 3,
+      "x": -950,
+      "z": -2050,
+      "radius": 60
+    }
+  ],
+  "exp_ratio": 0.04,
+  "turn_in": "kuro",
+  "chapter": -1
+}

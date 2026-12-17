@@ -1,0 +1,17 @@
+{
+  "tier": "rare",
+  "level": 27,
+  "effects": [
+    {
+      "type": "hit_free",
+      "key": "always",
+      "value": 0.1
+    },
+    {
+      "type": "guard_free",
+      "key": "always",
+      "value": -0.15
+    }
+  ],
+  "quest": "calm_great_scorpion"
+}

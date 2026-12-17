@@ -1,0 +1,17 @@
+{
+  "level": 12,
+  "requires": [],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:spider_silk",
+      "count": 4,
+      "x": -1650,
+      "z": -1930,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.035,
+  "turn_in": "kael",
+  "chapter": -1
+}

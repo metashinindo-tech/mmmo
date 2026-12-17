@@ -1,0 +1,19 @@
+{
+  "level": 47,
+  "requires": [
+    "peat_dead"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:puppet_spider",
+      "count": 2,
+      "x": 1600,
+      "z": -2400,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.03,
+  "turn_in": "kaneyoshi",
+  "chapter": -1
+}

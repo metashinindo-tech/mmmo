@@ -1,0 +1,394 @@
+{
+  "x": 1250,
+  "z": -3050,
+  "radius": 70,
+  "entries": [
+    {
+      "item": "mmmo:sword",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "normal"
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "uncommon",
+      "affixes": [
+        "loot_bonus"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "uncommon",
+      "affixes": [
+        "loot_bonus"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "uncommon",
+      "affixes": [
+        "loot_bonus"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "uncommon",
+      "affixes": [
+        "loot_bonus"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "uncommon",
+      "affixes": [
+        "loot_bonus"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "uncommon",
+      "affixes": [
+        "dex"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "uncommon",
+      "affixes": [
+        "dex"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "uncommon",
+      "affixes": [
+        "dex"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "uncommon",
+      "affixes": [
+        "dex"
+      ]
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "rare",
+      "affixes": [
+        "dex",
+        "xp_bonus"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "rare",
+      "affixes": [
+        "dex",
+        "xp_bonus"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "rare",
+      "affixes": [
+        "dex",
+        "xp_bonus"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "rare",
+      "affixes": [
+        "dex",
+        "xp_bonus"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "rare",
+      "affixes": [
+        "dex",
+        "xp_bonus"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "rare",
+      "affixes": [
+        "dex",
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "rare",
+      "affixes": [
+        "dex",
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "rare",
+      "affixes": [
+        "dex",
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "rare",
+      "affixes": [
+        "dex",
+        "def"
+      ]
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "epic",
+      "affixes": [
+        "dex",
+        "xp_bonus",
+        "loot_bonus",
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "epic",
+      "affixes": [
+        "dex",
+        "xp_bonus",
+        "loot_bonus",
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "epic",
+      "affixes": [
+        "dex",
+        "xp_bonus",
+        "loot_bonus",
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "epic",
+      "affixes": [
+        "dex",
+        "xp_bonus",
+        "loot_bonus",
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "epic",
+      "affixes": [
+        "dex",
+        "xp_bonus",
+        "loot_bonus",
+        "melee_raw"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "epic",
+      "affixes": [
+        "dex",
+        "def",
+        "xp_bonus",
+        "loot_bonus"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "epic",
+      "affixes": [
+        "dex",
+        "def",
+        "xp_bonus",
+        "loot_bonus"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "epic",
+      "affixes": [
+        "dex",
+        "def",
+        "xp_bonus",
+        "loot_bonus"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "epic",
+      "affixes": [
+        "dex",
+        "def",
+        "xp_bonus",
+        "loot_bonus"
+      ]
+    },
+    {
+      "item": "mmmo:sword",
+      "rarity": "legend",
+      "affixes": [
+        "dex",
+        "xp_bonus",
+        "loot_bonus",
+        "melee_raw",
+        "max_hp"
+      ],
+      "negative": [
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:spear",
+      "rarity": "legend",
+      "affixes": [
+        "dex",
+        "xp_bonus",
+        "loot_bonus",
+        "melee_raw",
+        "max_hp"
+      ],
+      "negative": [
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:dagger",
+      "rarity": "legend",
+      "affixes": [
+        "dex",
+        "xp_bonus",
+        "loot_bonus",
+        "melee_raw",
+        "max_hp"
+      ],
+      "negative": [
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:bow",
+      "rarity": "legend",
+      "affixes": [
+        "dex",
+        "xp_bonus",
+        "loot_bonus",
+        "melee_raw",
+        "max_hp"
+      ],
+      "negative": [
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:staff",
+      "rarity": "legend",
+      "affixes": [
+        "dex",
+        "xp_bonus",
+        "loot_bonus",
+        "melee_raw",
+        "max_hp"
+      ],
+      "negative": [
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:helm",
+      "rarity": "legend",
+      "affixes": [
+        "dex",
+        "xp_bonus",
+        "loot_bonus",
+        "melee_raw",
+        "max_hp"
+      ],
+      "negative": [
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:armor",
+      "rarity": "legend",
+      "affixes": [
+        "dex",
+        "xp_bonus",
+        "loot_bonus",
+        "melee_raw",
+        "max_hp"
+      ],
+      "negative": [
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:greaves",
+      "rarity": "legend",
+      "affixes": [
+        "dex",
+        "xp_bonus",
+        "loot_bonus",
+        "melee_raw",
+        "max_hp"
+      ],
+      "negative": [
+        "max_hp"
+      ]
+    },
+    {
+      "item": "mmmo:boots",
+      "rarity": "legend",
+      "affixes": [
+        "dex",
+        "xp_bonus",
+        "loot_bonus",
+        "melee_raw",
+        "max_hp"
+      ],
+      "negative": [
+        "max_hp"
+      ]
+    }
+  ]
+}

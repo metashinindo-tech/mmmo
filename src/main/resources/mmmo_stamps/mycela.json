@@ -1,0 +1,1126 @@
+{
+ "version": 1,
+ "ground": "mycela_ground",
+ "buildings": [
+  {
+   "id": "inn",
+   "stamp": "mycela_inn",
+   "kind": "facility",
+   "box": [
+    8,
+    8,
+    26,
+    26
+   ],
+   "top": 13,
+   "facing": "west",
+   "doors": [
+    [
+     11,
+     17,
+     10,
+     17
+    ]
+   ],
+   "spots": {
+    "bram": [
+     16,
+     1,
+     19,
+     90.0
+    ]
+   },
+   "rooms": [
+    [
+     "bedroom",
+     12,
+     12,
+     22,
+     22,
+     5
+    ],
+    [
+     "tavern",
+     12,
+     12,
+     22,
+     22,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "center": [
+    17,
+    17
+   ],
+   "rad": 6
+  },
+  {
+   "id": "shop",
+   "stamp": "mycela_shop",
+   "kind": "facility",
+   "box": [
+    9,
+    -25,
+    25,
+    -9
+   ],
+   "top": 8,
+   "facing": "west",
+   "doors": [
+    [
+     11,
+     -17,
+     10,
+     -17
+    ]
+   ],
+   "spots": {
+    "lila": [
+     17,
+     1,
+     -16,
+     90.0
+    ]
+   },
+   "rooms": [
+    [
+     "shop",
+     12,
+     -22,
+     22,
+     -12,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "center": [
+    17,
+    -17
+   ],
+   "rad": 6
+  },
+  {
+   "id": "apothecary",
+   "stamp": "mycela_apothecary",
+   "kind": "facility",
+   "box": [
+    -25,
+    -25,
+    -9,
+    -9
+   ],
+   "top": 17,
+   "facing": "east",
+   "doors": [
+    [
+     -12,
+     -17,
+     -11,
+     -17
+    ]
+   ],
+   "spots": {
+    "pell": [
+     -18,
+     1,
+     -18,
+     -90.0
+    ]
+   },
+   "rooms": [
+    [
+     "study",
+     -21,
+     -21,
+     -13,
+     -13,
+     5
+    ],
+    [
+     "bedroom",
+     -21,
+     -21,
+     -13,
+     -13,
+     9
+    ],
+    [
+     "apothecary",
+     -21,
+     -21,
+     -13,
+     -13,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 12,
+   "center": [
+    -17,
+    -17
+   ],
+   "rad": 5
+  },
+  {
+   "id": "smithy",
+   "stamp": "mycela_smithy",
+   "kind": "facility",
+   "box": [
+    -25,
+    9,
+    -9,
+    25
+   ],
+   "top": 12,
+   "facing": "east",
+   "doors": [
+    [
+     -11,
+     17,
+     -10,
+     17
+    ]
+   ],
+   "spots": {
+    "gorm": [
+     -19,
+     1,
+     16,
+     -90.0
+    ]
+   },
+   "rooms": [
+    [
+     "smithy",
+     -22,
+     12,
+     -12,
+     22,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "center": [
+    -17,
+    17
+   ],
+   "rad": 6
+  },
+  {
+   "id": "h0",
+   "stamp": "mycela_h0",
+   "kind": "house",
+   "box": [
+    -31,
+    -14,
+    -19,
+    -2
+   ],
+   "top": 13,
+   "facing": "east",
+   "doors": [
+    [
+     -22,
+     -8,
+     -21,
+     -8
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -27,
+     -10,
+     -23,
+     -6,
+     1
+    ],
+    [
+     "bedroom",
+     -27,
+     -10,
+     -23,
+     -6,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "center": [
+    -25,
+    -8
+   ],
+   "rad": 3,
+   "style": "tall"
+  },
+  {
+   "id": "h1",
+   "stamp": "mycela_h1",
+   "kind": "house",
+   "box": [
+    3,
+    -49,
+    17,
+    -35
+   ],
+   "top": 8,
+   "facing": "south",
+   "doors": [
+    [
+     10,
+     -37,
+     10,
+     -36
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     6,
+     -46,
+     14,
+     -38,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "center": [
+    10,
+    -42
+   ],
+   "rad": 5,
+   "style": "round"
+  },
+  {
+   "id": "h2",
+   "stamp": "mycela_h2",
+   "kind": "house",
+   "box": [
+    16,
+    -44,
+    30,
+    -30
+   ],
+   "top": 13,
+   "facing": "south",
+   "doors": [
+    [
+     23,
+     -33,
+     23,
+     -32
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     20,
+     -40,
+     26,
+     -34,
+     1
+    ],
+    [
+     "bedroom",
+     20,
+     -40,
+     26,
+     -34,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "center": [
+    23,
+    -37
+   ],
+   "rad": 4,
+   "style": "tall"
+  },
+  {
+   "id": "h3",
+   "stamp": "mycela_h3",
+   "kind": "house",
+   "box": [
+    26,
+    -35,
+    38,
+    -23
+   ],
+   "top": 8,
+   "facing": "west",
+   "doors": [
+    [
+     28,
+     -29,
+     27,
+     -29
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     29,
+     -32,
+     35,
+     -26,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "center": [
+    32,
+    -29
+   ],
+   "rad": 4,
+   "style": "round"
+  },
+  {
+   "id": "h4",
+   "stamp": "mycela_h4",
+   "kind": "house",
+   "box": [
+    33,
+    -25,
+    45,
+    -13
+   ],
+   "top": 8,
+   "facing": "west",
+   "doors": [
+    [
+     35,
+     -19,
+     34,
+     -19
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     36,
+     -22,
+     42,
+     -16,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "center": [
+    39,
+    -19
+   ],
+   "rad": 4,
+   "style": "round"
+  },
+  {
+   "id": "h5",
+   "stamp": "mycela_h5",
+   "kind": "house",
+   "box": [
+    35,
+    2,
+    49,
+    16
+   ],
+   "top": 13,
+   "facing": "west",
+   "doors": [
+    [
+     38,
+     9,
+     37,
+     9
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     39,
+     6,
+     45,
+     12,
+     1
+    ],
+    [
+     "bedroom",
+     39,
+     6,
+     45,
+     12,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "center": [
+    42,
+    9
+   ],
+   "rad": 4,
+   "style": "tall"
+  },
+  {
+   "id": "h6",
+   "stamp": "mycela_h6",
+   "kind": "house",
+   "box": [
+    33,
+    15,
+    45,
+    27
+   ],
+   "top": 8,
+   "facing": "west",
+   "doors": [
+    [
+     35,
+     21,
+     34,
+     21
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     36,
+     18,
+     42,
+     24,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "center": [
+    39,
+    21
+   ],
+   "rad": 4,
+   "style": "round"
+  },
+  {
+   "id": "h7",
+   "stamp": "mycela_h7",
+   "kind": "house",
+   "box": [
+    25,
+    24,
+    37,
+    36
+   ],
+   "top": 13,
+   "facing": "west",
+   "doors": [
+    [
+     28,
+     30,
+     27,
+     30
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     29,
+     28,
+     33,
+     32,
+     1
+    ],
+    [
+     "bedroom",
+     29,
+     28,
+     33,
+     32,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "center": [
+    31,
+    30
+   ],
+   "rad": 3,
+   "style": "tall"
+  },
+  {
+   "id": "h8",
+   "stamp": "mycela_h8",
+   "kind": "house",
+   "box": [
+    17,
+    31,
+    29,
+    43
+   ],
+   "top": 8,
+   "facing": "north",
+   "doors": [
+    [
+     23,
+     33,
+     23,
+     32
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     20,
+     34,
+     26,
+     40,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "center": [
+    23,
+    37
+   ],
+   "rad": 4,
+   "style": "round"
+  },
+  {
+   "id": "h9",
+   "stamp": "mycela_h9",
+   "kind": "house",
+   "box": [
+    6,
+    35,
+    18,
+    47
+   ],
+   "top": 13,
+   "facing": "north",
+   "doors": [
+    [
+     12,
+     38,
+     12,
+     37
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     10,
+     39,
+     14,
+     43,
+     1
+    ],
+    [
+     "bedroom",
+     10,
+     39,
+     14,
+     43,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "center": [
+    12,
+    41
+   ],
+   "rad": 3,
+   "style": "tall"
+  },
+  {
+   "id": "h10",
+   "stamp": "mycela_h10",
+   "kind": "house",
+   "box": [
+    -16,
+    35,
+    -4,
+    47
+   ],
+   "top": 8,
+   "facing": "north",
+   "doors": [
+    [
+     -10,
+     37,
+     -10,
+     36
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -13,
+     38,
+     -7,
+     44,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "center": [
+    -10,
+    41
+   ],
+   "rad": 4,
+   "style": "round"
+  },
+  {
+   "id": "h11",
+   "stamp": "mycela_h11",
+   "kind": "house",
+   "box": [
+    -28,
+    31,
+    -16,
+    43
+   ],
+   "top": 8,
+   "facing": "north",
+   "doors": [
+    [
+     -22,
+     33,
+     -22,
+     32
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -25,
+     34,
+     -19,
+     40,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "center": [
+    -22,
+    37
+   ],
+   "rad": 4,
+   "style": "round"
+  },
+  {
+   "id": "h12",
+   "stamp": "mycela_h12",
+   "kind": "house",
+   "box": [
+    -38,
+    25,
+    -26,
+    37
+   ],
+   "top": 8,
+   "facing": "east",
+   "doors": [
+    [
+     -28,
+     31,
+     -27,
+     31
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -35,
+     28,
+     -29,
+     34,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "center": [
+    -32,
+    31
+   ],
+   "rad": 4,
+   "style": "round"
+  },
+  {
+   "id": "h13",
+   "stamp": "mycela_h13",
+   "kind": "house",
+   "box": [
+    -45,
+    15,
+    -33,
+    27
+   ],
+   "top": 8,
+   "facing": "east",
+   "doors": [
+    [
+     -35,
+     21,
+     -34,
+     21
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -42,
+     18,
+     -36,
+     24,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "center": [
+    -39,
+    21
+   ],
+   "rad": 4,
+   "style": "round"
+  },
+  {
+   "id": "h14",
+   "stamp": "mycela_h14",
+   "kind": "house",
+   "box": [
+    -48,
+    -16,
+    -36,
+    -4
+   ],
+   "top": 8,
+   "facing": "east",
+   "doors": [
+    [
+     -38,
+     -10,
+     -37,
+     -10
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -45,
+     -13,
+     -39,
+     -7,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "center": [
+    -42,
+    -10
+   ],
+   "rad": 4,
+   "style": "round"
+  },
+  {
+   "id": "h15",
+   "stamp": "mycela_h15",
+   "kind": "house",
+   "box": [
+    -45,
+    -27,
+    -33,
+    -15
+   ],
+   "top": 8,
+   "facing": "east",
+   "doors": [
+    [
+     -35,
+     -21,
+     -34,
+     -21
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -42,
+     -24,
+     -36,
+     -18,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "center": [
+    -39,
+    -21
+   ],
+   "rad": 4,
+   "style": "round"
+  },
+  {
+   "id": "h16",
+   "stamp": "mycela_h16",
+   "kind": "house",
+   "box": [
+    -38,
+    -37,
+    -24,
+    -23
+   ],
+   "top": 13,
+   "facing": "east",
+   "doors": [
+    [
+     -27,
+     -30,
+     -26,
+     -30
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -34,
+     -33,
+     -28,
+     -27,
+     1
+    ],
+    [
+     "bedroom",
+     -34,
+     -33,
+     -28,
+     -27,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "center": [
+    -31,
+    -30
+   ],
+   "rad": 4,
+   "style": "tall"
+  },
+  {
+   "id": "h17",
+   "stamp": "mycela_h17",
+   "kind": "house",
+   "box": [
+    -29,
+    -45,
+    -15,
+    -31
+   ],
+   "top": 13,
+   "facing": "south",
+   "doors": [
+    [
+     -22,
+     -34,
+     -22,
+     -33
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -25,
+     -41,
+     -19,
+     -35,
+     1
+    ],
+    [
+     "bedroom",
+     -25,
+     -41,
+     -19,
+     -35,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "center": [
+    -22,
+    -38
+   ],
+   "rad": 4,
+   "style": "tall"
+  },
+  {
+   "id": "h18",
+   "stamp": "mycela_h18",
+   "kind": "house",
+   "box": [
+    -16,
+    -48,
+    -4,
+    -36
+   ],
+   "top": 8,
+   "facing": "south",
+   "doors": [
+    [
+     -10,
+     -38,
+     -10,
+     -37
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -13,
+     -45,
+     -7,
+     -39,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "center": [
+    -10,
+    -42
+   ],
+   "rad": 4,
+   "style": "round"
+  },
+  {
+   "id": "h19",
+   "stamp": "mycela_h19",
+   "kind": "house",
+   "box": [
+    38,
+    -14,
+    50,
+    -2
+   ],
+   "top": 13,
+   "facing": "west",
+   "doors": [
+    [
+     41,
+     -8,
+     40,
+     -8
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     42,
+     -10,
+     46,
+     -6,
+     1
+    ],
+    [
+     "bedroom",
+     42,
+     -10,
+     46,
+     -6,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "center": [
+    44,
+    -8
+   ],
+   "rad": 3,
+   "style": "tall"
+  },
+  {
+   "id": "h20",
+   "stamp": "mycela_h20",
+   "kind": "house",
+   "box": [
+    -51,
+    2,
+    -37,
+    16
+   ],
+   "top": 13,
+   "facing": "east",
+   "doors": [
+    [
+     -40,
+     9,
+     -39,
+     9
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -47,
+     6,
+     -41,
+     12,
+     1
+    ],
+    [
+     "bedroom",
+     -47,
+     6,
+     -41,
+     12,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "center": [
+    -44,
+    9
+   ],
+   "rad": 4,
+   "style": "tall"
+  }
+ ]
+}

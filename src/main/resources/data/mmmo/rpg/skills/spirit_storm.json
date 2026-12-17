@@ -1,0 +1,13 @@
+{
+  "motion": "biped/skill/puppet_burst",
+  "effect": "familiar",
+  "spell": "storm",
+  "ultimate": true,
+  "mana": 0,
+  "cooldown": 0,
+  "scale": 2.5,
+  "radius": 4.0,
+  "angle": 360,
+  "knockback": 0.6,
+  "color": 14215392
+}

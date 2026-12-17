@@ -1,0 +1,35 @@
+{
+  "items": [
+    {
+      "item": "mmmo:skill_book",
+      "level": 12,
+      "skill": "explosive_arrow"
+    },
+    {
+      "item": "mmmo:passive_book",
+      "level": 12,
+      "skill": "normal_14"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 12,
+      "skill": "meteor"
+    },
+    {
+      "item": "mmmo:passive_book",
+      "level": 12,
+      "skill": "normal_15"
+    },
+    {
+      "item": "mmmo:card_pack",
+      "level": 15
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 16
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

@@ -1,0 +1,47 @@
+{
+  "bite": {
+    "windup": 18,
+    "active": 3,
+    "recover": 18
+  },
+  "claw": {
+    "windup": 25,
+    "active": 5,
+    "recover": 25
+  },
+  "lunge": {
+    "windup": 33,
+    "active": 6,
+    "recover": 29
+  },
+  "rush": {
+    "windup": 33,
+    "active": 22,
+    "recover": 47
+  },
+  "howl": {
+    "windup": 29,
+    "active": 24,
+    "recover": 15
+  },
+  "tail": {
+    "windup": 18,
+    "active": 4,
+    "recover": 18
+  },
+  "circle": {
+    "windup": 18,
+    "active": 40,
+    "recover": 36
+  },
+  "moon": {
+    "windup": 54,
+    "active": 6,
+    "recover": 44
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 18
+  }
+}

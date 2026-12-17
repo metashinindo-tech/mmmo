@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/spirit_shield",
+  "effect": "familiar",
+  "spell": "spirit_shield",
+  "mana": 0,
+  "cooldown": 600,
+  "scale": 1.0,
+  "radius": 0,
+  "angle": 360,
+  "knockback": 0,
+  "color": 9492735
+}

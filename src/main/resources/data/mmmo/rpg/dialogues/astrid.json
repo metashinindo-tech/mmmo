@@ -1,0 +1,204 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:glacion_wolves"
+      ],
+      "node": "glacion_wolves_wait"
+    },
+    {
+      "when": [
+        "quest_active:ibex_horns"
+      ],
+      "node": "ibex_horns_wait"
+    },
+    {
+      "when": [
+        "quest_active:east_road_watch"
+      ],
+      "node": "east_road_watch_wait"
+    },
+    {
+      "when": [
+        "quest_can:glacion_wolves"
+      ],
+      "node": "glacion_wolves_brief"
+    },
+    {
+      "when": [
+        "quest_can:ibex_horns"
+      ],
+      "node": "ibex_horns_brief"
+    },
+    {
+      "when": [
+        "quest_can:east_road_watch"
+      ],
+      "node": "east_road_watch_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "glacion_wolves_wait": {
+      "text": "dialogue.mmmo.astrid.glacion_wolves_wait"
+    },
+    "ibex_horns_wait": {
+      "text": "dialogue.mmmo.astrid.ibex_horns_wait"
+    },
+    "east_road_watch_wait": {
+      "text": "dialogue.mmmo.astrid.east_road_watch_wait"
+    },
+    "glacion_wolves_brief": {
+      "text": "dialogue.mmmo.astrid.glacion_wolves_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.astrid.glacion_wolves_brief.c0",
+          "do": [
+            "accept:glacion_wolves"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.astrid.glacion_wolves_brief.c1"
+        }
+      ]
+    },
+    "ibex_horns_brief": {
+      "text": "dialogue.mmmo.astrid.ibex_horns_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.astrid.ibex_horns_brief.c0",
+          "do": [
+            "accept:ibex_horns"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.astrid.ibex_horns_brief.c1"
+        }
+      ]
+    },
+    "east_road_watch_brief": {
+      "text": "dialogue.mmmo.astrid.east_road_watch_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.astrid.east_road_watch_brief.c0",
+          "do": [
+            "accept:east_road_watch"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.astrid.east_road_watch_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.astrid.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.astrid.idle.board",
+          "do": [
+            "board:glacie"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.astrid.idle.boss",
+          "next": "boss_list"
+        },
+        {
+          "text": "dialogue.mmmo.astrid.idle.c0",
+          "when": [
+            "has_class"
+          ],
+          "do": [
+            "respec_quote"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.astrid.idle.c1",
+          "when": [
+            "has_class"
+          ],
+          "do": [
+            "respec"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.astrid.idle.c2"
+        }
+      ]
+    },
+    "boss_snow_leopard_queen_brief": {
+      "text": "dialogue.mmmo.astrid.boss_snow_leopard_queen_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.astrid.boss_snow_leopard_queen_brief.c0",
+          "do": [
+            "accept:boss_snow_leopard_queen"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.astrid.boss_snow_leopard_queen_brief.c1"
+        }
+      ]
+    },
+    "boss_ice_ape_king_brief": {
+      "text": "dialogue.mmmo.astrid.boss_ice_ape_king_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.astrid.boss_ice_ape_king_brief.c0",
+          "do": [
+            "accept:boss_ice_ape_king"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.astrid.boss_ice_ape_king_brief.c1"
+        }
+      ]
+    },
+    "boss_coin_agent_brief": {
+      "text": "dialogue.mmmo.astrid.boss_coin_agent_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.astrid.boss_coin_agent_brief.c0",
+          "do": [
+            "accept:boss_coin_agent"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.astrid.boss_coin_agent_brief.c1"
+        }
+      ]
+    },
+    "boss_list": {
+      "text": "dialogue.mmmo.astrid.boss_list",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.astrid.boss_list.c0",
+          "when": [
+            "quest_can:boss_snow_leopard_queen"
+          ],
+          "next": "boss_snow_leopard_queen_brief"
+        },
+        {
+          "text": "dialogue.mmmo.astrid.boss_list.c1",
+          "when": [
+            "quest_can:boss_ice_ape_king"
+          ],
+          "next": "boss_ice_ape_king_brief"
+        },
+        {
+          "text": "dialogue.mmmo.astrid.boss_list.c2",
+          "when": [
+            "quest_can:boss_coin_agent"
+          ],
+          "next": "boss_coin_agent_brief"
+        },
+        {
+          "text": "dialogue.mmmo.astrid.boss_list.c3"
+        }
+      ]
+    }
+  }
+}

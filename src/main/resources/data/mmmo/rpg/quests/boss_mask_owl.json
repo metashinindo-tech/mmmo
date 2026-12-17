@@ -1,0 +1,23 @@
+{
+  "level": 18,
+  "requires": [],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:mask_owl",
+      "count": 1,
+      "x": -1200,
+      "z": -2360,
+      "radius": 110
+    }
+  ],
+  "exp_ratio": 0.35,
+  "turn_in": "yunis",
+  "chapter": -1,
+  "items": [
+    "mmmo:card_pack",
+    "mmmo:enhance_stone",
+    "mmmo:enhance_stone",
+    "mmmo:enhance_stone"
+  ]
+}

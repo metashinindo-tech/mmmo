@@ -1,0 +1,66 @@
+{
+  "items": [
+    {
+      "item": "mmmo:skill_book",
+      "level": 10,
+      "skill": "revive"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 12,
+      "skill": "mind_focus"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 12,
+      "skill": "shadow_run"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 14,
+      "skill": "vampiric_blade"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 12,
+      "skill": "war_cry"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 12,
+      "skill": "shield_charge"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 12,
+      "skill": "meteor"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 12,
+      "skill": "explosive_arrow"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 12,
+      "skill": "smoke_bomb"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 14,
+      "skill": "paralyze_roar"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 15,
+      "skill": "song_haste"
+    },
+    {
+      "item": "mmmo:card_pack",
+      "level": 15
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

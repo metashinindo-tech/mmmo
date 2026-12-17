@@ -1,0 +1,14 @@
+{
+  "item": "mmmo:hydra_fang",
+  "role": "catalyst",
+  "mult": 1.7,
+  "pos": "left",
+  "affixes": {
+    "poison": 0.3
+  },
+  "level": 43,
+  "stars": 2,
+  "crafts": [
+    "weapon"
+  ]
+}

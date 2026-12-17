@@ -1,0 +1,18 @@
+{
+  "item": "tide:sturgeon",
+  "role": "supplement",
+  "affix": "def",
+  "buff": "reduction",
+  "affixes": {
+    "def": 0.48,
+    "max_hp": 0.3,
+    "walk_speed": -0.3
+  },
+  "level": 15,
+  "stars": 2,
+  "crafts": [
+    "armor",
+    "food"
+  ],
+  "wear": 0.084
+}

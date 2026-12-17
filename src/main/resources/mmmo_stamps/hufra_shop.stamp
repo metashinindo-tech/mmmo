@@ -1,0 +1,36 @@
+7 9 9 -3 0 -34
+28
+minecraft:smooth_sandstone
+minecraft:acacia_planks
+minecraft:orange_terracotta
+minecraft:sandstone
+minecraft:barrel[facing=up,open=false]
+handcrafted:jungle_shelf[facing=south,shape=single,type=1]
+minecraft:ladder[facing=south,waterlogged=false]
+minecraft:air
+handcrafted:jungle_counter[counter=jungle_planks,facing=south,type=1]
+handcrafted:jungle_counter[counter=jungle_planks,facing=south,type=2]
+handcrafted:jungle_counter[counter=jungle_planks,facing=south,type=3]
+minecraft:potted_oxeye_daisy
+minecraft:potted_red_tulip
+minecraft:acacia_door[facing=south,half=lower,hinge=left,open=false,powered=false]
+minecraft:brown_stained_glass
+handcrafted:berry_jam_jar[facing=north,jars=2]
+minecraft:acacia_door[facing=south,half=upper,hinge=left,open=false,powered=false]
+minecraft:light_blue_glazed_terracotta[facing=north]
+minecraft:blue_glazed_terracotta[facing=north]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:chiseled_sandstone
+minecraft:spruce_slab[type=bottom,waterlogged=false]
+minecraft:polished_granite
+minecraft:chain[axis=y,waterlogged=false]
+minecraft:calcite
+minecraft:dark_oak_fence[east=false,north=true,south=true,waterlogged=false,west=false]
+minecraft:dark_oak_fence[east=false,north=true,south=false,waterlogged=false,west=false]
+minecraft:lantern[hanging=false,waterlogged=false]
+1x8 2x5 1x2 2x5 1x2 2x5 1x2 2x5 1x2 2x5 1x8 0x14 1 3 1 3 1 4 1 3 5 6 5 6 7 1x2 8x5 1 4 8x4 5 1x2 9 10 11 9 8 4 1 12
+8x3 13 4 1 3 4 14 4 1x2 0x14 1 15 1x2 15 1x2 15 8x4 7 15 1 8x5 4x2 8x5 1 15 16 8x4 15 4 8x5 1x2 15 4 17 15 4 1 0x14 18 19
+18 19 18 19 18 19 8x4 7 19 18 8x5 18 19 8x2 20 8x2 19 18 8x5 18 19 8x5 19 18 19 18 21 18 19 18 0x3 22 0x8 5 0 23x8 1x4 7 23x2 1x5
+23x2 1x5 23x2 1x5 23x2 1x5 23x8 0x12 24 0 1x8 25x2 0 25 8 1x2 25 0x3 25 1x2 0x5 1x2 25 0x3 25 1x2 25x2 0 25x2 1x8 0x5 26 0x6 27 0 1 0 1 0 1
+0 1 0 25x2 0 25x2 0 1 25 0x3 25 1 0x7 1 25 0x3 25 1 0 25x2 0 25x2 0 1 0 1 0 1 0 1 0x22 25x5 0x2 25 0x3 25 0x2 25 0x3 25
+0x2 25 0x3 25 0x2 25x5 0x38 25x3 0x4 25 28 25 0x4 25x3 0x30

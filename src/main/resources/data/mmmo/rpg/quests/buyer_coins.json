@@ -1,0 +1,19 @@
+{
+  "level": 34,
+  "requires": [
+    "pass_hunters"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:buyer_coin",
+      "count": 4,
+      "x": 1250,
+      "z": -3050,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.04,
+  "turn_in": "sigrid",
+  "chapter": -1
+}

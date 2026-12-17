@@ -1,0 +1,7 @@
+{
+  "item": "mmmo:frost_ore",
+  "role": "main",
+  "group": "metal",
+  "level_min": 30,
+  "level_max": 40
+}

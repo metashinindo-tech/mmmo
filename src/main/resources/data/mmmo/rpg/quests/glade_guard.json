@@ -1,0 +1,17 @@
+{
+  "level": 12,
+  "requires": [],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:horned_deer",
+      "count": 3,
+      "x": -1650,
+      "z": -1080,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.035,
+  "turn_in": "tsubaki",
+  "chapter": -1
+}

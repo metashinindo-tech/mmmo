@@ -1,0 +1,13 @@
+{
+  "motion": "biped/skill/sniper_quick",
+  "effect": "job",
+  "spell": "sniper_quick",
+  "mana": 25,
+  "cooldown": 600,
+  "scale": 0,
+  "radius": 0,
+  "angle": 360,
+  "knockback": 0,
+  "color": 15261872,
+  "duration": 200
+}

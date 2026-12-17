@@ -1,0 +1,17 @@
+{
+  "level": 22,
+  "requires": [],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:sand_swimmer",
+      "count": 5,
+      "x": -850,
+      "z": -3325,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.035,
+  "turn_in": "moussa",
+  "chapter": -1
+}

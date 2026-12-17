@@ -1,0 +1,10 @@
+{
+  "line": "smith",
+  "result": "mmmo:riefe_sword",
+  "kind": "gear",
+  "group": "metal",
+  "count": 3,
+  "exp": 18,
+  "material": "mmmo:iron_ore",
+  "book": true
+}

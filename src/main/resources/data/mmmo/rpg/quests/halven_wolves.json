@@ -1,0 +1,19 @@
+{
+  "level": 4,
+  "requires": [
+    "wolf_fangs"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:plains_wolf",
+      "count": 6,
+      "x": -600,
+      "z": 120,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.035,
+  "turn_in": "nell",
+  "chapter": -1
+}

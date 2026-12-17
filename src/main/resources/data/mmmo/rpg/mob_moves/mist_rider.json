@@ -1,0 +1,37 @@
+{
+  "thrust": {
+    "windup": 18,
+    "active": 4,
+    "recover": 18
+  },
+  "sweep": {
+    "windup": 21,
+    "active": 5,
+    "recover": 21
+  },
+  "charge": {
+    "windup": 32,
+    "active": 30,
+    "recover": 26
+  },
+  "rear": {
+    "windup": 26,
+    "active": 6,
+    "recover": 26
+  },
+  "mist": {
+    "windup": 24,
+    "active": 8,
+    "recover": 21
+  },
+  "phantom": {
+    "windup": 29,
+    "active": 10,
+    "recover": 24
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 13
+  }
+}

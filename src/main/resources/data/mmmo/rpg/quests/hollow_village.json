@@ -1,0 +1,35 @@
+{
+  "level": 12,
+  "requires": [
+    "spirit_plea"
+  ],
+  "objectives": [
+    {
+      "type": "reach",
+      "target": "shizuku_spring",
+      "count": 1,
+      "x": -1300,
+      "z": -2440,
+      "radius": 6
+    },
+    {
+      "type": "reach",
+      "target": "shizuku_shrine",
+      "count": 1,
+      "x": -1300,
+      "z": -2472,
+      "radius": 7
+    },
+    {
+      "type": "reach",
+      "target": "shizuku_graves",
+      "count": 1,
+      "x": -1332,
+      "z": -2450,
+      "radius": 8
+    }
+  ],
+  "exp_ratio": 0.37,
+  "turn_in": "alden",
+  "chapter": 1
+}

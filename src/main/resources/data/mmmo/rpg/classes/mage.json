@@ -1,0 +1,30 @@
+{
+  "weapon": "mmmo:staff",
+  "hp_scale": 0.85,
+  "mana": 150,
+  "mana_per_level": 3,
+  "crit_chance": 0.05,
+  "crit_damage": 1.5,
+  "skills": [
+    "firebolt",
+    "thunderstorm"
+  ],
+  "ultimate": "starburst",
+  "exclusive": [
+    "meteor",
+    "mana_shield",
+    "chain_lightning",
+    "ray_of_frost",
+    "magic_missile",
+    "firecracker",
+    "ball_lightning",
+    "shockwave",
+    "blizzard",
+    "ice_spikes",
+    "sunbeam",
+    "frostwave",
+    "gust",
+    "gravity_fissure",
+    "icicle"
+  ]
+}

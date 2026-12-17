@@ -1,0 +1,13 @@
+{
+  "motion": "biped/skill/magi_arm",
+  "effect": "job",
+  "spell": "magi_arm",
+  "mana": 0,
+  "cooldown": 500,
+  "scale": 0.2,
+  "radius": 0,
+  "angle": 360,
+  "knockback": 0,
+  "color": 10116351,
+  "duration": 400
+}

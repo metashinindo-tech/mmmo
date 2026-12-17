@@ -1,0 +1,18 @@
+{
+  "motion": "biped/skill/venom_fog",
+  "effect": "job",
+  "spell": "venom_fog",
+  "mana": 20,
+  "cooldown": 300,
+  "scale": 0,
+  "radius": 3.5,
+  "angle": 360,
+  "forward": 3.0,
+  "knockback": 0,
+  "color": 8047696,
+  "duration": 160,
+  "status": {
+    "effect": "mmmo:poison",
+    "ticks": 100
+  }
+}

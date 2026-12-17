@@ -1,0 +1,14 @@
+{
+  "motion": "biped/skill/bow_step",
+  "effect": "area",
+  "mana": 25,
+  "cooldown": 200,
+  "scale": 3.78,
+  "radius": 4.0,
+  "angle": 360,
+  "forward": 8.0,
+  "lunge": -0.7,
+  "launch": 0,
+  "knockback": 0.2,
+  "color": 15919824
+}

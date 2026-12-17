@@ -1,0 +1,17 @@
+{
+  "rake": {
+    "windup": 12,
+    "active": 4,
+    "recover": 14
+  },
+  "pounce": {
+    "windup": 18,
+    "active": 12,
+    "recover": 22
+  },
+  "gale": {
+    "windup": 24,
+    "active": 4,
+    "recover": 26
+  }
+}

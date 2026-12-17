@@ -1,0 +1,71 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:ashihara_goblins"
+      ],
+      "node": "ashihara_goblins_wait"
+    },
+    {
+      "when": [
+        "quest_active:ashihara_badge"
+      ],
+      "node": "ashihara_badge_wait"
+    },
+    {
+      "when": [
+        "quest_can:ashihara_goblins"
+      ],
+      "node": "ashihara_goblins_brief"
+    },
+    {
+      "when": [
+        "quest_can:ashihara_badge"
+      ],
+      "node": "ashihara_badge_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "ashihara_goblins_wait": {
+      "text": "dialogue.mmmo.gen.ashihara_goblins_wait"
+    },
+    "ashihara_badge_wait": {
+      "text": "dialogue.mmmo.gen.ashihara_badge_wait"
+    },
+    "ashihara_goblins_brief": {
+      "text": "dialogue.mmmo.gen.ashihara_goblins_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gen.ashihara_goblins_brief.c0",
+          "do": [
+            "accept:ashihara_goblins"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.gen.ashihara_goblins_brief.c1"
+        }
+      ]
+    },
+    "ashihara_badge_brief": {
+      "text": "dialogue.mmmo.gen.ashihara_badge_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gen.ashihara_badge_brief.c0",
+          "do": [
+            "accept:ashihara_badge"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.gen.ashihara_badge_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.gen.idle"
+    }
+  }
+}

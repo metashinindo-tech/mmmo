@@ -1,0 +1,32 @@
+{
+  "textures": [
+    "mmmo:px_shard_phys_0",
+    "mmmo:px_shard_phys_1",
+    "mmmo:px_shard_phys_2",
+    "mmmo:px_shard_phys_3",
+    "mmmo:px_shard_fire_0",
+    "mmmo:px_shard_fire_1",
+    "mmmo:px_shard_fire_2",
+    "mmmo:px_shard_fire_3",
+    "mmmo:px_shard_ice_0",
+    "mmmo:px_shard_ice_1",
+    "mmmo:px_shard_ice_2",
+    "mmmo:px_shard_ice_3",
+    "mmmo:px_shard_thunder_0",
+    "mmmo:px_shard_thunder_1",
+    "mmmo:px_shard_thunder_2",
+    "mmmo:px_shard_thunder_3",
+    "mmmo:px_shard_wind_0",
+    "mmmo:px_shard_wind_1",
+    "mmmo:px_shard_wind_2",
+    "mmmo:px_shard_wind_3",
+    "mmmo:px_shard_dark_0",
+    "mmmo:px_shard_dark_1",
+    "mmmo:px_shard_dark_2",
+    "mmmo:px_shard_dark_3",
+    "mmmo:px_shard_holy_0",
+    "mmmo:px_shard_holy_1",
+    "mmmo:px_shard_holy_2",
+    "mmmo:px_shard_holy_3"
+  ]
+}

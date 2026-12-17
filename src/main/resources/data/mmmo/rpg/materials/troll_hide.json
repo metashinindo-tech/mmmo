@@ -1,0 +1,20 @@
+{
+  "item": "mmmo:troll_hide",
+  "role": "supplement",
+  "affix": "max_hp",
+  "buff": "hp",
+  "affixes": {
+    "max_hp": 0.408,
+    "hp_regen": 0.255,
+    "walk_speed": -0.255
+  },
+  "level": 44,
+  "stars": 1,
+  "crafts": [
+    "armor"
+  ],
+  "req": {
+    "def": 10
+  },
+  "wear": 0.063
+}

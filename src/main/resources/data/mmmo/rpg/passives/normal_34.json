@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 27,
+  "effects": [
+    {
+      "type": "stat",
+      "key": "speed",
+      "value": 0.04
+    }
+  ]
+}

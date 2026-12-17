@@ -1,0 +1,27 @@
+{
+  "level": 28,
+  "requires": [
+    "coin_crest"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:urn_guard",
+      "count": 3,
+      "x": -925,
+      "z": -3850,
+      "radius": 55
+    },
+    {
+      "type": "reach",
+      "target": "selka_gate",
+      "count": 1,
+      "x": -1500,
+      "z": -3935,
+      "radius": 8
+    }
+  ],
+  "exp_ratio": 0.325,
+  "turn_in": "orhan",
+  "chapter": 2
+}

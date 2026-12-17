@@ -1,0 +1,13 @@
+{
+  "motion": "biped/skill/dragoon_wing",
+  "effect": "job",
+  "spell": "dragoon_wing",
+  "mana": 15,
+  "cooldown": 800,
+  "scale": 0,
+  "radius": 0,
+  "angle": 360,
+  "knockback": 0,
+  "color": 6986472,
+  "duration": 400
+}

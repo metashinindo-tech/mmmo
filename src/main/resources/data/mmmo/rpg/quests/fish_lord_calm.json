@@ -1,0 +1,22 @@
+{
+  "level": 26,
+  "requires": [
+    "fish_lord_elda"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:lord_glass_spring",
+      "count": 1,
+      "x": 0,
+      "z": 0,
+      "radius": 1
+    }
+  ],
+  "exp_ratio": 0.04,
+  "turn_in": "kai",
+  "chapter": -1,
+  "items": [
+    "mmmo:gold_dust_float"
+  ]
+}

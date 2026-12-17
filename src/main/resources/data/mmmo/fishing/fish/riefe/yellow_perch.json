@@ -1,0 +1,40 @@
+{
+  "display_data": {
+    "entity": "tide:yellow_perch",
+    "x": -0.05
+  },
+  "fish": "tide:yellow_perch",
+  "journal_profile": {
+    "description": "journal.description.tide.yellow_perch",
+    "group": "freshwater",
+    "location": "journal.info.location.freshwater"
+  },
+  "size": {
+    "record_high_cm": 45.0,
+    "typical_high_cm": 30.0,
+    "typical_low_cm": 15.0
+  },
+  "speed": 0.95,
+  "strength": 0.35,
+  "parent": "tide:yellow_perch",
+  "show_in_journal": false,
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:riefe_plains"
+      ]
+    }
+  ],
+  "selection_weight": 30.0
+}

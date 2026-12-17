@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.neri.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.neri.idle.c0",
+          "do": [
+            "shop:silvara_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.neri.idle.c1"
+        }
+      ]
+    }
+  }
+}

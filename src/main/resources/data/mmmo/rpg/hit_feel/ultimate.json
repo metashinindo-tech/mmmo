@@ -1,0 +1,10 @@
+{
+  "stop_ticks": 3,
+  "shake": 1.1,
+  "shake_ticks": 9,
+  "flash": 2.2,
+  "ring": 3.0,
+  "sparks": 22,
+  "volume": 0.85,
+  "pitch": 0.85
+}

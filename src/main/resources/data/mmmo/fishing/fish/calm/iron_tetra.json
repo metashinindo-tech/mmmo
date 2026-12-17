@@ -1,0 +1,45 @@
+{
+  "behavior": "jitter",
+  "display_data": {
+    "entity": "tide:iron_tetra",
+    "x": -0.05,
+    "y": 0.03
+  },
+  "fish": "tide:iron_tetra",
+  "journal_profile": {
+    "description": "journal.description.tide.iron_tetra",
+    "group": "underground",
+    "location": "journal.info.location.underground",
+    "rarity": "uncommon"
+  },
+  "shiny_data": {
+    "sprite": "tide:item/iron_tetra_shiny"
+  },
+  "size": {
+    "record_high_cm": 8.0,
+    "typical_high_cm": 4.5,
+    "typical_low_cm": 2.8
+  },
+  "strength": 0.65,
+  "parent": "tide:iron_tetra",
+  "show_in_journal": false,
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:calm_wastes"
+      ]
+    }
+  ],
+  "selection_weight": 30.0
+}

@@ -1,0 +1,115 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:noll_letter"
+      ],
+      "node": "clue_noll_letter"
+    },
+    {
+      "when": [
+        "quest_ready:noll_letter"
+      ],
+      "node": "clue_noll_letter"
+    },
+    {
+      "when": [
+        "quest_active:kiln_spiders"
+      ],
+      "node": "kiln_spiders_wait"
+    },
+    {
+      "when": [
+        "quest_active:hollow_watch"
+      ],
+      "node": "hollow_watch_wait"
+    },
+    {
+      "when": [
+        "quest_active:recipe_sumika"
+      ],
+      "node": "recipe_sumika_wait"
+    },
+    {
+      "when": [
+        "quest_can:kiln_spiders"
+      ],
+      "node": "kiln_spiders_brief"
+    },
+    {
+      "when": [
+        "quest_can:hollow_watch"
+      ],
+      "node": "hollow_watch_brief"
+    },
+    {
+      "when": [
+        "quest_can:recipe_sumika"
+      ],
+      "node": "recipe_sumika_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "clue_noll_letter": {
+      "text": "dialogue.mmmo.kuro.clue_noll_letter"
+    },
+    "kiln_spiders_wait": {
+      "text": "dialogue.mmmo.kuro.kiln_spiders_wait"
+    },
+    "hollow_watch_wait": {
+      "text": "dialogue.mmmo.kuro.hollow_watch_wait"
+    },
+    "recipe_sumika_wait": {
+      "text": "dialogue.mmmo.kuro.recipe_sumika_wait"
+    },
+    "kiln_spiders_brief": {
+      "text": "dialogue.mmmo.kuro.kiln_spiders_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kuro.kiln_spiders_brief.c0",
+          "do": [
+            "accept:kiln_spiders"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kuro.kiln_spiders_brief.c1"
+        }
+      ]
+    },
+    "hollow_watch_brief": {
+      "text": "dialogue.mmmo.kuro.hollow_watch_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kuro.hollow_watch_brief.c0",
+          "do": [
+            "accept:hollow_watch"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kuro.hollow_watch_brief.c1"
+        }
+      ]
+    },
+    "recipe_sumika_brief": {
+      "text": "dialogue.mmmo.kuro.recipe_sumika_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kuro.recipe_sumika_brief.c0",
+          "do": [
+            "accept:recipe_sumika"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kuro.recipe_sumika_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.kuro.idle"
+    }
+  }
+}

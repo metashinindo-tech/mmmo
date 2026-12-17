@@ -1,0 +1,38 @@
+{
+  "growth": {
+    "crit_damage": 0.005,
+    "attack": 0.003
+  },
+  "records": {
+    "ultimate": 8,
+    "skill": 1,
+    "hit.sword": 0.05,
+    "hit.spear": 0.05,
+    "hit.dagger": 0.05
+  },
+  "stats": {
+    "str": 1.0,
+    "dex": 0.6
+  },
+  "titles": [
+    "strike_0",
+    "strike_1",
+    "strike_2",
+    "strike_3",
+    "strike_4",
+    "strike_5"
+  ],
+  "motifs": [
+    "strike_0",
+    "strike_1",
+    "strike_2",
+    "strike_3",
+    "strike_4",
+    "strike_5"
+  ],
+  "ultimate": "strike",
+  "hidden": [
+    "ultimate:15",
+    "kill_low:20"
+  ]
+}

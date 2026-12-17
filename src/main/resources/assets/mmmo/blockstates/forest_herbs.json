@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "depleted=false": {
+      "model": "mmmo:block/forest_herbs"
+    },
+    "depleted=true": {
+      "model": "mmmo:block/forest_herbs_depleted"
+    }
+  }
+}

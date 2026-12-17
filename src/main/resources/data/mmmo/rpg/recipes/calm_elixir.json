@@ -1,0 +1,11 @@
+{
+  "line": "alchemy",
+  "result": "mmmo:calm_elixir",
+  "group": "herb",
+  "count": 2,
+  "exp": 12,
+  "material": "mmmo:desert_herb",
+  "kind": "elixir",
+  "buff": "crit_chance",
+  "book": true
+}

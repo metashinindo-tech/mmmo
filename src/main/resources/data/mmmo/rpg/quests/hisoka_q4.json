@@ -1,0 +1,19 @@
+{
+  "level": 44,
+  "requires": [
+    "hisoka_q3"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:eye_toad",
+      "count": 3,
+      "x": 1150,
+      "z": -1250,
+      "radius": 60
+    }
+  ],
+  "exp_ratio": 0.024,
+  "turn_in": "gensai",
+  "chapter": -1
+}

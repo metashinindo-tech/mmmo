@@ -1,0 +1,17 @@
+{
+  "base": "mage",
+  "advance_level": 30,
+  "trial": "trial_spellblade",
+  "skills": [
+    "magi_arm",
+    "magi_release",
+    "magi_guard"
+  ],
+  "ultimate": "blade_release",
+  "stats": {
+    "attack": 0.1,
+    "hp": 0.1,
+    "mana": -0.1
+  },
+  "trait": "spellblade"
+}

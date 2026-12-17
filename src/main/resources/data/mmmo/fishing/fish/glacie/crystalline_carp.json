@@ -1,0 +1,47 @@
+{
+  "behavior": "plateau",
+  "display_data": {
+    "entity": "tide:crystalline_carp",
+    "x": -0.06,
+    "y": -0.06
+  },
+  "fish": "tide:crystalline_carp",
+  "journal_profile": {
+    "description": "journal.description.tide.crystalline_carp",
+    "group": "underground",
+    "location": "journal.info.location.underground",
+    "rarity": "rare"
+  },
+  "size": {
+    "record_high_cm": 120.0,
+    "typical_high_cm": 80.0,
+    "typical_low_cm": 40.0
+  },
+  "speed": 0.9,
+  "strength": 0.7,
+  "parent": "tide:crystalline_carp",
+  "show_in_journal": false,
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:glacie_mountains"
+      ]
+    },
+    {
+      "type": "tide:luck",
+      "min": 1
+    }
+  ],
+  "selection_weight": 8.0
+}

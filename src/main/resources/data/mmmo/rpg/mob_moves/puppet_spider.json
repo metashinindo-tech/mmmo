@@ -1,0 +1,17 @@
+{
+  "bite": {
+    "windup": 10,
+    "active": 4,
+    "recover": 10
+  },
+  "strings": {
+    "windup": 14,
+    "active": 2,
+    "recover": 12
+  },
+  "puppet": {
+    "windup": 24,
+    "active": 12,
+    "recover": 20
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "level": 30,
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:frost_sprite",
+      "count": 10,
+      "x": 700,
+      "z": -2850,
+      "radius": 55
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:frost_petal",
+      "count": 5,
+      "x": 700,
+      "z": -2850,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.05,
+  "turn_in": "rina"
+}

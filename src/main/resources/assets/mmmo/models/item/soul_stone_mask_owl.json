@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mmmo:item/soul_stone_mask_owl"
+  }
+}

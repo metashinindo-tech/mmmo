@@ -1,0 +1,15 @@
+{
+  "item": "mmmo:griffon_feather",
+  "role": "catalyst",
+  "mult": 1.8,
+  "quality": 0.1,
+  "pos": "left",
+  "affixes": {
+    "walk_speed": 0.3
+  },
+  "level": 31,
+  "stars": 2,
+  "crafts": [
+    "armor"
+  ]
+}

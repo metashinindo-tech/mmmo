@@ -1,0 +1,33 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.huda.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.huda.idle.c0",
+          "do": [
+            "inn:huda"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.huda.idle.c2",
+          "when": [
+            "quest_done:secret_inn_regular"
+          ],
+          "do": [
+            "shop:secret_inn"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.huda.idle.c1"
+        }
+      ]
+    }
+  }
+}

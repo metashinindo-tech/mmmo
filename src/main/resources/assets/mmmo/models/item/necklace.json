@@ -1,0 +1,248 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mmmo:item/acc/base_necklace"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "mmmo:look": 0.006
+      },
+      "model": "mmmo:item/acc/amethyst_geode_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.008
+      },
+      "model": "mmmo:item/acc/bandit_hideout_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.01
+      },
+      "model": "mmmo:item/acc/bone_cave_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.023
+      },
+      "model": "mmmo:item/acc/catacomb_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.024
+      },
+      "model": "mmmo:item/acc/coffin_vault_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.025
+      },
+      "model": "mmmo:item/acc/coin_pool_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.026
+      },
+      "model": "mmmo:item/acc/crevasse_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.028
+      },
+      "model": "mmmo:item/acc/drip_cavern_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.041
+      },
+      "model": "mmmo:item/acc/ember_cave_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.042
+      },
+      "model": "mmmo:item/acc/falls_cave_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.043
+      },
+      "model": "mmmo:item/acc/firefly_cave_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.044
+      },
+      "model": "mmmo:item/acc/flooded_mine_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.045
+      },
+      "model": "mmmo:item/acc/frost_geode_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.046
+      },
+      "model": "mmmo:item/acc/frozen_lake_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.047
+      },
+      "model": "mmmo:item/acc/frozen_mine_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.06
+      },
+      "model": "mmmo:item/acc/glass_cave_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.061
+      },
+      "model": "mmmo:item/acc/glow_grotto_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.062
+      },
+      "model": "mmmo:item/acc/gold_mine_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.063
+      },
+      "model": "mmmo:item/acc/hot_spring_cave_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.064
+      },
+      "model": "mmmo:item/acc/hunter_hideout_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.066
+      },
+      "model": "mmmo:item/acc/ice_tomb_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.067
+      },
+      "model": "mmmo:item/acc/icicle_grotto_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.068
+      },
+      "model": "mmmo:item/acc/leopard_den_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.069
+      },
+      "model": "mmmo:item/acc/magma_rift_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.07
+      },
+      "model": "mmmo:item/acc/moss_lake_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.071
+      },
+      "model": "mmmo:item/acc/mud_roots_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.08
+      },
+      "model": "mmmo:item/acc/old_mine_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.081
+      },
+      "model": "mmmo:item/acc/ossuary_cave_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.083
+      },
+      "model": "mmmo:item/acc/peat_pit_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.085
+      },
+      "model": "mmmo:item/acc/qanat_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.087
+      },
+      "model": "mmmo:item/acc/root_shaft_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.088
+      },
+      "model": "mmmo:item/acc/salt_grotto_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.089
+      },
+      "model": "mmmo:item/acc/sand_tomb_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.09
+      },
+      "model": "mmmo:item/acc/scorpion_nest_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.091
+      },
+      "model": "mmmo:item/acc/seal_shrine_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.092
+      },
+      "model": "mmmo:item/acc/sludge_pool_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.093
+      },
+      "model": "mmmo:item/acc/spirit_grotto_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.094
+      },
+      "model": "mmmo:item/acc/sunken_chapel_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.095
+      },
+      "model": "mmmo:item/acc/web_hollow_necklace"
+    },
+    {
+      "predicate": {
+        "mmmo:look": 0.097
+      },
+      "model": "mmmo:item/acc/wolf_den_necklace"
+    }
+  ]
+}

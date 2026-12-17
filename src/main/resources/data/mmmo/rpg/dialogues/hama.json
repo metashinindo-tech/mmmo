@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.hama.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.hama.idle.c0",
+          "do": [
+            "shop:yoshika_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.hama.idle.c1",
+          "do": [
+            "shop:yoshika_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.hama.idle.c2",
+          "do": [
+            "shop:yoshika_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.hama.idle.c4",
+          "do": [
+            "shop:noct_general__yoshika"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.hama.idle.c5"
+        }
+      ]
+    }
+  }
+}

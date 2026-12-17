@@ -1,0 +1,20 @@
+{
+  "item": "mmmo:mirage_fur",
+  "role": "supplement",
+  "affix": "agi",
+  "buff": "evasion",
+  "affixes": {
+    "agi": 0.408,
+    "spell_pct": 0.255
+  },
+  "level": 22,
+  "stars": 1,
+  "crafts": [
+    "armor",
+    "accessory"
+  ],
+  "req": {
+    "agi": 7
+  },
+  "wear": 0.078
+}

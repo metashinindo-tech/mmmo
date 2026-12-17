@@ -1,0 +1,21 @@
+{
+  "item": "mmmo:harpy_quill",
+  "role": "supplement",
+  "affix": "agi",
+  "buff": "evasion",
+  "affixes": {
+    "agi": 0.408,
+    "walk_speed": 0.255,
+    "max_hp": -0.255
+  },
+  "level": 30,
+  "stars": 1,
+  "crafts": [
+    "armor",
+    "accessory"
+  ],
+  "req": {
+    "agi": 8
+  },
+  "wear": 0.063
+}

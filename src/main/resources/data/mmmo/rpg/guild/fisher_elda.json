@@ -1,0 +1,78 @@
+{
+  "requests": [
+    {
+      "type": "deliver",
+      "target": "tide:brook_trout",
+      "count_min": 3,
+      "count_max": 6,
+      "level": 11,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "tide:smallmouth_bass",
+      "count_min": 3,
+      "count_max": 6,
+      "level": 12,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "tide:black_crappie",
+      "count_min": 3,
+      "count_max": 6,
+      "level": 13,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "tide:guppy",
+      "count_min": 3,
+      "count_max": 6,
+      "level": 14,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "tide:walleye",
+      "count_min": 3,
+      "count_max": 6,
+      "level": 15,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "tide:blossom_bass",
+      "count_min": 1,
+      "count_max": 2,
+      "level": 17,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "tide:spore_stalker",
+      "count_min": 1,
+      "count_max": 2,
+      "level": 18,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "tide:sturgeon",
+      "count_min": 1,
+      "count_max": 2,
+      "level": 19,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:lord_moss_ancient",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 20,
+      "rank": 0
+    }
+  ],
+  "exchange": [],
+  "home": ""
+}

@@ -1,0 +1,9 @@
+{
+  "motion": "biped/skill/archer_ultimate",
+  "effect": "projectile",
+  "ultimate": true,
+  "scale": 6.0,
+  "knockback": 1.2,
+  "color": 16765514,
+  "pierce": true
+}

@@ -1,0 +1,192 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_ready:ferry_lanterns"
+      ],
+      "node": "ferry_lanterns_done"
+    },
+    {
+      "when": [
+        "quest_can:bitter_remedy"
+      ],
+      "node": "bitter_remedy_brief"
+    },
+    {
+      "when": [
+        "quest_active:ferry_lanterns"
+      ],
+      "node": "clue_ferry_lanterns"
+    },
+    {
+      "when": [
+        "quest_ready:ferry_lanterns"
+      ],
+      "node": "clue_ferry_lanterns"
+    },
+    {
+      "when": [
+        "quest_active:bitter_remedy"
+      ],
+      "node": "bitter_remedy_wait"
+    },
+    {
+      "when": [
+        "quest_active:reed_cutters"
+      ],
+      "node": "reed_cutters_wait"
+    },
+    {
+      "when": [
+        "quest_active:toad_pond_watch"
+      ],
+      "node": "toad_pond_watch_wait"
+    },
+    {
+      "when": [
+        "quest_can:reed_cutters"
+      ],
+      "node": "reed_cutters_brief"
+    },
+    {
+      "when": [
+        "quest_can:toad_pond_watch"
+      ],
+      "node": "toad_pond_watch_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "ferry_lanterns_done": {
+      "text": "dialogue.mmmo.ashio.ferry_lanterns_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.ashio.ferry_lanterns_done.c0",
+          "do": [
+            "complete:ferry_lanterns"
+          ],
+          "next": "ferry_lanterns_thanks"
+        }
+      ]
+    },
+    "ferry_lanterns_thanks": {
+      "text": "dialogue.mmmo.ashio.ferry_lanterns_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.ashio.ferry_lanterns_thanks.c0",
+          "next": "bitter_remedy_brief"
+        }
+      ]
+    },
+    "bitter_remedy_brief": {
+      "text": "dialogue.mmmo.ashio.bitter_remedy_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.ashio.bitter_remedy_brief.c0",
+          "do": [
+            "accept:bitter_remedy"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.ashio.bitter_remedy_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.ashio.bitter_remedy_brief.c2",
+          "next": "idle"
+        }
+      ]
+    },
+    "clue_ferry_lanterns": {
+      "text": "dialogue.mmmo.ashio.clue_ferry_lanterns"
+    },
+    "bitter_remedy_wait": {
+      "text": "dialogue.mmmo.ashio.bitter_remedy_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.ashio.bitter_remedy_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.ashio.bitter_remedy_wait.c1",
+          "next": "idle"
+        }
+      ]
+    },
+    "reed_cutters_wait": {
+      "text": "dialogue.mmmo.ashio.reed_cutters_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.ashio.reed_cutters_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.ashio.reed_cutters_wait.c1",
+          "next": "idle"
+        }
+      ]
+    },
+    "toad_pond_watch_wait": {
+      "text": "dialogue.mmmo.ashio.toad_pond_watch_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.ashio.toad_pond_watch_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.ashio.toad_pond_watch_wait.c1",
+          "next": "idle"
+        }
+      ]
+    },
+    "reed_cutters_brief": {
+      "text": "dialogue.mmmo.ashio.reed_cutters_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.ashio.reed_cutters_brief.c0",
+          "do": [
+            "accept:reed_cutters"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.ashio.reed_cutters_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.ashio.reed_cutters_brief.c2",
+          "next": "idle"
+        }
+      ]
+    },
+    "toad_pond_watch_brief": {
+      "text": "dialogue.mmmo.ashio.toad_pond_watch_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.ashio.toad_pond_watch_brief.c0",
+          "do": [
+            "accept:toad_pond_watch"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.ashio.toad_pond_watch_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.ashio.toad_pond_watch_brief.c2",
+          "next": "idle"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.ashio.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.ashio.idle.c0",
+          "do": [
+            "record:noct"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.ashio.idle.c1"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 44,
+  "effects": [
+    {
+      "type": "special",
+      "key": "guard_mana",
+      "value": 0.1
+    }
+  ]
+}

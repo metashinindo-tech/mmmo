@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.einar.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.einar.idle.c0",
+          "do": [
+            "shop:sky_rider"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.einar.idle.c1"
+        }
+      ]
+    }
+  }
+}

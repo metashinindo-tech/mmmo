@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.nadia.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.nadia.idle.c0",
+          "do": [
+            "shop:torva_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.nadia.idle.c1",
+          "do": [
+            "shop:torva_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.nadia.idle.c2",
+          "do": [
+            "shop:torva_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.nadia.idle.c4",
+          "do": [
+            "shop:elda_general__torva"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.nadia.idle.c5"
+        }
+      ]
+    }
+  }
+}

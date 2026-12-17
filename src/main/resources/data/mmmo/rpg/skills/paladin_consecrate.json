@@ -1,0 +1,13 @@
+{
+  "motion": "biped/skill/paladin_consecrate",
+  "effect": "job",
+  "spell": "consecrate",
+  "ultimate": true,
+  "mana": 0,
+  "cooldown": 0,
+  "scale": 0.3,
+  "radius": 8.0,
+  "angle": 360,
+  "knockback": 0,
+  "color": 16770720
+}

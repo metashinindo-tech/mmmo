@@ -1,0 +1,18 @@
+{
+  "base": "mage",
+  "advance_level": 30,
+  "trial": "trial_sage",
+  "skills": [
+    "sage_light",
+    "sage_ward",
+    "time_prayer"
+  ],
+  "ultimate": "sage_ultimate",
+  "stats": {
+    "spell": 0.1,
+    "mana": 0.2,
+    "mana_regen": 0.2,
+    "attack": -0.1
+  },
+  "trait": "sage"
+}

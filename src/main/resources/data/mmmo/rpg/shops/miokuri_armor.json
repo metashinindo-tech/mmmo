@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "item": "mmmo:helm",
+      "level": 40
+    },
+    {
+      "item": "mmmo:armor",
+      "level": 40
+    },
+    {
+      "item": "mmmo:greaves",
+      "level": 40
+    },
+    {
+      "item": "mmmo:boots",
+      "level": 40
+    },
+    {
+      "item": "mmmo:helm",
+      "level": 42
+    },
+    {
+      "item": "mmmo:armor",
+      "level": 42
+    },
+    {
+      "item": "mmmo:greaves",
+      "level": 42
+    },
+    {
+      "item": "mmmo:boots",
+      "level": 42
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "item": "mmmo:heal_tonic",
+      "level": 10
+    },
+    {
+      "item": "mmmo:mana_tonic",
+      "level": 10
+    },
+    {
+      "item": "mmmo:cure_tonic",
+      "level": 10
+    },
+    {
+      "item": "mmmo:heal_tonic",
+      "level": 13
+    },
+    {
+      "item": "mmmo:mana_tonic",
+      "level": 13
+    },
+    {
+      "item": "mmmo:cure_tonic",
+      "level": 13
+    },
+    {
+      "item": "mmmo:heal_tonic",
+      "level": 16
+    },
+    {
+      "item": "mmmo:mana_tonic",
+      "level": 16
+    },
+    {
+      "item": "mmmo:cure_tonic",
+      "level": 16
+    },
+    {
+      "item": "mmmo:heal_tonic",
+      "level": 19
+    },
+    {
+      "item": "mmmo:mana_tonic",
+      "level": 19
+    },
+    {
+      "item": "mmmo:cure_tonic",
+      "level": 19
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

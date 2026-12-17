@@ -1,0 +1,71 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:ruxe_straw"
+      ],
+      "node": "ruxe_straw_wait"
+    },
+    {
+      "when": [
+        "quest_active:ruxe_boars"
+      ],
+      "node": "ruxe_boars_wait"
+    },
+    {
+      "when": [
+        "quest_can:ruxe_straw"
+      ],
+      "node": "ruxe_straw_brief"
+    },
+    {
+      "when": [
+        "quest_can:ruxe_boars"
+      ],
+      "node": "ruxe_boars_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "ruxe_straw_wait": {
+      "text": "dialogue.mmmo.maris.ruxe_straw_wait"
+    },
+    "ruxe_boars_wait": {
+      "text": "dialogue.mmmo.maris.ruxe_boars_wait"
+    },
+    "ruxe_straw_brief": {
+      "text": "dialogue.mmmo.maris.ruxe_straw_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.maris.ruxe_straw_brief.c0",
+          "do": [
+            "accept:ruxe_straw"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.maris.ruxe_straw_brief.c1"
+        }
+      ]
+    },
+    "ruxe_boars_brief": {
+      "text": "dialogue.mmmo.maris.ruxe_boars_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.maris.ruxe_boars_brief.c0",
+          "do": [
+            "accept:ruxe_boars"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.maris.ruxe_boars_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.maris.idle"
+    }
+  }
+}

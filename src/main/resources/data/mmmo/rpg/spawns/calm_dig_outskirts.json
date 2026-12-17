@@ -1,0 +1,45 @@
+{
+  "cap": 8,
+  "entries": [
+    {
+      "mob": "mmmo:bandit",
+      "weight": 4,
+      "level_min": 26,
+      "level_max": 29,
+      "group_min": 2,
+      "group_max": 3
+    },
+    {
+      "mob": "mmmo:dust_wraith",
+      "weight": 3,
+      "level_min": 26,
+      "level_max": 28,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:bandit_chief",
+      "weight": 1,
+      "level_min": 29,
+      "level_max": 29,
+      "group_min": 1,
+      "group_max": 1
+    },
+    {
+      "mob": "mmmo:coin_scarab",
+      "weight": 3,
+      "level_min": 26,
+      "level_max": 29,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:ash_ifrit",
+      "weight": 2,
+      "level_min": 26,
+      "level_max": 29,
+      "group_min": 1,
+      "group_max": 2
+    }
+  ]
+}

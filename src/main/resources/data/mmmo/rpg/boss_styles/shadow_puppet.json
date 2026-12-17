@@ -1,0 +1,32 @@
+{
+  "style": "搦め手",
+  "weights": {
+    "grasp": 1.4,
+    "beast": 1.3,
+    "stitch": 1.2
+  },
+  "combos": [
+    {
+      "from": "stitch",
+      "to": "swat",
+      "chance": 0.5,
+      "at": 2
+    },
+    {
+      "from": "swat",
+      "to": "beast",
+      "chance": 0.4,
+      "at": 3
+    }
+  ],
+  "holds": {
+    "beast": {
+      "chance": 0.3,
+      "min": 6,
+      "max": 10
+    }
+  },
+  "windup": 0.9,
+  "recover": 1.0,
+  "area": 1.0
+}

@@ -1,0 +1,42 @@
+{
+  "jab": {
+    "windup": 12,
+    "active": 1,
+    "recover": 5
+  },
+  "sweep": {
+    "windup": 17,
+    "active": 1,
+    "recover": 8
+  },
+  "slam": {
+    "windup": 17,
+    "active": 1,
+    "recover": 38
+  },
+  "lunge": {
+    "windup": 17,
+    "active": 1,
+    "recover": 9
+  },
+  "barrage": {
+    "windup": 12,
+    "active": 1,
+    "recover": 28
+  },
+  "upper": {
+    "windup": 14,
+    "active": 1,
+    "recover": 8
+  },
+  "clap": {
+    "windup": 14,
+    "active": 1,
+    "recover": 9
+  },
+  "grab": {
+    "windup": 20,
+    "active": 1,
+    "recover": 22
+  }
+}

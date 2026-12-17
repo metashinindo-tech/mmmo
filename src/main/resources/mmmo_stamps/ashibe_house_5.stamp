@@ -1,0 +1,31 @@
+9 12 8 20 -4 9
+22
+minecraft:spruce_log[axis=y]
+minecraft:spruce_planks
+minecraft:spruce_door[facing=north,half=lower,hinge=left,open=false,powered=false]
+handcrafted:spruce_cupboard[facing=south,type=1]
+handcrafted:spruce_drawer[facing=south,shape=single,type=1]
+minecraft:air
+handcrafted:spruce_desk[color=none,facing=south,waterlogged=false]
+minecraft:white_carpet
+handcrafted:spruce_chair[color=none,facing=north,waterlogged=false]
+handcrafted:spruce_fancy_bed[color=red,facing=south,occupied=false,part=foot,shape=single]
+handcrafted:spruce_fancy_bed[color=red,facing=south,occupied=false,part=head,shape=single]
+handcrafted:spruce_nightstand[color=none,facing=north,waterlogged=false]
+minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]
+minecraft:spruce_door[facing=north,half=upper,hinge=left,open=false,powered=false]
+minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]
+handcrafted:stackable_book[books=2,facing=south,seed=49]
+minecraft:white_candle[candles=1,lit=true,waterlogged=false]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:spruce_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+minecraft:chain[axis=y,waterlogged=false]
+minecraft:spruce_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+minecraft:hay_block[axis=y]
+0x10 1 0x2 1 0x2 1 0x20 1 0x5 1 0x11 1 0x2 1 0x2 1 0x20 1 0x2 1 0x2 1 0x20 1 0x5 1 0x11 1 0x2 1 0x2 1 0x20 1 0x2 1 0x2 1 0x20 1
+0x5 1 0x11 1 0x2 1 0x2 1 0x20 1 0x2 1 0x2 1 0x20 1 0x5 1 0x11 1 0x2 1 0x2 1 0x20 2x7 0x2 2x7 0x2 2x7 0x2 2x7 0x2 2x7 0x2 2x7 0x20 1 2x2 3
+2x2 1 0x2 2 4 5 6 7 6 2 0x2 2 6 8 6 9 6 2 0x2 2 10 8x3 6 2 0x2 2 11 12 6x3 2 0x2 1 2x5 1 0x20 1 13 2 14 13
+2 1 0x2 15 6x3 16 6 15 0x2 2 6x5 2 0x2 2 6x5 2 0x2 15 6 17 6x3 15 0x2 1 13 2x2 13 2 1 0x20 1 2x5 1 0x2 2 6x5 2 0x2 2 6x5
+2 0x2 2 6x2 18 6x2 2 0x2 2 6x5 2 0x2 1 2x5 1 0x10 19x9 0 1 2x5 1 0x2 2 6x5 2 0x2 2 6x5 2 0x2 2 6x2 20 6x2 2 0x2 2 6x5 2 0x2
+1 2x5 1 0 21x9 0x9 22x9 0 2 6x5 2 0x2 2 6x5 2 0x2 2 6x2 20 6x2 2 0x2 2 6x5 2 0 22x9 0x27 22x9 0 2 6x5 2 0x2 2 6x2 20 6x2 2 0
+22x9 0x45 22x18 0x27

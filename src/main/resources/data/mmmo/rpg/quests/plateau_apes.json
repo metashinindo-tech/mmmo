@@ -1,0 +1,19 @@
+{
+  "level": 37,
+  "requires": [
+    "three_keys"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:ice_ape",
+      "count": 3,
+      "x": 1150,
+      "z": -3400,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.045,
+  "turn_in": "maren",
+  "chapter": -1
+}

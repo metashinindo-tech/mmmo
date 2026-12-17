@@ -1,0 +1,1929 @@
+{
+ "version": 1,
+ "ground": "hanamiya_ground",
+ "buildings": [
+  {
+   "id": "shop",
+   "stamp": "hanamiya_shop",
+   "kind": "facility",
+   "box": [
+    12,
+    3,
+    22,
+    11
+   ],
+   "top": 20,
+   "base": 5,
+   "facing": "south",
+   "doors": [
+    [
+     17,
+     11,
+     17,
+     12
+    ]
+   ],
+   "spots": {
+    "mizuho": [
+     17,
+     6,
+     7,
+     0.0
+    ]
+   },
+   "rooms": [
+    [
+     "bedroom",
+     18,
+     4,
+     21,
+     10,
+     10
+    ],
+    [
+     "living",
+     13,
+     4,
+     16,
+     10,
+     10
+    ]
+   ],
+   "sale": false,
+   "wall_top": 13
+  },
+  {
+   "id": "inn",
+   "stamp": "hanamiya_inn",
+   "kind": "facility",
+   "box": [
+    -25,
+    17,
+    -9,
+    24
+   ],
+   "top": 17,
+   "base": 5,
+   "facing": "north",
+   "doors": [
+    [
+     -17,
+     17,
+     -17,
+     16
+    ]
+   ],
+   "spots": {
+    "chiyo": [
+     -22,
+     6,
+     22,
+     180.0
+    ]
+   },
+   "rooms": [
+    [
+     "none",
+     -24,
+     18,
+     -10,
+     23,
+     6
+    ],
+    [
+     "bedroom",
+     -24,
+     18,
+     -18,
+     23,
+     10
+    ],
+    [
+     "bedroom",
+     -16,
+     18,
+     -10,
+     23,
+     10
+    ],
+    [
+     "tavern",
+     -24,
+     18,
+     -10,
+     23,
+     6
+    ]
+   ],
+   "sale": false,
+   "wall_top": 13
+  },
+  {
+   "id": "guild",
+   "stamp": "hanamiya_guild",
+   "kind": "facility",
+   "box": [
+    10,
+    17,
+    22,
+    24
+   ],
+   "top": 17,
+   "base": 5,
+   "facing": "north",
+   "doors": [
+    [
+     16,
+     17,
+     16,
+     16
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "none",
+     11,
+     18,
+     21,
+     23,
+     6
+    ],
+    [
+     "study",
+     11,
+     18,
+     15,
+     23,
+     10
+    ],
+    [
+     "bedroom",
+     17,
+     18,
+     21,
+     23,
+     10
+    ],
+    [
+     "guild",
+     11,
+     18,
+     21,
+     21,
+     6
+    ]
+   ],
+   "sale": false,
+   "wall_top": 13
+  },
+  {
+   "id": "smithy",
+   "stamp": "hanamiya_smithy",
+   "kind": "facility",
+   "box": [
+    7,
+    31,
+    25,
+    41
+   ],
+   "top": 14,
+   "base": 0,
+   "facing": "south",
+   "doors": [
+    [
+     20,
+     41,
+     20,
+     42
+    ]
+   ],
+   "spots": {
+    "tetsu": [
+     10,
+     1,
+     36,
+     0.0
+    ]
+   },
+   "rooms": [
+    [
+     "smith",
+     7,
+     31,
+     14,
+     41,
+     1
+    ],
+    [
+     "bedroom",
+     21,
+     32,
+     24,
+     40,
+     5
+    ],
+    [
+     "living",
+     16,
+     32,
+     19,
+     40,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "office",
+   "stamp": "hanamiya_office",
+   "kind": "facility",
+   "box": [
+    5,
+    -24,
+    11,
+    -16
+   ],
+   "top": 18,
+   "base": 10,
+   "facing": "west",
+   "doors": [
+    [
+     5,
+     -20,
+     4,
+     -20
+    ]
+   ],
+   "spots": {
+    "tsubaki": [
+     9,
+     11,
+     -19,
+     90.0
+    ]
+   },
+   "rooms": [
+    [
+     "none",
+     6,
+     -23,
+     10,
+     -17,
+     11
+    ],
+    [
+     "office",
+     6,
+     -23,
+     10,
+     -17,
+     11
+    ]
+   ],
+   "sale": false,
+   "wall_top": 14
+  },
+  {
+   "id": "h0",
+   "stamp": "hanamiya_h0",
+   "kind": "house",
+   "box": [
+    -12,
+    -24,
+    -4,
+    -19
+   ],
+   "top": 23,
+   "base": 10,
+   "facing": "east",
+   "doors": [
+    [
+     -4,
+     -21,
+     -3,
+     -21
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -11,
+     -23,
+     -5,
+     -20,
+     11
+    ],
+    [
+     "bedroom",
+     -11,
+     -23,
+     -5,
+     -20,
+     15
+    ]
+   ],
+   "sale": false,
+   "wall_top": 18,
+   "style": "machiya"
+  },
+  {
+   "id": "h1",
+   "stamp": "hanamiya_h1",
+   "kind": "house",
+   "box": [
+    -12,
+    32,
+    -4,
+    39
+   ],
+   "top": 13,
+   "base": 0,
+   "facing": "east",
+   "doors": [
+    [
+     -4,
+     36,
+     -3,
+     36
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -11,
+     33,
+     -5,
+     35,
+     1
+    ],
+    [
+     "living",
+     -11,
+     37,
+     -5,
+     38,
+     1
+    ],
+    [
+     "bedroom",
+     -11,
+     33,
+     -5,
+     35,
+     5
+    ],
+    [
+     "study",
+     -11,
+     37,
+     -5,
+     38,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "machiya"
+  },
+  {
+   "id": "h2",
+   "stamp": "hanamiya_h2",
+   "kind": "house",
+   "box": [
+    -11,
+    47,
+    -4,
+    53
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "east",
+   "doors": [
+    [
+     -4,
+     50,
+     -3,
+     50
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -10,
+     48,
+     -5,
+     52,
+     1
+    ],
+    [
+     "bedroom",
+     -10,
+     48,
+     -5,
+     52,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "machiya"
+  },
+  {
+   "id": "h3",
+   "stamp": "hanamiya_h3",
+   "kind": "house",
+   "box": [
+    4,
+    47,
+    11,
+    53
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "west",
+   "doors": [
+    [
+     4,
+     50,
+     3,
+     50
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     5,
+     48,
+     10,
+     52,
+     1
+    ],
+    [
+     "bedroom",
+     5,
+     48,
+     10,
+     52,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "machiya"
+  },
+  {
+   "id": "h4",
+   "stamp": "hanamiya_h4",
+   "kind": "house",
+   "box": [
+    -36,
+    33,
+    -30,
+    41
+   ],
+   "top": 13,
+   "base": 0,
+   "facing": "south",
+   "doors": [
+    [
+     -33,
+     41,
+     -33,
+     42
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -35,
+     34,
+     -31,
+     40,
+     1
+    ],
+    [
+     "bedroom",
+     -35,
+     34,
+     -31,
+     40,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "machiya"
+  },
+  {
+   "id": "h5",
+   "stamp": "hanamiya_h5",
+   "kind": "house",
+   "box": [
+    -28,
+    33,
+    -21,
+    41
+   ],
+   "top": 13,
+   "base": 0,
+   "facing": "south",
+   "doors": [
+    [
+     -25,
+     41,
+     -25,
+     42
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -24,
+     34,
+     -22,
+     40,
+     1
+    ],
+    [
+     "living",
+     -27,
+     34,
+     -26,
+     40,
+     1
+    ],
+    [
+     "bedroom",
+     -24,
+     34,
+     -22,
+     40,
+     5
+    ],
+    [
+     "study",
+     -27,
+     34,
+     -26,
+     40,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "machiya"
+  },
+  {
+   "id": "h6",
+   "stamp": "hanamiya_h6",
+   "kind": "house",
+   "box": [
+    27,
+    33,
+    34,
+    41
+   ],
+   "top": 13,
+   "base": 0,
+   "facing": "south",
+   "doors": [
+    [
+     30,
+     41,
+     30,
+     42
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     31,
+     34,
+     33,
+     40,
+     1
+    ],
+    [
+     "living",
+     28,
+     34,
+     29,
+     40,
+     1
+    ],
+    [
+     "bedroom",
+     31,
+     34,
+     33,
+     40,
+     5
+    ],
+    [
+     "study",
+     28,
+     34,
+     29,
+     40,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "machiya"
+  },
+  {
+   "id": "h7",
+   "stamp": "hanamiya_h7",
+   "kind": "house",
+   "box": [
+    -53,
+    4,
+    -48,
+    11
+   ],
+   "top": 17,
+   "base": 5,
+   "facing": "south",
+   "doors": [
+    [
+     -51,
+     11,
+     -51,
+     12
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -52,
+     5,
+     -49,
+     10,
+     6
+    ],
+    [
+     "bedroom",
+     -52,
+     5,
+     -49,
+     10,
+     10
+    ]
+   ],
+   "sale": false,
+   "wall_top": 13,
+   "style": "machiya"
+  },
+  {
+   "id": "h8",
+   "stamp": "hanamiya_h8",
+   "kind": "house",
+   "box": [
+    -46,
+    4,
+    -39,
+    11
+   ],
+   "top": 17,
+   "base": 5,
+   "facing": "south",
+   "doors": [
+    [
+     -43,
+     11,
+     -43,
+     12
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -42,
+     5,
+     -40,
+     10,
+     6
+    ],
+    [
+     "living",
+     -45,
+     5,
+     -44,
+     10,
+     6
+    ],
+    [
+     "bedroom",
+     -42,
+     5,
+     -40,
+     10,
+     10
+    ],
+    [
+     "study",
+     -45,
+     5,
+     -44,
+     10,
+     10
+    ]
+   ],
+   "sale": false,
+   "wall_top": 13,
+   "style": "machiya"
+  },
+  {
+   "id": "h9",
+   "stamp": "hanamiya_h9",
+   "kind": "house",
+   "box": [
+    -37,
+    5,
+    -32,
+    11
+   ],
+   "top": 17,
+   "base": 5,
+   "facing": "south",
+   "doors": [
+    [
+     -35,
+     11,
+     -35,
+     12
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -36,
+     6,
+     -33,
+     10,
+     6
+    ],
+    [
+     "bedroom",
+     -36,
+     6,
+     -33,
+     10,
+     10
+    ]
+   ],
+   "sale": false,
+   "wall_top": 13,
+   "style": "machiya"
+  },
+  {
+   "id": "h10",
+   "stamp": "hanamiya_h10",
+   "kind": "house",
+   "box": [
+    -30,
+    5,
+    -24,
+    11
+   ],
+   "top": 17,
+   "base": 5,
+   "facing": "south",
+   "doors": [
+    [
+     -27,
+     11,
+     -27,
+     12
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "storage",
+     -29,
+     6,
+     -25,
+     10,
+     6
+    ],
+    [
+     "bedroom",
+     -29,
+     6,
+     -25,
+     10,
+     10
+    ]
+   ],
+   "sale": false,
+   "wall_top": 13,
+   "style": "kura"
+  },
+  {
+   "id": "h11",
+   "stamp": "hanamiya_h11",
+   "kind": "house",
+   "box": [
+    -22,
+    5,
+    -15,
+    11
+   ],
+   "top": 17,
+   "base": 5,
+   "facing": "south",
+   "doors": [
+    [
+     -19,
+     11,
+     -19,
+     12
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -18,
+     6,
+     -16,
+     10,
+     6
+    ],
+    [
+     "living",
+     -21,
+     6,
+     -20,
+     10,
+     6
+    ],
+    [
+     "bedroom",
+     -18,
+     6,
+     -16,
+     10,
+     10
+    ],
+    [
+     "study",
+     -21,
+     6,
+     -20,
+     10,
+     10
+    ]
+   ],
+   "sale": false,
+   "wall_top": 13,
+   "style": "machiya"
+  },
+  {
+   "id": "h12",
+   "stamp": "hanamiya_h12",
+   "kind": "house",
+   "box": [
+    24,
+    3,
+    31,
+    11
+   ],
+   "top": 18,
+   "base": 5,
+   "facing": "south",
+   "doors": [
+    [
+     27,
+     11,
+     27,
+     12
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     28,
+     4,
+     30,
+     10,
+     6
+    ],
+    [
+     "living",
+     25,
+     4,
+     26,
+     10,
+     6
+    ],
+    [
+     "bedroom",
+     28,
+     4,
+     30,
+     10,
+     10
+    ],
+    [
+     "study",
+     25,
+     4,
+     26,
+     10,
+     10
+    ]
+   ],
+   "sale": false,
+   "wall_top": 13,
+   "style": "machiya"
+  },
+  {
+   "id": "h13",
+   "stamp": "hanamiya_h13",
+   "kind": "house",
+   "box": [
+    33,
+    3,
+    39,
+    11
+   ],
+   "top": 18,
+   "base": 5,
+   "facing": "south",
+   "doors": [
+    [
+     36,
+     11,
+     36,
+     12
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     34,
+     4,
+     38,
+     10,
+     6
+    ],
+    [
+     "bedroom",
+     34,
+     4,
+     38,
+     10,
+     10
+    ]
+   ],
+   "sale": false,
+   "wall_top": 13,
+   "style": "machiya"
+  },
+  {
+   "id": "h14",
+   "stamp": "hanamiya_h14",
+   "kind": "house",
+   "box": [
+    41,
+    5,
+    48,
+    11
+   ],
+   "top": 17,
+   "base": 5,
+   "facing": "south",
+   "doors": [
+    [
+     44,
+     11,
+     44,
+     12
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     45,
+     6,
+     47,
+     10,
+     6
+    ],
+    [
+     "living",
+     42,
+     6,
+     43,
+     10,
+     6
+    ],
+    [
+     "bedroom",
+     45,
+     6,
+     47,
+     10,
+     10
+    ],
+    [
+     "study",
+     42,
+     6,
+     43,
+     10,
+     10
+    ]
+   ],
+   "sale": false,
+   "wall_top": 13,
+   "style": "machiya"
+  },
+  {
+   "id": "h15",
+   "stamp": "hanamiya_h15",
+   "kind": "house",
+   "box": [
+    -50,
+    17,
+    -43,
+    22
+   ],
+   "top": 16,
+   "base": 5,
+   "facing": "north",
+   "doors": [
+    [
+     -46,
+     17,
+     -46,
+     16
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -49,
+     18,
+     -44,
+     21,
+     6
+    ],
+    [
+     "bedroom",
+     -49,
+     18,
+     -44,
+     21,
+     10
+    ]
+   ],
+   "sale": false,
+   "wall_top": 13,
+   "style": "machiya"
+  },
+  {
+   "id": "h16",
+   "stamp": "hanamiya_h16",
+   "kind": "house",
+   "box": [
+    -41,
+    17,
+    -33,
+    22
+   ],
+   "top": 16,
+   "base": 5,
+   "facing": "north",
+   "doors": [
+    [
+     -37,
+     17,
+     -37,
+     16
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "storage",
+     -40,
+     18,
+     -34,
+     21,
+     6
+    ],
+    [
+     "bedroom",
+     -40,
+     18,
+     -34,
+     21,
+     10
+    ]
+   ],
+   "sale": false,
+   "wall_top": 13,
+   "style": "kura"
+  },
+  {
+   "id": "h17",
+   "stamp": "hanamiya_h17",
+   "kind": "house",
+   "box": [
+    24,
+    17,
+    30,
+    22
+   ],
+   "top": 16,
+   "base": 5,
+   "facing": "north",
+   "doors": [
+    [
+     27,
+     17,
+     27,
+     16
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     25,
+     18,
+     29,
+     21,
+     6
+    ],
+    [
+     "bedroom",
+     25,
+     18,
+     29,
+     21,
+     10
+    ]
+   ],
+   "sale": false,
+   "wall_top": 13,
+   "style": "machiya"
+  },
+  {
+   "id": "h18",
+   "stamp": "hanamiya_h18",
+   "kind": "house",
+   "box": [
+    32,
+    17,
+    37,
+    22
+   ],
+   "top": 16,
+   "base": 5,
+   "facing": "north",
+   "doors": [
+    [
+     35,
+     17,
+     35,
+     16
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     33,
+     18,
+     36,
+     21,
+     6
+    ],
+    [
+     "bedroom",
+     33,
+     18,
+     36,
+     21,
+     10
+    ]
+   ],
+   "sale": false,
+   "wall_top": 13,
+   "style": "machiya"
+  },
+  {
+   "id": "h19",
+   "stamp": "hanamiya_h19",
+   "kind": "house",
+   "box": [
+    39,
+    17,
+    45,
+    22
+   ],
+   "top": 16,
+   "base": 5,
+   "facing": "north",
+   "doors": [
+    [
+     42,
+     17,
+     42,
+     16
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "storage",
+     40,
+     18,
+     44,
+     21,
+     6
+    ],
+    [
+     "bedroom",
+     40,
+     18,
+     44,
+     21,
+     10
+    ]
+   ],
+   "sale": false,
+   "wall_top": 13,
+   "style": "kura"
+  },
+  {
+   "id": "h20",
+   "stamp": "hanamiya_h20",
+   "kind": "house",
+   "box": [
+    -29,
+    -22,
+    -24,
+    -16
+   ],
+   "top": 22,
+   "base": 10,
+   "facing": "south",
+   "doors": [
+    [
+     -27,
+     -16,
+     -27,
+     -15
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -28,
+     -21,
+     -25,
+     -17,
+     11
+    ],
+    [
+     "bedroom",
+     -28,
+     -21,
+     -25,
+     -17,
+     15
+    ]
+   ],
+   "sale": false,
+   "wall_top": 18,
+   "style": "machiya"
+  },
+  {
+   "id": "h21",
+   "stamp": "hanamiya_h21",
+   "kind": "house",
+   "box": [
+    -22,
+    -22,
+    -16,
+    -16
+   ],
+   "top": 22,
+   "base": 10,
+   "facing": "south",
+   "doors": [
+    [
+     -19,
+     -16,
+     -19,
+     -15
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "storage",
+     -21,
+     -21,
+     -17,
+     -17,
+     11
+    ],
+    [
+     "bedroom",
+     -21,
+     -21,
+     -17,
+     -17,
+     15
+    ]
+   ],
+   "sale": false,
+   "wall_top": 18,
+   "style": "kura"
+  },
+  {
+   "id": "h22",
+   "stamp": "hanamiya_h22",
+   "kind": "house",
+   "box": [
+    13,
+    -22,
+    19,
+    -16
+   ],
+   "top": 18,
+   "base": 10,
+   "facing": "south",
+   "doors": [
+    [
+     16,
+     -16,
+     16,
+     -15
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     14,
+     -21,
+     18,
+     -17,
+     11
+    ]
+   ],
+   "sale": false,
+   "wall_top": 14,
+   "style": "heiya"
+  },
+  {
+   "id": "h23",
+   "stamp": "hanamiya_h23",
+   "kind": "house",
+   "box": [
+    21,
+    -21,
+    27,
+    -16
+   ],
+   "top": 21,
+   "base": 10,
+   "facing": "south",
+   "doors": [
+    [
+     24,
+     -16,
+     24,
+     -15
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     22,
+     -20,
+     26,
+     -17,
+     11
+    ],
+    [
+     "bedroom",
+     22,
+     -20,
+     26,
+     -17,
+     15
+    ]
+   ],
+   "sale": false,
+   "wall_top": 18,
+   "style": "machiya"
+  },
+  {
+   "id": "h24",
+   "stamp": "hanamiya_h24",
+   "kind": "house",
+   "box": [
+    29,
+    -21,
+    35,
+    -16
+   ],
+   "top": 21,
+   "base": 10,
+   "facing": "south",
+   "doors": [
+    [
+     32,
+     -16,
+     32,
+     -15
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     30,
+     -20,
+     34,
+     -17,
+     11
+    ],
+    [
+     "bedroom",
+     30,
+     -20,
+     34,
+     -17,
+     15
+    ]
+   ],
+   "sale": false,
+   "wall_top": 18,
+   "style": "machiya"
+  },
+  {
+   "id": "h25",
+   "stamp": "hanamiya_h25",
+   "kind": "house",
+   "box": [
+    37,
+    -21,
+    42,
+    -16
+   ],
+   "top": 21,
+   "base": 10,
+   "facing": "south",
+   "doors": [
+    [
+     39,
+     -16,
+     39,
+     -15
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     38,
+     -20,
+     41,
+     -17,
+     11
+    ],
+    [
+     "bedroom",
+     38,
+     -20,
+     41,
+     -17,
+     15
+    ]
+   ],
+   "sale": false,
+   "wall_top": 18,
+   "style": "machiya"
+  },
+  {
+   "id": "h26",
+   "stamp": "hanamiya_h26",
+   "kind": "house",
+   "box": [
+    -54,
+    -10,
+    -47,
+    -5
+   ],
+   "top": 21,
+   "base": 10,
+   "facing": "north",
+   "doors": [
+    [
+     -50,
+     -10,
+     -50,
+     -11
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -53,
+     -9,
+     -48,
+     -6,
+     11
+    ],
+    [
+     "bedroom",
+     -53,
+     -9,
+     -48,
+     -6,
+     15
+    ]
+   ],
+   "sale": false,
+   "wall_top": 18,
+   "style": "machiya"
+  },
+  {
+   "id": "h27",
+   "stamp": "hanamiya_h27",
+   "kind": "house",
+   "box": [
+    -45,
+    -10,
+    -39,
+    -4
+   ],
+   "top": 22,
+   "base": 10,
+   "facing": "north",
+   "doors": [
+    [
+     -42,
+     -10,
+     -42,
+     -11
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -44,
+     -9,
+     -40,
+     -5,
+     11
+    ],
+    [
+     "bedroom",
+     -44,
+     -9,
+     -40,
+     -5,
+     15
+    ]
+   ],
+   "sale": false,
+   "wall_top": 18,
+   "style": "machiya"
+  },
+  {
+   "id": "h28",
+   "stamp": "hanamiya_h28",
+   "kind": "house",
+   "box": [
+    -37,
+    -10,
+    -29,
+    -4
+   ],
+   "top": 22,
+   "base": 10,
+   "facing": "north",
+   "doors": [
+    [
+     -33,
+     -10,
+     -33,
+     -11
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "storage",
+     -36,
+     -9,
+     -34,
+     -5,
+     11
+    ],
+    [
+     "storage",
+     -32,
+     -9,
+     -30,
+     -5,
+     11
+    ],
+    [
+     "bedroom",
+     -36,
+     -9,
+     -34,
+     -5,
+     15
+    ],
+    [
+     "study",
+     -32,
+     -9,
+     -30,
+     -5,
+     15
+    ]
+   ],
+   "sale": false,
+   "wall_top": 18,
+   "style": "kura"
+  },
+  {
+   "id": "h29",
+   "stamp": "hanamiya_h29",
+   "kind": "house",
+   "box": [
+    -27,
+    -10,
+    -21,
+    -2
+   ],
+   "top": 23,
+   "base": 10,
+   "facing": "north",
+   "doors": [
+    [
+     -24,
+     -10,
+     -24,
+     -11
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -26,
+     -9,
+     -22,
+     -3,
+     11
+    ],
+    [
+     "bedroom",
+     -26,
+     -9,
+     -22,
+     -3,
+     15
+    ]
+   ],
+   "sale": false,
+   "wall_top": 18,
+   "style": "machiya"
+  },
+  {
+   "id": "h30",
+   "stamp": "hanamiya_h30",
+   "kind": "house",
+   "box": [
+    -19,
+    -10,
+    -12,
+    -4
+   ],
+   "top": 22,
+   "base": 10,
+   "facing": "north",
+   "doors": [
+    [
+     -15,
+     -10,
+     -15,
+     -11
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "storage",
+     -18,
+     -9,
+     -16,
+     -5,
+     11
+    ],
+    [
+     "storage",
+     -14,
+     -9,
+     -13,
+     -5,
+     11
+    ],
+    [
+     "bedroom",
+     -18,
+     -9,
+     -16,
+     -5,
+     15
+    ],
+    [
+     "study",
+     -14,
+     -9,
+     -13,
+     -5,
+     15
+    ]
+   ],
+   "sale": false,
+   "wall_top": 18,
+   "style": "kura"
+  },
+  {
+   "id": "h31",
+   "stamp": "hanamiya_h31",
+   "kind": "house",
+   "box": [
+    28,
+    -10,
+    34,
+    -5
+   ],
+   "top": 17,
+   "base": 10,
+   "facing": "north",
+   "doors": [
+    [
+     31,
+     -10,
+     31,
+     -11
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     29,
+     -9,
+     33,
+     -6,
+     11
+    ]
+   ],
+   "sale": false,
+   "wall_top": 14,
+   "style": "heiya"
+  },
+  {
+   "id": "h32",
+   "stamp": "hanamiya_h32",
+   "kind": "house",
+   "box": [
+    36,
+    -10,
+    44,
+    -4
+   ],
+   "top": 22,
+   "base": 10,
+   "facing": "north",
+   "doors": [
+    [
+     40,
+     -10,
+     40,
+     -11
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "storage",
+     37,
+     -9,
+     39,
+     -5,
+     11
+    ],
+    [
+     "storage",
+     41,
+     -9,
+     43,
+     -5,
+     11
+    ],
+    [
+     "bedroom",
+     37,
+     -9,
+     39,
+     -5,
+     15
+    ],
+    [
+     "study",
+     41,
+     -9,
+     43,
+     -5,
+     15
+    ]
+   ],
+   "sale": false,
+   "wall_top": 18,
+   "style": "kura"
+  },
+  {
+   "id": "h33",
+   "stamp": "hanamiya_h33",
+   "kind": "house",
+   "box": [
+    46,
+    -10,
+    54,
+    -4
+   ],
+   "top": 18,
+   "base": 10,
+   "facing": "north",
+   "doors": [
+    [
+     50,
+     -10,
+     50,
+     -11
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     47,
+     -9,
+     49,
+     -5,
+     11
+    ],
+    [
+     "living",
+     51,
+     -9,
+     53,
+     -5,
+     11
+    ]
+   ],
+   "sale": false,
+   "wall_top": 14,
+   "style": "heiya"
+  }
+ ]
+}

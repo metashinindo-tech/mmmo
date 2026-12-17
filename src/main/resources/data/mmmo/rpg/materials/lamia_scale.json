@@ -1,0 +1,17 @@
+{
+  "item": "mmmo:lamia_scale",
+  "role": "supplement",
+  "affix": "agi",
+  "buff": "evasion",
+  "affixes": {
+    "agi": 0.408,
+    "crit_damage": 0.255,
+    "def": -0.255
+  },
+  "level": 20,
+  "stars": 1,
+  "crafts": [
+    "armor"
+  ],
+  "wear": 0.063
+}

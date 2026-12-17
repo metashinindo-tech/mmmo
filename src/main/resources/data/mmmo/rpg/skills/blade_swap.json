@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/blade_swap",
+  "effect": "job",
+  "spell": "blade_swap",
+  "mana": 10,
+  "cooldown": 0,
+  "scale": 0,
+  "radius": 0,
+  "angle": 360,
+  "knockback": 0,
+  "color": 13160672
+}

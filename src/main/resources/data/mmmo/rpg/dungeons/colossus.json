@@ -1,0 +1,139 @@
+{
+  "cooldown_ticks": 12000,
+  "reward_level": 30,
+  "stages": [
+    {
+      "room": "hall",
+      "enter": "hall_in",
+      "exit": "hall_out",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:dust_wraith",
+            "count": 3,
+            "level": 29
+          },
+          {
+            "mob": "mmmo:urn_guard",
+            "count": 1,
+            "level": 29
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:coin_jackal",
+            "count": 3,
+            "level": 29
+          },
+          {
+            "mob": "mmmo:coin_scarab",
+            "count": 2,
+            "level": 29
+          }
+        ]
+      ]
+    },
+    {
+      "room": "pelvis",
+      "enter": "pelvis_in",
+      "exit": "pelvis_out",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:dust_wraith",
+            "count": 3,
+            "level": 30
+          },
+          {
+            "mob": "mmmo:mirage_fox",
+            "count": 2,
+            "level": 30
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:urn_guard",
+            "count": 2,
+            "level": 30
+          },
+          {
+            "mob": "mmmo:coin_scarab",
+            "count": 2,
+            "level": 30
+          }
+        ]
+      ]
+    },
+    {
+      "room": "chest",
+      "enter": "chest_in",
+      "exit": "chest_out",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:fire_vulture",
+            "count": 2,
+            "level": 30
+          },
+          {
+            "mob": "mmmo:dust_wraith",
+            "count": 3,
+            "level": 30
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:urn_guard",
+            "count": 2,
+            "level": 30
+          },
+          {
+            "mob": "mmmo:mirage_fox",
+            "count": 2,
+            "level": 30
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:tile_pangolin",
+            "count": 1,
+            "level": 30
+          }
+        ]
+      ]
+    },
+    {
+      "room": "head",
+      "enter": "head_in",
+      "exit": "head_out",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:dust_wraith",
+            "count": 2,
+            "level": 30
+          },
+          {
+            "mob": "mmmo:coin_scarab",
+            "count": 2,
+            "level": 30
+          }
+        ]
+      ]
+    },
+    {
+      "room": "boss",
+      "enter": "boss_in",
+      "exit": "reward_in",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:bronze_vulture",
+            "count": 1,
+            "level": 30
+          }
+        ]
+      ]
+    }
+  ]
+}

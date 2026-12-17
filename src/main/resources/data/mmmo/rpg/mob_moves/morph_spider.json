@@ -1,0 +1,22 @@
+{
+  "bite": {
+    "windup": 2,
+    "active": 4,
+    "recover": 6
+  },
+  "swing": {
+    "windup": 4,
+    "active": 8,
+    "recover": 6
+  },
+  "web": {
+    "windup": 3,
+    "active": 3,
+    "recover": 6
+  },
+  "rain": {
+    "windup": 6,
+    "active": 10,
+    "recover": 6
+  }
+}

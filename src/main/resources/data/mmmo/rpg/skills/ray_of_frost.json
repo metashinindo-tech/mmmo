@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/staff_cast",
+  "effect": "spell",
+  "mana": 18,
+  "cooldown": 100,
+  "spell": "irons_spellbooks:ray_of_frost",
+  "spell_level": 5,
+  "status": {
+    "effect": "mmmo:freeze",
+    "ticks": 40
+  }
+}

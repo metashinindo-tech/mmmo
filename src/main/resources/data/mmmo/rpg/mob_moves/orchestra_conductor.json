@@ -1,0 +1,42 @@
+{
+  "slash": {
+    "windup": 18,
+    "active": 4,
+    "recover": 21
+  },
+  "lunge": {
+    "windup": 21,
+    "active": 5,
+    "recover": 24
+  },
+  "hook": {
+    "windup": 27,
+    "active": 8,
+    "recover": 30
+  },
+  "cue": {
+    "windup": 9,
+    "active": 10,
+    "recover": 9
+  },
+  "crescendo": {
+    "windup": 46,
+    "active": 6,
+    "recover": 46
+  },
+  "staccato": {
+    "windup": 21,
+    "active": 18,
+    "recover": 24
+  },
+  "fortissimo": {
+    "windup": 34,
+    "active": 30,
+    "recover": 24
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 15
+  }
+}

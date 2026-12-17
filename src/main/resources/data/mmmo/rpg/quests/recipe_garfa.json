@@ -1,0 +1,27 @@
+{
+  "level": 24,
+  "requires": [
+    "calm_call"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:coin_scarab",
+      "count": 4,
+      "x": -1525,
+      "z": -3325,
+      "radius": 55
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:desert_herb",
+      "count": 3,
+      "x": -1525,
+      "z": -3325,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.045,
+  "turn_in": "yusuf",
+  "chapter": -1
+}

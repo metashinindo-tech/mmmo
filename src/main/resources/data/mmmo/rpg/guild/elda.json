@@ -1,0 +1,349 @@
+{
+  "requests": [
+    {
+      "type": "kill",
+      "target": "mmmo:moss_wolf",
+      "count_min": 5,
+      "count_max": 8,
+      "level": 11,
+      "rank": 2
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:horned_deer",
+      "count_min": 4,
+      "count_max": 6,
+      "level": 11,
+      "rank": 2
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:spore_fungus",
+      "count_min": 4,
+      "count_max": 6,
+      "level": 12,
+      "rank": 2
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:wisp",
+      "count_min": 3,
+      "count_max": 5,
+      "level": 13,
+      "rank": 2
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:moss_pelt",
+      "count_min": 3,
+      "count_max": 5,
+      "level": 11,
+      "rank": 2
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:deer_antler",
+      "count_min": 2,
+      "count_max": 4,
+      "level": 11,
+      "rank": 2
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:spore_sac",
+      "count_min": 3,
+      "count_max": 5,
+      "level": 12,
+      "rank": 2
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:venison",
+      "count_min": 3,
+      "count_max": 5,
+      "level": 12,
+      "rank": 2
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:forest_herb",
+      "count_min": 4,
+      "count_max": 6,
+      "level": 11,
+      "rank": 2
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:thorn_spider",
+      "count_min": 4,
+      "count_max": 6,
+      "level": 16,
+      "rank": 3
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:spider_silk",
+      "count_min": 3,
+      "count_max": 5,
+      "level": 16,
+      "rank": 3
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:wisp_ember",
+      "count_min": 2,
+      "count_max": 4,
+      "level": 13,
+      "rank": 3
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:sylvan_ore",
+      "count_min": 3,
+      "count_max": 5,
+      "level": 14,
+      "rank": 3
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:queen_spider",
+      "count_min": 1,
+      "count_max": 2,
+      "level": 17,
+      "rank": 4
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:hollow_man",
+      "count_min": 3,
+      "count_max": 5,
+      "level": 19,
+      "rank": 4
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:hollow_knight",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 20,
+      "rank": 4
+    },
+    {
+      "type": "escort",
+      "target": "mmmo:mycela",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 12,
+      "rank": 2,
+      "mob": "mmmo:moss_wolf"
+    },
+    {
+      "type": "escort",
+      "target": "mmmo:noll",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 12,
+      "rank": 2,
+      "mob": "mmmo:moss_wolf"
+    },
+    {
+      "type": "escort",
+      "target": "mmmo:hanamiya",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 13,
+      "rank": 2,
+      "mob": "mmmo:spore_fungus"
+    },
+    {
+      "type": "escort",
+      "target": "mmmo:torva",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 15,
+      "rank": 3,
+      "mob": "mmmo:thorn_spider"
+    },
+    {
+      "type": "escort",
+      "target": "mmmo:ashibe",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 16,
+      "rank": 3,
+      "mob": "mmmo:thorn_spider"
+    },
+    {
+      "type": "escort",
+      "target": "mmmo:canopia",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 18,
+      "rank": 4,
+      "mob": "mmmo:hollow_man"
+    },
+    {
+      "type": "deliver",
+      "target": "tide:brook_trout",
+      "count_min": 2,
+      "count_max": 4,
+      "level": 12,
+      "rank": 2
+    },
+    {
+      "type": "deliver",
+      "target": "tide:walleye",
+      "count_min": 1,
+      "count_max": 3,
+      "level": 14,
+      "rank": 3
+    },
+    {
+      "type": "deliver",
+      "target": "tide:blossom_bass",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 18,
+      "rank": 4
+    },
+    {
+      "type": "gather",
+      "target": "mmmo:forest_herbs",
+      "count_min": 3,
+      "count_max": 5,
+      "level": 11,
+      "rank": 2
+    },
+    {
+      "type": "gather",
+      "target": "mmmo:elder_stump",
+      "count_min": 3,
+      "count_max": 5,
+      "level": 12,
+      "rank": 2
+    },
+    {
+      "type": "gather",
+      "target": "mmmo:sylvan_vein",
+      "count_min": 2,
+      "count_max": 4,
+      "level": 15,
+      "rank": 3
+    },
+    {
+      "type": "explore",
+      "target": "mmmo:elda_blossom_bank",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 11,
+      "rank": 2
+    },
+    {
+      "type": "explore",
+      "target": "mmmo:elda_spore_hollow",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 11,
+      "rank": 2
+    },
+    {
+      "type": "explore",
+      "target": "mmmo:elda_fen_lights",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 14,
+      "rank": 3
+    },
+    {
+      "type": "explore",
+      "target": "mmmo:elda_hollow_wood",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 18,
+      "rank": 4
+    },
+    {
+      "type": "urgent",
+      "target": "mmmo:moss_wolf_king",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 14,
+      "rank": 2
+    },
+    {
+      "type": "urgent",
+      "target": "mmmo:walking_ancient",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 17,
+      "rank": 2
+    },
+    {
+      "type": "urgent",
+      "target": "mmmo:mask_owl",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 18,
+      "rank": 2
+    },
+    {
+      "type": "urgent",
+      "target": "mmmo:hollow_knight",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 20,
+      "rank": 2
+    }
+  ],
+  "exchange": [
+    {
+      "goods": {
+        "item": "mmmo:heal_tonic",
+        "level": 13
+      },
+      "points": 8,
+      "rank": 2
+    },
+    {
+      "goods": {
+        "item": "mmmo:mana_tonic",
+        "level": 13
+      },
+      "points": 8,
+      "rank": 2
+    },
+    {
+      "goods": {
+        "item": "mmmo:enhance_stone",
+        "level": 15
+      },
+      "points": 15,
+      "rank": 2
+    },
+    {
+      "goods": {
+        "item": "mmmo:card_pack",
+        "level": 15
+      },
+      "points": 35,
+      "rank": 3
+    },
+    {
+      "goods": {
+        "item": "mmmo:heal_tonic",
+        "level": 19
+      },
+      "points": 14,
+      "rank": 4
+    },
+    {
+      "goods": {
+        "item": "mmmo:card_pack",
+        "level": 20
+      },
+      "points": 50,
+      "rank": 4
+    }
+  ],
+  "home": "silvara"
+}

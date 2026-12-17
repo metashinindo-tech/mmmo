@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.ember.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.ember.idle.c0",
+          "do": [
+            "exchange:sky_isles:open"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.ember.idle.c1"
+        }
+      ]
+    }
+  }
+}

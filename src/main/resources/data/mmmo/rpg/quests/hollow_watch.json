@@ -1,0 +1,19 @@
+{
+  "level": 18,
+  "requires": [
+    "kiln_spiders"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:hollow_man",
+      "count": 4,
+      "x": -1200,
+      "z": -2360,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.045,
+  "turn_in": "kuro",
+  "chapter": -1
+}

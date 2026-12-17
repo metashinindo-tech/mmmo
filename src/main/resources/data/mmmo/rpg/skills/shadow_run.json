@@ -1,0 +1,13 @@
+{
+  "motion": "biped/skill/desaria_cast",
+  "effect": "trick",
+  "mana": 20,
+  "cooldown": 500,
+  "scale": 1.0,
+  "radius": 16,
+  "angle": 360,
+  "knockback": 0.4,
+  "color": 4864618,
+  "duration": 80,
+  "spell": "shadow_run"
+}

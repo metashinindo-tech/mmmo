@@ -1,0 +1,57 @@
+{
+  "gore": {
+    "windup": 17,
+    "active": 4,
+    "recover": 17
+  },
+  "sweep": {
+    "windup": 22,
+    "active": 5,
+    "recover": 20
+  },
+  "stomp": {
+    "windup": 24,
+    "active": 4,
+    "recover": 22
+  },
+  "charge": {
+    "windup": 29,
+    "active": 22,
+    "recover": 37
+  },
+  "roots": {
+    "windup": 20,
+    "active": 26,
+    "recover": 15
+  },
+  "spore_rain": {
+    "windup": 37,
+    "active": 30,
+    "recover": 20
+  },
+  "guard": {
+    "windup": 7,
+    "active": 60,
+    "recover": 7
+  },
+  "root_line": {
+    "windup": 22,
+    "active": 12,
+    "recover": 20
+  },
+  "bloom": {
+    "windup": 44,
+    "active": 6,
+    "recover": 37
+  },
+  "root_field": {
+    "windup": 27,
+    "active": 20,
+    "recover": 22
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 12
+  }
+}

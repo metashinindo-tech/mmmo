@@ -1,0 +1,2296 @@
+{
+ "version": 1,
+ "ground": "milfen_m_ground",
+ "buildings": [
+  {
+   "id": "guild",
+   "stamp": "milfen_m_guild",
+   "kind": "facility",
+   "box": [
+    18,
+    -19,
+    33,
+    -7
+   ],
+   "top": 17,
+   "facing": "south",
+   "doors": [
+    [
+     25,
+     -7,
+     25,
+     -6
+    ]
+   ],
+   "spots": {
+    "aldric": [
+     27,
+     1,
+     -14,
+     0.0
+    ]
+   },
+   "rooms": [
+    [
+     "none",
+     19,
+     -18,
+     32,
+     -8,
+     1
+    ],
+    [
+     "study",
+     26,
+     -18,
+     32,
+     -8,
+     5
+    ],
+    [
+     "bedroom",
+     19,
+     -18,
+     24,
+     -8,
+     5
+    ],
+    [
+     "guild",
+     19,
+     -13,
+     32,
+     -8,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "bank",
+   "stamp": "milfen_m_bank",
+   "kind": "facility",
+   "box": [
+    18,
+    6,
+    30,
+    16
+   ],
+   "top": 16,
+   "facing": "north",
+   "doors": [
+    [
+     24,
+     6,
+     24,
+     5
+    ]
+   ],
+   "spots": {
+    "osric": [
+     24,
+     1,
+     12,
+     180.0
+    ]
+   },
+   "rooms": [
+    [
+     "none",
+     19,
+     7,
+     29,
+     15,
+     1
+    ],
+    [
+     "study",
+     19,
+     7,
+     23,
+     15,
+     5
+    ],
+    [
+     "bedroom",
+     25,
+     7,
+     29,
+     15,
+     5
+    ],
+    [
+     "bank",
+     19,
+     7,
+     29,
+     15,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "inn",
+   "stamp": "milfen_m_inn",
+   "kind": "facility",
+   "box": [
+    -22,
+    18,
+    -8,
+    32
+   ],
+   "top": 22,
+   "facing": "east",
+   "doors": [
+    [
+     -8,
+     25,
+     -7,
+     25
+    ]
+   ],
+   "spots": {
+    "lysa": [
+     -13,
+     1,
+     21,
+     -90.0
+    ]
+   },
+   "rooms": [
+    [
+     "none",
+     -21,
+     19,
+     -9,
+     31,
+     1
+    ],
+    [
+     "bedroom",
+     -21,
+     19,
+     -9,
+     24,
+     5
+    ],
+    [
+     "bedroom",
+     -21,
+     26,
+     -9,
+     31,
+     5
+    ],
+    [
+     "bedroom",
+     -21,
+     19,
+     -9,
+     24,
+     9
+    ],
+    [
+     "study",
+     -21,
+     26,
+     -9,
+     31,
+     9
+    ],
+    [
+     "tavern",
+     -14,
+     19,
+     -9,
+     31,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 12
+  },
+  {
+   "id": "shop",
+   "stamp": "milfen_m_shop",
+   "kind": "facility",
+   "box": [
+    6,
+    18,
+    15,
+    29
+   ],
+   "top": 15,
+   "facing": "west",
+   "doors": [
+    [
+     6,
+     23,
+     5,
+     23
+    ]
+   ],
+   "spots": {
+    "corvin": [
+     11,
+     1,
+     23,
+     90.0
+    ]
+   },
+   "rooms": [
+    [
+     "bedroom",
+     7,
+     24,
+     14,
+     28,
+     5
+    ],
+    [
+     "living",
+     7,
+     19,
+     14,
+     22,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "smithy",
+   "stamp": "milfen_m_smithy",
+   "kind": "facility",
+   "box": [
+    58,
+    6,
+    76,
+    16
+   ],
+   "top": 14,
+   "facing": "north",
+   "doors": [
+    [
+     63,
+     6,
+     63,
+     5
+    ]
+   ],
+   "spots": {
+    "brunhild": [
+     73,
+     1,
+     11,
+     180.0
+    ]
+   },
+   "rooms": [
+    [
+     "smith",
+     69,
+     6,
+     76,
+     16,
+     1
+    ],
+    [
+     "bedroom",
+     59,
+     7,
+     62,
+     15,
+     5
+    ],
+    [
+     "living",
+     64,
+     7,
+     67,
+     15,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "trade",
+   "stamp": "milfen_m_trade",
+   "kind": "facility",
+   "box": [
+    -8,
+    60,
+    8,
+    71
+   ],
+   "top": 16,
+   "facing": "north",
+   "doors": [
+    [
+     0,
+     60,
+     0,
+     59
+    ]
+   ],
+   "spots": {
+    "edmund": [
+     -2,
+     1,
+     67,
+     180.0
+    ],
+    "harold": [
+     2,
+     1,
+     67,
+     180.0
+    ],
+    "hollis": [
+     -6,
+     1,
+     67,
+     180.0
+    ]
+   },
+   "rooms": [
+    [
+     "none",
+     -7,
+     61,
+     7,
+     70,
+     1
+    ],
+    [
+     "study",
+     -7,
+     61,
+     -1,
+     70,
+     5
+    ],
+    [
+     "bedroom",
+     1,
+     61,
+     7,
+     70,
+     5
+    ],
+    [
+     "trade",
+     -7,
+     61,
+     7,
+     70,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "ines",
+   "stamp": "milfen_m_ines",
+   "kind": "facility",
+   "box": [
+    12,
+    62,
+    22,
+    70
+   ],
+   "top": 15,
+   "facing": "north",
+   "doors": [
+    [
+     17,
+     62,
+     17,
+     61
+    ]
+   ],
+   "spots": {
+    "ines": [
+     15,
+     1,
+     65,
+     180.0
+    ]
+   },
+   "rooms": [
+    [
+     "kitchen",
+     13,
+     63,
+     16,
+     69,
+     1
+    ],
+    [
+     "living",
+     18,
+     63,
+     21,
+     69,
+     1
+    ],
+    [
+     "bedroom",
+     13,
+     63,
+     16,
+     69,
+     5
+    ],
+    [
+     "study",
+     18,
+     63,
+     21,
+     69,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "appraiser",
+   "stamp": "milfen_m_appraiser",
+   "kind": "facility",
+   "box": [
+    22,
+    -36,
+    32,
+    -26
+   ],
+   "top": 18,
+   "facing": "south",
+   "doors": [
+    [
+     27,
+     -26,
+     27,
+     -25
+    ]
+   ],
+   "spots": {
+    "mabel": [
+     27,
+     1,
+     -33,
+     0.0
+    ]
+   },
+   "rooms": [
+    [
+     "living",
+     24,
+     -34,
+     30,
+     -28,
+     1
+    ],
+    [
+     "bedroom",
+     24,
+     -34,
+     30,
+     -28,
+     5
+    ],
+    [
+     "appraiser",
+     24,
+     -34,
+     30,
+     -28,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h0",
+   "stamp": "milfen_m_h0",
+   "kind": "house",
+   "box": [
+    36,
+    -13,
+    43,
+    -5
+   ],
+   "top": 15,
+   "facing": "south",
+   "doors": [
+    [
+     39,
+     -5,
+     39,
+     -4
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     40,
+     -12,
+     42,
+     -6,
+     1
+    ],
+    [
+     "living",
+     37,
+     -12,
+     38,
+     -6,
+     1
+    ],
+    [
+     "bedroom",
+     40,
+     -12,
+     42,
+     -6,
+     5
+    ],
+    [
+     "study",
+     37,
+     -12,
+     38,
+     -6,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h1",
+   "stamp": "milfen_m_h1",
+   "kind": "house",
+   "box": [
+    55,
+    -13,
+    62,
+    -5
+   ],
+   "top": 15,
+   "facing": "south",
+   "doors": [
+    [
+     58,
+     -5,
+     58,
+     -4
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     59,
+     -12,
+     61,
+     -6,
+     1
+    ],
+    [
+     "living",
+     56,
+     -12,
+     57,
+     -6,
+     1
+    ],
+    [
+     "bedroom",
+     59,
+     -12,
+     61,
+     -5,
+     5
+    ],
+    [
+     "study",
+     56,
+     -12,
+     57,
+     -5,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h2",
+   "stamp": "milfen_m_h2",
+   "kind": "house",
+   "box": [
+    32,
+    5,
+    40,
+    12
+   ],
+   "top": 14,
+   "facing": "north",
+   "doors": [
+    [
+     36,
+     5,
+     36,
+     4
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     33,
+     6,
+     35,
+     11,
+     1
+    ],
+    [
+     "living",
+     37,
+     6,
+     39,
+     11,
+     1
+    ],
+    [
+     "bedroom",
+     33,
+     6,
+     35,
+     11,
+     5
+    ],
+    [
+     "study",
+     37,
+     6,
+     39,
+     11,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h3",
+   "stamp": "milfen_m_h3",
+   "kind": "house",
+   "box": [
+    78,
+    5,
+    85,
+    13
+   ],
+   "top": 15,
+   "facing": "north",
+   "doors": [
+    [
+     82,
+     5,
+     82,
+     4
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     79,
+     6,
+     81,
+     12,
+     1
+    ],
+    [
+     "living",
+     83,
+     6,
+     84,
+     12,
+     1
+    ],
+    [
+     "bedroom",
+     79,
+     5,
+     81,
+     12,
+     5
+    ],
+    [
+     "study",
+     83,
+     5,
+     84,
+     12,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h4",
+   "stamp": "milfen_m_h4",
+   "kind": "house",
+   "box": [
+    -13,
+    34,
+    -5,
+    41
+   ],
+   "top": 15,
+   "facing": "east",
+   "doors": [
+    [
+     -5,
+     38,
+     -4,
+     38
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -12,
+     35,
+     -6,
+     37,
+     1
+    ],
+    [
+     "living",
+     -12,
+     39,
+     -6,
+     40,
+     1
+    ],
+    [
+     "bedroom",
+     -12,
+     35,
+     -6,
+     37,
+     5
+    ],
+    [
+     "study",
+     -12,
+     39,
+     -6,
+     40,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h5",
+   "stamp": "milfen_m_h5",
+   "kind": "house",
+   "box": [
+    -12,
+    77,
+    -5,
+    85
+   ],
+   "top": 14,
+   "facing": "east",
+   "doors": [
+    [
+     -5,
+     81,
+     -4,
+     81
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -11,
+     78,
+     -6,
+     80,
+     1
+    ],
+    [
+     "living",
+     -11,
+     82,
+     -6,
+     84,
+     1
+    ],
+    [
+     "bedroom",
+     -11,
+     78,
+     -6,
+     80,
+     5
+    ],
+    [
+     "study",
+     -11,
+     82,
+     -6,
+     84,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h6",
+   "stamp": "milfen_m_h6",
+   "kind": "house",
+   "box": [
+    5,
+    32,
+    13,
+    38
+   ],
+   "top": 15,
+   "facing": "west",
+   "doors": [
+    [
+     5,
+     35,
+     4,
+     35
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     6,
+     33,
+     12,
+     37,
+     1
+    ],
+    [
+     "bedroom",
+     6,
+     33,
+     12,
+     37,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h7",
+   "stamp": "milfen_m_h7",
+   "kind": "house",
+   "box": [
+    5,
+    40,
+    12,
+    48
+   ],
+   "top": 15,
+   "facing": "west",
+   "doors": [
+    [
+     5,
+     44,
+     4,
+     44
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     6,
+     45,
+     11,
+     47,
+     1
+    ],
+    [
+     "living",
+     6,
+     41,
+     11,
+     43,
+     1
+    ],
+    [
+     "bedroom",
+     5,
+     45,
+     11,
+     47,
+     5
+    ],
+    [
+     "study",
+     5,
+     41,
+     11,
+     43,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h8",
+   "stamp": "milfen_m_h8",
+   "kind": "house",
+   "box": [
+    5,
+    74,
+    12,
+    81
+   ],
+   "top": 14,
+   "facing": "west",
+   "doors": [
+    [
+     5,
+     77,
+     4,
+     77
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     6,
+     78,
+     11,
+     80,
+     1
+    ],
+    [
+     "living",
+     6,
+     75,
+     11,
+     76,
+     1
+    ],
+    [
+     "bedroom",
+     6,
+     78,
+     11,
+     80,
+     5
+    ],
+    [
+     "study",
+     6,
+     75,
+     11,
+     76,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h9",
+   "stamp": "milfen_m_h9",
+   "kind": "house",
+   "box": [
+    18,
+    18,
+    26,
+    26
+   ],
+   "top": 15,
+   "facing": "west",
+   "doors": [
+    [
+     18,
+     22,
+     17,
+     22
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     19,
+     23,
+     25,
+     25,
+     1
+    ],
+    [
+     "living",
+     19,
+     19,
+     25,
+     21,
+     1
+    ],
+    [
+     "bedroom",
+     18,
+     23,
+     25,
+     25,
+     5
+    ],
+    [
+     "study",
+     18,
+     19,
+     25,
+     21,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h10",
+   "stamp": "milfen_m_h10",
+   "kind": "house",
+   "box": [
+    -32,
+    22,
+    -24,
+    30
+   ],
+   "top": 16,
+   "facing": "north",
+   "doors": [
+    [
+     -28,
+     22,
+     -28,
+     21
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -30,
+     24,
+     -26,
+     28,
+     1
+    ],
+    [
+     "bedroom",
+     -30,
+     24,
+     -26,
+     28,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h11",
+   "stamp": "milfen_m_h11",
+   "kind": "house",
+   "box": [
+    28,
+    18,
+    36,
+    25
+   ],
+   "top": 14,
+   "facing": "north",
+   "doors": [
+    [
+     32,
+     18,
+     32,
+     17
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     29,
+     19,
+     31,
+     24,
+     1
+    ],
+    [
+     "living",
+     33,
+     19,
+     35,
+     24,
+     1
+    ],
+    [
+     "bedroom",
+     29,
+     19,
+     31,
+     24,
+     5
+    ],
+    [
+     "study",
+     33,
+     19,
+     35,
+     24,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h12",
+   "stamp": "milfen_m_h12",
+   "kind": "house",
+   "box": [
+    18,
+    28,
+    26,
+    36
+   ],
+   "top": 15,
+   "facing": "south",
+   "doors": [
+    [
+     22,
+     36,
+     22,
+     37
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     23,
+     29,
+     25,
+     35,
+     1
+    ],
+    [
+     "living",
+     19,
+     29,
+     21,
+     35,
+     1
+    ],
+    [
+     "bedroom",
+     23,
+     29,
+     25,
+     35,
+     5
+    ],
+    [
+     "study",
+     19,
+     29,
+     21,
+     35,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h13",
+   "stamp": "milfen_m_h13",
+   "kind": "house",
+   "box": [
+    -46,
+    7,
+    -39,
+    14
+   ],
+   "top": 14,
+   "facing": "south",
+   "doors": [
+    [
+     -43,
+     14,
+     -43,
+     15
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -42,
+     8,
+     -40,
+     13,
+     1
+    ],
+    [
+     "living",
+     -45,
+     8,
+     -44,
+     13,
+     1
+    ],
+    [
+     "bedroom",
+     -42,
+     8,
+     -40,
+     13,
+     5
+    ],
+    [
+     "study",
+     -45,
+     8,
+     -44,
+     13,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h14",
+   "stamp": "milfen_m_h14",
+   "kind": "house",
+   "box": [
+    -21,
+    34,
+    -15,
+    42
+   ],
+   "top": 15,
+   "facing": "south",
+   "doors": [
+    [
+     -18,
+     42,
+     -18,
+     43
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -20,
+     35,
+     -16,
+     41,
+     1
+    ],
+    [
+     "bedroom",
+     -20,
+     35,
+     -16,
+     41,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h15",
+   "stamp": "milfen_m_h15",
+   "kind": "house",
+   "box": [
+    35,
+    -23,
+    42,
+    -17
+   ],
+   "top": 14,
+   "facing": "east",
+   "doors": [
+    [
+     42,
+     -20,
+     43,
+     -20
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     36,
+     -22,
+     41,
+     -18,
+     1
+    ],
+    [
+     "bedroom",
+     36,
+     -22,
+     41,
+     -18,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h16",
+   "stamp": "milfen_m_h16",
+   "kind": "house",
+   "box": [
+    -27,
+    50,
+    -21,
+    58
+   ],
+   "top": 15,
+   "facing": "north",
+   "doors": [
+    [
+     -24,
+     50,
+     -24,
+     49
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -26,
+     51,
+     -22,
+     57,
+     1
+    ],
+    [
+     "bedroom",
+     -26,
+     51,
+     -22,
+     57,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h17",
+   "stamp": "milfen_m_h17",
+   "kind": "house",
+   "box": [
+    21,
+    50,
+    27,
+    57
+   ],
+   "top": 15,
+   "facing": "north",
+   "doors": [
+    [
+     24,
+     50,
+     24,
+     49
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     22,
+     51,
+     26,
+     56,
+     1
+    ],
+    [
+     "bedroom",
+     22,
+     50,
+     26,
+     56,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h18",
+   "stamp": "milfen_m_h18",
+   "kind": "house",
+   "box": [
+    50,
+    -27,
+    57,
+    -21
+   ],
+   "top": 14,
+   "facing": "west",
+   "doors": [
+    [
+     50,
+     -24,
+     49,
+     -24
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     51,
+     -26,
+     56,
+     -22,
+     1
+    ],
+    [
+     "bedroom",
+     51,
+     -26,
+     56,
+     -22,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h19",
+   "stamp": "milfen_m_h19",
+   "kind": "house",
+   "box": [
+    50,
+    21,
+    57,
+    27
+   ],
+   "top": 14,
+   "facing": "west",
+   "doors": [
+    [
+     50,
+     24,
+     49,
+     24
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     51,
+     22,
+     56,
+     26,
+     1
+    ],
+    [
+     "bedroom",
+     51,
+     22,
+     56,
+     26,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h20",
+   "stamp": "milfen_m_h20",
+   "kind": "house",
+   "box": [
+    -18,
+    54,
+    -11,
+    61
+   ],
+   "top": 14,
+   "facing": "north",
+   "doors": [
+    [
+     -14,
+     54,
+     -14,
+     53
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -17,
+     55,
+     -15,
+     60,
+     1
+    ],
+    [
+     "living",
+     -13,
+     55,
+     -12,
+     60,
+     1
+    ],
+    [
+     "bedroom",
+     -17,
+     55,
+     -15,
+     60,
+     5
+    ],
+    [
+     "study",
+     -13,
+     55,
+     -12,
+     60,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h21",
+   "stamp": "milfen_m_h21",
+   "kind": "house",
+   "box": [
+    29,
+    46,
+    35,
+    54
+   ],
+   "top": 15,
+   "facing": "north",
+   "doors": [
+    [
+     32,
+     46,
+     32,
+     45
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     30,
+     47,
+     34,
+     53,
+     1
+    ],
+    [
+     "bedroom",
+     30,
+     47,
+     34,
+     53,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h22",
+   "stamp": "milfen_m_h22",
+   "kind": "house",
+   "box": [
+    37,
+    40,
+    43,
+    48
+   ],
+   "top": 15,
+   "facing": "north",
+   "doors": [
+    [
+     40,
+     40,
+     40,
+     39
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     38,
+     41,
+     42,
+     47,
+     1
+    ],
+    [
+     "bedroom",
+     38,
+     41,
+     42,
+     47,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h23",
+   "stamp": "milfen_m_h23",
+   "kind": "house",
+   "box": [
+    -50,
+    34,
+    -42,
+    42
+   ],
+   "top": 16,
+   "facing": "east",
+   "doors": [
+    [
+     -42,
+     38,
+     -41,
+     38
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -48,
+     36,
+     -44,
+     40,
+     1
+    ],
+    [
+     "bedroom",
+     -48,
+     36,
+     -44,
+     40,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h24",
+   "stamp": "milfen_m_h24",
+   "kind": "house",
+   "box": [
+    -40,
+    44,
+    -33,
+    51
+   ],
+   "top": 15,
+   "facing": "north",
+   "doors": [
+    [
+     -36,
+     44,
+     -36,
+     43
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -39,
+     45,
+     -37,
+     50,
+     1
+    ],
+    [
+     "living",
+     -35,
+     45,
+     -34,
+     50,
+     1
+    ],
+    [
+     "bedroom",
+     -39,
+     44,
+     -37,
+     50,
+     5
+    ],
+    [
+     "study",
+     -35,
+     44,
+     -34,
+     50,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h25",
+   "stamp": "milfen_m_h25",
+   "kind": "house",
+   "box": [
+    46,
+    30,
+    54,
+    38
+   ],
+   "top": 16,
+   "facing": "west",
+   "doors": [
+    [
+     46,
+     34,
+     45,
+     34
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     48,
+     32,
+     52,
+     36,
+     1
+    ],
+    [
+     "bedroom",
+     48,
+     32,
+     52,
+     36,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h26",
+   "stamp": "milfen_m_h26",
+   "kind": "house",
+   "box": [
+    -60,
+    12,
+    -53,
+    20
+   ],
+   "top": 15,
+   "facing": "south",
+   "doors": [
+    [
+     -57,
+     20,
+     -57,
+     21
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -56,
+     13,
+     -54,
+     19,
+     1
+    ],
+    [
+     "living",
+     -59,
+     13,
+     -58,
+     19,
+     1
+    ],
+    [
+     "bedroom",
+     -56,
+     13,
+     -54,
+     20,
+     5
+    ],
+    [
+     "study",
+     -59,
+     13,
+     -58,
+     20,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h27",
+   "stamp": "milfen_m_h27",
+   "kind": "house",
+   "box": [
+    60,
+    -24,
+    68,
+    -17
+   ],
+   "top": 15,
+   "facing": "west",
+   "doors": [
+    [
+     60,
+     -21,
+     59,
+     -21
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     61,
+     -20,
+     67,
+     -18,
+     1
+    ],
+    [
+     "living",
+     61,
+     -23,
+     67,
+     -22,
+     1
+    ],
+    [
+     "bedroom",
+     61,
+     -20,
+     67,
+     -18,
+     5
+    ],
+    [
+     "study",
+     61,
+     -23,
+     67,
+     -22,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h28",
+   "stamp": "milfen_m_h28",
+   "kind": "house",
+   "box": [
+    46,
+    40,
+    54,
+    47
+   ],
+   "top": 15,
+   "facing": "west",
+   "doors": [
+    [
+     46,
+     43,
+     45,
+     43
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     47,
+     44,
+     53,
+     46,
+     1
+    ],
+    [
+     "living",
+     47,
+     41,
+     53,
+     42,
+     1
+    ],
+    [
+     "bedroom",
+     46,
+     44,
+     53,
+     46,
+     5
+    ],
+    [
+     "study",
+     46,
+     41,
+     53,
+     42,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h29",
+   "stamp": "milfen_m_h29",
+   "kind": "house",
+   "box": [
+    60,
+    18,
+    67,
+    25
+   ],
+   "top": 14,
+   "facing": "west",
+   "doors": [
+    [
+     60,
+     21,
+     59,
+     21
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     61,
+     22,
+     66,
+     24,
+     1
+    ],
+    [
+     "living",
+     61,
+     19,
+     66,
+     20,
+     1
+    ],
+    [
+     "bedroom",
+     61,
+     22,
+     66,
+     24,
+     5
+    ],
+    [
+     "study",
+     61,
+     19,
+     66,
+     20,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h30",
+   "stamp": "milfen_m_h30",
+   "kind": "house",
+   "box": [
+    37,
+    50,
+    43,
+    57
+   ],
+   "top": 14,
+   "facing": "north",
+   "doors": [
+    [
+     40,
+     50,
+     40,
+     49
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     38,
+     51,
+     42,
+     56,
+     1
+    ],
+    [
+     "bedroom",
+     38,
+     51,
+     42,
+     56,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h31",
+   "stamp": "milfen_m_h31",
+   "kind": "house",
+   "box": [
+    56,
+    30,
+    63,
+    37
+   ],
+   "top": 15,
+   "facing": "west",
+   "doors": [
+    [
+     56,
+     33,
+     55,
+     33
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     57,
+     34,
+     62,
+     36,
+     1
+    ],
+    [
+     "living",
+     57,
+     31,
+     62,
+     32,
+     1
+    ],
+    [
+     "bedroom",
+     56,
+     34,
+     62,
+     36,
+     5
+    ],
+    [
+     "study",
+     56,
+     31,
+     62,
+     32,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h32",
+   "stamp": "milfen_m_h32",
+   "kind": "house",
+   "box": [
+    25,
+    60,
+    31,
+    68
+   ],
+   "top": 15,
+   "facing": "north",
+   "doors": [
+    [
+     28,
+     60,
+     28,
+     59
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     26,
+     61,
+     30,
+     67,
+     1
+    ],
+    [
+     "bedroom",
+     26,
+     60,
+     30,
+     67,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h33",
+   "stamp": "milfen_m_h33",
+   "kind": "house",
+   "box": [
+    69,
+    18,
+    75,
+    26
+   ],
+   "top": 15,
+   "facing": "north",
+   "doors": [
+    [
+     72,
+     18,
+     72,
+     17
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     70,
+     19,
+     74,
+     25,
+     1
+    ],
+    [
+     "bedroom",
+     70,
+     19,
+     74,
+     25,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h34",
+   "stamp": "milfen_m_h34",
+   "kind": "house",
+   "box": [
+    79,
+    16,
+    85,
+    23
+   ],
+   "top": 14,
+   "facing": "north",
+   "doors": [
+    [
+     82,
+     16,
+     82,
+     15
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     80,
+     17,
+     84,
+     22,
+     1
+    ],
+    [
+     "bedroom",
+     80,
+     17,
+     84,
+     22,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  }
+ ]
+}

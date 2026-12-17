@@ -1,0 +1,48 @@
+13 14 13 25 0 24
+34
+minecraft:cobblestone
+minecraft:mossy_cobblestone
+minecraft:mud_bricks
+minecraft:spruce_planks
+minecraft:tuff
+minecraft:spruce_fence[east=false,north=false,south=false,waterlogged=false,west=false]
+minecraft:air
+handcrafted:dark_oak_chair[color=green,facing=south,waterlogged=false]
+handcrafted:dark_oak_counter[counter=smooth_stone,facing=west,type=1]
+minecraft:birch_door[facing=west,half=lower,hinge=left,open=false,powered=false]
+handcrafted:dark_oak_table[color=none,shape=single,waterlogged=false]
+minecraft:ladder[facing=west,waterlogged=false]
+handcrafted:dark_oak_chair[color=none,facing=north,waterlogged=false]
+handcrafted:oven[facing=west,lit=false]
+minecraft:barrel[facing=up,open=false]
+minecraft:composter[level=0]
+handcrafted:dark_oak_shelf[facing=north,shape=single,type=1]
+minecraft:mushroom_stem[down=true,east=true,north=true,south=true,up=true,west=true]
+minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]
+minecraft:lantern[hanging=false,waterlogged=false]
+handcrafted:white_plate[facing=west,pieces=2,waterlogged=false]
+minecraft:birch_door[facing=west,half=upper,hinge=left,open=false,powered=false]
+handcrafted:wood_crockery_combo[facing=west,waterlogged=false]
+minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]
+handcrafted:kitchen_hood[facing=west]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:light_gray_carpet
+handcrafted:dark_oak_fancy_bed[color=light_blue,facing=east,occupied=false,part=foot,shape=single]
+handcrafted:dark_oak_fancy_bed[color=light_blue,facing=east,occupied=false,part=head,shape=single]
+handcrafted:dark_oak_drawer[facing=east,shape=single,type=1]
+handcrafted:dark_oak_cupboard[facing=east,type=1]
+minecraft:brown_mushroom_block[down=false,east=false,north=false,south=false,up=false,west=false]
+minecraft:chain[axis=y,waterlogged=false]
+minecraft:brown_mushroom_block[down=true,east=true,north=true,south=true,up=true,west=true]
+0x44 1 2 3 0x9 2 4x3 1 0x7 2 4x5 3 0x6 5 4x5 3 0x6 2 4x5 2 0x7 3 4x3 5 0x9 2 3 5 0x88 2 1 5 0x7 6 0 1 7x3 5 0x7 1
+7x2 8 7 9 1 0x6 10 7x2 11 7 12 5 0x6 3 7x2 13 7 14 1 0x7 2 15 16 17 1 0x9 3 2 5 0x88 18 19 18 0x7 20 0 18 7x3 18 0x7
+18 7x4 21 18 0x6 22 7x2 23 7 12 24 0x6 18 7x4 25 18 0x7 18 7x3 18 0x9 18 19 18 0x88 18x3 0x9 18 7x3 18 0x7 18 7x5 18 0x6 18 7x2 26 7 12
+18 0x6 18 7x5 18 0x7 18 7x3 18 0x9 18x3 0x88 18x3 0x9 18 4x3 18 0x7 18 4x5 18 0x6 18 4x4 12 18 0x6 18 4x5 18 0x7 18 4x3 18 0x9 18x3 0x88 18x3 0x9 18
+7x3 18 0x7 18 7 27x2 28 29 18 0x6 18 30 27x2 7 12 18 0x6 18 31 27x3 7 18 0x7 18 7x3 18 0x9 18x3 0x88 18 19 18 0x9 18 7x3 18 0x7 18 7x5 18
+0x6 18 7x4 12 24 0x6 18 7x5 18 0x7 18 7x3 18 0x9 18 19 18 0x88 18x3 0x9 18 7x3 18 0x7 18 7x5 18 0x6 18 7x2 26 7x2 18 0x6 18 7x5 18 0x7 18 7x3
+18 0x9 18x3 0x50 32 0x9 32x3 0 32x3 0x5 32 0x7 32 0x3 32 0x3 18x3 0x3 32 0x2 32 0x2 18 7x3 18 0x2 32 0x2 32 0 18 7x5 18 0 32 0 32 0x2 18 7x2
+33 7x2 18 0x2 32 0 32 0 18 7x5 18 0 32 0x2 32 0x2 18 7x3 18 0x2 32 0x2 32 0x3 18x3 0x3 32 0x3 32 0x7 32 0x5 32x3 0 32x3 0x9 32 0x22 34x3 32
+34x3 0x5 34 32x7 34 0x3 34 32x3 34x3 32x3 34 0x2 34 32x2 34x5 32x2 34 0x2 34 32 34x7 32 34 0x2 32x2 34x7 32x2 0x2 34 32 34x7 32 34 0x2 34 32x2 34x5 32x2 34 0x2
+34 32x3 34x3 32x3 34 0x3 34 32x7 34 0x5 34x3 32 34x3 0x33 34x5 0x6 34x9 0x4 34x9 0x3 34x11 0x2 34x11 0x2 34x11 0x2 34x11 0x2 34x11 0x3 34x9 0x4 34x9 0x6 34x5 0x35 34x3 0x8 34x7 0x5
+34x9 0x4 34x9 0x3 34x11 0x2 34x11 0x2 34x11 0x3 34x9 0x4 34x9 0x5 34x7 0x8 34x3 0x49 34x3 0x8 34x7 0x6 34x3 18x2 34x2 0x5 34x2 18x4 34x3 0x4 34x2 18x4 34x3 0x4 34x3 18 34x5 0x5 34x7 0x6
+34x7 0x8 34x3 0x88 34 18x2 0x9 18x4 34 0x8 18x4 34 0x8 34 18 34x3 0x9 34x3 0x57

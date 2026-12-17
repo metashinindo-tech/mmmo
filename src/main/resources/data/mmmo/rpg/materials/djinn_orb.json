@@ -1,0 +1,17 @@
+{
+  "item": "mmmo:djinn_orb",
+  "role": "supplement",
+  "affix": "int",
+  "buff": "spell",
+  "affixes": {
+    "spell_pct": 0.408,
+    "max_mana": 0.255,
+    "max_hp": -0.255
+  },
+  "level": 20,
+  "stars": 1,
+  "crafts": [
+    "accessory"
+  ],
+  "wear": 0.063
+}

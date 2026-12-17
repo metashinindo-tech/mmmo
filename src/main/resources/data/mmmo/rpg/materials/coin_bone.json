@@ -1,0 +1,21 @@
+{
+  "item": "mmmo:coin_bone",
+  "role": "supplement",
+  "affix": "dex",
+  "buff": "crit_chance",
+  "affixes": {
+    "dex": 0.408,
+    "loot_bonus": 0.255,
+    "max_hp": -0.255
+  },
+  "level": 54,
+  "stars": 1,
+  "crafts": [
+    "weapon",
+    "accessory"
+  ],
+  "req": {
+    "dex": 11
+  },
+  "wear": 0.063
+}

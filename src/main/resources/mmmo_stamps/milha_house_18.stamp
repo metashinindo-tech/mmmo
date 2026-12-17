@@ -1,0 +1,25 @@
+7 7 8 19 0 39
+19
+minecraft:smooth_sandstone
+minecraft:acacia_planks
+minecraft:acacia_door[facing=north,half=lower,hinge=left,open=false,powered=false]
+minecraft:calcite
+handcrafted:acacia_shelf[facing=east,shape=single,type=1]
+minecraft:air
+minecraft:barrel[facing=up,open=false]
+minecraft:ladder[facing=north,waterlogged=false]
+handcrafted:acacia_shelf[facing=north,shape=single,type=1]
+handcrafted:acacia_cupboard[facing=north,type=1]
+minecraft:brown_stained_glass
+minecraft:acacia_door[facing=north,half=upper,hinge=left,open=false,powered=false]
+minecraft:jungle_log[axis=z]
+minecraft:spruce_slab[type=bottom,waterlogged=false]
+minecraft:blue_glazed_terracotta[facing=north]
+minecraft:light_blue_glazed_terracotta[facing=north]
+minecraft:chiseled_sandstone
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:mud_bricks
+0x8 1x5 0 1 2x5 1x2 2x5 1x2 2x5 1x2 2x5 1x2 2x5 1 0 1x5 0x9 1x2 3 1x2 0 4 5 6x3 7 1 4 5 6x3 7 4x2 6x4 7 1 4 6x5 4x2 8 9x2 10
+9 4 0 1x5 0x9 11 4 12 11 1 0 11 6x5 11 1 6x5 4 1 6x5 4 11 6x5 11 4 8 6x4 4 0 11 1 4 11 1 0x3 13 14 0x4 15 16 17
+16 15 0 15 6x5 15 16 6x5 16 15 6x2 18 6x2 15 16 6x5 16 15 8 6x4 15 0 15 16 15 16 15 0x9 19x5 0 19 1x5 19x2 1x5 19x2 1x5 19x2 1x5 19x2 8
+1x4 19 0 19x5 0x9 4x5 0 4 0x5 4x2 0x5 4x2 0x5 4x2 0x5 4x2 6 0x4 4 0 4x5 0x10 1 0 1 0x9 1 0x5 1 0x7 1 0x5 1 0x9 1 0 1 0x2

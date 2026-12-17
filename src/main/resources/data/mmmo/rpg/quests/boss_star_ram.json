@@ -1,0 +1,23 @@
+{
+  "level": 8,
+  "requires": [],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:star_ram",
+      "count": 1,
+      "x": 520,
+      "z": -120,
+      "radius": 110
+    }
+  ],
+  "exp_ratio": 0.35,
+  "turn_in": "rina",
+  "chapter": -1,
+  "items": [
+    "mmmo:card_pack",
+    "mmmo:enhance_stone",
+    "mmmo:enhance_stone",
+    "mmmo:enhance_stone"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "level": 24,
+  "requires": [
+    "calm_call"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:mirage_fur",
+      "count": 2,
+      "x": -775,
+      "z": -3625,
+      "radius": 55
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:desert_herb",
+      "count": 4,
+      "x": -775,
+      "z": -3625,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.04,
+  "turn_in": "farah",
+  "chapter": -1
+}

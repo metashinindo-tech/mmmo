@@ -1,0 +1,29 @@
+{
+  "cap": 8,
+  "entries": [
+    {
+      "mob": "mmmo:peat_walker",
+      "weight": 3,
+      "level_min": 44,
+      "level_max": 46,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:weed_embracer",
+      "weight": 2,
+      "level_min": 44,
+      "level_max": 46,
+      "group_min": 1,
+      "group_max": 1
+    },
+    {
+      "mob": "mmmo:mire_troll",
+      "weight": 2,
+      "level_min": 44,
+      "level_max": 46,
+      "group_min": 1,
+      "group_max": 2
+    }
+  ]
+}

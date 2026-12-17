@@ -1,0 +1,12 @@
+{
+  "tier": "rare",
+  "level": 17,
+  "effects": [
+    {
+      "type": "hit",
+      "key": "far",
+      "value": 0.1
+    }
+  ],
+  "quest": "east_heights_herd"
+}

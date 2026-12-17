@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.tetsu.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tetsu.idle.c0",
+          "do": [
+            "shop:elda_smith"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tetsu.idle.c1"
+        }
+      ]
+    }
+  }
+}

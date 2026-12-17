@@ -1,0 +1,19 @@
+{
+  "level": 3,
+  "requires": [
+    "slime_trouble"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:wolf_fang",
+      "count": 3,
+      "x": -260,
+      "z": 60,
+      "radius": 70
+    }
+  ],
+  "exp_ratio": 0.208,
+  "turn_in": "ord",
+  "chapter": 0
+}

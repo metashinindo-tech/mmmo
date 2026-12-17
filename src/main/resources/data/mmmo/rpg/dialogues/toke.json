@@ -1,0 +1,100 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:recipe_isholt"
+      ],
+      "node": "recipe_isholt_wait"
+    },
+    {
+      "when": [
+        "quest_active:isholt_apes"
+      ],
+      "node": "isholt_apes_wait"
+    },
+    {
+      "when": [
+        "quest_can:recipe_isholt"
+      ],
+      "node": "recipe_isholt_brief"
+    },
+    {
+      "when": [
+        "quest_can:isholt_apes"
+      ],
+      "node": "isholt_apes_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "recipe_isholt_wait": {
+      "text": "dialogue.mmmo.toke.recipe_isholt_wait"
+    },
+    "isholt_apes_wait": {
+      "text": "dialogue.mmmo.toke.isholt_apes_wait"
+    },
+    "recipe_isholt_brief": {
+      "text": "dialogue.mmmo.toke.recipe_isholt_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.toke.recipe_isholt_brief.c0",
+          "do": [
+            "accept:recipe_isholt"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.toke.recipe_isholt_brief.c1"
+        }
+      ]
+    },
+    "isholt_apes_brief": {
+      "text": "dialogue.mmmo.toke.isholt_apes_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.toke.isholt_apes_brief.c0",
+          "do": [
+            "accept:isholt_apes"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.toke.isholt_apes_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.toke.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.toke.idle.c0",
+          "do": [
+            "shop:isholt_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.toke.idle.c1",
+          "do": [
+            "shop:isholt_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.toke.idle.c2",
+          "do": [
+            "shop:isholt_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.toke.idle.c4",
+          "do": [
+            "shop:glacie_general__isholt"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.toke.idle.c5"
+        }
+      ]
+    }
+  }
+}

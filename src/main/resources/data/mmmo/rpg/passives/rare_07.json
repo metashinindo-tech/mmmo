@@ -1,0 +1,22 @@
+{
+  "tier": "rare",
+  "level": 42,
+  "effects": [
+    {
+      "type": "special",
+      "key": "magic_sword",
+      "value": 0.2
+    },
+    {
+      "type": "stat",
+      "key": "hp",
+      "value": -0.2
+    },
+    {
+      "type": "stat",
+      "key": "crit_damage",
+      "value": -0.1
+    }
+  ],
+  "quest": "heron_glass"
+}

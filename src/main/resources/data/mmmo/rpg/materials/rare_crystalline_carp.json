@@ -1,0 +1,20 @@
+{
+  "item": "tide:crystalline_carp",
+  "role": "supplement",
+  "affix": "def",
+  "buff": "reduction",
+  "affixes": {
+    "def": 0.48,
+    "thorns": 0.3
+  },
+  "level": 35,
+  "stars": 2,
+  "crafts": [
+    "armor",
+    "food"
+  ],
+  "req": {
+    "def": 10
+  },
+  "wear": 0.104
+}

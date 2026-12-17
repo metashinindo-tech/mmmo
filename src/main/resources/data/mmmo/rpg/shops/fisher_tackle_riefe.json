@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "item": "handson_fishing:rod",
+      "level": 5,
+      "target": "wooden"
+    },
+    {
+      "item": "handson_fishing:wooden_reel",
+      "level": 5
+    },
+    {
+      "item": "handson_fishing:silk_line",
+      "level": 5
+    },
+    {
+      "item": "handson_fishing:bone_hook",
+      "level": 5
+    },
+    {
+      "item": "handson_fishing:iron_hook",
+      "level": 5
+    },
+    {
+      "item": "handson_fishing:cork_float",
+      "level": 5
+    },
+    {
+      "item": "handson_fishing:quill_float",
+      "level": 5
+    },
+    {
+      "item": "tide:bait",
+      "level": 5
+    },
+    {
+      "item": "mmmo:straw_float",
+      "level": 5
+    },
+    {
+      "item": "mmmo:lord_bait_riefe",
+      "level": 5
+    }
+  ]
+}

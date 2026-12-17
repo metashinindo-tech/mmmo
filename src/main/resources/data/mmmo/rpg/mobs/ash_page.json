@@ -1,0 +1,11 @@
+{
+  "role": "minion",
+  "level": 52,
+  "tier": "heavy",
+  "hp_scale": 0.2,
+  "atk_scale": 0.0,
+  "speed": 0.0,
+  "resist": {
+    "burn": 1.0
+  }
+}

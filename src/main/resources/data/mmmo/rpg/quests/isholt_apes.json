@@ -1,0 +1,27 @@
+{
+  "level": 39,
+  "requires": [
+    "three_keys"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:ice_ape",
+      "count": 3,
+      "x": 1300,
+      "z": -3800,
+      "radius": 55
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:snow_leopard",
+      "count": 3,
+      "x": 1300,
+      "z": -3800,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.05,
+  "turn_in": "toke",
+  "chapter": -1
+}

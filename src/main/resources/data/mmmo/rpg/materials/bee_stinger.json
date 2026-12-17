@@ -1,0 +1,18 @@
+{
+  "item": "mmmo:bee_stinger",
+  "role": "supplement",
+  "affix": "int",
+  "buff": "mana_regen",
+  "affixes": {
+    "poison": 0.408,
+    "int": 0.255,
+    "max_hp": -0.255
+  },
+  "level": 3,
+  "stars": 1,
+  "crafts": [
+    "weapon",
+    "potion"
+  ],
+  "wear": 0.063
+}

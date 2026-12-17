@@ -1,0 +1,14 @@
+{
+  "motion": "biped/skill/bow_leap",
+  "effect": "trick",
+  "mana": 20,
+  "cooldown": 300,
+  "scale": 1.2,
+  "radius": 0,
+  "angle": 360,
+  "knockback": 0.4,
+  "color": 14213280,
+  "count": 3,
+  "spread": 10,
+  "spell": "leap_shot"
+}

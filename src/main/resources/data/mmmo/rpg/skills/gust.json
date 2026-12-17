@@ -1,0 +1,8 @@
+{
+  "motion": "biped/skill/staff_cast",
+  "effect": "spell",
+  "mana": 15,
+  "cooldown": 160,
+  "spell": "irons_spellbooks:gust",
+  "spell_level": 10
+}

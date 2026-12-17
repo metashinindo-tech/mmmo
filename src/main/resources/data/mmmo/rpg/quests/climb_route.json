@@ -1,0 +1,19 @@
+{
+  "level": 37,
+  "requires": [
+    "three_keys"
+  ],
+  "objectives": [
+    {
+      "type": "reach",
+      "target": "fortress_gate",
+      "count": 1,
+      "x": 705,
+      "z": -3688,
+      "radius": 5
+    }
+  ],
+  "exp_ratio": 0.338,
+  "turn_in": "helga",
+  "chapter": 3
+}

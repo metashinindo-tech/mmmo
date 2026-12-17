@@ -1,0 +1,35 @@
+{
+  "items": [
+    {
+      "item": "mmmo:passive_book",
+      "level": 12,
+      "skill": "normal_15"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 12,
+      "skill": "shadow_run"
+    },
+    {
+      "item": "mmmo:passive_book",
+      "level": 12,
+      "skill": "normal_68"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 12,
+      "skill": "shield_charge"
+    },
+    {
+      "item": "mmmo:card_pack",
+      "level": 15
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 10
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

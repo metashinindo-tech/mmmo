@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 36,
+  "effects": [
+    {
+      "type": "stat",
+      "key": "mana",
+      "value": 0.07
+    }
+  ]
+}

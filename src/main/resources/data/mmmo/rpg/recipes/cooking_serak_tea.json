@@ -1,0 +1,10 @@
+{
+  "line": "cooking",
+  "result": "mmmo:serak_tea",
+  "kind": "meal",
+  "group": "herb",
+  "count": 2,
+  "exp": 12,
+  "buff": "mana",
+  "unlock": "recipe_serak"
+}

@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.ingrid.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.ingrid.idle.c0",
+          "do": [
+            "shop:glacion_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.ingrid.idle.c1"
+        }
+      ]
+    }
+  }
+}

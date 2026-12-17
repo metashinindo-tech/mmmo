@@ -1,0 +1,17 @@
+{
+  "level": 3,
+  "requires": [],
+  "objectives": [
+    {
+      "type": "lead",
+      "target": "runaway_horse",
+      "count": 1,
+      "x": 40,
+      "z": 290,
+      "radius": 24
+    }
+  ],
+  "exp_ratio": 0.03,
+  "turn_in": "tobin",
+  "chapter": -1
+}

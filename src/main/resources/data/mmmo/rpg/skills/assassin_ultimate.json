@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/assassin_ultimate",
+  "effect": "area",
+  "ultimate": true,
+  "scale": 6.0,
+  "radius": 3.5,
+  "angle": 360,
+  "forward": 1.5,
+  "launch": 0.2,
+  "knockback": 1.0,
+  "color": 16765514
+}

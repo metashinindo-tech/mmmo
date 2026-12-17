@@ -1,0 +1,34 @@
+{
+  "growth": {
+    "reduction": 0.001,
+    "guard_cost": 0.003
+  },
+  "records": {
+    "parry": 6
+  },
+  "stats": {
+    "def": 1.0,
+    "agi": 0.3
+  },
+  "titles": [
+    "guard_0",
+    "guard_1",
+    "guard_2",
+    "guard_3",
+    "guard_4",
+    "guard_5"
+  ],
+  "motifs": [
+    "guard_0",
+    "guard_1",
+    "guard_2",
+    "guard_3",
+    "guard_4",
+    "guard_5"
+  ],
+  "ultimate": "state",
+  "hidden": [
+    "parry:200",
+    "hurt:800"
+  ]
+}

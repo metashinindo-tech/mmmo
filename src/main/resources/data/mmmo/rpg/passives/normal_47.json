@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 38,
+  "effects": [
+    {
+      "type": "guard",
+      "key": "party",
+      "value": 0.05
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "level": 46,
+  "requires": [
+    "black_coins"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:boat_splinter",
+      "count": 4,
+      "x": 1100,
+      "z": -2400,
+      "radius": 60
+    }
+  ],
+  "exp_ratio": 0.024,
+  "turn_in": "sada",
+  "chapter": -1
+}

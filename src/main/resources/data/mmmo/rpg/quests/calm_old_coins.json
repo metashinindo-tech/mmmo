@@ -1,0 +1,19 @@
+{
+  "level": 24,
+  "requires": [
+    "calm_grain_scarabs"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:old_coin",
+      "count": 6,
+      "x": -1525,
+      "z": -3325,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.04,
+  "turn_in": "yusuf",
+  "chapter": -1
+}

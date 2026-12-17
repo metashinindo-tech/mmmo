@@ -1,0 +1,29 @@
+{
+  "cap": 8,
+  "entries": [
+    {
+      "mob": "mmmo:ice_ape",
+      "weight": 2,
+      "level_min": 38,
+      "level_max": 39,
+      "group_min": 1,
+      "group_max": 1
+    },
+    {
+      "mob": "mmmo:snow_leopard",
+      "weight": 3,
+      "level_min": 38,
+      "level_max": 39,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:frost_wolf",
+      "weight": 2,
+      "level_min": 38,
+      "level_max": 39,
+      "group_min": 2,
+      "group_max": 3
+    }
+  ]
+}

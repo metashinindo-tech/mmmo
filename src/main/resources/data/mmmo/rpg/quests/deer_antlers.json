@@ -1,0 +1,19 @@
+{
+  "level": 11,
+  "requires": [
+    "elda_call"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:deer_antler",
+      "count": 3,
+      "x": -870,
+      "z": -1300,
+      "radius": 60
+    }
+  ],
+  "exp_ratio": 0.035,
+  "turn_in": "yunis",
+  "chapter": -1
+}

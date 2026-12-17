@@ -1,0 +1,78 @@
+{
+  "requests": [
+    {
+      "type": "deliver",
+      "target": "tide:rainbow_trout",
+      "count_min": 3,
+      "count_max": 6,
+      "level": 31,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "tide:crystal_shrimp",
+      "count_min": 3,
+      "count_max": 6,
+      "level": 32,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "tide:lapis_lanternfish",
+      "count_min": 3,
+      "count_max": 6,
+      "level": 33,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "tide:ocean_perch",
+      "count_min": 3,
+      "count_max": 6,
+      "level": 34,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "tide:glowfish",
+      "count_min": 3,
+      "count_max": 6,
+      "level": 35,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "tide:cave_eel",
+      "count_min": 3,
+      "count_max": 6,
+      "level": 36,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "tide:frostbite_flounder",
+      "count_min": 1,
+      "count_max": 2,
+      "level": 37,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "tide:crystalline_carp",
+      "count_min": 1,
+      "count_max": 2,
+      "level": 38,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:lord_star_ice",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 40,
+      "rank": 0
+    }
+  ],
+  "exchange": [],
+  "home": ""
+}

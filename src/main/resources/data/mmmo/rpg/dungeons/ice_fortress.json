@@ -1,0 +1,132 @@
+{
+  "cooldown_ticks": 12000,
+  "reward_level": 40,
+  "stages": [
+    {
+      "room": "court",
+      "enter": "to_court",
+      "exit": "to_cloister",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:key_hunter",
+            "count": 3,
+            "level": 36
+          },
+          {
+            "mob": "mmmo:frost_wolf",
+            "count": 2,
+            "level": 36
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:key_hunter",
+            "count": 2,
+            "level": 37
+          },
+          {
+            "mob": "mmmo:hunter_captain",
+            "count": 1,
+            "level": 37
+          }
+        ]
+      ]
+    },
+    {
+      "room": "cloister",
+      "enter": "to_cloister",
+      "exit": "to_hall",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:frost_sprite",
+            "count": 3,
+            "level": 37
+          },
+          {
+            "mob": "mmmo:snow_leopard",
+            "count": 2,
+            "level": 37
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:frozen_keeper",
+            "count": 2,
+            "level": 38
+          },
+          {
+            "mob": "mmmo:frost_sprite",
+            "count": 2,
+            "level": 38
+          }
+        ]
+      ]
+    },
+    {
+      "room": "great_hall",
+      "enter": "to_hall",
+      "exit": "to_boss",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:frozen_keeper",
+            "count": 2,
+            "level": 38
+          },
+          {
+            "mob": "mmmo:key_hunter",
+            "count": 2,
+            "level": 38
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:snow_leopard",
+            "count": 2,
+            "level": 39
+          },
+          {
+            "mob": "mmmo:frost_sprite",
+            "count": 3,
+            "level": 39
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:ice_ape",
+            "count": 1,
+            "level": 39
+          },
+          {
+            "mob": "mmmo:frozen_keeper",
+            "count": 2,
+            "level": 39
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:glacier_mammoth",
+            "count": 1,
+            "level": 39
+          }
+        ]
+      ]
+    },
+    {
+      "room": "boss",
+      "enter": "to_boss",
+      "exit": "to_reward",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:ice_ape_king",
+            "count": 1,
+            "level": 40
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "level": 40,
+  "requires": [
+    "root_source"
+  ],
+  "objectives": [
+    {
+      "type": "reach",
+      "target": "noctia",
+      "count": 1,
+      "x": 1600,
+      "z": -1300,
+      "radius": 30
+    },
+    {
+      "type": "talk",
+      "target": "hinoe",
+      "count": 1,
+      "x": 1600,
+      "z": -1238,
+      "radius": 3
+    }
+  ],
+  "exp_ratio": 0.21,
+  "turn_in": "hinoe",
+  "chapter": 4
+}

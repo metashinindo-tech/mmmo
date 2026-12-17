@@ -1,0 +1,18 @@
+{
+  "base": "assassin",
+  "advance_level": 30,
+  "trial": "trial_shadow_blade",
+  "skills": [
+    "shade_flurry",
+    "shade_mark",
+    "shadow_veil"
+  ],
+  "ultimate": "shadow_ultimate",
+  "stats": {
+    "crit_chance": 0.1,
+    "crit_damage": 0.25,
+    "hp": -0.2,
+    "attack": -0.08
+  },
+  "trait": "shadow_blade"
+}

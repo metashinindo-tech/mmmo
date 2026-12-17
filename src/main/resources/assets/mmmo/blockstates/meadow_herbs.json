@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "depleted=false": {
+      "model": "mmmo:block/meadow_herbs"
+    },
+    "depleted=true": {
+      "model": "mmmo:block/meadow_herbs_depleted"
+    }
+  }
+}

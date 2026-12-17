@@ -1,0 +1,36 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.sora.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sora.idle.tackle",
+          "do": [
+            "shop:fisher_tackle_elda"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.sora.idle.board",
+          "do": [
+            "board:fisher_elda"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.sora.idle.log",
+          "do": [
+            "fishlog"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.sora.idle.bye"
+        }
+      ]
+    }
+  }
+}

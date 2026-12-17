@@ -1,0 +1,13 @@
+{
+  "role": "elite",
+  "level": 17,
+  "tier": "heavy",
+  "hp_scale": 1.0,
+  "atk_scale": 1.0,
+  "speed": 0.18,
+  "resist": {
+    "poison": 0.5,
+    "bleed": 0.5,
+    "stun": 0.5
+  }
+}

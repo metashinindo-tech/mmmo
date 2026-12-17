@@ -1,0 +1,1074 @@
+{
+ "parent": "item/handheld",
+ "textures": {
+  "layer0": "mmmo:item/staff"
+ },
+ "display": {
+  "thirdperson_righthand": {
+   "rotation": [
+    0,
+    -90,
+    45
+   ],
+   "translation": [
+    0,
+    8.0,
+    2.0
+   ],
+   "scale": [
+    1.5,
+    1.5,
+    1
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    0,
+    90,
+    -45
+   ],
+   "translation": [
+    0,
+    8.0,
+    2.0
+   ],
+   "scale": [
+    1.5,
+    1.5,
+    1
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    -90,
+    25
+   ],
+   "translation": [
+    1.13,
+    3.2,
+    1.13
+   ],
+   "scale": [
+    1.5,
+    1.5,
+    1
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    0,
+    90,
+    -25
+   ],
+   "translation": [
+    1.13,
+    3.2,
+    1.13
+   ],
+   "scale": [
+    1.5,
+    1.5,
+    1
+   ]
+  }
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "mmmo:look": 0.0
+   },
+   "model": "mmmo:item/gear/base_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.001
+   },
+   "model": "mmmo:item/mstaff/modular_staff_custom_crescent_iron"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.002
+   },
+   "model": "mmmo:item/mstaff/modular_staff_custom_treant_oak"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.003
+   },
+   "model": "mmmo:item/mstaff/modular_staff_lightning_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.004
+   },
+   "model": "mmmo:item/mstaff/modular_staff_ice_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.005
+   },
+   "model": "mmmo:item/mstaff/modular_staff_custom_skull_bone"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.006
+   },
+   "model": "mmmo:item/mstaff/modular_staff_custom_crystal_oak"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.007
+   },
+   "model": "mmmo:item/mstaff/modular_staff_lightning_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.008
+   },
+   "model": "mmmo:item/mstaff/modular_staff_lightning_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.009
+   },
+   "model": "mmmo:item/mstaff/modular_staff_ice_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.01
+   },
+   "model": "mmmo:item/mstaff/modular_staff_blood_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.011
+   },
+   "model": "irons_spellbooks:item/artificer_cane"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.012
+   },
+   "model": "mmmo:item/mstaff/modular_staff_lightning_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.013
+   },
+   "model": "mmmo:item/mstaff/modular_staff_fire_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.014
+   },
+   "model": "mmmo:item/mstaff/modular_staff_custom_crescent_gilded"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.015
+   },
+   "model": "mmmo:item/mstaff/modular_staff_custom_crescent_amethyst"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.016
+   },
+   "model": "mmmo:item/mstaff/modular_staff_holy_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.017
+   },
+   "model": "irons_spellbooks:item/lightning_rod"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.018
+   },
+   "model": "mmmo:item/mstaff/modular_staff_custom_dragon_bone"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.019
+   },
+   "model": "mmmo:item/mstaff/modular_staff_custom_crystal_iron"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.02
+   },
+   "model": "mmmo:item/mstaff/modular_staff_evocation_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.021
+   },
+   "model": "mmmo:item/mstaff/modular_staff_ice_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.022
+   },
+   "model": "mmmo:item/mstaff/modular_staff_blood_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.023
+   },
+   "model": "mmmo:item/mstaff/modular_staff_blood_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.024
+   },
+   "model": "mmmo:item/mstaff/modular_staff_custom_skull_oak"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.025
+   },
+   "model": "mmmo:item/mstaff/modular_staff_eldritch_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.026
+   },
+   "model": "mmmo:item/mstaff/modular_staff_ice_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.027
+   },
+   "model": "mmmo:item/mstaff/modular_staff_blood_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.028
+   },
+   "model": "mmmo:item/mstaff/modular_staff_evocation_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.029
+   },
+   "model": "mmmo:item/mstaff/modular_staff_nature_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.03
+   },
+   "model": "mmmo:item/mstaff/modular_staff_nature_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.031
+   },
+   "model": "mmmo:item/mstaff/modular_staff_nature_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.032
+   },
+   "model": "mmmo:item/mstaff/modular_staff_nature_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.033
+   },
+   "model": "irons_spellbooks:item/hither_thither_wand"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.034
+   },
+   "model": "mmmo:item/mstaff/modular_staff_custom_treant_gilded"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.035
+   },
+   "model": "mmmo:item/mstaff/modular_staff_custom_treant_iron"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.036
+   },
+   "model": "mmmo:item/mstaff/modular_staff_custom_treant_amethyst"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.037
+   },
+   "model": "mmmo:item/mstaff/modular_staff_custom_treant_bone"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.038
+   },
+   "model": "mmmo:item/mstaff/modular_staff_ender_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.039
+   },
+   "model": "mmmo:item/mstaff/modular_staff_eldritch_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.04
+   },
+   "model": "mmmo:item/mstaff/modular_staff_eldritch_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.041
+   },
+   "model": "irons_spellbooks:item/pyrium_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.042
+   },
+   "model": "mmmo:item/mstaff/modular_staff_evocation_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.043
+   },
+   "model": "mmmo:item/mstaff/modular_staff_eldritch_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.044
+   },
+   "model": "mmmo:item/mstaff/modular_staff_evocation_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.045
+   },
+   "model": "irons_spellbooks:item/staff_of_the_nines"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.046
+   },
+   "model": "irons_spellbooks:item/ice_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.047
+   },
+   "model": "mmmo:item/mstaff/modular_staff_ender_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.048
+   },
+   "model": "mmmo:item/mstaff/modular_staff_fire_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.049
+   },
+   "model": "mmmo:item/mstaff/modular_staff_ender_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.05
+   },
+   "model": "mmmo:item/mstaff/modular_staff_ender_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.051
+   },
+   "model": "mmmo:item/mstaff/modular_staff_custom_dragon_oak"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.052
+   },
+   "model": "mmmo:item/mstaff/modular_staff_fire_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.053
+   },
+   "model": "mmmo:item/mstaff/modular_staff_fire_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.054
+   },
+   "model": "mmmo:item/mstaff/modular_staff_holy_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.055
+   },
+   "model": "mmmo:item/mstaff/modular_staff_holy_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.056
+   },
+   "model": "mmmo:item/mstaff/modular_staff_holy_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.057
+   },
+   "model": "mmmo:item/mstaff/modular_staff_custom_crescent_oak"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.058
+   },
+   "model": "mmmo:item/mstaff/modular_staff_custom_crescent_bone"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.059
+   },
+   "model": "mmmo:item/mstaff/modular_staff_custom_crystal_amethyst"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.06
+   },
+   "model": "mmmo:item/mstaff/modular_staff_custom_crystal_bone"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.061
+   },
+   "model": "mmmo:item/mstaff/modular_staff_custom_crystal_gilded"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.062
+   },
+   "model": "mmmo:item/mstaff/modular_staff_custom_dragon_gilded"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.063
+   },
+   "model": "mmmo:item/mstaff/modular_staff_custom_dragon_iron"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.064
+   },
+   "model": "mmmo:item/mstaff/modular_staff_custom_dragon_amethyst"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.065
+   },
+   "model": "mmmo:item/mstaff/modular_staff_custom_skull_amethyst"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.066
+   },
+   "model": "mmmo:item/mstaff/modular_staff_custom_skull_iron"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.067
+   },
+   "model": "mmmo:item/mstaff/modular_staff_custom_skull_gilded"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.068
+   },
+   "model": "irons_spellbooks:item/blood_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.069
+   },
+   "model": "mmmo:item/mstaff/modular_staff_fire_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.07
+   },
+   "model": "mmmo:item/mstaff/modular_staff_nature_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.071
+   },
+   "model": "mmmo:item/mstaff/modular_staff_eldritch_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.072
+   },
+   "model": "mmmo:item/mstaff/modular_staff_blood_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.073
+   },
+   "model": "mmmo:item/mstaff/modular_staff_blood_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.074
+   },
+   "model": "mmmo:item/mstaff/modular_staff_custom_skull_iron"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.075
+   },
+   "model": "mmmo:item/mstaff/modular_staff_nature_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.076
+   },
+   "model": "mmmo:item/mstaff/modular_staff_eldritch_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.077
+   },
+   "model": "mmmo:item/mstaff/modular_staff_blood_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.078
+   },
+   "model": "mmmo:item/mstaff/modular_staff_eldritch_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.079
+   },
+   "model": "mmmo:item/mstaff/modular_staff_blood_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.08
+   },
+   "model": "mmmo:item/mstaff/modular_staff_fire_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.081
+   },
+   "model": "mmmo:item/mstaff/modular_staff_eldritch_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.082
+   },
+   "model": "mmmo:item/mstaff/modular_staff_nature_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.083
+   },
+   "model": "mmmo:item/mstaff/modular_staff_eldritch_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.084
+   },
+   "model": "mmmo:item/mstaff/modular_staff_eldritch_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.085
+   },
+   "model": "mmmo:item/mstaff/modular_staff_custom_crescent_iron"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.086
+   },
+   "model": "mmmo:item/mstaff/modular_staff_custom_treant_iron"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.087
+   },
+   "model": "mmmo:item/mstaff/modular_staff_nature_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.088
+   },
+   "model": "mmmo:item/mstaff/modular_staff_lightning_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.089
+   },
+   "model": "mmmo:item/mstaff/modular_staff_lightning_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.09
+   },
+   "model": "mmmo:item/mstaff/modular_staff_blood_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.091
+   },
+   "model": "mmmo:item/mstaff/modular_staff_ice_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.092
+   },
+   "model": "mmmo:item/mstaff/modular_staff_ice_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.093
+   },
+   "model": "mmmo:item/mstaff/modular_staff_nature_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.094
+   },
+   "model": "irons_spellbooks:item/hither_thither_wand"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.095
+   },
+   "model": "mmmo:item/mstaff/modular_staff_evocation_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.096
+   },
+   "model": "mmmo:item/mstaff/modular_staff_eldritch_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.097
+   },
+   "model": "mmmo:item/mstaff/modular_staff_nature_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.098
+   },
+   "model": "mmmo:item/gear/raid_crater_dragon_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.099
+   },
+   "model": "mmmo:item/gear/raid_star_ram_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.1
+   },
+   "model": "mmmo:item/gear/raid_mask_owl_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.101
+   },
+   "model": "mmmo:item/gear/raid_vessel_colossus_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.102
+   },
+   "model": "mmmo:item/gear/raid_frost_wyvern_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.103
+   },
+   "model": "mmmo:item/gear/raid_grudge_whale_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.104
+   },
+   "model": "mmmo:item/gear/sample_ember_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.105
+   },
+   "model": "mmmo:item/gear/sample_saint_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.106
+   },
+   "model": "mmmo:item/gear/sample_amethyst_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.107
+   },
+   "model": "mmmo:item/gear/sample_dealer_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.108
+   },
+   "model": "mmmo:item/gear/sample_monarch_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.109
+   },
+   "model": "mmmo:item/gear/sample_masque_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.11
+   },
+   "model": "mmmo:item/gear/sample_dice_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.111
+   },
+   "model": "mmmo:item/gear/sample_jester_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.112
+   },
+   "model": "mmmo:item/gear/sample_gale_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.113
+   },
+   "model": "mmmo:item/gear/sample_root_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.114
+   },
+   "model": "mmmo:item/gear/sample_gladiator_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.115
+   },
+   "model": "mmmo:item/gear/sample_champion_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.116
+   },
+   "model": "mmmo:item/gear/sample_verdigris_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.117
+   },
+   "model": "mmmo:item/gear/sample_koi_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.118
+   },
+   "model": "mmmo:item/gear/sample_bones_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.119
+   },
+   "model": "mmmo:item/gear/sample_elder_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.12
+   },
+   "model": "mmmo:item/gear/sample_warden_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.121
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.122
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.123
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.124
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.125
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.126
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.127
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.128
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.129
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.13
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.131
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.132
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.133
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.134
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.135
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.136
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.137
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.138
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.139
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.14
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.141
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.142
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.143
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.144
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.145
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.146
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.147
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.148
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.149
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.15
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.151
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.152
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.153
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.154
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.155
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.156
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.157
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.01
+   },
+   "model": "irons_spellbooks:item/pyrium_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.02
+   },
+   "model": "irons_spellbooks:item/blood_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.03
+   },
+   "model": "irons_spellbooks:item/ice_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.04
+   },
+   "model": "irons_spellbooks:item/hither_thither_wand"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.05
+   },
+   "model": "irons_spellbooks:item/graybeard_staff"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.06
+   },
+   "model": "irons_spellbooks:item/artificer_cane"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.07
+   },
+   "model": "irons_spellbooks:item/staff_of_the_nines"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.08
+   },
+   "model": "irons_spellbooks:item/lightning_rod"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+  "item": "mmmo:mandrake_root",
+  "role": "supplement",
+  "affix": "int",
+  "buff": "spell",
+  "affixes": {
+    "int": 0.408,
+    "hp_regen": 0.255,
+    "walk_speed": -0.255
+  },
+  "level": 1,
+  "stars": 1,
+  "crafts": [
+    "potion",
+    "food"
+  ],
+  "wear": 0.063
+}

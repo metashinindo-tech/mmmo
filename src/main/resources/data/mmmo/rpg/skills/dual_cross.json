@@ -1,0 +1,14 @@
+{
+  "motion": "biped/skill/dual_cross",
+  "effect": "area",
+  "mana": 15,
+  "cooldown": 160,
+  "scale": 2.4,
+  "radius": 3.0,
+  "angle": 120,
+  "forward": 1.5,
+  "lunge": 1.2,
+  "launch": 0,
+  "knockback": 0.5,
+  "color": 12114175
+}

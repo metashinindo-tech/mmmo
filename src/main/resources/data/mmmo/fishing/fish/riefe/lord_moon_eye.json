@@ -1,0 +1,36 @@
+{
+  "fish": "mmmo:lord_moon_eye",
+  "show_in_journal": true,
+  "selection_weight": 0.0,
+  "strength": 1.0,
+  "speed": 1.4,
+  "behavior": "darts",
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:riefe_plains"
+      ]
+    }
+  ],
+  "journal_profile": {
+    "description": "journal.description.mmmo.lord_moon_eye",
+    "location": "journal.info.location.mmmo.lord_moon_eye",
+    "rarity": "legendary"
+  },
+  "size": {
+    "typical_low_cm": 122,
+    "typical_high_cm": 301,
+    "record_high_cm": 367
+  }
+}

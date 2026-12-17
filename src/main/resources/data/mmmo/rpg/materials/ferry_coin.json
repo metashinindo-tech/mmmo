@@ -1,0 +1,19 @@
+{
+  "item": "mmmo:ferry_coin",
+  "role": "supplement",
+  "affix": "dex",
+  "buff": "crit_chance",
+  "affixes": {
+    "loot_bonus": 0.408,
+    "dex": 0.255
+  },
+  "level": 43,
+  "stars": 1,
+  "crafts": [
+    "accessory"
+  ],
+  "req": {
+    "agi": 10
+  },
+  "wear": 0.078
+}

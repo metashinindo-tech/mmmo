@@ -1,0 +1,20 @@
+{
+  "item": "mmmo:glass_fin",
+  "role": "supplement",
+  "affix": "crit_damage",
+  "buff": "crit_damage",
+  "affixes": {
+    "crit_damage": 0.408,
+    "attack_speed": 0.255,
+    "max_hp": -0.255
+  },
+  "level": 21,
+  "stars": 1,
+  "crafts": [
+    "weapon"
+  ],
+  "req": {
+    "dex": 7
+  },
+  "wear": 0.063
+}

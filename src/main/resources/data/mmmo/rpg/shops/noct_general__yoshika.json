@@ -1,0 +1,66 @@
+{
+  "items": [
+    {
+      "item": "mmmo:skill_book",
+      "level": 42,
+      "skill": "thunder_mark"
+    },
+    {
+      "item": "mmmo:passive_book",
+      "level": 41,
+      "skill": "normal_50"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 44,
+      "skill": "charged_cannon"
+    },
+    {
+      "item": "mmmo:card_pack",
+      "level": 45
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 40,
+      "target": "noctia"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 40,
+      "target": "miokuri"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 44,
+      "target": "nigayomo"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 43,
+      "target": "minamo"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 46,
+      "target": "narikane"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 47,
+      "target": "hisoka"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 44,
+      "target": "oribe"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 48,
+      "target": "namori"
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

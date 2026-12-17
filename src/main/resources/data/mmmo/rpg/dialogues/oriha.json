@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.oriha.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.oriha.idle.c0",
+          "do": [
+            "exchange:puppet_manor:open"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.oriha.idle.c1"
+        }
+      ]
+    }
+  }
+}

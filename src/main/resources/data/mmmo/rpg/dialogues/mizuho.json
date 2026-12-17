@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.mizuho.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.mizuho.idle.c0",
+          "do": [
+            "shop:hanamiya_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.mizuho.idle.c1",
+          "do": [
+            "shop:hanamiya_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.mizuho.idle.c2",
+          "do": [
+            "shop:hanamiya_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.mizuho.idle.c4",
+          "do": [
+            "shop:elda_general__hanamiya"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.mizuho.idle.c5"
+        }
+      ]
+    }
+  }
+}

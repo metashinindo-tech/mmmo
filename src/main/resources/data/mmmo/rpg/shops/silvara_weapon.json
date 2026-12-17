@@ -1,0 +1,87 @@
+{
+  "items": [
+    {
+      "item": "mmmo:sword",
+      "level": 10
+    },
+    {
+      "item": "mmmo:spear",
+      "level": 10
+    },
+    {
+      "item": "mmmo:dagger",
+      "level": 10
+    },
+    {
+      "item": "mmmo:bow",
+      "level": 10
+    },
+    {
+      "item": "mmmo:staff",
+      "level": 10
+    },
+    {
+      "item": "mmmo:sword",
+      "level": 13
+    },
+    {
+      "item": "mmmo:spear",
+      "level": 13
+    },
+    {
+      "item": "mmmo:dagger",
+      "level": 13
+    },
+    {
+      "item": "mmmo:bow",
+      "level": 13
+    },
+    {
+      "item": "mmmo:staff",
+      "level": 13
+    },
+    {
+      "item": "mmmo:sword",
+      "level": 16
+    },
+    {
+      "item": "mmmo:spear",
+      "level": 16
+    },
+    {
+      "item": "mmmo:dagger",
+      "level": 16
+    },
+    {
+      "item": "mmmo:bow",
+      "level": 16
+    },
+    {
+      "item": "mmmo:staff",
+      "level": 16
+    },
+    {
+      "item": "mmmo:sword",
+      "level": 19
+    },
+    {
+      "item": "mmmo:spear",
+      "level": 19
+    },
+    {
+      "item": "mmmo:dagger",
+      "level": 19
+    },
+    {
+      "item": "mmmo:bow",
+      "level": 19
+    },
+    {
+      "item": "mmmo:staff",
+      "level": 19
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

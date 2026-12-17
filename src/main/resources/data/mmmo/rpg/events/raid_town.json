@@ -1,0 +1,41 @@
+{
+  "type": "raid",
+  "x": 0,
+  "z": 420,
+  "radius": 92,
+  "per_day": 0.15,
+  "duration": 6000,
+  "waves": [
+    [
+      {
+        "mob": "mmmo:plains_wolf",
+        "count": 4,
+        "level": 4
+      }
+    ],
+    [
+      {
+        "mob": "mmmo:plains_wolf",
+        "count": 3,
+        "level": 5
+      },
+      {
+        "mob": "mmmo:horned_boar",
+        "count": 2,
+        "level": 6
+      }
+    ],
+    [
+      {
+        "mob": "mmmo:goblin",
+        "count": 4,
+        "level": 8
+      },
+      {
+        "mob": "mmmo:horned_boar",
+        "count": 2,
+        "level": 8
+      }
+    ]
+  ]
+}

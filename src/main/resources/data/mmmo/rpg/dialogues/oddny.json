@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.oddny.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.oddny.idle.c0",
+          "do": [
+            "shop:glacie_general__frosvale"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.oddny.idle.c1"
+        }
+      ]
+    }
+  }
+}

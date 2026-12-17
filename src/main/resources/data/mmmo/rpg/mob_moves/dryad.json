@@ -1,0 +1,12 @@
+{
+  "thorn": {
+    "windup": 14,
+    "active": 2,
+    "recover": 12
+  },
+  "roots": {
+    "windup": 24,
+    "active": 4,
+    "recover": 26
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_ready:throne_gate"
+      ],
+      "node": "throne_gate_done"
+    },
+    {
+      "when": [
+        "quest_ready:ash_king_requiem"
+      ],
+      "node": "ash_king_requiem_done"
+    },
+    {
+      "when": [
+        "quest_can:ash_king_requiem"
+      ],
+      "node": "ash_king_requiem_brief"
+    },
+    {
+      "when": [
+        "quest_active:ash_king_requiem"
+      ],
+      "node": "ash_king_requiem_wait"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "throne_gate_done": {
+      "text": "dialogue.mmmo.olven.throne_gate_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.olven.throne_gate_done.c0",
+          "do": [
+            "complete:throne_gate"
+          ],
+          "next": "throne_gate_thanks"
+        }
+      ]
+    },
+    "throne_gate_thanks": {
+      "text": "dialogue.mmmo.olven.throne_gate_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.olven.throne_gate_thanks.c0",
+          "next": "ash_king_requiem_brief"
+        }
+      ]
+    },
+    "ash_king_requiem_done": {
+      "text": "dialogue.mmmo.olven.ash_king_requiem_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.olven.ash_king_requiem_done.c0",
+          "do": [
+            "complete:ash_king_requiem"
+          ],
+          "next": "ash_king_requiem_thanks"
+        }
+      ]
+    },
+    "ash_king_requiem_thanks": {
+      "text": "dialogue.mmmo.olven.ash_king_requiem_thanks"
+    },
+    "ash_king_requiem_brief": {
+      "text": "dialogue.mmmo.olven.ash_king_requiem_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.olven.ash_king_requiem_brief.c0",
+          "do": [
+            "accept:ash_king_requiem"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.olven.ash_king_requiem_brief.c1"
+        }
+      ]
+    },
+    "ash_king_requiem_wait": {
+      "text": "dialogue.mmmo.olven.ash_king_requiem_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.olven.ash_king_requiem_wait.c0"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.olven.idle"
+    }
+  }
+}

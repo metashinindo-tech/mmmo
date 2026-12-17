@@ -1,0 +1,16 @@
+{
+  "item": "mmmo:chimera_mane",
+  "role": "catalyst",
+  "mult": 1.8,
+  "quality": 0.1,
+  "pos": "touching",
+  "affixes": {
+    "str": 0.3
+  },
+  "level": 17,
+  "stars": 2,
+  "crafts": [
+    "weapon",
+    "armor"
+  ]
+}

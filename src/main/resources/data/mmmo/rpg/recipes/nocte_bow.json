@@ -1,0 +1,10 @@
+{
+  "line": "smith",
+  "result": "mmmo:nocte_bow",
+  "kind": "gear",
+  "group": "wood",
+  "count": 3,
+  "exp": 18,
+  "material": "mmmo:cypress_timber",
+  "book": true
+}

@@ -1,0 +1,32 @@
+9 10 14 3 0 -38
+24
+minecraft:oak_planks
+minecraft:stone_bricks
+minecraft:grass_block[snowy=false]
+minecraft:dirt_path
+minecraft:air
+minecraft:barrel[facing=up,open=false]
+minecraft:composter[level=0]
+handcrafted:oak_shelf[facing=east,shape=single,type=1]
+handcrafted:oven[facing=north,lit=false]
+handcrafted:oak_counter[counter=smooth_stone,facing=north,type=1]
+minecraft:stripped_oak_log[axis=z]
+minecraft:oak_door[facing=south,half=lower,hinge=left,open=false,powered=false]
+minecraft:mossy_stone_bricks
+minecraft:oak_fence[east=false,north=false,south=false,waterlogged=false,west=false]
+minecraft:dandelion
+minecraft:mossy_cobblestone
+handcrafted:kitchen_hood[facing=north]
+handcrafted:white_plate[facing=north,pieces=2,waterlogged=false]
+minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]
+minecraft:oak_door[facing=south,half=upper,hinge=left,open=false,powered=false]
+minecraft:lantern[hanging=false,waterlogged=false]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:cobblestone
+minecraft:cobblestone_wall[east=none,north=none,south=none,up=true,waterlogged=false,west=none]
+0x2 1x5 0x3 1x7 0 1x45 0 1x7 0x3 1x5 0x5 1x3 0x4 2x7 0x2 3x2 4x3 3x2 0x2 3x2 4x3 3x2 0x2 3x2 4x3 3x2 0x3 1x5 0x3 1x2 5x3 1x2 0 1x2 6 5x4 1x3 5 7 5x5
+1x2 5 8 5x5 1x2 5x7 1x3 9 10 5 10 6 1x2 0 1x2 5x3 1x2 0x3 1x2 5 1x2 0x5 1 5 1 0x4 1 11x2 12 11x2 1 0 13 14 15 5x3 15 14 16x2 15x2
+5x3 15x2 0 13 5x7 0x3 1x5 0x3 1x2 5x3 1x2 0 1x2 5x5 1x3 5x7 1x2 5x7 1x2 5x7 1x3 17 18 5 18 5 1x2 0 1x2 5x3 1x2 0x3 1x2 5 1x2 0x5 1 5 1 0x4
+1 19 1 20 1 19 1 0 16 21 5x5 21 13 16 5x6 0x2 13 5x4 0x6 1x5 0x3 1x2 5x3 1x2 0 1x2 5x5 1x3 5x7 1x2 5x3 22 5x3 1x2 5x7 1x3 5x5 1x2 0 1x2
+5x3 1x2 0x3 1x5 0x5 1x3 0x4 1 11 1x3 11 1 0 16 5x7 0 13 5x6 0x2 16 5x3 0x7 1x5 0x3 1x7 0 1x45 0 1x7 0x3 1x5 0x5 1x3 0x4 1 11x2 1 11x2 1 0
+13 5x7 0 13 5x6 0x2 16 5x2 0x28 23 0x76 16 5x7 0 13 5x5 0x4 5 0x29 23 0x76 13 5x5 0x3 13 5x3 0x36 23 0x76 16 5x4 0x44 24 0x77 5 0x47 24 0x103

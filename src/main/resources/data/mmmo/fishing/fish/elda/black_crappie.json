@@ -1,0 +1,41 @@
+{
+  "behavior": "darts",
+  "display_data": {
+    "entity": "tide:black_crappie",
+    "x": -0.07
+  },
+  "fish": "tide:black_crappie",
+  "journal_profile": {
+    "description": "journal.description.tide.black_crappie",
+    "group": "freshwater",
+    "location": "journal.info.location.freshwater"
+  },
+  "size": {
+    "record_high_cm": 50.0,
+    "typical_high_cm": 35.0,
+    "typical_low_cm": 25.0
+  },
+  "speed": 0.85,
+  "strength": 0.38,
+  "parent": "tide:black_crappie",
+  "show_in_journal": false,
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:elda_forest"
+      ]
+    }
+  ],
+  "selection_weight": 30.0
+}

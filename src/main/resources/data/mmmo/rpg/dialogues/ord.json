@@ -1,0 +1,63 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_ready:wolf_fangs"
+      ],
+      "node": "fang_done"
+    },
+    {
+      "when": [
+        "quest_active:wolf_fangs"
+      ],
+      "node": "fang_wait"
+    },
+    {
+      "when": [
+        "quest_can:wolf_fangs"
+      ],
+      "node": "fang_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "fang_brief": {
+      "text": "dialogue.mmmo.ord.fang_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.ord.fang_brief.c0",
+          "do": [
+            "accept:wolf_fangs"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.ord.fang_brief.c1"
+        }
+      ]
+    },
+    "fang_wait": {
+      "text": "dialogue.mmmo.ord.fang_wait"
+    },
+    "fang_done": {
+      "text": "dialogue.mmmo.ord.fang_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.ord.fang_done.c0",
+          "do": [
+            "complete:wolf_fangs"
+          ],
+          "next": "fang_thanks"
+        }
+      ]
+    },
+    "fang_thanks": {
+      "text": "dialogue.mmmo.ord.fang_thanks"
+    },
+    "idle": {
+      "text": "dialogue.mmmo.ord.idle"
+    }
+  }
+}

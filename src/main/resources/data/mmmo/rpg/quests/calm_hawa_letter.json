@@ -1,0 +1,17 @@
+{
+  "level": 22,
+  "requires": [],
+  "objectives": [
+    {
+      "type": "talk",
+      "target": "moussa",
+      "count": 1,
+      "x": -1031,
+      "z": -3152,
+      "radius": 3
+    }
+  ],
+  "exp_ratio": 0.03,
+  "turn_in": "farah",
+  "chapter": -1
+}

@@ -1,0 +1,17 @@
+{
+  "motion": "biped/skill/staff_raise",
+  "effect": "trick",
+  "mana": 35,
+  "cooldown": 600,
+  "scale": 3.0,
+  "radius": 4,
+  "angle": 360,
+  "knockback": 1.0,
+  "color": 16738858,
+  "duration": 30,
+  "status": {
+    "effect": "mmmo:burn",
+    "ticks": 80
+  },
+  "spell": "meteor"
+}

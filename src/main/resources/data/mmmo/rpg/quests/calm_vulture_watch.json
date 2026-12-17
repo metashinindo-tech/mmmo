@@ -1,0 +1,19 @@
+{
+  "level": 24,
+  "requires": [
+    "calm_swimmer_hunt"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:fire_vulture",
+      "count": 3,
+      "x": -775,
+      "z": -3625,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.04,
+  "turn_in": "laila",
+  "chapter": -1
+}

@@ -1,0 +1,33 @@
+6 7 8 24 0 -45
+27
+minecraft:cut_sandstone
+minecraft:acacia_planks
+minecraft:mud_bricks
+minecraft:packed_mud
+minecraft:barrel[facing=up,open=false]
+minecraft:air
+minecraft:ladder[facing=south,waterlogged=false]
+minecraft:composter[level=0]
+handcrafted:jungle_chair[color=none,facing=south,waterlogged=false]
+handcrafted:jungle_shelf[facing=east,shape=single,type=1]
+handcrafted:jungle_table[color=none,shape=single,waterlogged=false]
+handcrafted:jungle_chair[color=red,facing=west,waterlogged=false]
+handcrafted:oven[facing=north,lit=false]
+handcrafted:jungle_counter[counter=smooth_stone,facing=north,type=1]
+minecraft:jungle_door[facing=south,half=lower,hinge=left,open=false,powered=false]
+minecraft:brown_stained_glass
+minecraft:potted_allium
+handcrafted:kitchen_hood[facing=north]
+handcrafted:berry_jam_jar[facing=north,jars=2]
+handcrafted:wood_crockery_combo[facing=north,waterlogged=false]
+minecraft:jungle_door[facing=south,half=upper,hinge=left,open=false,powered=false]
+minecraft:blue_glazed_terracotta[facing=north]
+minecraft:light_blue_glazed_terracotta[facing=north]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:chiseled_sandstone
+minecraft:spruce_slab[type=bottom,waterlogged=false]
+minecraft:smooth_sandstone
+0 1x4 0 1 2x4 1x2 2x4 1x2 2x4 1x2 2x4 1x2 2x4 1 0 1x4 0x8 3x2 4x2 0 4 5 6x2 7 3 4 8 9 6x2 4 3 10 11 12 6 4x2 6x4 3 4 13
+6 14x2 4 0 4 15 4x2 0x8 16 4x2 16 0 16 6x3 7 16 3 6x4 3 4 6 17 6x2 4 16 6x4 16 4 18 6 19 20 4 0 16 21 3 16 0x8 22
+23 22 23 0 22 6x3 7 23x2 6x4 22x2 6x2 24 6 23x2 6x4 22x2 6x4 23 0 22 25 22 23 0x3 26 0x4 3x4 0 3 27x3 7 3x2 27x4 3x2 27x4 3x2 27x4 3x2 27x4 3
+0 3x4 0x8 27x4 0 27 0x3 6 27x2 0x4 27x2 0x4 27x2 0x4 27x2 0x4 27 0 27x4 0x9 1 0 1 0x7 1 0x4 1 0x6 1 0x4 1 0x8 1 0 1 0x7

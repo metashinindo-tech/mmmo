@@ -1,0 +1,13 @@
+{
+  "motion": "biped/skill/shadow_veil",
+  "effect": "job",
+  "spell": "shadow_veil",
+  "mana": 30,
+  "cooldown": 1200,
+  "scale": 0,
+  "radius": 0,
+  "angle": 360,
+  "knockback": 0,
+  "color": 5917306,
+  "duration": 200
+}

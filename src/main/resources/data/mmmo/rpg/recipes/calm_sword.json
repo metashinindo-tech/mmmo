@@ -1,0 +1,10 @@
+{
+  "line": "smith",
+  "result": "mmmo:calm_sword",
+  "kind": "gear",
+  "group": "metal",
+  "count": 3,
+  "exp": 18,
+  "material": "mmmo:sunsteel_ore",
+  "book": true
+}

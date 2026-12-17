@@ -1,0 +1,23 @@
+{
+  "cap": 5,
+  "entries": [
+    {
+      "mob": "mmmo:frost_sprite",
+      "weight": 3,
+      "level_min": 37,
+      "level_max": 38,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:key_hunter",
+      "weight": 2,
+      "level_min": 37,
+      "level_max": 38,
+      "group_min": 2,
+      "group_max": 2
+    }
+  ],
+  "elite": "mmmo:frozen_keeper",
+  "elite_level": 38
+}

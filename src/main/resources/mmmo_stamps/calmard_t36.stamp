@@ -1,0 +1,60 @@
+8 19 6 18 0 -32
+47
+minecraft:cut_sandstone
+minecraft:acacia_planks
+minecraft:smooth_sandstone
+minecraft:sandstone
+minecraft:barrel[facing=up,open=false]
+minecraft:air
+minecraft:ladder[facing=south,waterlogged=false]
+minecraft:composter[level=0]
+handcrafted:oven[facing=north,lit=false]
+handcrafted:spruce_counter[counter=smooth_stone,facing=north,type=1]
+handcrafted:spruce_cupboard[facing=north,type=1]
+minecraft:spruce_door[facing=south,half=lower,hinge=left,open=false,powered=false]
+minecraft:brown_stained_glass
+handcrafted:kitchen_hood[facing=north]
+handcrafted:wood_crockery_combo[facing=north,waterlogged=false]
+handcrafted:white_cup[facing=north,pieces=2,waterlogged=false]
+minecraft:spruce_door[facing=south,half=upper,hinge=left,open=false,powered=false]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:chiseled_sandstone
+minecraft:spruce_slab[type=bottom,waterlogged=false]
+minecraft:polished_granite
+minecraft:spruce_planks
+minecraft:bookshelf
+minecraft:red_carpet
+minecraft:lectern[facing=south,has_book=false,powered=false]
+handcrafted:spruce_desk[color=none,facing=east,waterlogged=false]
+handcrafted:spruce_chair[color=none,facing=west,waterlogged=false]
+minecraft:calcite
+handcrafted:spruce_couch[color=blue,facing=east,shape=single,waterlogged=false]
+handcrafted:spruce_chair[color=red,facing=south,waterlogged=false]
+handcrafted:spruce_side_table[color=none,facing=east,waterlogged=false]
+handcrafted:spruce_chair[color=red,facing=east,waterlogged=false]
+handcrafted:spruce_table[color=none,shape=single,waterlogged=false]
+minecraft:brown_carpet
+handcrafted:spruce_chair[color=red,facing=north,waterlogged=false]
+minecraft:potted_azure_bluet
+handcrafted:spruce_cupboard[facing=south,type=1]
+handcrafted:spruce_drawer[facing=south,shape=single,type=1]
+handcrafted:spruce_desk[color=none,facing=south,waterlogged=false]
+handcrafted:spruce_fancy_bed[color=blue,facing=south,occupied=false,part=foot,shape=single]
+minecraft:light_blue_carpet
+handcrafted:spruce_fancy_bed[color=blue,facing=south,occupied=false,part=head,shape=single]
+handcrafted:spruce_nightstand[color=none,facing=north,waterlogged=false]
+handcrafted:stackable_book[books=2,facing=south,seed=23]
+minecraft:white_candle[candles=1,lit=true,waterlogged=false]
+minecraft:blue_glazed_terracotta[facing=north]
+minecraft:light_blue_glazed_terracotta[facing=north]
+1x9 2x6 1x2 2x6 1x2 2x6 1x9 0x8 1 3x2 1 4 3x2 1x2 5 6x4 7 4x2 8 6x5 1x2 9 10 6 10 5 11 4 1 4 3 12 3 4 3 1 0x8 1 13 1
+3 13 4 3 1 13 6x5 7 13 4 6x6 3x2 14 15 6 16 6x2 3 1 13 3 17 13 4 1x2 0x8 1 3 4 1 3 4 3 1 4 6x5 7 3x2 6 18
+6x2 18 6 3x2 6x6 3 1 3 4 19 3x3 1 0x3 20 0x4 21x9 22x5 7 21x2 22x6 21x2 22x6 21x9 0x8 1 4 3x2 4x2 1x2 3 23 6x4 7 1 3 23 24 25 24x2 6
+3 4 26 27 6x3 23 3 1 3x2 4 3x2 1x2 0x8 1 13 3x2 13 3 1x2 13 6x5 7 13 4 6x6 1 4 6x6 3 1 13 3 4 13 3 4 1 0x8 1 28
+3x2 28 3 4 1 28 6x5 7 28 4 6 18 6x2 18 6 4 3 6x6 3 1 28 4 3 28 3x2 1 0x8 21x9 22x5 7 21x2 22x6 21x2 22x6 21x9 0x8 1 3x3 1 3
+1x2 3 29 6 30 6x2 7 4 3 31 32 33 27 34 6 4 1 6x2 35 6x2 23 3 1 3x3 4x2 1x2 0x8 1 13 3x2 13 3x2 1 13 6x5 7 13 3 6x2 36
+6x3 3x2 6x6 3 1 13 1 3 13 3 1x2 0x8 1 28 3x2 28 3x2 1 28 6x5 7 28 3 6 18 6x2 18 6 3x2 6x6 4 1 28 1 3 28 3x2 1 0x8 21x9
+22x5 7 21x2 22x6 21x2 22x6 21x9 0x8 1x2 4 3x4 1 3 37 38 6 39 6 7 3 4 40 41x2 40 41 6 1 4 42 43 6 42 43 6 3 1 3x6 1 0x8 1
+13 1 3 13 3 1x2 13 6x3 44 6 7 13 1 6x6 3x2 6 45 6x2 45 6 3 1 13 1 3 13 4 3 1 0x8 46 47 46 47 46 47 46 47x2 6x5 7
+46x2 6 18 6x2 18 6 47x2 6x6 46x2 47 46 47 46 47 46 47 0x8 21x9 3x5 7 21x2 3x6 21x2 3x6 21x9 0x8 28x9 0x5 6 28x2 0x6 28x2 0x6 28x9 0x8 1 0 1 0 1
+0 1x2 0x8 1 0x6 1 0x8 1 0 1 0 1 0 1x2 0x8

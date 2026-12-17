@@ -1,0 +1,57 @@
+{
+  "smash": {
+    "windup": 32,
+    "active": 4,
+    "recover": 35
+  },
+  "vine_lash": {
+    "windup": 26,
+    "active": 6,
+    "recover": 26
+  },
+  "stomp": {
+    "windup": 35,
+    "active": 4,
+    "recover": 32
+  },
+  "roots": {
+    "windup": 32,
+    "active": 24,
+    "recover": 26
+  },
+  "leaf_storm": {
+    "windup": 48,
+    "active": 30,
+    "recover": 29
+  },
+  "guard": {
+    "windup": 10,
+    "active": 60,
+    "recover": 10
+  },
+  "seeds": {
+    "windup": 22,
+    "active": 10,
+    "recover": 19
+  },
+  "uproot": {
+    "windup": 35,
+    "active": 14,
+    "recover": 29
+  },
+  "topple": {
+    "windup": 64,
+    "active": 8,
+    "recover": 70
+  },
+  "bloom": {
+    "windup": 48,
+    "active": 60,
+    "recover": 26
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 16
+  }
+}

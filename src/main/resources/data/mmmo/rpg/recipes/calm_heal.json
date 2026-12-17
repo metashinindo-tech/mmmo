@@ -1,0 +1,11 @@
+{
+  "line": "alchemy",
+  "result": "mmmo:calm_heal",
+  "group": "herb",
+  "count": 2,
+  "exp": 12,
+  "material": "mmmo:desert_herb",
+  "kind": "heal",
+  "power": 0.45,
+  "book": true
+}

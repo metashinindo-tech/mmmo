@@ -1,0 +1,23 @@
+{
+  "cap": 5,
+  "entries": [
+    {
+      "mob": "mmmo:moss_wolf",
+      "weight": 4,
+      "level_min": 12,
+      "level_max": 14,
+      "group_min": 3,
+      "group_max": 4
+    },
+    {
+      "mob": "mmmo:horned_deer",
+      "weight": 1,
+      "level_min": 12,
+      "level_max": 14,
+      "group_min": 1,
+      "group_max": 1
+    }
+  ],
+  "elite": "mmmo:sapling_sentinel",
+  "elite_level": 14
+}

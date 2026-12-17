@@ -1,0 +1,12 @@
+{
+  "line": "cooking",
+  "result": "mmmo:elda_meal_meat",
+  "kind": "meal",
+  "group": "meat",
+  "count": 1,
+  "exp": 12,
+  "buff": "crit_damage",
+  "nutrition": "protein",
+  "material": "mmmo:venison",
+  "book": true
+}

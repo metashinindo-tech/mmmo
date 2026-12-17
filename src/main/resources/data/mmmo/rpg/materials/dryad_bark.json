@@ -1,0 +1,17 @@
+{
+  "item": "mmmo:dryad_bark",
+  "role": "supplement",
+  "affix": "max_hp",
+  "buff": "hp",
+  "affixes": {
+    "max_hp": 0.408,
+    "hp_regen": 0.255,
+    "agi": -0.255
+  },
+  "level": 10,
+  "stars": 1,
+  "crafts": [
+    "armor"
+  ],
+  "wear": 0.063
+}

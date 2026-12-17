@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 35,
+  "effects": [
+    {
+      "type": "stat",
+      "key": "crit_damage",
+      "value": 0.25
+    }
+  ]
+}

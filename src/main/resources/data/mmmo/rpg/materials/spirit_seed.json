@@ -1,0 +1,18 @@
+{
+  "item": "mmmo:spirit_seed",
+  "role": "catalyst",
+  "mult": 2.0,
+  "quality": 0.1,
+  "pos": "above",
+  "affixes": {
+    "spell_pct": 0.36
+  },
+  "level": 20,
+  "stars": 3,
+  "crafts": [
+    "potion"
+  ],
+  "req": {
+    "int": 12
+  }
+}

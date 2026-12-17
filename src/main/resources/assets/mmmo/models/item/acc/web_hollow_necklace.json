@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mmmo:item/acc/web_hollow_necklace"
+  }
+}

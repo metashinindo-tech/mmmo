@@ -1,0 +1,76 @@
+15 30 23 18 0 -42
+35
+minecraft:polished_andesite
+minecraft:dark_oak_planks
+minecraft:chiseled_stone_bricks
+minecraft:stone_bricks
+minecraft:cracked_stone_bricks
+minecraft:air
+minecraft:quartz_block
+minecraft:red_carpet
+minecraft:dark_oak_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+minecraft:dark_oak_door[facing=north,half=lower,hinge=left,open=false,powered=false]
+minecraft:yellow_candle[candles=2,lit=true,waterlogged=false]
+minecraft:white_candle[candles=4,lit=true,waterlogged=false]
+minecraft:light_blue_stained_glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]
+minecraft:dark_oak_door[facing=north,half=upper,hinge=left,open=false,powered=false]
+minecraft:stone_brick_stairs[facing=east,half=top,shape=straight,waterlogged=false]
+minecraft:stone_brick_stairs[facing=west,half=top,shape=straight,waterlogged=false]
+minecraft:stone_brick_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]
+minecraft:stone_brick_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]
+minecraft:yellow_stained_glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:deepslate_tile_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+minecraft:deepslate_tile_stairs[facing=north,half=top,shape=straight,waterlogged=false]
+minecraft:deepslate_tile_stairs[facing=south,half=top,shape=straight,waterlogged=false]
+minecraft:deepslate_tile_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+minecraft:red_stained_glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]
+minecraft:yellow_stained_glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]
+minecraft:gold_block
+minecraft:chain[axis=y,waterlogged=false]
+minecraft:deepslate_tile_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]
+minecraft:deepslate_tile_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]
+minecraft:deepslate_tiles
+minecraft:cobblestone_wall[east=none,north=none,south=none,up=true,waterlogged=false,west=none]
+minecraft:cobblestone_wall[east=low,north=none,south=none,up=false,waterlogged=false,west=none]
+minecraft:cobblestone_wall[east=low,north=none,south=none,up=true,waterlogged=false,west=low]
+minecraft:cobblestone_wall[east=none,north=none,south=none,up=false,waterlogged=false,west=low]
+0x16 1x13 0x2 1 2x11 1 0x2 1 2x11 1 0x2 1 2x11 1 0x2 1 2x11 1 0x2 1 2x11 1 0x2 1 2x11 1 0x2 1 2x11 1 0x2 1 2x11 1 0x2 1 2x11 1 0x2 1
+2x11 1 0x2 1 2x11 1 0x2 1 2x11 1 0x2 1 2x11 1 0x2 1 2x11 1 0x2 1x13 0x2 1x13 0x2 1x13 0x2 1x13 0x2 1x13 0x2 1x13 0x32 3 4x8 5 4x2 3 0x2 4 6x11 5
+0x2 4 6x3 7x5 6x3 4 0x2 4 6x5 8 6x5 4 0x2 4 6x5 8 6x5 4 0x2 4 6x5 8 6x5 4 0 4x2 9x4 6 8 6 9x4 4x2 0 4 6x5 8 6x5 4 0x2 5
+9x4 6 8 6 9x4 4 0x2 4 6x5 8 6x5 4 0 4x2 9x4 6 8 6 9x4 4x2 0 4 6x5 8 6x5 4 0x2 4 9x4 6 8 6 9x4 5 0x2 4 6x5 8 6x5 4
+0 4x2 6x11 4x2 0 3 4x4 6x3 4x2 5 4 3 0x6 3 6x3 3 0x10 4 6x3 4 0x10 4 6x3 4 0x10 4 6x3 4 0x10 3 6 10 6 3 0x36 3 4x10 5 3 0x2
+4 6x11 4 0x2 4 6x3 11 6 12 6 11 6x3 4 0x2 4 6x11 4 0x2 13 6x11 13 0x2 4 6x11 4 0 4x2 6x11 4x2 0 4 6x11 4 0x2 13 6x11 13 0x2 4 6x11
+4 0 4x2 6x11 4x2 0 5 6x11 4 0x2 13 6x11 13 0x2 4 6x11 4 0 4x2 6x11 4x2 0 3 5 4x3 6x3 4x4 3 0x6 3 6x3 3 0x10 4 6x3 4 0x10 4 6x3 4
+0x10 4 6x3 4 0x10 3 6 14 6 3 0x36 3 4 5 4x9 3 0x2 4 6x11 4 0x2 4 6x11 4 0x2 5 6x11 4 0x2 13 6x11 13 0x2 4 6x11 4 0 4x2 6x11 4x2
+0 4 6x11 5 0x2 13 6x11 13 0x2 4 6x11 4 0 4x2 6x11 4x2 0 4 6x11 4 0x2 13 6x11 13 0x2 4 6x11 4 0 4 5 6x11 4x2 0 3 4x2 5 4 6x3 4x4
+3 0x6 3 6x3 3 0x10 4 6x3 4 0x10 4 6x3 4 0x10 4 6x3 4 0x10 3 6x3 3 0x36 3 4x3 5 4x7 3 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2
+13 6x11 13 0x2 4 6x11 4 0 4 5 6x11 4x2 0 4 6x11 4 0x2 13 6x11 13 0x2 4 6x11 4 0 4x2 6x11 5 4 0 4 6x11 4 0x2 13 6x11 13 0x2 4 6x11
+4 0 4x2 6x11 4x2 0 3 4x4 5 4x6 3 0x6 3 4x3 3 0x10 4 6x3 4 0x10 4 6x3 4 0x10 4 6x3 4 0x10 3 15 4 16 3 0x36 3 4x5 5 4x5 3 0x2
+4 6x11 4 0x2 4 6x11 5 0x2 4 6x11 4 0x2 13 6x11 13 0x2 4 6x11 4 0 17 4 6x11 4 18 0 4 6x11 4 0x2 13 6x11 13 0x2 5 6x11 4 0 17 4
+6x11 4 18 0 4 6x11 4 0x2 13 6x11 13 0x2 4 6x11 5 0 17 4 6x11 4 18 0 3 4x6 5 4x4 3 0x6 3 4x3 3 0x10 4 6x3 4 0x10 4 6x3 4 0x10
+4 6x3 4 0x10 3 4x3 3 0x36 3 4x7 5 4x3 3 0x2 5 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 19 6x11 19 0x2 4 6x11 5 0x2 4 6x11 4 0x2 4 6x11
+4 0x2 19 6x11 19 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 19 6x11 19 0x2 4 6x11 4 0x2 4 6x11 4 0x2 3 4x8 5 4x2 3 0x6 3 4x3 3 0x10
+4 6x3 4 0x10 4 6x3 4 0x10 4 6x3 4 0x10 3 4x3 3 0x36 3 4x9 5 4 3 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 19 6x11 19 0x2 4 6x11
+4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 19 6x11 19 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 19 6x11 19 0x2 4 6x11 4 0x2 4 6x11 4 0x2 3 4x10
+5 3 0x6 3 4x3 3 0x10 4 6x3 4 0x10 4 6x3 4 0x10 4 6x3 4 0x10 3 4x3 3 0x36 3 5 4x10 3 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2
+4 6x11 4 0x2 4 6x5 20 6x5 4 0x2 4 6x11 4 0x2 5 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x5 20 6x5 5 0x2 4 6x11 4 0x2
+4 6x11 4 0x2 4 6x11 4 0x2 3 4 5 4x9 3 0x6 3 4x3 3 0x10 4 2x3 4 0x10 4 2x3 4 0x10 4 2x3 4 0x10 3 4x3 3 0x36 3 4x2 5 4x8 3 0x2
+4 0x11 4 0x2 4 0x11 4 0x2 4 0x11 5 0x2 4 0x11 4 0x2 4 0x11 4 0x2 4 0x11 4 0x2 4 0x11 4 0x2 4 0x11 4 0x2 4 0x11 4 0x2 5 0x11 4 0x2
+4 0x11 4 0x2 4 0x11 4 0x2 4 0x11 4 0x2 4 0x11 5 0x2 3 4x3 5 4x7 3 0x6 3 4x3 3 0x10 4 6x3 4 0x10 4 6x3 4 0x10 4 6x3 4 0x10 3 4x3
+3 0x20 21x15 0 4 22x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2
+4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 23x11 4 0 24x5 3 4x3 3 24x5 0x5 4 6x3 4 0x10 4 6x3
+4 0x10 4 6x3 4 0x10 3 4 25 4 3 0x35 21x15 0 4 22x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11
+4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 23x11 4 0 24x15 0x5 3 4x3 3 0x10 4 6x3 4 0x10
+4 6x3 4 0x10 4 6x3 4 0x10 3 25 26 25 3 0x50 21x15 0 4 22x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2
+4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 23x11 4 0 24x15 0x20 3 4x3 3 0x10 4 6x3 4 0x10 4 6x3 4 0x10 4 6x3
+4 0x10 3 4 25 4 3 0x65 21x15 0 4 22x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11
+4 0x2 4 6x11 4 0x2 4 23x11 4 0 24x15 0x35 3 4x3 3 0x10 4 2x3 4 0x10 4 2x3 4 0x10 4 2x3 4 0x10 3 4x3 3 0x80 21x15 0 4 22x11 4 0x2 4 6x11
+4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 23x11 4 0 24x15 0x50 3 4x3 3 0x10 4 6x3 4 0x10 4 6x3 4 0x10
+4 6x3 4 0x10 3 4x3 3 0x95 21x15 0 4 22x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 23x11 4 0 24x15 0x65 3 4x3 3 0x10
+4 6x3 4 0x10 4 6x3 4 0x10 4 6x3 4 0x10 3 4x3 3 0x110 21x15 0 4 22x11 4 0x2 4 6x11 4 0x2 4 6x11 4 0x2 4 23x11 4 0 24x15 0x80 3 6x3 3 0x10
+6x5 0x10 6x5 0x10 6x5 0x10 3 6x3 3 0x125 21x15 0 4 22x11 4 0x2 4 23x11 4 0 24x15 0x95 3 6x3 3 0x10 6x5 0x10 6x2 27 6x2 0x10 6x5 0x10 3 6x3 3 0x140 21x15 24x15
+0x110 3 4x3 3 0x10 4 6x3 4 0x10 4 6 28 6 4 0x10 4 6x3 4 0x10 3 4x3 3 0x280 3 4x3 3 0x10 4 6x3 4 0x10 4 6x3 4 0x10 4 6x3 4 0x10 3
+4x3 3 0x280 3 4x3 3 0x10 4 6x3 4 0x10 4 6x3 4 0x10 4 6x3 4 0x10 3 4x3 3 0x264 29 21x5 30 0x8 29 31x5 30 0x8 29 31x5 30 0x8 29 31x5 30 0x8 29
+31x5 30 0x8 29 31x5 30 0x8 29 24x5 30 0x264 29 21x3 30 0x10 29 31x3 30 0x10 29 31x3 30 0x10 29 31x3 30 0x10 29 24x3 30 0x296 29 21 30 0x12 29 31 30 0x12 29
+24 30 0x328 30 0x1034 32 0x343 33 34 35 0x343 32 0x52

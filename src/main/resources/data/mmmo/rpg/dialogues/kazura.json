@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.kazura.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kazura.idle.c0",
+          "do": [
+            "shop:noct_general__noctia"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kazura.idle.c1"
+        }
+      ]
+    }
+  }
+}

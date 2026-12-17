@@ -1,0 +1,17 @@
+{
+  "motion": "biped/skill/shadow_step",
+  "effect": "trick",
+  "mana": 20,
+  "cooldown": 480,
+  "scale": 1.0,
+  "radius": 5,
+  "angle": 360,
+  "knockback": 0.4,
+  "color": 9079440,
+  "duration": 60,
+  "status": {
+    "effect": "mmmo:stun",
+    "ticks": 20
+  },
+  "spell": "smoke_bomb"
+}

@@ -1,0 +1,23 @@
+{
+  "cap": 4,
+  "entries": [
+    {
+      "mob": "mmmo:salt_scorpion",
+      "weight": 3,
+      "level_min": 26,
+      "level_max": 28,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:fire_vulture",
+      "weight": 2,
+      "level_min": 26,
+      "level_max": 28,
+      "group_min": 1,
+      "group_max": 2
+    }
+  ],
+  "elite": "mmmo:great_salt_scorpion",
+  "elite_level": 29
+}

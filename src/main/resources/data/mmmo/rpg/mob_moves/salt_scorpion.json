@@ -1,0 +1,12 @@
+{
+  "bite": {
+    "windup": 10,
+    "active": 3,
+    "recover": 10
+  },
+  "sting": {
+    "windup": 14,
+    "active": 4,
+    "recover": 14
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "behavior": "jitter",
+  "display_data": {
+    "entity": "tide:gilded_minnow",
+    "x": -0.1,
+    "y": 0.06
+  },
+  "fish": "tide:gilded_minnow",
+  "journal_profile": {
+    "description": "journal.description.tide.gilded_minnow",
+    "group": "underground",
+    "location": "journal.info.location.underground",
+    "rarity": "rare"
+  },
+  "shiny_data": {
+    "sprite": "tide:item/gilded_minnow_shiny"
+  },
+  "size": {
+    "record_high_cm": 28.0,
+    "typical_high_cm": 15.0,
+    "typical_low_cm": 8.0
+  },
+  "speed": 1.1,
+  "strength": 0.7,
+  "parent": "tide:gilded_minnow",
+  "show_in_journal": false,
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:calm_wastes"
+      ]
+    }
+  ],
+  "selection_weight": 30.0
+}

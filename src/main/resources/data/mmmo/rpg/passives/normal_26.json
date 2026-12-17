@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 21,
+  "effects": [
+    {
+      "type": "guard",
+      "key": "after_dodge",
+      "value": 0.15
+    }
+  ]
+}

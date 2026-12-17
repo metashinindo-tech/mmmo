@@ -1,0 +1,41 @@
+{
+  "items": [
+    {
+      "item": "handson_fishing:rod",
+      "level": 35,
+      "target": "diamond"
+    },
+    {
+      "item": "handson_fishing:golden_reel",
+      "level": 35
+    },
+    {
+      "item": "tide:diamond_line",
+      "level": 35
+    },
+    {
+      "item": "tide:amethyst_bobber",
+      "level": 35
+    },
+    {
+      "item": "tide:pearl_bobber",
+      "level": 35
+    },
+    {
+      "item": "handson_fishing:golden_spoon",
+      "level": 35
+    },
+    {
+      "item": "tide:incandescent_bait",
+      "level": 35
+    },
+    {
+      "item": "mmmo:ice_float",
+      "level": 35
+    },
+    {
+      "item": "mmmo:lord_bait_glacie",
+      "level": 35
+    }
+  ]
+}

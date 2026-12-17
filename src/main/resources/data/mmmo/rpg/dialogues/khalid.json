@@ -1,0 +1,90 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_ready:calm_call"
+      ],
+      "node": "calm_call_done"
+    },
+    {
+      "when": [
+        "quest_ready:false_coins"
+      ],
+      "node": "false_coins_done"
+    },
+    {
+      "when": [
+        "quest_active:false_coins"
+      ],
+      "node": "false_coins_wait"
+    },
+    {
+      "when": [
+        "quest_can:false_coins"
+      ],
+      "node": "false_coins_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "calm_call_done": {
+      "text": "dialogue.mmmo.khalid.calm_call_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.khalid.calm_call_done.c0",
+          "do": [
+            "complete:calm_call"
+          ],
+          "next": "calm_call_thanks"
+        }
+      ]
+    },
+    "calm_call_thanks": {
+      "text": "dialogue.mmmo.khalid.calm_call_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.khalid.calm_call_thanks.c0",
+          "next": "false_coins_brief"
+        }
+      ]
+    },
+    "false_coins_done": {
+      "text": "dialogue.mmmo.khalid.false_coins_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.khalid.false_coins_done.c0",
+          "do": [
+            "complete:false_coins"
+          ],
+          "next": "false_coins_thanks"
+        }
+      ]
+    },
+    "false_coins_thanks": {
+      "text": "dialogue.mmmo.khalid.false_coins_thanks"
+    },
+    "false_coins_wait": {
+      "text": "dialogue.mmmo.khalid.false_coins_wait"
+    },
+    "false_coins_brief": {
+      "text": "dialogue.mmmo.khalid.false_coins_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.khalid.false_coins_brief.c0",
+          "do": [
+            "accept:false_coins"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.khalid.false_coins_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.khalid.idle"
+    }
+  }
+}

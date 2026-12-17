@@ -1,0 +1,15 @@
+{
+  "item": "mmmo:coin_mold",
+  "role": "catalyst",
+  "mult": 1.2,
+  "quality": 0.25,
+  "pos": "touching",
+  "affixes": {
+    "loot_bonus": 0.3
+  },
+  "level": 26,
+  "stars": 2,
+  "crafts": [
+    "accessory"
+  ]
+}

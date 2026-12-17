@@ -1,0 +1,19 @@
+{
+  "level": 10,
+  "requires": [
+    "elda_call"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:moss_wolf",
+      "count": 6,
+      "x": -1225,
+      "z": -900,
+      "radius": 60
+    }
+  ],
+  "exp_ratio": 0.035,
+  "turn_in": "yunis",
+  "chapter": -1
+}

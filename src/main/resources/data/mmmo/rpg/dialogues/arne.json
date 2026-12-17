@@ -1,0 +1,71 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:recipe_findel"
+      ],
+      "node": "recipe_findel_wait"
+    },
+    {
+      "when": [
+        "quest_can:recipe_findel"
+      ],
+      "node": "recipe_findel_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "recipe_findel_wait": {
+      "text": "dialogue.mmmo.arne.recipe_findel_wait"
+    },
+    "recipe_findel_brief": {
+      "text": "dialogue.mmmo.arne.recipe_findel_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.arne.recipe_findel_brief.c0",
+          "do": [
+            "accept:recipe_findel"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.arne.recipe_findel_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.arne.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.arne.idle.c0",
+          "do": [
+            "shop:findel_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.arne.idle.c1",
+          "do": [
+            "shop:findel_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.arne.idle.c2",
+          "do": [
+            "shop:findel_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.arne.idle.c4",
+          "do": [
+            "shop:glacie_general__findel"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.arne.idle.c5"
+        }
+      ]
+    }
+  }
+}

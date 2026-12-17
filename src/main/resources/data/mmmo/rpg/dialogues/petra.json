@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.petra.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.petra.idle.c0",
+          "do": [
+            "shop:quarry_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.petra.idle.c1",
+          "do": [
+            "shop:quarry_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.petra.idle.c2",
+          "do": [
+            "shop:quarry_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.petra.idle.c4",
+          "do": [
+            "shop:general__quarry"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.petra.idle.c5"
+        }
+      ]
+    }
+  }
+}

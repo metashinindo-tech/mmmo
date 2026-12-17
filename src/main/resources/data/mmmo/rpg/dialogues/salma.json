@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.salma.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.salma.idle.c0",
+          "do": [
+            "shop:calmard_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.salma.idle.c1"
+        }
+      ]
+    }
+  }
+}

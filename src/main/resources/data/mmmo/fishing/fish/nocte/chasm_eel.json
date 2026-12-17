@@ -1,0 +1,49 @@
+{
+  "behavior": "linear",
+  "display_data": {
+    "entity": "tide:chasm_eel",
+    "shape": "2x1",
+    "x": -0.05
+  },
+  "fish": "tide:chasm_eel",
+  "journal_profile": {
+    "alt_sprite": "tide:textures/item/chasm_eel_full.png",
+    "alt_sprite_size": 32,
+    "description": "journal.description.tide.chasm_eel",
+    "group": "underground",
+    "location": "journal.info.location.underground",
+    "rarity": "very_rare"
+  },
+  "size": {
+    "record_high_cm": 300.0,
+    "typical_high_cm": 180.0,
+    "typical_low_cm": 120.0
+  },
+  "speed": 1.5,
+  "strength": 0.85,
+  "parent": "tide:chasm_eel",
+  "show_in_journal": false,
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:nocte_marsh"
+      ]
+    },
+    {
+      "type": "tide:luck",
+      "min": 2
+    }
+  ],
+  "selection_weight": 8.0
+}

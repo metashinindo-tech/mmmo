@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 15,
+  "effects": [
+    {
+      "type": "special",
+      "key": "meal_time",
+      "value": 0.25
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.bjorn.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.bjorn.idle.c0",
+          "do": [
+            "shop:glacion_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.bjorn.idle.c1"
+        }
+      ]
+    }
+  }
+}

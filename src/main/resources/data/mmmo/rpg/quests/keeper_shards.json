@@ -1,0 +1,19 @@
+{
+  "level": 37,
+  "requires": [
+    "three_keys"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:seal_key_shard",
+      "count": 3,
+      "x": 1400,
+      "z": -3650,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.045,
+  "turn_in": "eira",
+  "chapter": -1
+}

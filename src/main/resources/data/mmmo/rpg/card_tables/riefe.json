@@ -1,0 +1,31 @@
+{
+  "skin": "tobin",
+  "bet": 50,
+  "skill": 0.3,
+  "deck": [
+    {
+      "suit": "spade",
+      "rank": 14
+    },
+    {
+      "suit": "heart",
+      "rank": 3
+    },
+    {
+      "suit": "club",
+      "rank": 5
+    },
+    {
+      "suit": "diamond",
+      "rank": 9
+    },
+    {
+      "suit": "heart",
+      "rank": 11
+    },
+    {
+      "suit": "club",
+      "rank": 13
+    }
+  ]
+}

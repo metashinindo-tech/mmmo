@@ -1,0 +1,27 @@
+{
+  "level": 36,
+  "requires": [
+    "glacie_call"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:ape_ice",
+      "count": 2,
+      "x": 1300,
+      "z": -3800,
+      "radius": 55
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:mountain_meat",
+      "count": 3,
+      "x": 1300,
+      "z": -3800,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.04,
+  "turn_in": "toke",
+  "chapter": -1
+}

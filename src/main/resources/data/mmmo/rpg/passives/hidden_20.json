@@ -1,0 +1,18 @@
+{
+  "tier": "hidden",
+  "level": 1,
+  "effects": [
+    {
+      "type": "hit",
+      "key": "elite",
+      "value": 0.15
+    },
+    {
+      "type": "hit",
+      "key": "boss",
+      "value": 0.05
+    }
+  ],
+  "counter": "kill_elite",
+  "need": 200
+}

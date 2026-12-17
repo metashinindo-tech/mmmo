@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/staff_cast",
+  "effect": "spell",
+  "mana": 15,
+  "cooldown": 60,
+  "spell": "irons_spellbooks:firebolt",
+  "spell_level": 8,
+  "status": {
+    "effect": "mmmo:burn",
+    "ticks": 60
+  }
+}

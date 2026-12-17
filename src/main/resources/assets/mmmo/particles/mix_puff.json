@@ -1,0 +1,32 @@
+{
+  "textures": [
+    "mmmo:mix_puff_phys_0",
+    "mmmo:mix_puff_phys_1",
+    "mmmo:mix_puff_phys_2",
+    "mmmo:mix_puff_phys_3",
+    "mmmo:mix_puff_fire_0",
+    "mmmo:mix_puff_fire_1",
+    "mmmo:mix_puff_fire_2",
+    "mmmo:mix_puff_fire_3",
+    "mmmo:mix_puff_ice_0",
+    "mmmo:mix_puff_ice_1",
+    "mmmo:mix_puff_ice_2",
+    "mmmo:mix_puff_ice_3",
+    "mmmo:mix_puff_thunder_0",
+    "mmmo:mix_puff_thunder_1",
+    "mmmo:mix_puff_thunder_2",
+    "mmmo:mix_puff_thunder_3",
+    "mmmo:mix_puff_wind_0",
+    "mmmo:mix_puff_wind_1",
+    "mmmo:mix_puff_wind_2",
+    "mmmo:mix_puff_wind_3",
+    "mmmo:mix_puff_dark_0",
+    "mmmo:mix_puff_dark_1",
+    "mmmo:mix_puff_dark_2",
+    "mmmo:mix_puff_dark_3",
+    "mmmo:mix_puff_holy_0",
+    "mmmo:mix_puff_holy_1",
+    "mmmo:mix_puff_holy_2",
+    "mmmo:mix_puff_holy_3"
+  ]
+}

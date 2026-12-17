@@ -1,0 +1,38 @@
+{
+  "style": "重撃",
+  "weights": {
+    "pound": 1.6,
+    "leap": 1.4,
+    "swipe": 1.2,
+    "hurl": 0.9
+  },
+  "combos": [
+    {
+      "from": "swipe",
+      "to": "pound",
+      "chance": 0.4,
+      "at": 3
+    },
+    {
+      "from": "leap",
+      "to": "swipe",
+      "chance": 0.4,
+      "at": 4
+    }
+  ],
+  "holds": {
+    "pound": {
+      "chance": 0.45,
+      "min": 8,
+      "max": 16
+    },
+    "leap": {
+      "chance": 0.3,
+      "min": 8,
+      "max": 12
+    }
+  },
+  "windup": 1.1,
+  "recover": 1.3,
+  "area": 1.1
+}

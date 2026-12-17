@@ -1,0 +1,40 @@
+{
+  "style": "搦め手",
+  "weights": {
+    "grasp": 1.4,
+    "blink": 1.4,
+    "pull": 1.4,
+    "wisps": 1.3,
+    "claw": 1.0
+  },
+  "combos": [
+    {
+      "from": "blink",
+      "to": "claw",
+      "chance": 0.5,
+      "at": 1
+    },
+    {
+      "from": "claw",
+      "to": "sweep",
+      "chance": 0.45,
+      "at": 2
+    },
+    {
+      "from": "grasp",
+      "to": "slam",
+      "chance": 0.3,
+      "at": 3
+    }
+  ],
+  "holds": {
+    "slam": {
+      "chance": 0.4,
+      "min": 8,
+      "max": 16
+    }
+  },
+  "windup": 0.9,
+  "recover": 1.0,
+  "area": 1.0
+}

@@ -1,0 +1,59 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_done:runaway_horse"
+      ],
+      "node": "stable"
+    },
+    {
+      "when": [
+        "quest_active:runaway_horse"
+      ],
+      "node": "horse_wait"
+    },
+    {
+      "when": [],
+      "node": "horse_brief"
+    }
+  ],
+  "nodes": {
+    "horse_brief": {
+      "text": "dialogue.mmmo.tobin.horse_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tobin.horse_brief.c0",
+          "do": [
+            "accept:runaway_horse"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tobin.horse_brief.c1"
+        }
+      ]
+    },
+    "horse_wait": {
+      "text": "dialogue.mmmo.tobin.horse_wait"
+    },
+    "stable": {
+      "text": "dialogue.mmmo.tobin.stable",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tobin.stable.c0",
+          "do": [
+            "shop:town_stable"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tobin.stable.c1",
+          "do": [
+            "mount_fuse"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tobin.stable.c2"
+        }
+      ]
+    }
+  }
+}

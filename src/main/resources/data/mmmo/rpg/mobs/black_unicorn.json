@@ -1,0 +1,9 @@
+{
+  "role": "elite",
+  "level": 20,
+  "tier": "heavy",
+  "hp_scale": 1.1,
+  "atk_scale": 1.1,
+  "speed": 0.32,
+  "resist": {}
+}

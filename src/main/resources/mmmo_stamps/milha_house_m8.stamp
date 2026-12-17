@@ -1,0 +1,31 @@
+7 7 6 14 3 -23
+24
+minecraft:sandstone
+minecraft:acacia_planks
+minecraft:smooth_sandstone
+minecraft:calcite
+minecraft:ladder[facing=east,waterlogged=false]
+minecraft:air
+minecraft:bookshelf
+handcrafted:spruce_couch[color=green,facing=east,shape=single,waterlogged=false]
+handcrafted:spruce_table[color=none,shape=single,waterlogged=false]
+minecraft:jungle_door[facing=east,half=lower,hinge=left,open=false,powered=false]
+handcrafted:spruce_side_table[color=none,facing=east,waterlogged=false]
+handcrafted:spruce_chair[color=red,facing=north,waterlogged=false]
+minecraft:red_carpet
+minecraft:packed_mud
+handcrafted:spruce_shelf[facing=west,shape=single,type=1]
+minecraft:brown_stained_glass
+handcrafted:wood_cup[facing=north,pieces=2,waterlogged=false]
+minecraft:jungle_door[facing=east,half=upper,hinge=left,open=false,powered=false]
+minecraft:blue_glazed_terracotta[facing=north]
+minecraft:light_blue_glazed_terracotta[facing=north]
+minecraft:chiseled_sandstone
+minecraft:spruce_slab[type=bottom,waterlogged=false]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:mud_bricks
+0 1x4 0x2 1 2x4 1 0 1 2x4 1 0 1 2x4 1 0 1 2x4 1 0x2 1x4 0x3 3x2 4 3 0x2 4 5 6x2 7 3 0 3 8 9 6x2 10 0 4 11 12
+13 7 14 0 4 6x3 15 3 0x2 4 3x3 0x3 16 3x2 16 0x2 16 5 6x3 16 0 3 6 17 6x2 18 0 3 6x4 3 0 16 6x4 16 0x2 16 3x2 16 0x3 19
+20 19 20 0x2 19 5 6x3 20 0 20 6x4 21 22 19 6x2 23 6 20 0 20 6x4 19 0x2 20 19 20 19 0x3 24x4 0x2 24 5 3x3 24 0 24 3x4 24 0 24
+3x4 24 0 24 3x4 24 0x2 24x4 0x3 3x4 0x2 3 6 0x3 3 0 3 0x4 3 0 3 0x4 3 0 3 0x4 3 0x2 3x4 0x4 1 0 1 0x9 1 0x4 1 0x8 1 0x4
+1 0x3 1 0 1 0x2

@@ -1,0 +1,10 @@
+{
+  "line": "smith",
+  "result": "mmmo:calm_dagger",
+  "kind": "gear",
+  "group": "metal",
+  "count": 2,
+  "exp": 16,
+  "material": "mmmo:sunsteel_ore",
+  "book": true
+}

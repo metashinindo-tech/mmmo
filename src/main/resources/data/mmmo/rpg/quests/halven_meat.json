@@ -1,0 +1,19 @@
+{
+  "level": 5,
+  "requires": [
+    "wolf_fangs"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:game_meat",
+      "count": 4,
+      "x": 250,
+      "z": -60,
+      "radius": 70
+    }
+  ],
+  "exp_ratio": 0.035,
+  "turn_in": "nell",
+  "chapter": -1
+}

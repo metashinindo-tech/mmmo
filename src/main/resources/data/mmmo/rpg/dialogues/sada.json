@@ -1,0 +1,352 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_ready:black_coins"
+      ],
+      "node": "black_coins_done"
+    },
+    {
+      "when": [
+        "quest_can:ferry_lanterns"
+      ],
+      "node": "ferry_lanterns_brief"
+    },
+    {
+      "when": [
+        "quest_active:black_coins"
+      ],
+      "node": "clue_black_coins"
+    },
+    {
+      "when": [
+        "quest_ready:black_coins"
+      ],
+      "node": "clue_black_coins"
+    },
+    {
+      "when": [
+        "quest_active:ferry_lanterns"
+      ],
+      "node": "ferry_lanterns_wait"
+    },
+    {
+      "when": [
+        "quest_active:minamo_relic_3"
+      ],
+      "node": "minamo_relic_3_wait"
+    },
+    {
+      "when": [
+        "quest_active:namori_name_2"
+      ],
+      "node": "namori_name_2_wait"
+    },
+    {
+      "when": [
+        "quest_active:ferry_splinters"
+      ],
+      "node": "ferry_splinters_wait"
+    },
+    {
+      "when": [
+        "quest_active:drowned_ferrymen"
+      ],
+      "node": "drowned_ferrymen_wait"
+    },
+    {
+      "when": [
+        "quest_done:minamo_relic_2",
+        "quest_can:minamo_relic_3"
+      ],
+      "node": "minamo_relic_2_after"
+    },
+    {
+      "when": [
+        "quest_done:namori_name_1",
+        "quest_can:namori_name_2"
+      ],
+      "node": "namori_name_1_after"
+    },
+    {
+      "when": [
+        "quest_done:namori_name_1",
+        "quest_none:namori_name_2"
+      ],
+      "node": "namori_name_1_after_plain"
+    },
+    {
+      "when": [
+        "quest_done:minamo_relic_2",
+        "quest_none:minamo_relic_3"
+      ],
+      "node": "minamo_relic_2_after_plain"
+    },
+    {
+      "when": [
+        "quest_can:minamo_relic_3"
+      ],
+      "node": "minamo_relic_3_brief"
+    },
+    {
+      "when": [
+        "quest_can:namori_name_2"
+      ],
+      "node": "namori_name_2_brief"
+    },
+    {
+      "when": [
+        "quest_can:ferry_splinters"
+      ],
+      "node": "ferry_splinters_brief"
+    },
+    {
+      "when": [
+        "quest_can:drowned_ferrymen"
+      ],
+      "node": "drowned_ferrymen_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "black_coins_done": {
+      "text": "dialogue.mmmo.sada.black_coins_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sada.black_coins_done.c0",
+          "do": [
+            "complete:black_coins"
+          ],
+          "next": "black_coins_thanks"
+        }
+      ]
+    },
+    "black_coins_thanks": {
+      "text": "dialogue.mmmo.sada.black_coins_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sada.black_coins_thanks.c0",
+          "next": "ferry_lanterns_brief"
+        }
+      ]
+    },
+    "ferry_lanterns_brief": {
+      "text": "dialogue.mmmo.sada.ferry_lanterns_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sada.ferry_lanterns_brief.c0",
+          "do": [
+            "accept:ferry_lanterns"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.sada.ferry_lanterns_brief.c1"
+        }
+      ]
+    },
+    "clue_black_coins": {
+      "text": "dialogue.mmmo.sada.clue_black_coins"
+    },
+    "ferry_lanterns_wait": {
+      "text": "dialogue.mmmo.sada.ferry_lanterns_wait"
+    },
+    "minamo_relic_3_wait": {
+      "text": "dialogue.mmmo.sada.minamo_relic_3_wait"
+    },
+    "namori_name_2_wait": {
+      "text": "dialogue.mmmo.sada.namori_name_2_wait"
+    },
+    "ferry_splinters_wait": {
+      "text": "dialogue.mmmo.sada.ferry_splinters_wait"
+    },
+    "drowned_ferrymen_wait": {
+      "text": "dialogue.mmmo.sada.drowned_ferrymen_wait"
+    },
+    "minamo_relic_2_after": {
+      "text": "dialogue.mmmo.sada.minamo_relic_2_after",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sada.minamo_relic_2_after.c0",
+          "next": "minamo_relic_3_brief"
+        },
+        {
+          "text": "dialogue.mmmo.sada.minamo_relic_2_after.c1",
+          "when": [
+            "quest_can:namori_name_2"
+          ],
+          "next": "namori_name_2_brief"
+        },
+        {
+          "text": "dialogue.mmmo.sada.minamo_relic_2_after.c2",
+          "when": [
+            "quest_can:ferry_splinters"
+          ],
+          "next": "ferry_splinters_brief"
+        },
+        {
+          "text": "dialogue.mmmo.sada.minamo_relic_2_after.c3",
+          "when": [
+            "quest_can:drowned_ferrymen"
+          ],
+          "next": "drowned_ferrymen_brief"
+        },
+        {
+          "text": "dialogue.mmmo.sada.minamo_relic_2_after.c4"
+        }
+      ]
+    },
+    "minamo_relic_2_after_plain": {
+      "text": "dialogue.mmmo.sada.minamo_relic_2_after_plain",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sada.minamo_relic_2_after_plain.c0",
+          "when": [
+            "quest_can:namori_name_2"
+          ],
+          "next": "namori_name_2_brief"
+        },
+        {
+          "text": "dialogue.mmmo.sada.minamo_relic_2_after_plain.c1",
+          "when": [
+            "quest_can:ferry_splinters"
+          ],
+          "next": "ferry_splinters_brief"
+        },
+        {
+          "text": "dialogue.mmmo.sada.minamo_relic_2_after_plain.c2",
+          "when": [
+            "quest_can:drowned_ferrymen"
+          ],
+          "next": "drowned_ferrymen_brief"
+        },
+        {
+          "text": "dialogue.mmmo.sada.minamo_relic_2_after_plain.c3"
+        }
+      ]
+    },
+    "namori_name_1_after": {
+      "text": "dialogue.mmmo.sada.namori_name_1_after",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sada.namori_name_1_after.c0",
+          "next": "namori_name_2_brief"
+        },
+        {
+          "text": "dialogue.mmmo.sada.namori_name_1_after.c1",
+          "when": [
+            "quest_can:minamo_relic_3"
+          ],
+          "next": "minamo_relic_3_brief"
+        },
+        {
+          "text": "dialogue.mmmo.sada.namori_name_1_after.c2",
+          "when": [
+            "quest_can:ferry_splinters"
+          ],
+          "next": "ferry_splinters_brief"
+        },
+        {
+          "text": "dialogue.mmmo.sada.namori_name_1_after.c3",
+          "when": [
+            "quest_can:drowned_ferrymen"
+          ],
+          "next": "drowned_ferrymen_brief"
+        },
+        {
+          "text": "dialogue.mmmo.sada.namori_name_1_after.c4"
+        }
+      ]
+    },
+    "namori_name_1_after_plain": {
+      "text": "dialogue.mmmo.sada.namori_name_1_after_plain",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sada.namori_name_1_after_plain.c0",
+          "when": [
+            "quest_can:minamo_relic_3"
+          ],
+          "next": "minamo_relic_3_brief"
+        },
+        {
+          "text": "dialogue.mmmo.sada.namori_name_1_after_plain.c1",
+          "when": [
+            "quest_can:ferry_splinters"
+          ],
+          "next": "ferry_splinters_brief"
+        },
+        {
+          "text": "dialogue.mmmo.sada.namori_name_1_after_plain.c2",
+          "when": [
+            "quest_can:drowned_ferrymen"
+          ],
+          "next": "drowned_ferrymen_brief"
+        },
+        {
+          "text": "dialogue.mmmo.sada.namori_name_1_after_plain.c3"
+        }
+      ]
+    },
+    "minamo_relic_3_brief": {
+      "text": "dialogue.mmmo.sada.minamo_relic_3_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sada.minamo_relic_3_brief.c0",
+          "do": [
+            "accept:minamo_relic_3"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.sada.minamo_relic_3_brief.c1"
+        }
+      ]
+    },
+    "namori_name_2_brief": {
+      "text": "dialogue.mmmo.sada.namori_name_2_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sada.namori_name_2_brief.c0",
+          "do": [
+            "accept:namori_name_2"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.sada.namori_name_2_brief.c1"
+        }
+      ]
+    },
+    "ferry_splinters_brief": {
+      "text": "dialogue.mmmo.sada.ferry_splinters_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sada.ferry_splinters_brief.c0",
+          "do": [
+            "accept:ferry_splinters"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.sada.ferry_splinters_brief.c1"
+        }
+      ]
+    },
+    "drowned_ferrymen_brief": {
+      "text": "dialogue.mmmo.sada.drowned_ferrymen_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sada.drowned_ferrymen_brief.c0",
+          "do": [
+            "accept:drowned_ferrymen"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.sada.drowned_ferrymen_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.sada.idle"
+    }
+  }
+}

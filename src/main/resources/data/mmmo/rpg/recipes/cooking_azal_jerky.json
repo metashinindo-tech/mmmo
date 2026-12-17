@@ -1,0 +1,11 @@
+{
+  "line": "cooking",
+  "result": "mmmo:azal_jerky",
+  "kind": "meal",
+  "group": "meat",
+  "count": 1,
+  "exp": 12,
+  "buff": "speed",
+  "unlock": "recipe_azal",
+  "nutrition": "protein"
+}

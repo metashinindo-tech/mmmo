@@ -1,0 +1,13 @@
+{
+  "tier": "hidden",
+  "level": 1,
+  "effects": [
+    {
+      "type": "hit",
+      "key": "status",
+      "value": 0.18
+    }
+  ],
+  "counter": "kill_status",
+  "need": 500
+}

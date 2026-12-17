@@ -1,0 +1,39 @@
+15 11 7 8 0 25
+29
+minecraft:smooth_sandstone
+minecraft:polished_granite
+minecraft:calcite
+minecraft:packed_mud
+minecraft:barrel[facing=up,open=false]
+minecraft:air
+minecraft:coal_block
+minecraft:raw_iron_block
+minecraft:crafting_table
+handcrafted:spruce_shelf[facing=north,shape=single,type=1]
+minecraft:smithing_table
+minecraft:blast_furnace[facing=west,lit=true]
+minecraft:anvil[facing=north]
+minecraft:smoker[facing=west,lit=true]
+minecraft:grindstone[face=floor,facing=west]
+minecraft:water_cauldron[level=3]
+minecraft:brown_stained_glass
+minecraft:lightning_rod[facing=up,powered=false,waterlogged=false]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:mud_bricks
+minecraft:chain[axis=y,waterlogged=false]
+minecraft:blue_glazed_terracotta[facing=north]
+minecraft:light_blue_glazed_terracotta[facing=north]
+minecraft:white_wool
+minecraft:chiseled_red_sandstone
+minecraft:dark_oak_fence[east=true,north=false,south=false,waterlogged=false,west=false]
+minecraft:dark_oak_fence[east=true,north=false,south=false,waterlogged=false,west=true]
+minecraft:cobblestone
+minecraft:cobblestone_wall[east=none,north=none,south=none,up=true,waterlogged=false,west=none]
+0x3 1x11 0x3 1 2x11 1 0x2 1 2x11 1 0x2 1 2x11 1 0x2 1 2x11 1 0x2 1 2x11 1 0x3 1x11 0x4 3 1x5 3x2 1 4x2 0x3 1 5 6 7 8 9 6 5 10
+11 6 12 3 0x2 6x11 12 3 0x2 6x9 13 6 14 1 0x2 6x11 15 4 0x2 3 5 6x7 5 6 16 4 0x3 1x3 3 1x2 4 1 3x3 0x4 3 17 1x3 17 3 1
+3 17 3 0x3 1 6x6 18 6x4 1 0x2 6x12 17 0x2 6x12 1 0x2 6x12 1 0x2 1 6x11 3 0x3 3 17 3x2 1 17 3 1x2 17 1 0x4 1x5 3x2 1x4 0x3 3 6x11 3
+0x2 6x12 1 0x2 6x2 19 6x3 19 6x3 19 6 1 0x2 6x12 1 0x2 3 6x11 1 13 0x2 3 1x2 3x3 1x2 4 3 1 0x4 20x11 0x3 20 6x11 20 0x2 6x12 20 0x2 6x2 21
+6x3 21 6x3 21 6 20 0x2 6x12 20 0x2 20 6x11 20 21 0x2 20x11 0x4 22 23 22 23 22 23 22 23 22 23 22 0x3 22 6x11 22 0 24 25 6x11 23 0 24 25
+6 21 6x3 21 6x3 21 6 22 0 24 25 6x11 23 0x2 22 6x11 22 26 27 0 22 23 22 23 22 23 22 23 22 23 22 0x4 20x11 0x3 20 4x11 20 0x2 20 4x11
+20 0x2 20 4x11 20 0x2 20 4x11 20 0x2 20 4x11 20 0x3 20x11 0x4 3x11 0x3 3 0x11 3 0x2 3 0x11 28 0x2 3 0x11 3 0x2 3 0x11 3 0x2 3 0x11 3 0x3 3x11 0x5
+3 0 3 0 3 0 3 0 3 0x19 3 0x11 28 0x17 3 0x11 3 0x19 3 0 3 0 3 0 3 0 3 0x46 28 0x104 29 0x60

@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 12,
+  "effects": [
+    {
+      "type": "guard",
+      "key": "always",
+      "value": 0.03
+    }
+  ]
+}

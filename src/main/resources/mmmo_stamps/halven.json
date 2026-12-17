@@ -1,0 +1,766 @@
+{
+ "version": 1,
+ "ground": "halven_ground",
+ "buildings": [
+  {
+   "id": "nw1",
+   "stamp": "halven_nw1",
+   "kind": "house",
+   "box": [
+    -40,
+    -16,
+    -30,
+    -8
+   ],
+   "top": 15,
+   "facing": "south",
+   "doors": [
+    [
+     -35,
+     -8,
+     -35,
+     -7
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -34,
+     -15,
+     -31,
+     -9,
+     1
+    ],
+    [
+     "living",
+     -39,
+     -15,
+     -36,
+     -9,
+     1
+    ],
+    [
+     "bedroom",
+     -34,
+     -15,
+     -31,
+     -9,
+     5
+    ],
+    [
+     "study",
+     -39,
+     -15,
+     -36,
+     -9,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "nw2",
+   "stamp": "halven_nw2",
+   "kind": "house",
+   "box": [
+    -26,
+    -16,
+    -16,
+    -8
+   ],
+   "top": 15,
+   "facing": "south",
+   "doors": [
+    [
+     -21,
+     -8,
+     -21,
+     -7
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -20,
+     -15,
+     -17,
+     -9,
+     1
+    ],
+    [
+     "living",
+     -25,
+     -15,
+     -22,
+     -9,
+     1
+    ],
+    [
+     "bedroom",
+     -20,
+     -15,
+     -17,
+     -9,
+     5
+    ],
+    [
+     "study",
+     -25,
+     -15,
+     -22,
+     -9,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "nw3",
+   "stamp": "halven_nw3",
+   "kind": "house",
+   "box": [
+    -14,
+    -32,
+    -6,
+    -23
+   ],
+   "top": 15,
+   "facing": "east",
+   "doors": [
+    [
+     -6,
+     -27,
+     -5,
+     -27
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -13,
+     -31,
+     -7,
+     -28,
+     1
+    ],
+    [
+     "living",
+     -13,
+     -26,
+     -7,
+     -24,
+     1
+    ],
+    [
+     "bedroom",
+     -13,
+     -31,
+     -7,
+     -28,
+     5
+    ],
+    [
+     "study",
+     -13,
+     -26,
+     -7,
+     -24,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "nw4",
+   "stamp": "halven_nw4",
+   "kind": "house",
+   "box": [
+    -14,
+    -46,
+    -6,
+    -37
+   ],
+   "top": 11,
+   "facing": "east",
+   "doors": [
+    [
+     -6,
+     -41,
+     -5,
+     -41
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -13,
+     -45,
+     -7,
+     -42,
+     1
+    ],
+    [
+     "living",
+     -13,
+     -40,
+     -7,
+     -38,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4
+  },
+  {
+   "id": "ne1",
+   "stamp": "halven_ne1",
+   "kind": "house",
+   "box": [
+    6,
+    -22,
+    14,
+    -13
+   ],
+   "top": 15,
+   "facing": "west",
+   "doors": [
+    [
+     6,
+     -18,
+     5,
+     -18
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     7,
+     -17,
+     13,
+     -14,
+     1
+    ],
+    [
+     "living",
+     7,
+     -21,
+     13,
+     -19,
+     1
+    ],
+    [
+     "bedroom",
+     7,
+     -17,
+     13,
+     -14,
+     5
+    ],
+    [
+     "study",
+     7,
+     -21,
+     13,
+     -19,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "ne2",
+   "stamp": "halven_ne2",
+   "kind": "house",
+   "box": [
+    6,
+    -40,
+    14,
+    -31
+   ],
+   "top": 15,
+   "facing": "west",
+   "doors": [
+    [
+     6,
+     -36,
+     5,
+     -36
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     7,
+     -35,
+     13,
+     -32,
+     1
+    ],
+    [
+     "living",
+     7,
+     -39,
+     13,
+     -37,
+     1
+    ],
+    [
+     "bedroom",
+     7,
+     -35,
+     13,
+     -32,
+     5
+    ],
+    [
+     "study",
+     7,
+     -39,
+     13,
+     -37,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "mill",
+   "stamp": "halven_mill",
+   "kind": "facility",
+   "box": [
+    30,
+    -16,
+    41,
+    -7
+   ],
+   "top": 15,
+   "facing": "south",
+   "doors": [
+    [
+     35,
+     -7,
+     35,
+     -6
+    ]
+   ],
+   "spots": {
+    "greer": [
+     35,
+     1,
+     -12,
+     0.0
+    ]
+   },
+   "rooms": [
+    [
+     "bedroom",
+     36,
+     -15,
+     40,
+     -8,
+     5
+    ],
+    [
+     "living",
+     31,
+     -15,
+     34,
+     -8,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "e1",
+   "stamp": "halven_e1",
+   "kind": "house",
+   "box": [
+    44,
+    -15,
+    53,
+    -7
+   ],
+   "top": 11,
+   "facing": "south",
+   "doors": [
+    [
+     48,
+     -7,
+     48,
+     -6
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     49,
+     -14,
+     52,
+     -8,
+     1
+    ],
+    [
+     "living",
+     45,
+     -14,
+     47,
+     -8,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4
+  },
+  {
+   "id": "smithy",
+   "stamp": "halven_smithy",
+   "kind": "facility",
+   "box": [
+    30,
+    6,
+    48,
+    16
+   ],
+   "top": 14,
+   "facing": "north",
+   "doors": [
+    [
+     35,
+     6,
+     35,
+     5
+    ]
+   ],
+   "spots": {
+    "tam": [
+     45,
+     1,
+     11,
+     180.0
+    ]
+   },
+   "rooms": [
+    [
+     "smith",
+     41,
+     6,
+     48,
+     16,
+     1
+    ],
+    [
+     "bedroom",
+     31,
+     7,
+     34,
+     15,
+     5
+    ],
+    [
+     "living",
+     36,
+     7,
+     39,
+     15,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "sw1",
+   "stamp": "halven_sw1",
+   "kind": "house",
+   "box": [
+    -41,
+    6,
+    -32,
+    14
+   ],
+   "top": 15,
+   "facing": "north",
+   "doors": [
+    [
+     -36,
+     6,
+     -36,
+     5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -40,
+     7,
+     -37,
+     13,
+     1
+    ],
+    [
+     "living",
+     -35,
+     7,
+     -33,
+     13,
+     1
+    ],
+    [
+     "bedroom",
+     -40,
+     7,
+     -37,
+     13,
+     5
+    ],
+    [
+     "study",
+     -35,
+     7,
+     -33,
+     13,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "farm",
+   "stamp": "halven_farm",
+   "kind": "facility",
+   "box": [
+    -29,
+    6,
+    -15,
+    16
+   ],
+   "top": 16,
+   "facing": "north",
+   "doors": [
+    [
+     -22,
+     6,
+     -22,
+     5
+    ]
+   ],
+   "spots": {
+    "bruno": [
+     -24,
+     1,
+     8,
+     180.0
+    ]
+   },
+   "rooms": [
+    [
+     "kitchen",
+     -28,
+     7,
+     -23,
+     15,
+     1
+    ],
+    [
+     "living",
+     -21,
+     7,
+     -16,
+     15,
+     1
+    ],
+    [
+     "bedroom",
+     -28,
+     7,
+     -23,
+     15,
+     5
+    ],
+    [
+     "study",
+     -21,
+     7,
+     -16,
+     15,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "barn",
+   "stamp": "halven_barn",
+   "kind": "facility",
+   "box": [
+    -26,
+    22,
+    -8,
+    36
+   ],
+   "top": 16,
+   "facing": "east",
+   "doors": [
+    [
+     -8,
+     29,
+     -7,
+     29
+    ]
+   ],
+   "spots": {
+    "nell": [
+     -10,
+     1,
+     28,
+     -90.0
+    ]
+   },
+   "rooms": [
+    [
+     "barn",
+     -25,
+     23,
+     -9,
+     35,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 7
+  },
+  {
+   "id": "sw2",
+   "stamp": "halven_sw2",
+   "kind": "house",
+   "box": [
+    -14,
+    40,
+    -6,
+    49
+   ],
+   "top": 15,
+   "facing": "east",
+   "doors": [
+    [
+     -6,
+     45,
+     -5,
+     45
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -13,
+     41,
+     -7,
+     44,
+     1
+    ],
+    [
+     "living",
+     -13,
+     46,
+     -7,
+     48,
+     1
+    ],
+    [
+     "bedroom",
+     -13,
+     41,
+     -7,
+     44,
+     5
+    ],
+    [
+     "study",
+     -13,
+     46,
+     -7,
+     48,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "se1",
+   "stamp": "halven_se1",
+   "kind": "house",
+   "box": [
+    6,
+    6,
+    15,
+    14
+   ],
+   "top": 15,
+   "facing": "north",
+   "doors": [
+    [
+     11,
+     6,
+     11,
+     5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     7,
+     7,
+     10,
+     13,
+     1
+    ],
+    [
+     "living",
+     12,
+     7,
+     14,
+     13,
+     1
+    ],
+    [
+     "bedroom",
+     7,
+     7,
+     10,
+     13,
+     5
+    ],
+    [
+     "study",
+     12,
+     7,
+     14,
+     13,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  }
+ ]
+}

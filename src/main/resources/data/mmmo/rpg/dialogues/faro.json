@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.faro.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.faro.idle.c0",
+          "do": [
+            "shop:elda_general__silvara"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.faro.idle.c1"
+        }
+      ]
+    }
+  }
+}

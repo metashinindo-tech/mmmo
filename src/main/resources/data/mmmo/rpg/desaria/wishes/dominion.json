@@ -1,0 +1,35 @@
+{
+  "growth": {
+    "status_duration": 0.003,
+    "status_damage": 0.002
+  },
+  "records": {
+    "skill": 2,
+    "hit.bow": 0.2
+  },
+  "stats": {
+    "int": 0.8,
+    "str": 0.5
+  },
+  "titles": [
+    "dominion_0",
+    "dominion_1",
+    "dominion_2",
+    "dominion_3",
+    "dominion_4",
+    "dominion_5"
+  ],
+  "motifs": [
+    "dominion_0",
+    "dominion_1",
+    "dominion_2",
+    "dominion_3",
+    "dominion_4",
+    "dominion_5"
+  ],
+  "ultimate": "field",
+  "hidden": [
+    "skill:400",
+    "kill:1500"
+  ]
+}

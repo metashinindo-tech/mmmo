@@ -1,0 +1,46 @@
+{
+  "display_data": {
+    "entity": "tide:mirage_catfish",
+    "x": -0.05
+  },
+  "fish": "tide:mirage_catfish",
+  "journal_profile": {
+    "description": "journal.description.tide.mirage_catfish",
+    "group": "freshwater",
+    "location": "journal.info.location.desert",
+    "rarity": "rare"
+  },
+  "selection_quality": 0.5,
+  "size": {
+    "record_high_cm": 155.0,
+    "typical_high_cm": 75.0,
+    "typical_low_cm": 40.0
+  },
+  "speed": 1.4,
+  "strength": 0.45,
+  "parent": "tide:mirage_catfish",
+  "show_in_journal": false,
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:calm_wastes"
+      ]
+    },
+    {
+      "type": "tide:luck",
+      "min": 1
+    }
+  ],
+  "selection_weight": 8.0
+}

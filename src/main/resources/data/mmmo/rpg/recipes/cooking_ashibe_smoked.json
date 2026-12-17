@@ -1,0 +1,11 @@
+{
+  "line": "cooking",
+  "result": "mmmo:ashibe_smoked",
+  "kind": "meal",
+  "group": "fish",
+  "count": 2,
+  "exp": 10,
+  "buff": "evasion",
+  "unlock": "recipe_ashibe",
+  "nutrition": "protein"
+}

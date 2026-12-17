@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.fenna.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.fenna.idle.c0",
+          "do": [
+            "market"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.fenna.idle.c1"
+        }
+      ]
+    }
+  }
+}

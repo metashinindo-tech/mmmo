@@ -1,0 +1,11 @@
+{
+  "line": "cooking",
+  "result": "mmmo:canopia_glaze",
+  "kind": "meal",
+  "group": "meat",
+  "count": 2,
+  "exp": 10,
+  "buff": "crit_damage",
+  "unlock": "recipe_canopia",
+  "nutrition": "protein"
+}

@@ -1,0 +1,19 @@
+{
+  "level": 21,
+  "requires": [
+    "calm_dune_patrol"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:sand_swimmer",
+      "count": 5,
+      "x": -700,
+      "z": -2875,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.035,
+  "turn_in": "laila",
+  "chapter": -1
+}

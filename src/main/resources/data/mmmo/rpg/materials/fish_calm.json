@@ -1,0 +1,8 @@
+{
+  "item": "#mmmo:fish_calm",
+  "role": "main",
+  "group": "fish",
+  "level_min": 20,
+  "level_max": 30,
+  "icon": "tide:catfish"
+}

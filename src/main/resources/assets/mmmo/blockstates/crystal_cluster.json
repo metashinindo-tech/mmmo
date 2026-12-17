@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "depleted=false": {
+      "model": "mmmo:block/crystal_cluster"
+    },
+    "depleted=true": {
+      "model": "mmmo:block/crystal_cluster_depleted"
+    }
+  }
+}

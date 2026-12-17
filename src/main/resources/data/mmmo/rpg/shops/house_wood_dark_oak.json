@@ -1,0 +1,67 @@
+{
+  "items": [
+    {
+      "item": "handcrafted:dark_oak_chair",
+      "level": 2
+    },
+    {
+      "item": "handcrafted:dark_oak_table",
+      "level": 2
+    },
+    {
+      "item": "handcrafted:dark_oak_side_table",
+      "level": 2
+    },
+    {
+      "item": "handcrafted:dark_oak_bench",
+      "level": 2
+    },
+    {
+      "item": "handcrafted:dark_oak_dining_bench",
+      "level": 2
+    },
+    {
+      "item": "handcrafted:dark_oak_couch",
+      "level": 4
+    },
+    {
+      "item": "handcrafted:dark_oak_desk",
+      "level": 3
+    },
+    {
+      "item": "handcrafted:dark_oak_drawer",
+      "level": 3
+    },
+    {
+      "item": "handcrafted:dark_oak_nightstand",
+      "level": 2
+    },
+    {
+      "item": "handcrafted:dark_oak_cupboard",
+      "level": 3
+    },
+    {
+      "item": "handcrafted:dark_oak_shelf",
+      "level": 2
+    },
+    {
+      "item": "handcrafted:dark_oak_counter",
+      "level": 3
+    },
+    {
+      "item": "handcrafted:dark_oak_fancy_bed",
+      "level": 5
+    },
+    {
+      "item": "handcrafted:dark_oak_pillar_trim",
+      "level": 1
+    },
+    {
+      "item": "handcrafted:dark_oak_corner_trim",
+      "level": 1
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

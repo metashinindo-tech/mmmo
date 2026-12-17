@@ -1,0 +1,16 @@
+{
+  "item": "mmmo:lich_phylactery",
+  "role": "catalyst",
+  "mult": 1.8,
+  "quality": 0.15,
+  "pos": "not_touching",
+  "affixes": {
+    "mana_steal": 0.3
+  },
+  "level": 42,
+  "stars": 2,
+  "crafts": [
+    "accessory",
+    "potion"
+  ]
+}

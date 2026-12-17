@@ -1,0 +1,41 @@
+{
+  "display_data": {
+    "entity": "tide:walleye",
+    "x": -0.05
+  },
+  "fish": "tide:walleye",
+  "journal_profile": {
+    "description": "journal.description.tide.walleye",
+    "group": "freshwater",
+    "location": "journal.info.location.freshwater",
+    "rarity": "uncommon"
+  },
+  "size": {
+    "record_high_cm": 105.0,
+    "typical_high_cm": 75.0,
+    "typical_low_cm": 35.0
+  },
+  "speed": 1.1,
+  "strength": 0.45,
+  "parent": "tide:walleye",
+  "show_in_journal": false,
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:elda_forest"
+      ]
+    }
+  ],
+  "selection_weight": 30.0
+}

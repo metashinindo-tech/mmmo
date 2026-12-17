@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.fumi.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.fumi.idle.c0",
+          "do": [
+            "town:bestiary:noct"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.fumi.idle.c1"
+        }
+      ]
+    }
+  }
+}

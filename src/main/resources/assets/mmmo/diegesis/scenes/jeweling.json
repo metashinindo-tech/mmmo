@@ -1,0 +1,193 @@
+{
+ "$comment": "tools/gen_diegesis_jewel.py が書く。手で直さない",
+ "camera": {
+  "position": [
+   8,
+   28,
+   -2.5
+  ],
+  "target": [
+   8,
+   9.5,
+   8.2
+  ],
+  "fov": 44
+ },
+ "idle_visible": false,
+ "work_plane": 10.05,
+ "interface": {
+  "inventory_panel": false,
+  "hover_outline": true
+ },
+ "nodes": [
+  {
+   "id": "base",
+   "pos": [
+    8,
+    0,
+    8
+   ],
+   "visual": {
+    "model": "mmmo:diegesis/forge/base"
+   },
+   "pickable": false
+  },
+  {
+   "id": "turntable",
+   "pos": [
+    8.0,
+    8.0,
+    6.8
+   ],
+   "visual": {
+    "model": "mmmo:diegesis/jewel/turntable"
+   },
+   "pickable": false
+  },
+  {
+   "id": "grinder",
+   "pos": [
+    8.0,
+    8.0,
+    10.8
+   ],
+   "visual": {
+    "model": "mmmo:diegesis/jewel/grinder"
+   },
+   "pickable": false
+  },
+  {
+   "id": "wheel",
+   "pos": [
+    8.0,
+    10.700000000000001,
+    11.145
+   ],
+   "visual": {
+    "model": "mmmo:diegesis/jewel/wheel",
+    "anchor": [
+     8,
+     3.2,
+     8
+    ]
+   },
+   "collider": {
+    "from": [
+     -3.2,
+     -3.2,
+     -0.6
+    ],
+    "to": [
+     3.2,
+     3.2,
+     0.6
+    ]
+   },
+   "tooltip": "mmmo.jewel3d.wheel"
+  },
+  {
+   "id": "gem",
+   "pos": [
+    8.0,
+    10.05,
+    6.8
+   ],
+   "collider": {
+    "from": [
+     -4.2,
+     0,
+     -4.2
+    ],
+    "to": [
+     4.2,
+     1.6,
+     4.2
+    ]
+   }
+  },
+  {
+   "id": "marks",
+   "pos": [
+    8.0,
+    10.05,
+    6.8
+   ],
+   "pickable": false
+  },
+  {
+   "id": "knob_left",
+   "pos": [
+    14.0,
+    8.0,
+    3.0
+   ],
+   "visual": {
+    "model": "mmmo:diegesis/jewel/knob"
+   },
+   "collider": {
+    "from": [
+     -1.2,
+     0,
+     -1.2
+    ],
+    "to": [
+     1.2,
+     2.6,
+     1.2
+    ]
+   },
+   "tooltip": "mmmo.jewel3d.knob_left"
+  },
+  {
+   "id": "knob_right",
+   "pos": [
+    2.0,
+    8.0,
+    3.0
+   ],
+   "visual": {
+    "model": "mmmo:diegesis/jewel/knob"
+   },
+   "collider": {
+    "from": [
+     -1.2,
+     0,
+     -1.2
+    ],
+    "to": [
+     1.2,
+     2.6,
+     1.2
+    ]
+   },
+   "tooltip": "mmmo.jewel3d.knob_right"
+  },
+  {
+   "id": "cloth",
+   "pos": [
+    13.2,
+    8.0,
+    11.5
+   ],
+   "visual": {
+    "model": "mmmo:diegesis/jewel/cloth"
+   },
+   "pickable": false
+  },
+  {
+   "id": "lamp",
+   "pos": [
+    8.0,
+    16.05,
+    4.8
+   ],
+   "pickable": false,
+   "light": {
+    "level": 10,
+    "radius": 14,
+    "color": "#40FFFFFF",
+    "flicker": 0
+   }
+  }
+ ]
+}

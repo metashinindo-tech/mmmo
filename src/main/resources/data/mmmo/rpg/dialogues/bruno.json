@@ -1,0 +1,63 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_ready:ranch_trouble"
+      ],
+      "node": "ranch_trouble_done"
+    },
+    {
+      "when": [
+        "quest_active:halven_bison"
+      ],
+      "node": "halven_bison_wait"
+    },
+    {
+      "when": [
+        "quest_can:halven_bison"
+      ],
+      "node": "halven_bison_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "ranch_trouble_done": {
+      "text": "dialogue.mmmo.bruno.ranch_trouble_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.bruno.ranch_trouble_done.c0",
+          "do": [
+            "complete:ranch_trouble"
+          ],
+          "next": "ranch_trouble_thanks"
+        }
+      ]
+    },
+    "ranch_trouble_thanks": {
+      "text": "dialogue.mmmo.bruno.ranch_trouble_thanks"
+    },
+    "halven_bison_wait": {
+      "text": "dialogue.mmmo.bruno.halven_bison_wait"
+    },
+    "halven_bison_brief": {
+      "text": "dialogue.mmmo.bruno.halven_bison_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.bruno.halven_bison_brief.c0",
+          "do": [
+            "accept:halven_bison"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.bruno.halven_bison_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.bruno.idle"
+    }
+  }
+}

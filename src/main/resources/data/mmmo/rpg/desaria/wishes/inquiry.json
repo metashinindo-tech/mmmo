@@ -1,0 +1,35 @@
+{
+  "growth": {
+    "spell": 0.003,
+    "mana_regen": 0.005
+  },
+  "records": {
+    "hit.staff": 0.3,
+    "skill": 1.5
+  },
+  "stats": {
+    "int": 1.0,
+    "dex": 0.4
+  },
+  "titles": [
+    "inquiry_0",
+    "inquiry_1",
+    "inquiry_2",
+    "inquiry_3",
+    "inquiry_4",
+    "inquiry_5"
+  ],
+  "motifs": [
+    "inquiry_0",
+    "inquiry_1",
+    "inquiry_2",
+    "inquiry_3",
+    "inquiry_4",
+    "inquiry_5"
+  ],
+  "ultimate": "field",
+  "hidden": [
+    "skill:400",
+    "ultimate:15"
+  ]
+}

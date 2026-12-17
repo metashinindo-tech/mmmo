@@ -1,0 +1,157 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_ready:ruin_gate"
+      ],
+      "node": "ruin_gate_done"
+    },
+    {
+      "when": [
+        "quest_ready:shrine_depths"
+      ],
+      "node": "shrine_depths_done"
+    },
+    {
+      "when": [
+        "quest_active:shrine_depths"
+      ],
+      "node": "shrine_depths_wait"
+    },
+    {
+      "when": [
+        "quest_active:recipe_selka"
+      ],
+      "node": "recipe_selka_wait"
+    },
+    {
+      "when": [
+        "quest_active:calm_vessel_shards"
+      ],
+      "node": "calm_vessel_shards_wait"
+    },
+    {
+      "when": [
+        "quest_can:shrine_depths"
+      ],
+      "node": "shrine_depths_brief"
+    },
+    {
+      "when": [
+        "quest_can:recipe_selka"
+      ],
+      "node": "recipe_selka_brief"
+    },
+    {
+      "when": [
+        "quest_can:calm_vessel_shards"
+      ],
+      "node": "calm_vessel_shards_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "ruin_gate_done": {
+      "text": "dialogue.mmmo.orhan.ruin_gate_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.orhan.ruin_gate_done.c0",
+          "do": [
+            "complete:ruin_gate"
+          ],
+          "next": "ruin_gate_thanks"
+        }
+      ]
+    },
+    "ruin_gate_thanks": {
+      "text": "dialogue.mmmo.orhan.ruin_gate_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.orhan.ruin_gate_thanks.c0",
+          "next": "shrine_depths_brief",
+          "when": [
+            "quest_can:shrine_depths"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.orhan.ruin_gate_thanks.c1",
+          "when": [
+            "quest_locked:shrine_depths"
+          ]
+        }
+      ]
+    },
+    "shrine_depths_done": {
+      "text": "dialogue.mmmo.orhan.shrine_depths_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.orhan.shrine_depths_done.c0",
+          "do": [
+            "complete:shrine_depths"
+          ],
+          "next": "shrine_depths_thanks"
+        }
+      ]
+    },
+    "shrine_depths_thanks": {
+      "text": "dialogue.mmmo.orhan.shrine_depths_thanks"
+    },
+    "shrine_depths_wait": {
+      "text": "dialogue.mmmo.orhan.shrine_depths_wait"
+    },
+    "recipe_selka_wait": {
+      "text": "dialogue.mmmo.orhan.recipe_selka_wait"
+    },
+    "calm_vessel_shards_wait": {
+      "text": "dialogue.mmmo.orhan.calm_vessel_shards_wait"
+    },
+    "shrine_depths_brief": {
+      "text": "dialogue.mmmo.orhan.shrine_depths_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.orhan.shrine_depths_brief.c0",
+          "do": [
+            "accept:shrine_depths"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.orhan.shrine_depths_brief.c1"
+        }
+      ]
+    },
+    "recipe_selka_brief": {
+      "text": "dialogue.mmmo.orhan.recipe_selka_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.orhan.recipe_selka_brief.c0",
+          "do": [
+            "accept:recipe_selka"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.orhan.recipe_selka_brief.c1"
+        }
+      ]
+    },
+    "calm_vessel_shards_brief": {
+      "text": "dialogue.mmmo.orhan.calm_vessel_shards_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.orhan.calm_vessel_shards_brief.c0",
+          "do": [
+            "accept:calm_vessel_shards"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.orhan.calm_vessel_shards_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.orhan.idle"
+    }
+  }
+}

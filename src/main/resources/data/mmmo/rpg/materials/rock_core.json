@@ -1,0 +1,17 @@
+{
+  "item": "mmmo:rock_core",
+  "role": "supplement",
+  "affix": "def",
+  "buff": "reduction",
+  "affixes": {
+    "def": 0.408,
+    "max_hp": 0.255,
+    "walk_speed": -0.255
+  },
+  "level": 3,
+  "stars": 1,
+  "crafts": [
+    "armor"
+  ],
+  "wear": 0.063
+}

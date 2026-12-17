@@ -1,0 +1,70 @@
+{
+  "requests": [
+    {
+      "type": "deliver",
+      "target": "tide:catfish",
+      "count_min": 3,
+      "count_max": 6,
+      "level": 21,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "tide:gilded_minnow",
+      "count_min": 3,
+      "count_max": 6,
+      "level": 22,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "tide:iron_tetra",
+      "count_min": 3,
+      "count_max": 6,
+      "level": 23,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "tide:dripstone_darter",
+      "count_min": 3,
+      "count_max": 6,
+      "level": 24,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "tide:deep_grouper",
+      "count_min": 3,
+      "count_max": 6,
+      "level": 25,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "tide:mirage_catfish",
+      "count_min": 1,
+      "count_max": 2,
+      "level": 27,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "tide:sand_tiger_shark",
+      "count_min": 1,
+      "count_max": 2,
+      "level": 28,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:lord_glass_spring",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 30,
+      "rank": 0
+    }
+  ],
+  "exchange": [],
+  "home": ""
+}

@@ -1,0 +1,17 @@
+{
+  "sweep": {
+    "windup": 14,
+    "active": 5,
+    "recover": 14
+  },
+  "anchor": {
+    "windup": 24,
+    "active": 12,
+    "recover": 20
+  },
+  "whirl": {
+    "windup": 22,
+    "active": 8,
+    "recover": 20
+  }
+}

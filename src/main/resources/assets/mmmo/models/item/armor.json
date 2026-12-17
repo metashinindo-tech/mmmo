@@ -1,0 +1,1069 @@
+{
+ "loader": "mmmo:lazy_obj",
+ "model": "mmmo:models/item/gear/bb_armor/armor_plate.obj",
+ "flip_v": false,
+ "automatic_culling": false,
+ "shade_quads": true,
+ "gui_light": "front",
+ "textures": {
+  "gear": "mmmo:item/gear/base_arm",
+  "particle": "mmmo:item/gear/base_arm"
+ },
+ "display": {
+  "gui": {
+   "rotation": [
+    20,
+    155,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    0.8,
+    0.8,
+    0.8
+   ]
+  },
+  "ground": {
+   "translation": [
+    0,
+    2,
+    0
+   ],
+   "scale": [
+    0.4,
+    0.4,
+    0.4
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "scale": [
+    0.8,
+    0.8,
+    0.8
+   ]
+  },
+  "thirdperson_righthand": {
+   "rotation": [
+    75,
+    225,
+    0
+   ],
+   "translation": [
+    0,
+    2.5,
+    0
+   ],
+   "scale": [
+    0.4,
+    0.4,
+    0.4
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    75,
+    225,
+    0
+   ],
+   "translation": [
+    0,
+    2.5,
+    0
+   ],
+   "scale": [
+    0.4,
+    0.4,
+    0.4
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    225,
+    0
+   ],
+   "scale": [
+    0.4,
+    0.4,
+    0.4
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    0,
+    225,
+    0
+   ],
+   "scale": [
+    0.4,
+    0.4,
+    0.4
+   ]
+  },
+  "head": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "scale": [
+    0.8,
+    0.8,
+    0.8
+   ]
+  }
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "mmmo:look": 0.001
+   },
+   "model": "mmmo:item/gear/craft_riefe_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.002
+   },
+   "model": "mmmo:item/gear/craft_elda_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.003
+   },
+   "model": "mmmo:item/gear/craft_calm_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.004
+   },
+   "model": "mmmo:item/gear/craft_glacie_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.005
+   },
+   "model": "mmmo:item/gear/craft_nocte_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.006
+   },
+   "model": "mmmo:item/gear/amethyst_geode_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.007
+   },
+   "model": "mmmo:item/gear/bandit_fort_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.008
+   },
+   "model": "mmmo:item/gear/bandit_hideout_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.009
+   },
+   "model": "mmmo:item/gear/bergholm_mine_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.01
+   },
+   "model": "mmmo:item/gear/bone_cave_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.011
+   },
+   "model": "mmmo:item/gear/calm_border_dunes_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.012
+   },
+   "model": "mmmo:item/gear/calm_caravan_track_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.013
+   },
+   "model": "mmmo:item/gear/calm_dig_outskirts_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.014
+   },
+   "model": "mmmo:item/gear/calm_east_sands_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.015
+   },
+   "model": "mmmo:item/gear/calm_grain_road_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.016
+   },
+   "model": "mmmo:item/gear/calm_hufra_pans_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.017
+   },
+   "model": "mmmo:item/gear/calm_nomad_dunes_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.018
+   },
+   "model": "mmmo:item/gear/calm_red_mesa_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.019
+   },
+   "model": "mmmo:item/gear/calm_salt_flats_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.02
+   },
+   "model": "mmmo:item/gear/calm_sunken_court_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.021
+   },
+   "model": "mmmo:item/gear/calm_wadi_bed_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.022
+   },
+   "model": "mmmo:item/gear/calm_windward_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.023
+   },
+   "model": "mmmo:item/gear/catacomb_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.024
+   },
+   "model": "mmmo:item/gear/coffin_vault_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.025
+   },
+   "model": "mmmo:item/gear/coin_pool_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.026
+   },
+   "model": "mmmo:item/gear/crevasse_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.027
+   },
+   "model": "mmmo:item/gear/dead_city_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.028
+   },
+   "model": "mmmo:item/gear/drip_cavern_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.029
+   },
+   "model": "mmmo:item/gear/elda_blossom_bank_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.03
+   },
+   "model": "mmmo:item/gear/elda_cap_wilds_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.031
+   },
+   "model": "mmmo:item/gear/elda_divide_foot_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.032
+   },
+   "model": "mmmo:item/gear/elda_east_heights_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.033
+   },
+   "model": "mmmo:item/gear/elda_fen_lights_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.034
+   },
+   "model": "mmmo:item/gear/elda_hollow_wood_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.035
+   },
+   "model": "mmmo:item/gear/elda_mossy_trail_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.036
+   },
+   "model": "mmmo:item/gear/elda_rootdeep_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.037
+   },
+   "model": "mmmo:item/gear/elda_spore_hollow_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.038
+   },
+   "model": "mmmo:item/gear/elda_webwood_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.039
+   },
+   "model": "mmmo:item/gear/elda_west_glade_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.04
+   },
+   "model": "mmmo:item/gear/elda_wild_caps_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.041
+   },
+   "model": "mmmo:item/gear/ember_cave_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.042
+   },
+   "model": "mmmo:item/gear/falls_cave_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.043
+   },
+   "model": "mmmo:item/gear/firefly_cave_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.044
+   },
+   "model": "mmmo:item/gear/flooded_mine_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.045
+   },
+   "model": "mmmo:item/gear/frost_geode_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.046
+   },
+   "model": "mmmo:item/gear/frozen_lake_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.047
+   },
+   "model": "mmmo:item/gear/frozen_mine_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.048
+   },
+   "model": "mmmo:item/gear/glacie_bergholm_slopes_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.049
+   },
+   "model": "mmmo:item/gear/glacie_frost_plateau_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.05
+   },
+   "model": "mmmo:item/gear/glacie_glacion_east_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.051
+   },
+   "model": "mmmo:item/gear/glacie_isholt_fields_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.052
+   },
+   "model": "mmmo:item/gear/glacie_lake_hills_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.053
+   },
+   "model": "mmmo:item/gear/glacie_north_cols_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.054
+   },
+   "model": "mmmo:item/gear/glacie_north_plateau_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.055
+   },
+   "model": "mmmo:item/gear/glacie_pass_fields_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.056
+   },
+   "model": "mmmo:item/gear/glacie_south_ridge_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.057
+   },
+   "model": "mmmo:item/gear/glacie_tarun_flats_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.058
+   },
+   "model": "mmmo:item/gear/glacie_valme_moor_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.059
+   },
+   "model": "mmmo:item/gear/glacie_west_ridge_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.06
+   },
+   "model": "mmmo:item/gear/glass_cave_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.061
+   },
+   "model": "mmmo:item/gear/glow_grotto_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.062
+   },
+   "model": "mmmo:item/gear/gold_mine_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.063
+   },
+   "model": "mmmo:item/gear/hot_spring_cave_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.064
+   },
+   "model": "mmmo:item/gear/hunter_hideout_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.065
+   },
+   "model": "mmmo:item/gear/ice_fortress_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.066
+   },
+   "model": "mmmo:item/gear/ice_tomb_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.067
+   },
+   "model": "mmmo:item/gear/icicle_grotto_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.068
+   },
+   "model": "mmmo:item/gear/leopard_den_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.069
+   },
+   "model": "mmmo:item/gear/magma_rift_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.07
+   },
+   "model": "mmmo:item/gear/moss_lake_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.071
+   },
+   "model": "mmmo:item/gear/mud_roots_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.072
+   },
+   "model": "mmmo:item/gear/noct_boat_graves_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.073
+   },
+   "model": "mmmo:item/gear/noct_coffin_marsh_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.074
+   },
+   "model": "mmmo:item/gear/noct_grave_flats_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.075
+   },
+   "model": "mmmo:item/gear/noct_peat_moor_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.076
+   },
+   "model": "mmmo:item/gear/noct_puppet_wood_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.077
+   },
+   "model": "mmmo:item/gear/noct_reed_flats_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.078
+   },
+   "model": "mmmo:item/gear/noct_toad_pond_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.079
+   },
+   "model": "mmmo:item/gear/noct_weed_shallows_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.08
+   },
+   "model": "mmmo:item/gear/old_mine_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.081
+   },
+   "model": "mmmo:item/gear/ossuary_cave_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.082
+   },
+   "model": "mmmo:item/gear/overgrown_temple_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.083
+   },
+   "model": "mmmo:item/gear/peat_pit_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.084
+   },
+   "model": "mmmo:item/gear/puppet_manor_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.085
+   },
+   "model": "mmmo:item/gear/qanat_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.086
+   },
+   "model": "mmmo:item/gear/root_hollow_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.087
+   },
+   "model": "mmmo:item/gear/root_shaft_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.088
+   },
+   "model": "mmmo:item/gear/salt_grotto_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.089
+   },
+   "model": "mmmo:item/gear/sand_tomb_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.09
+   },
+   "model": "mmmo:item/gear/scorpion_nest_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.091
+   },
+   "model": "mmmo:item/gear/seal_shrine_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.092
+   },
+   "model": "mmmo:item/gear/sludge_pool_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.093
+   },
+   "model": "mmmo:item/gear/spirit_grotto_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.094
+   },
+   "model": "mmmo:item/gear/sunken_chapel_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.095
+   },
+   "model": "mmmo:item/gear/web_hollow_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.096
+   },
+   "model": "mmmo:item/gear/wish_shrine_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.097
+   },
+   "model": "mmmo:item/gear/wolf_den_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.098
+   },
+   "model": "mmmo:item/gear/raid_crater_dragon_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.099
+   },
+   "model": "mmmo:item/gear/raid_star_ram_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.1
+   },
+   "model": "mmmo:item/gear/raid_mask_owl_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.101
+   },
+   "model": "mmmo:item/gear/raid_vessel_colossus_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.102
+   },
+   "model": "mmmo:item/gear/raid_frost_wyvern_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.103
+   },
+   "model": "mmmo:item/gear/raid_grudge_whale_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.104
+   },
+   "model": "mmmo:item/gear/sample_ember_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.105
+   },
+   "model": "mmmo:item/gear/sample_saint_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.106
+   },
+   "model": "mmmo:item/gear/sample_amethyst_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.107
+   },
+   "model": "mmmo:item/gear/sample_dealer_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.108
+   },
+   "model": "mmmo:item/gear/sample_monarch_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.109
+   },
+   "model": "mmmo:item/gear/sample_masque_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.11
+   },
+   "model": "mmmo:item/gear/sample_dice_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.111
+   },
+   "model": "mmmo:item/gear/sample_jester_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.112
+   },
+   "model": "mmmo:item/gear/sample_gale_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.113
+   },
+   "model": "mmmo:item/gear/sample_root_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.114
+   },
+   "model": "mmmo:item/gear/sample_gladiator_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.115
+   },
+   "model": "mmmo:item/gear/sample_champion_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.116
+   },
+   "model": "mmmo:item/gear/sample_verdigris_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.117
+   },
+   "model": "mmmo:item/gear/sample_koi_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.118
+   },
+   "model": "mmmo:item/gear/sample_bones_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.119
+   },
+   "model": "mmmo:item/gear/sample_elder_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.12
+   },
+   "model": "mmmo:item/gear/sample_warden_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.121
+   },
+   "model": "mmmo:item/gear/sample_hat_cavalier_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.122
+   },
+   "model": "mmmo:item/gear/sample_hat_witch_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.123
+   },
+   "model": "mmmo:item/gear/sample_hat_top_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.124
+   },
+   "model": "mmmo:item/gear/sample_hat_crown_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.125
+   },
+   "model": "mmmo:item/gear/sample_cloak_hooded_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.126
+   },
+   "model": "mmmo:item/gear/sample_cloak_half_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.127
+   },
+   "model": "mmmo:item/gear/sample_cloak_casino_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.128
+   },
+   "model": "mmmo:item/gear/sample_hat_tricorne_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.129
+   },
+   "model": "mmmo:item/gear/sample_hat_beret_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.13
+   },
+   "model": "mmmo:item/gear/sample_hat_fox_mask_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.131
+   },
+   "model": "mmmo:item/gear/sample_hat_horns_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.132
+   },
+   "model": "mmmo:item/gear/sample_hat_halo_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.133
+   },
+   "model": "mmmo:item/gear/sample_cloak_raven_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.134
+   },
+   "model": "mmmo:item/gear/sample_cloak_royal_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.135
+   },
+   "model": "mmmo:item/gear/sample_cloak_scarf_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.136
+   },
+   "model": "mmmo:item/gear/sample_cloak_star_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.137
+   },
+   "model": "mmmo:item/gear/sample_hat_laurel_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.138
+   },
+   "model": "mmmo:item/gear/sample_cloak_lion_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.139
+   },
+   "model": "mmmo:item/gear/sample_wing_mech_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.14
+   },
+   "model": "mmmo:item/gear/sample_wing_dragon_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.141
+   },
+   "model": "mmmo:item/gear/sample_wing_angel_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.142
+   },
+   "model": "mmmo:item/gear/sample_back_pack_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.143
+   },
+   "model": "mmmo:item/gear/sample_back_quiver_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.144
+   },
+   "model": "mmmo:item/gear/sample_tail_fox_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.145
+   },
+   "model": "mmmo:item/gear/sample_tail_dragon_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.146
+   },
+   "model": "mmmo:item/gear/sample_pants_sailor_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.147
+   },
+   "model": "mmmo:item/gear/sample_pants_hakama_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.148
+   },
+   "model": "mmmo:item/gear/sample_pants_jester_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.149
+   },
+   "model": "mmmo:item/gear/sample_pants_loin_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.15
+   },
+   "model": "mmmo:item/gear/sample_shoes_curl_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.151
+   },
+   "model": "mmmo:item/gear/sample_shoes_geta_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.152
+   },
+   "model": "mmmo:item/gear/sample_shoes_beast_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.153
+   },
+   "model": "mmmo:item/gear/sample_hat_fox_ears_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.154
+   },
+   "model": "mmmo:item/gear/sample_hat_cat_ears_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.155
+   },
+   "model": "mmmo:item/gear/sample_hat_pirate_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.156
+   },
+   "model": "mmmo:item/gear/sample_hat_mage_armor"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.157
+   },
+   "model": "mmmo:item/gear/sample_hat_kasa_armor"
+  }
+ ]
+}

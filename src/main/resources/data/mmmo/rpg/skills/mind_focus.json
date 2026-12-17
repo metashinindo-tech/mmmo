@@ -1,0 +1,13 @@
+{
+  "motion": "biped/skill/desaria_cast",
+  "effect": "trick",
+  "mana": 20,
+  "cooldown": 600,
+  "scale": 0.02,
+  "radius": 0,
+  "angle": 360,
+  "knockback": 0.4,
+  "color": 10150064,
+  "duration": 200,
+  "spell": "mind_focus"
+}

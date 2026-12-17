@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/bow_power",
+  "effect": "projectile",
+  "mana": 20,
+  "cooldown": 200,
+  "scale": 3.44,
+  "radius": 3,
+  "angle": 120,
+  "knockback": 1.6,
+  "color": 15261872,
+  "pierce": true
+}

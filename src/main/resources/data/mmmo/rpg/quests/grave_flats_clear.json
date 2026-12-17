@@ -1,0 +1,19 @@
+{
+  "level": 47,
+  "requires": [
+    "black_coins"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:rotten_boatman",
+      "count": 4,
+      "x": 1000,
+      "z": -1750,
+      "radius": 60
+    }
+  ],
+  "exp_ratio": 0.027,
+  "turn_in": "hinoe",
+  "chapter": -1
+}

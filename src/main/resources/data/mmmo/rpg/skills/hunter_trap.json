@@ -1,0 +1,18 @@
+{
+  "motion": "biped/skill/hunter_trap",
+  "effect": "job",
+  "spell": "bind_trap",
+  "mana": 20,
+  "cooldown": 400,
+  "scale": 1.0,
+  "radius": 1.5,
+  "angle": 360,
+  "forward": 2.0,
+  "knockback": 0,
+  "color": 10143850,
+  "duration": 600,
+  "status": {
+    "effect": "mmmo:stun",
+    "ticks": 80
+  }
+}

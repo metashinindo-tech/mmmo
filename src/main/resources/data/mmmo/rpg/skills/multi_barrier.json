@@ -1,0 +1,13 @@
+{
+  "motion": "biped/skill/staff_cast",
+  "effect": "support",
+  "mana": 40,
+  "cooldown": 600,
+  "scale": 1.0,
+  "radius": 0,
+  "angle": 360,
+  "knockback": 0,
+  "color": 10475775,
+  "duration": 400,
+  "spell": "multi_barrier"
+}

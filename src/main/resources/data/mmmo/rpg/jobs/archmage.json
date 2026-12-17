@@ -1,0 +1,18 @@
+{
+  "base": "mage",
+  "advance_level": 30,
+  "trial": "trial_archmage",
+  "skills": [
+    "lightning",
+    "arcane_burst",
+    "mana_release"
+  ],
+  "ultimate": "archmage_ultimate",
+  "stats": {
+    "spell": 0.2,
+    "mana": 0.1,
+    "hp": -0.1,
+    "attack": 0.05
+  },
+  "trait": "archmage"
+}

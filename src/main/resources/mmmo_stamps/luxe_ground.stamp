@@ -1,0 +1,8 @@
+17 3 29 -12 1 -6
+4
+minecraft:cobblestone_wall[east=none,north=none,south=none,up=true,waterlogged=false,west=none]
+handcrafted:spruce_bench[color=none,facing=west,shape=single,waterlogged=false]
+minecraft:stripped_oak_log[axis=y]
+minecraft:lantern[hanging=false,waterlogged=false]
+0x15 1 0x135 1 0x135 1 0x68 2 0x17 1 0x5 1 0x43 2 0x60 1 0x22 3 0x135 3 0x135 3 0x86 3 0x5 3 0x104 3 0x22 4 0x135 4 0x135 4 0x86 4 0x5 4 0x104 4
+0x7

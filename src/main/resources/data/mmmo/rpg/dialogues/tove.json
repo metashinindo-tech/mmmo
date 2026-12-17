@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.tove.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tove.idle.c0",
+          "do": [
+            "shop:shizuku_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tove.idle.c1",
+          "do": [
+            "shop:shizuku_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tove.idle.c2",
+          "do": [
+            "shop:shizuku_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tove.idle.c4",
+          "do": [
+            "shop:elda_general__shizuku"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tove.idle.c5"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "motion": "biped/skill/staff_ultimate",
+  "effect": "heal",
+  "ultimate": true,
+  "scale": 0.6,
+  "radius": 12,
+  "angle": 360,
+  "knockback": 0,
+  "color": 11067632
+}

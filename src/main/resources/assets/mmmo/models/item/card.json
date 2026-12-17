@@ -1,0 +1,553 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "mmmo:item/card"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "mmmo:suit": 0.0,
+        "mmmo:rank": 0.02
+      },
+      "model": "mmmo:item/card_spade_2"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.0,
+        "mmmo:rank": 0.03
+      },
+      "model": "mmmo:item/card_spade_3"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.0,
+        "mmmo:rank": 0.04
+      },
+      "model": "mmmo:item/card_spade_4"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.0,
+        "mmmo:rank": 0.05
+      },
+      "model": "mmmo:item/card_spade_5"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.0,
+        "mmmo:rank": 0.06
+      },
+      "model": "mmmo:item/card_spade_6"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.0,
+        "mmmo:rank": 0.07
+      },
+      "model": "mmmo:item/card_spade_7"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.0,
+        "mmmo:rank": 0.08
+      },
+      "model": "mmmo:item/card_spade_8"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.0,
+        "mmmo:rank": 0.09
+      },
+      "model": "mmmo:item/card_spade_9"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.0,
+        "mmmo:rank": 0.1
+      },
+      "model": "mmmo:item/card_spade_10"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.0,
+        "mmmo:rank": 0.11
+      },
+      "model": "mmmo:item/card_spade_11"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.0,
+        "mmmo:rank": 0.12
+      },
+      "model": "mmmo:item/card_spade_12"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.0,
+        "mmmo:rank": 0.13
+      },
+      "model": "mmmo:item/card_spade_13"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.0,
+        "mmmo:rank": 0.14
+      },
+      "model": "mmmo:item/card_spade_14"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.1,
+        "mmmo:rank": 0.02
+      },
+      "model": "mmmo:item/card_club_2"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.1,
+        "mmmo:rank": 0.03
+      },
+      "model": "mmmo:item/card_club_3"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.1,
+        "mmmo:rank": 0.04
+      },
+      "model": "mmmo:item/card_club_4"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.1,
+        "mmmo:rank": 0.05
+      },
+      "model": "mmmo:item/card_club_5"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.1,
+        "mmmo:rank": 0.06
+      },
+      "model": "mmmo:item/card_club_6"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.1,
+        "mmmo:rank": 0.07
+      },
+      "model": "mmmo:item/card_club_7"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.1,
+        "mmmo:rank": 0.08
+      },
+      "model": "mmmo:item/card_club_8"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.1,
+        "mmmo:rank": 0.09
+      },
+      "model": "mmmo:item/card_club_9"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.1,
+        "mmmo:rank": 0.1
+      },
+      "model": "mmmo:item/card_club_10"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.1,
+        "mmmo:rank": 0.11
+      },
+      "model": "mmmo:item/card_club_11"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.1,
+        "mmmo:rank": 0.12
+      },
+      "model": "mmmo:item/card_club_12"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.1,
+        "mmmo:rank": 0.13
+      },
+      "model": "mmmo:item/card_club_13"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.1,
+        "mmmo:rank": 0.14
+      },
+      "model": "mmmo:item/card_club_14"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.2,
+        "mmmo:rank": 0.02
+      },
+      "model": "mmmo:item/card_heart_2"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.2,
+        "mmmo:rank": 0.03
+      },
+      "model": "mmmo:item/card_heart_3"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.2,
+        "mmmo:rank": 0.04
+      },
+      "model": "mmmo:item/card_heart_4"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.2,
+        "mmmo:rank": 0.05
+      },
+      "model": "mmmo:item/card_heart_5"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.2,
+        "mmmo:rank": 0.06
+      },
+      "model": "mmmo:item/card_heart_6"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.2,
+        "mmmo:rank": 0.07
+      },
+      "model": "mmmo:item/card_heart_7"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.2,
+        "mmmo:rank": 0.08
+      },
+      "model": "mmmo:item/card_heart_8"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.2,
+        "mmmo:rank": 0.09
+      },
+      "model": "mmmo:item/card_heart_9"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.2,
+        "mmmo:rank": 0.1
+      },
+      "model": "mmmo:item/card_heart_10"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.2,
+        "mmmo:rank": 0.11
+      },
+      "model": "mmmo:item/card_heart_11"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.2,
+        "mmmo:rank": 0.12
+      },
+      "model": "mmmo:item/card_heart_12"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.2,
+        "mmmo:rank": 0.13
+      },
+      "model": "mmmo:item/card_heart_13"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.2,
+        "mmmo:rank": 0.14
+      },
+      "model": "mmmo:item/card_heart_14"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.3,
+        "mmmo:rank": 0.02
+      },
+      "model": "mmmo:item/card_diamond_2"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.3,
+        "mmmo:rank": 0.03
+      },
+      "model": "mmmo:item/card_diamond_3"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.3,
+        "mmmo:rank": 0.04
+      },
+      "model": "mmmo:item/card_diamond_4"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.3,
+        "mmmo:rank": 0.05
+      },
+      "model": "mmmo:item/card_diamond_5"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.3,
+        "mmmo:rank": 0.06
+      },
+      "model": "mmmo:item/card_diamond_6"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.3,
+        "mmmo:rank": 0.07
+      },
+      "model": "mmmo:item/card_diamond_7"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.3,
+        "mmmo:rank": 0.08
+      },
+      "model": "mmmo:item/card_diamond_8"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.3,
+        "mmmo:rank": 0.09
+      },
+      "model": "mmmo:item/card_diamond_9"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.3,
+        "mmmo:rank": 0.1
+      },
+      "model": "mmmo:item/card_diamond_10"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.3,
+        "mmmo:rank": 0.11
+      },
+      "model": "mmmo:item/card_diamond_11"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.3,
+        "mmmo:rank": 0.12
+      },
+      "model": "mmmo:item/card_diamond_12"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.3,
+        "mmmo:rank": 0.13
+      },
+      "model": "mmmo:item/card_diamond_13"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.3,
+        "mmmo:rank": 0.14
+      },
+      "model": "mmmo:item/card_diamond_14"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.4
+      },
+      "model": "mmmo:item/card_joker"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.4,
+        "mmmo:boss": 0.01
+      },
+      "model": "mmmo:item/card_boss_moss_wolf_king"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.4,
+        "mmmo:boss": 0.02
+      },
+      "model": "mmmo:item/card_boss_walking_ancient"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.4,
+        "mmmo:boss": 0.03
+      },
+      "model": "mmmo:item/card_boss_hollow_knight"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.4,
+        "mmmo:boss": 0.04
+      },
+      "model": "mmmo:item/card_boss_gale_warden"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.4,
+        "mmmo:boss": 0.05
+      },
+      "model": "mmmo:item/card_boss_goblin_chief"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.4,
+        "mmmo:boss": 0.06
+      },
+      "model": "mmmo:item/card_boss_plains_wolf_lord"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.4,
+        "mmmo:boss": 0.07
+      },
+      "model": "mmmo:item/card_boss_horned_boar_lord"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.4,
+        "mmmo:boss": 0.08
+      },
+      "model": "mmmo:item/card_boss_meadow_slime_lord"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.4,
+        "mmmo:boss": 0.09
+      },
+      "model": "mmmo:item/card_boss_endless_procession"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.4,
+        "mmmo:boss": 0.1
+      },
+      "model": "mmmo:item/card_boss_bell_hermit"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.4,
+        "mmmo:boss": 0.11
+      },
+      "model": "mmmo:item/card_boss_grudge_whale"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.4,
+        "mmmo:boss": 0.12
+      },
+      "model": "mmmo:item/card_boss_sand_serpent"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.4,
+        "mmmo:boss": 0.13
+      },
+      "model": "mmmo:item/card_boss_gold_lion"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.4,
+        "mmmo:boss": 0.14
+      },
+      "model": "mmmo:item/card_boss_mirage_queen"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.4,
+        "mmmo:boss": 0.15
+      },
+      "model": "mmmo:item/card_boss_moth_swarm"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.4,
+        "mmmo:boss": 0.16
+      },
+      "model": "mmmo:item/card_boss_shadow_puppet"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.4,
+        "mmmo:boss": 0.17
+      },
+      "model": "mmmo:item/card_boss_tax_collector"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.4,
+        "mmmo:boss": 0.18
+      },
+      "model": "mmmo:item/card_boss_ash_phoenix"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.4,
+        "mmmo:boss": 0.19
+      },
+      "model": "mmmo:item/card_boss_mask_owl"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.4,
+        "mmmo:boss": 0.2
+      },
+      "model": "mmmo:item/card_boss_star_ram"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.4,
+        "mmmo:boss": 0.21
+      },
+      "model": "mmmo:item/card_boss_orchestra_conductor"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.4,
+        "mmmo:boss": 0.22
+      },
+      "model": "mmmo:item/card_boss_snow_leopard_queen"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.4,
+        "mmmo:boss": 0.23
+      },
+      "model": "mmmo:item/card_boss_ice_ape_king"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.4,
+        "mmmo:boss": 0.24
+      },
+      "model": "mmmo:item/card_boss_coin_agent"
+    },
+    {
+      "predicate": {
+        "mmmo:suit": 0.4,
+        "mmmo:boss": 0.25
+      },
+      "model": "mmmo:item/card_boss_sunken_ash_king"
+    }
+  ]
+}

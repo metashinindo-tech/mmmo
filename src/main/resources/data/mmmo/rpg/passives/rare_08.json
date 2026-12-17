@@ -1,0 +1,17 @@
+{
+  "tier": "rare",
+  "level": 35,
+  "effects": [
+    {
+      "type": "guard",
+      "key": "party",
+      "value": 0.06
+    },
+    {
+      "type": "hit",
+      "key": "party",
+      "value": 0.04
+    }
+  ],
+  "quest": "leopard_pelts"
+}

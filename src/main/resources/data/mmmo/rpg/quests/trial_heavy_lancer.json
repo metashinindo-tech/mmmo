@@ -1,0 +1,23 @@
+{
+  "level": 30,
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:urn_guard",
+      "count": 10,
+      "x": -925,
+      "z": -3850,
+      "radius": 55
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:vessel_shard",
+      "count": 4,
+      "x": -925,
+      "z": -3850,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.05,
+  "turn_in": "rina"
+}

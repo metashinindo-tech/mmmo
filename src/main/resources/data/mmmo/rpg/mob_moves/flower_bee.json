@@ -1,0 +1,12 @@
+{
+  "sting": {
+    "windup": 10,
+    "active": 6,
+    "recover": 10
+  },
+  "pollen": {
+    "windup": 16,
+    "active": 4,
+    "recover": 16
+  }
+}

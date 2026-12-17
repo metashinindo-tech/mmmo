@@ -1,0 +1,20 @@
+{
+  "item": "mmmo:golem_glass",
+  "role": "supplement",
+  "affix": "def",
+  "buff": "reduction",
+  "affixes": {
+    "def": 0.408,
+    "thorns": 0.255,
+    "walk_speed": -0.255
+  },
+  "level": 22,
+  "stars": 1,
+  "crafts": [
+    "armor"
+  ],
+  "req": {
+    "def": 7
+  },
+  "wear": 0.063
+}

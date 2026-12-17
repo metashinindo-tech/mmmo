@@ -1,0 +1,47 @@
+{
+  "gore": {
+    "windup": 17,
+    "active": 4,
+    "recover": 20
+  },
+  "charge": {
+    "windup": 26,
+    "active": 24,
+    "recover": 43
+  },
+  "bristle": {
+    "windup": 9,
+    "active": 50,
+    "recover": 12
+  },
+  "rear": {
+    "windup": 32,
+    "active": 4,
+    "recover": 35
+  },
+  "trunk": {
+    "windup": 17,
+    "active": 4,
+    "recover": 17
+  },
+  "shake": {
+    "windup": 23,
+    "active": 20,
+    "recover": 20
+  },
+  "breath": {
+    "windup": 23,
+    "active": 20,
+    "recover": 23
+  },
+  "avalanche": {
+    "windup": 35,
+    "active": 40,
+    "recover": 43
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 14
+  }
+}

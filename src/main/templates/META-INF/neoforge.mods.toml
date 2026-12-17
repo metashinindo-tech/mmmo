@@ -1,0 +1,87 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+description='''
+広大な大陸アルディアを冒険するMMORPG風RPG。
+'''
+
+# 本作の Mixin(Epic Fight の防具の形の覚え方を本作の防具だけ変える)
+[[mixins]]
+config="mmmo.mixins.json"
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+# E1 GeckoLib(必須)
+[[dependencies.${mod_id}]]
+    modId="geckolib"
+    type="required"
+    versionRange="[4.9.3,)"
+    ordering="NONE"
+    side="BOTH"
+
+# E2 Epic Fight(必須)
+[[dependencies.${mod_id}]]
+    modId="epicfight"
+    type="required"
+    # 21.17 の系列だけ(2026-12-09)。Epic Fight の中の作り(WearableItemLayer・RenderItemBase)へ必須の差し込みが 5 か所あり、
+    # 中身が変わった版では起動の途中で落ちる。範囲の外の版は、ここで「版が合わない」と出して止める。上げる時は差し込みを確かめてから範囲を広げる
+    versionRange="[21.17,21.18)"
+    ordering="AFTER"
+    side="BOTH"
+
+# E3 Iron's Spells 'n Spellbooks(必須)
+[[dependencies.${mod_id}]]
+    modId="irons_spellbooks"
+    type="required"
+    versionRange="[1.21.1-3.16,)"
+    ordering="AFTER"
+    side="BOTH"
+
+# E4 Curios(必須)
+[[dependencies.${mod_id}]]
+    modId="curios"
+    type="required"
+    versionRange="[9.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+# E12 Handcrafted(必須。街の家具と飾り)
+[[dependencies.${mod_id}]]
+    modId="handcrafted"
+    type="required"
+    versionRange="[4.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+# E14 Fantasy Armor (Medieval Series)(任意。2026-12-08 に必須から外した): デザリアの鎧装型の見た目(デザリアは止めている)
+[[dependencies.${mod_id}]]
+    modId="fantasy_armor"
+    type="optional"
+    versionRange="[1.3.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+# E15 Simply Swords(任意。2026-12-08 に必須から外した): デザリアの武具型の武器の見た目(デザリアは止めている)
+[[dependencies.${mod_id}]]
+    modId="simplyswords"
+    type="optional"
+    versionRange="[1.70.2,)"
+    ordering="NONE"
+    side="BOTH"

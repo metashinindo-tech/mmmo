@@ -1,0 +1,225 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:elda_trail_patrol"
+      ],
+      "node": "elda_trail_patrol_wait"
+    },
+    {
+      "when": [
+        "quest_active:deer_antlers"
+      ],
+      "node": "deer_antlers_wait"
+    },
+    {
+      "when": [
+        "quest_active:sentinel_watch"
+      ],
+      "node": "sentinel_watch_wait"
+    },
+    {
+      "when": [
+        "quest_can:elda_trail_patrol"
+      ],
+      "node": "elda_trail_patrol_brief"
+    },
+    {
+      "when": [
+        "quest_can:deer_antlers"
+      ],
+      "node": "deer_antlers_brief"
+    },
+    {
+      "when": [
+        "quest_can:sentinel_watch"
+      ],
+      "node": "sentinel_watch_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "elda_trail_patrol_wait": {
+      "text": "dialogue.mmmo.yunis.elda_trail_patrol_wait"
+    },
+    "deer_antlers_wait": {
+      "text": "dialogue.mmmo.yunis.deer_antlers_wait"
+    },
+    "sentinel_watch_wait": {
+      "text": "dialogue.mmmo.yunis.sentinel_watch_wait"
+    },
+    "elda_trail_patrol_brief": {
+      "text": "dialogue.mmmo.yunis.elda_trail_patrol_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yunis.elda_trail_patrol_brief.c0",
+          "do": [
+            "accept:elda_trail_patrol"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yunis.elda_trail_patrol_brief.c1"
+        }
+      ]
+    },
+    "deer_antlers_brief": {
+      "text": "dialogue.mmmo.yunis.deer_antlers_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yunis.deer_antlers_brief.c0",
+          "do": [
+            "accept:deer_antlers"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yunis.deer_antlers_brief.c1"
+        }
+      ]
+    },
+    "sentinel_watch_brief": {
+      "text": "dialogue.mmmo.yunis.sentinel_watch_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yunis.sentinel_watch_brief.c0",
+          "do": [
+            "accept:sentinel_watch"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yunis.sentinel_watch_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.yunis.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yunis.idle.board",
+          "do": [
+            "board:elda"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yunis.idle.boss",
+          "next": "boss_list"
+        },
+        {
+          "text": "dialogue.mmmo.yunis.idle.c0",
+          "when": [
+            "has_class"
+          ],
+          "do": [
+            "respec_quote"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yunis.idle.c1",
+          "when": [
+            "has_class"
+          ],
+          "do": [
+            "respec"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yunis.idle.c2"
+        }
+      ]
+    },
+    "boss_moss_wolf_king_brief": {
+      "text": "dialogue.mmmo.yunis.boss_moss_wolf_king_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yunis.boss_moss_wolf_king_brief.c0",
+          "do": [
+            "accept:boss_moss_wolf_king"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yunis.boss_moss_wolf_king_brief.c1"
+        }
+      ]
+    },
+    "boss_walking_ancient_brief": {
+      "text": "dialogue.mmmo.yunis.boss_walking_ancient_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yunis.boss_walking_ancient_brief.c0",
+          "do": [
+            "accept:boss_walking_ancient"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yunis.boss_walking_ancient_brief.c1"
+        }
+      ]
+    },
+    "boss_mask_owl_brief": {
+      "text": "dialogue.mmmo.yunis.boss_mask_owl_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yunis.boss_mask_owl_brief.c0",
+          "do": [
+            "accept:boss_mask_owl"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yunis.boss_mask_owl_brief.c1"
+        }
+      ]
+    },
+    "boss_hollow_knight_brief": {
+      "text": "dialogue.mmmo.yunis.boss_hollow_knight_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yunis.boss_hollow_knight_brief.c0",
+          "do": [
+            "accept:boss_hollow_knight"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yunis.boss_hollow_knight_brief.c1"
+        }
+      ]
+    },
+    "boss_list": {
+      "text": "dialogue.mmmo.yunis.boss_list",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yunis.boss_list.c0",
+          "when": [
+            "quest_can:boss_moss_wolf_king"
+          ],
+          "next": "boss_moss_wolf_king_brief"
+        },
+        {
+          "text": "dialogue.mmmo.yunis.boss_list.c1",
+          "when": [
+            "quest_can:boss_walking_ancient"
+          ],
+          "next": "boss_walking_ancient_brief"
+        },
+        {
+          "text": "dialogue.mmmo.yunis.boss_list.c2",
+          "when": [
+            "quest_can:boss_mask_owl"
+          ],
+          "next": "boss_mask_owl_brief"
+        },
+        {
+          "text": "dialogue.mmmo.yunis.boss_list.c3",
+          "when": [
+            "quest_can:boss_hollow_knight"
+          ],
+          "next": "boss_hollow_knight_brief"
+        },
+        {
+          "text": "dialogue.mmmo.yunis.boss_list.c4"
+        }
+      ]
+    }
+  }
+}

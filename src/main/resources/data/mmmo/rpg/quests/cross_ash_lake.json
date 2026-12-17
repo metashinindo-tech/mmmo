@@ -1,0 +1,27 @@
+{
+  "level": 52,
+  "requires": [
+    "maw_lantern"
+  ],
+  "objectives": [
+    {
+      "type": "ferry",
+      "target": "ash_lake",
+      "count": 1,
+      "x": 762,
+      "z": -1585,
+      "radius": 14
+    },
+    {
+      "type": "talk",
+      "target": "uta",
+      "count": 1,
+      "x": 357,
+      "z": -1591,
+      "radius": 3
+    }
+  ],
+  "exp_ratio": 0.546,
+  "turn_in": "uta",
+  "chapter": 5
+}

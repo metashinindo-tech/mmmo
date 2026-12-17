@@ -1,0 +1,19 @@
+{
+  "level": 43,
+  "requires": [
+    "minamo_relic_1"
+  ],
+  "objectives": [
+    {
+      "type": "talk",
+      "target": "sada",
+      "count": 1,
+      "x": 1505,
+      "z": -1921,
+      "radius": 3
+    }
+  ],
+  "exp_ratio": 0.021,
+  "turn_in": "sada",
+  "chapter": -1
+}

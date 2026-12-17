@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mmmo:block/slot_machine"
+    },
+    "facing=east": {
+      "model": "mmmo:block/slot_machine",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mmmo:block/slot_machine",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mmmo:block/slot_machine",
+      "y": 270
+    }
+  }
+}

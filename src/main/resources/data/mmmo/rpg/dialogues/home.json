@@ -1,0 +1,48 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.home.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.home.idle.c0",
+          "do": [
+            "home:rest"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.home.idle.c1",
+          "do": [
+            "bank"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.home.idle.c2",
+          "do": [
+            "house:invite_near"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.home.idle.c3",
+          "do": [
+            "house:guests"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.home.idle.c4",
+          "do": [
+            "house:uninvite_all"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.home.idle.c5"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:cap_wilds_cull"
+      ],
+      "node": "cap_wilds_cull_wait"
+    },
+    {
+      "when": [
+        "quest_active:wild_caps_hollows"
+      ],
+      "node": "wild_caps_hollows_wait"
+    },
+    {
+      "when": [
+        "quest_can:cap_wilds_cull"
+      ],
+      "node": "cap_wilds_cull_brief"
+    },
+    {
+      "when": [
+        "quest_can:wild_caps_hollows"
+      ],
+      "node": "wild_caps_hollows_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "cap_wilds_cull_wait": {
+      "text": "dialogue.mmmo.moro.cap_wilds_cull_wait"
+    },
+    "wild_caps_hollows_wait": {
+      "text": "dialogue.mmmo.moro.wild_caps_hollows_wait"
+    },
+    "cap_wilds_cull_brief": {
+      "text": "dialogue.mmmo.moro.cap_wilds_cull_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.moro.cap_wilds_cull_brief.c0",
+          "do": [
+            "accept:cap_wilds_cull"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.moro.cap_wilds_cull_brief.c1"
+        }
+      ]
+    },
+    "wild_caps_hollows_brief": {
+      "text": "dialogue.mmmo.moro.wild_caps_hollows_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.moro.wild_caps_hollows_brief.c0",
+          "do": [
+            "accept:wild_caps_hollows"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.moro.wild_caps_hollows_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.moro.idle"
+    }
+  }
+}

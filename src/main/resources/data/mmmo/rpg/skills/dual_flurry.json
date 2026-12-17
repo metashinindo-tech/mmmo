@@ -1,0 +1,15 @@
+{
+  "motion": "biped/skill/dual_flurry",
+  "effect": "dual",
+  "spell": "flurry",
+  "mana": 20,
+  "cooldown": 240,
+  "scale": 4.0,
+  "radius": 3.0,
+  "angle": 110,
+  "forward": 0,
+  "lunge": 0.2,
+  "launch": 0,
+  "knockback": 0.1,
+  "color": 12114175
+}

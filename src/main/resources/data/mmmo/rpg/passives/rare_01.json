@@ -1,0 +1,12 @@
+{
+  "tier": "rare",
+  "level": 22,
+  "effects": [
+    {
+      "type": "kill",
+      "key": "mana",
+      "value": 0.03
+    }
+  ],
+  "quest": "calm_caravan_guard"
+}

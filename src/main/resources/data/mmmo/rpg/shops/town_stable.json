@@ -1,0 +1,11 @@
+{
+  "items": [
+    {
+      "item": "mmmo:mount_whistle",
+      "level": 5
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

@@ -1,0 +1,57 @@
+{
+  "items": [
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 40,
+      "target": "noctia"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 40,
+      "target": "miokuri"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 42,
+      "target": "yoshika"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 43,
+      "target": "minamo"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 46,
+      "target": "narikane"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 47,
+      "target": "hisoka"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 44,
+      "target": "oribe"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 48,
+      "target": "namori"
+    },
+    {
+      "item": "mmmo:passive_book",
+      "level": 44,
+      "skill": "normal_54"
+    },
+    {
+      "item": "mmmo:passive_book",
+      "level": 44,
+      "skill": "normal_78"
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

@@ -1,0 +1,12 @@
+{
+  "bolt": {
+    "windup": 12,
+    "active": 2,
+    "recover": 10
+  },
+  "burst": {
+    "windup": 22,
+    "active": 4,
+    "recover": 24
+  }
+}

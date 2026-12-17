@@ -1,0 +1,22 @@
+9 8 9 9 0 -27
+16
+minecraft:packed_mud
+minecraft:dark_oak_log[axis=y]
+minecraft:coarse_dirt
+minecraft:moss_block
+minecraft:hay_block[axis=y]
+minecraft:air
+minecraft:barrel[facing=up,open=false]
+handcrafted:spruce_chair[color=brown,facing=west,waterlogged=false]
+minecraft:podzol
+minecraft:brown_bed[facing=west,occupied=false,part=foot]
+minecraft:brown_bed[facing=west,occupied=false,part=head]
+minecraft:composter[level=4]
+minecraft:black_wool
+minecraft:candle[candles=2,lit=true,waterlogged=false]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:dark_oak_fence[east=false,north=false,south=false,waterlogged=false,west=false]
+0x13 1 0x6 1x5 0x4 1x5 0x3 1x7 0x3 1x5 0x4 1x5 0x6 1 0x17 2 0x6 3x2 2 4x2 0x3 5 2 6 7 8 2 4 0x2 5 6x5 9 0 6x5 10 11 2x2 0 3 6x5
+3 0x2 4 2 12 5 13 2 5 0x3 4x2 2 4 3 0x6 2 0x16 4 2 4 0x5 2 5 14 4 2 0x3 4x2 6x3 3 9 0x2 6x6 2 0x2 4 5 6x3 9x2 0x3
+2 5 6 4 2 0x5 4 2 3 0x33 3 2 5 0x5 9 2 6 2 9 0x4 2 6 15x2 2 0x4 4 2 6 2 5 0x5 9 2 5 0x43 2 0x7 2x3 0x5 2x2
+6 2x2 0x5 2x3 0x7 2 0x53 2 0x7 2x3 0x7 2 0x71 16 0x80 16 0x40

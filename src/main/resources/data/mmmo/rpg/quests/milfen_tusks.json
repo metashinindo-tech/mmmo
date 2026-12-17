@@ -1,0 +1,19 @@
+{
+  "level": 6,
+  "requires": [
+    "wolf_fangs"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:quartz_tusk",
+      "count": 2,
+      "x": 520,
+      "z": -120,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.035,
+  "turn_in": "ines",
+  "chapter": -1
+}

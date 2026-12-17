@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.runa.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.runa.idle.c0",
+          "do": [
+            "shop:frosvale_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.runa.idle.c1"
+        }
+      ]
+    }
+  }
+}

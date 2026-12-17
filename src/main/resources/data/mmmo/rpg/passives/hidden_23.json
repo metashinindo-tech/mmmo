@@ -1,0 +1,28 @@
+{
+  "tier": "hidden",
+  "level": 1,
+  "effects": [
+    {
+      "type": "special",
+      "key": "focus",
+      "value": 2
+    },
+    {
+      "type": "hit_free",
+      "key": "skill",
+      "value": 0.35
+    },
+    {
+      "type": "special",
+      "key": "cooldown",
+      "value": 0.2
+    },
+    {
+      "type": "stat",
+      "key": "crit_damage",
+      "value": -0.175
+    }
+  ],
+  "counter": "kill_skill",
+  "need": 1000
+}

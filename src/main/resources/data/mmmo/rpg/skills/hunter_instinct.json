@@ -1,0 +1,17 @@
+{
+  "motion": "biped/skill/spear_pierce",
+  "effect": "area",
+  "mana": 20,
+  "cooldown": 160,
+  "scale": 2.8,
+  "radius": 5.0,
+  "angle": 30,
+  "forward": 3.0,
+  "knockback": 0.3,
+  "color": 12599360,
+  "back_scale": 1.5,
+  "status": {
+    "effect": "mmmo:bleed",
+    "ticks": 80
+  }
+}

@@ -1,0 +1,35 @@
+8 17 7 -22 0 -2
+24
+minecraft:cut_sandstone
+minecraft:spruce_planks
+minecraft:sandstone
+minecraft:smooth_sandstone
+minecraft:orange_terracotta
+minecraft:ladder[facing=south,waterlogged=false]
+minecraft:air
+minecraft:hay_block[axis=y]
+minecraft:barrel[facing=up,open=false]
+minecraft:spruce_door[facing=east,half=lower,hinge=left,open=false,powered=false]
+minecraft:brown_stained_glass
+minecraft:spruce_door[facing=east,half=upper,hinge=left,open=false,powered=false]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:spruce_slab[type=bottom,waterlogged=false]
+handcrafted:spruce_table[color=none,shape=single,waterlogged=false]
+minecraft:grindstone[face=floor,facing=east]
+minecraft:crafting_table
+minecraft:smithing_table
+minecraft:fletching_table
+minecraft:loom[facing=north]
+minecraft:cartography_table
+handcrafted:stackable_book[books=1,facing=north,seed=3]
+minecraft:packed_mud
+minecraft:ladder[facing=north,waterlogged=false]
+1x7 0 1 2x5 1 0 1 2x5 1 0 1 2x5 1 0 1 2x5 1 0 1 2x5 1 0 1x7 0 3x2 4 3 4 3 4 0 5 6 7 8x2 9 3 0 3 7x5
+4 0 4 7x5 10 0 4 7x4 9 3 0 5 9x2 7 8 9 5 0 4x4 5 3 4 0 4 3 4x2 3 4x2 0 5 6 7x3 9 11 0 3 7x5 4 0 4
+7x5 12 0 4 7x5 11 0 4 9 7x4 5 0 4 3 5 4x2 3 4 0 4x2 3 4 5 4 3 0 3 6 7x4 4 0 5 7x5 4 0 4 7x2 13 7x2 1
+14 4 7x5 5 0 3 7x5 4 0 4x2 5 4x2 5 3 0 3 4x2 5 3 4 3 0 5 6 2x4 5 0 4 2x5 3 0 3 2x5 3 0 5 2x5 4 0 4
+2x5 4 0 4 5 3x2 4x3 0 5 4 3x2 4 3 4 0 4 6 7x4 5 0 3 7x5 4 0 4 9 7 15 7x2 4 0 3 16 7x4 4 0 3 17 18 19
+20 21 5 0 3 4x2 5 4x3 0 3 4 3x2 5 4x2 0 11 6 7x4 11 0 3 7x5 4 0 4 7x2 22 7x2 3 0 11 7x5 11 0 3 7x5 3 0 4 5
+4x2 3x3 0 5x2 4x2 3 5x2 0 3 6 7x4 5 0 4 7x5 3 0 4 7x2 13 7x2 4 0 4 7x5 4 0 4 7x5 4 0 4 5 3x2 4x3 0 1 5x2 3x2 5
+1 0 1 6 23x4 1 0 1 23x5 1 0 1 23x5 1 0 1 23x5 1 0 1 23x5 1 0 1 4x3 3 4 1 0x12 6 0x31 24 0x23 6 0x31 24 0x23 6 0x31 24
+0x23 6 0x31 24 0x23 6 0x55 6 0x55 6 0x55 6 0x44

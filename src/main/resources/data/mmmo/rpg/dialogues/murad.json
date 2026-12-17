@@ -1,0 +1,28 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:coin_crest"
+      ],
+      "node": "clue_coin_crest"
+    },
+    {
+      "when": [
+        "quest_ready:coin_crest"
+      ],
+      "node": "clue_coin_crest"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "clue_coin_crest": {
+      "text": "dialogue.mmmo.murad.clue_coin_crest"
+    },
+    "idle": {
+      "text": "dialogue.mmmo.murad.idle"
+    }
+  }
+}

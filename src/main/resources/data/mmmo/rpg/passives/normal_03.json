@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 4,
+  "effects": [
+    {
+      "type": "stat",
+      "key": "hp",
+      "value": 0.03
+    }
+  ]
+}

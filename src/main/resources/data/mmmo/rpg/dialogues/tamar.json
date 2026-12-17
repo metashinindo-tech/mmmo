@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.tamar.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tamar.idle.c0",
+          "do": [
+            "shop:selka_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tamar.idle.c1",
+          "do": [
+            "shop:selka_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tamar.idle.c2",
+          "do": [
+            "shop:selka_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tamar.idle.c4",
+          "do": [
+            "shop:calm_general__selka"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tamar.idle.c5"
+        }
+      ]
+    }
+  }
+}

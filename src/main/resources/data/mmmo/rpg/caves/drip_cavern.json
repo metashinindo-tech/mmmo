@@ -1,0 +1,23 @@
+{
+  "cap": 4,
+  "entries": [
+    {
+      "mob": "mmmo:thorn_spider",
+      "weight": 3,
+      "level_min": 11,
+      "level_max": 13,
+      "group_min": 2,
+      "group_max": 3
+    },
+    {
+      "mob": "mmmo:spore_fungus",
+      "weight": 2,
+      "level_min": 11,
+      "level_max": 13,
+      "group_min": 1,
+      "group_max": 2
+    }
+  ],
+  "elite": "mmmo:queen_spider",
+  "elite_level": 13
+}

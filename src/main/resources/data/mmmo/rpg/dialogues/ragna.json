@@ -1,0 +1,33 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.ragna.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.ragna.idle.c0",
+          "do": [
+            "inn:ragna"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.ragna.idle.c2",
+          "when": [
+            "quest_done:secret_inn_regular"
+          ],
+          "do": [
+            "shop:secret_inn"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.ragna.idle.c1"
+        }
+      ]
+    }
+  }
+}

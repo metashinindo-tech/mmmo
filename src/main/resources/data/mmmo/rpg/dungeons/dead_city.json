@@ -1,0 +1,133 @@
+{
+  "cooldown_ticks": 0,
+  "reward_level": 50,
+  "level_cap": 60,
+  "stages": [
+    {
+      "room": "street",
+      "enter": "to_street",
+      "exit": "to_forum",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:peat_walker",
+            "count": 4,
+            "level": 47
+          },
+          {
+            "mob": "mmmo:rotten_boatman",
+            "count": 2,
+            "level": 47
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:peat_walker",
+            "count": 3,
+            "level": 48
+          },
+          {
+            "mob": "mmmo:rotten_boatman",
+            "count": 3,
+            "level": 48
+          }
+        ]
+      ]
+    },
+    {
+      "room": "forum",
+      "enter": "to_forum",
+      "exit": "to_atrium",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:peat_walker",
+            "count": 4,
+            "level": 48
+          },
+          {
+            "mob": "mmmo:rotten_boatman",
+            "count": 2,
+            "level": 48
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:rotten_boatman",
+            "count": 4,
+            "level": 48
+          },
+          {
+            "mob": "mmmo:peat_walker",
+            "count": 2,
+            "level": 48
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:peat_walker",
+            "count": 4,
+            "level": 49
+          },
+          {
+            "mob": "mmmo:rotten_boatman",
+            "count": 2,
+            "level": 49
+          }
+        ]
+      ]
+    },
+    {
+      "room": "atrium",
+      "enter": "to_atrium",
+      "exit": "to_boss",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:peat_walker",
+            "count": 4,
+            "level": 49
+          },
+          {
+            "mob": "mmmo:rotten_boatman",
+            "count": 3,
+            "level": 49
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:peat_walker",
+            "count": 3,
+            "level": 49
+          },
+          {
+            "mob": "mmmo:rotten_boatman",
+            "count": 3,
+            "level": 49
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:soul_crocodile",
+            "count": 1,
+            "level": 49
+          }
+        ]
+      ]
+    },
+    {
+      "room": "boss",
+      "enter": "to_boss",
+      "exit": "to_reward",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:coin_serpent",
+            "count": 1,
+            "level": 50
+          }
+        ]
+      ]
+    }
+  ]
+}

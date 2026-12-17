@@ -1,0 +1,13 @@
+{
+  "motion": "biped/skill/desaria_cast",
+  "effect": "trick",
+  "mana": 20,
+  "cooldown": 600,
+  "scale": 0.15,
+  "radius": 0,
+  "angle": 360,
+  "knockback": 0.4,
+  "color": 11542570,
+  "duration": 160,
+  "spell": "vampiric_blade"
+}

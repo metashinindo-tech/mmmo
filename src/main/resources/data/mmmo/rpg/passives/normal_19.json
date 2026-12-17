@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 14,
+  "effects": [
+    {
+      "type": "hit",
+      "key": "weapon_dagger",
+      "value": 0.06
+    }
+  ]
+}

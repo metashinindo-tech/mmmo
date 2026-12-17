@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.lucien.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.lucien.idle.c0",
+          "do": [
+            "casino:prize"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.lucien.idle.c1"
+        }
+      ]
+    }
+  }
+}

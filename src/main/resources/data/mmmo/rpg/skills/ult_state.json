@@ -1,0 +1,15 @@
+{
+  "motion": "biped/skill/staff_ultimate",
+  "effect": "buff",
+  "ultimate": true,
+  "scale": 1.0,
+  "radius": 0,
+  "angle": 360,
+  "knockback": 0,
+  "color": 15245376,
+  "status": {
+    "effect": "mmmo:fervor",
+    "ticks": 300
+  },
+  "count": 3
+}

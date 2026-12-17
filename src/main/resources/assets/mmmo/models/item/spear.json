@@ -1,0 +1,1097 @@
+{
+ "loader": "mmmo:lazy_obj",
+ "model": "mmmo:models/item/gear/base/bb_spear.obj",
+ "flip_v": true,
+ "automatic_culling": false,
+ "shade_quads": true,
+ "gui_light": "front",
+ "textures": {
+  "weapon": "mmmo:item/gear/base_bbw",
+  "particle": "mmmo:item/gear/base_bbw"
+ },
+ "display": {
+  "thirdperson_righthand": {
+   "rotation": [
+    0,
+    -90,
+    35
+   ],
+   "translation": [
+    0,
+    2,
+    1.5
+   ],
+   "scale": [
+    2.5,
+    2.5,
+    2.5
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    0,
+    90,
+    -35
+   ],
+   "translation": [
+    0,
+    2,
+    0.3
+   ],
+   "scale": [
+    1.5,
+    1.5,
+    1.5
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    50,
+    90,
+    0
+   ],
+   "translation": [
+    2,
+    2.5,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    45,
+    -90,
+    0
+   ],
+   "translation": [
+    2,
+    2.5,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  "ground": {
+   "translation": [
+    0,
+    1.0,
+    0
+   ],
+   "scale": [
+    0.65,
+    0.65,
+    0.65
+   ]
+  },
+  "gui": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    0,
+    0,
+    90
+   ],
+   "scale": [
+    1.1,
+    1.1,
+    1.1
+   ]
+  }
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "mmmo:look": 0.001
+   },
+   "model": "mmmo:item/gear/craft_riefe_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.002
+   },
+   "model": "mmmo:item/gear/craft_elda_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.003
+   },
+   "model": "mmmo:item/gear/craft_calm_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.004
+   },
+   "model": "mmmo:item/gear/craft_glacie_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.005
+   },
+   "model": "mmmo:item/gear/craft_nocte_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.006
+   },
+   "model": "mmmo:item/gear/amethyst_geode_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.007
+   },
+   "model": "mmmo:item/gear/bandit_fort_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.008
+   },
+   "model": "mmmo:item/gear/bandit_hideout_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.009
+   },
+   "model": "mmmo:item/gear/bergholm_mine_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.01
+   },
+   "model": "mmmo:item/gear/bone_cave_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.011
+   },
+   "model": "mmmo:item/gear/calm_border_dunes_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.012
+   },
+   "model": "mmmo:item/gear/calm_caravan_track_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.013
+   },
+   "model": "mmmo:item/gear/calm_dig_outskirts_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.014
+   },
+   "model": "mmmo:item/gear/calm_east_sands_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.015
+   },
+   "model": "mmmo:item/gear/calm_grain_road_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.016
+   },
+   "model": "mmmo:item/gear/calm_hufra_pans_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.017
+   },
+   "model": "mmmo:item/gear/calm_nomad_dunes_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.018
+   },
+   "model": "mmmo:item/gear/calm_red_mesa_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.019
+   },
+   "model": "mmmo:item/gear/calm_salt_flats_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.02
+   },
+   "model": "mmmo:item/gear/calm_sunken_court_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.021
+   },
+   "model": "mmmo:item/gear/calm_wadi_bed_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.022
+   },
+   "model": "mmmo:item/gear/calm_windward_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.023
+   },
+   "model": "mmmo:item/gear/catacomb_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.024
+   },
+   "model": "mmmo:item/gear/coffin_vault_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.025
+   },
+   "model": "mmmo:item/gear/coin_pool_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.026
+   },
+   "model": "mmmo:item/gear/crevasse_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.027
+   },
+   "model": "mmmo:item/gear/dead_city_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.028
+   },
+   "model": "mmmo:item/gear/drip_cavern_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.029
+   },
+   "model": "mmmo:item/gear/elda_blossom_bank_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.03
+   },
+   "model": "mmmo:item/gear/elda_cap_wilds_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.031
+   },
+   "model": "mmmo:item/gear/elda_divide_foot_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.032
+   },
+   "model": "mmmo:item/gear/elda_east_heights_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.033
+   },
+   "model": "mmmo:item/gear/elda_fen_lights_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.034
+   },
+   "model": "mmmo:item/gear/elda_hollow_wood_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.035
+   },
+   "model": "mmmo:item/gear/elda_mossy_trail_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.036
+   },
+   "model": "mmmo:item/gear/elda_rootdeep_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.037
+   },
+   "model": "mmmo:item/gear/elda_spore_hollow_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.038
+   },
+   "model": "mmmo:item/gear/elda_webwood_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.039
+   },
+   "model": "mmmo:item/gear/elda_west_glade_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.04
+   },
+   "model": "mmmo:item/gear/elda_wild_caps_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.041
+   },
+   "model": "mmmo:item/gear/ember_cave_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.042
+   },
+   "model": "mmmo:item/gear/falls_cave_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.043
+   },
+   "model": "mmmo:item/gear/firefly_cave_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.044
+   },
+   "model": "mmmo:item/gear/flooded_mine_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.045
+   },
+   "model": "mmmo:item/gear/frost_geode_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.046
+   },
+   "model": "mmmo:item/gear/frozen_lake_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.047
+   },
+   "model": "mmmo:item/gear/frozen_mine_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.048
+   },
+   "model": "mmmo:item/gear/glacie_bergholm_slopes_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.049
+   },
+   "model": "mmmo:item/gear/glacie_frost_plateau_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.05
+   },
+   "model": "mmmo:item/gear/glacie_glacion_east_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.051
+   },
+   "model": "mmmo:item/gear/glacie_isholt_fields_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.052
+   },
+   "model": "mmmo:item/gear/glacie_lake_hills_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.053
+   },
+   "model": "mmmo:item/gear/glacie_north_cols_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.054
+   },
+   "model": "mmmo:item/gear/glacie_north_plateau_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.055
+   },
+   "model": "mmmo:item/gear/glacie_pass_fields_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.056
+   },
+   "model": "mmmo:item/gear/glacie_south_ridge_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.057
+   },
+   "model": "mmmo:item/gear/glacie_tarun_flats_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.058
+   },
+   "model": "mmmo:item/gear/glacie_valme_moor_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.059
+   },
+   "model": "mmmo:item/gear/glacie_west_ridge_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.06
+   },
+   "model": "mmmo:item/gear/glass_cave_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.061
+   },
+   "model": "mmmo:item/gear/glow_grotto_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.062
+   },
+   "model": "mmmo:item/gear/gold_mine_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.063
+   },
+   "model": "mmmo:item/gear/hot_spring_cave_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.064
+   },
+   "model": "mmmo:item/gear/hunter_hideout_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.065
+   },
+   "model": "mmmo:item/gear/ice_fortress_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.066
+   },
+   "model": "mmmo:item/gear/ice_tomb_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.067
+   },
+   "model": "mmmo:item/gear/icicle_grotto_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.068
+   },
+   "model": "mmmo:item/gear/leopard_den_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.069
+   },
+   "model": "mmmo:item/gear/magma_rift_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.07
+   },
+   "model": "mmmo:item/gear/moss_lake_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.071
+   },
+   "model": "mmmo:item/gear/mud_roots_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.072
+   },
+   "model": "mmmo:item/gear/noct_boat_graves_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.073
+   },
+   "model": "mmmo:item/gear/noct_coffin_marsh_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.074
+   },
+   "model": "mmmo:item/gear/noct_grave_flats_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.075
+   },
+   "model": "mmmo:item/gear/noct_peat_moor_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.076
+   },
+   "model": "mmmo:item/gear/noct_puppet_wood_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.077
+   },
+   "model": "mmmo:item/gear/noct_reed_flats_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.078
+   },
+   "model": "mmmo:item/gear/noct_toad_pond_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.079
+   },
+   "model": "mmmo:item/gear/noct_weed_shallows_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.08
+   },
+   "model": "mmmo:item/gear/old_mine_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.081
+   },
+   "model": "mmmo:item/gear/ossuary_cave_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.082
+   },
+   "model": "mmmo:item/gear/overgrown_temple_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.083
+   },
+   "model": "mmmo:item/gear/peat_pit_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.084
+   },
+   "model": "mmmo:item/gear/puppet_manor_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.085
+   },
+   "model": "mmmo:item/gear/qanat_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.086
+   },
+   "model": "mmmo:item/gear/root_hollow_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.087
+   },
+   "model": "mmmo:item/gear/root_shaft_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.088
+   },
+   "model": "mmmo:item/gear/salt_grotto_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.089
+   },
+   "model": "mmmo:item/gear/sand_tomb_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.09
+   },
+   "model": "mmmo:item/gear/scorpion_nest_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.091
+   },
+   "model": "mmmo:item/gear/seal_shrine_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.092
+   },
+   "model": "mmmo:item/gear/sludge_pool_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.093
+   },
+   "model": "mmmo:item/gear/spirit_grotto_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.094
+   },
+   "model": "mmmo:item/gear/sunken_chapel_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.095
+   },
+   "model": "mmmo:item/gear/web_hollow_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.096
+   },
+   "model": "mmmo:item/gear/wish_shrine_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.097
+   },
+   "model": "mmmo:item/gear/wolf_den_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.098
+   },
+   "model": "mmmo:item/gear/raid_crater_dragon_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.099
+   },
+   "model": "mmmo:item/gear/raid_star_ram_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.1
+   },
+   "model": "mmmo:item/gear/raid_mask_owl_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.101
+   },
+   "model": "mmmo:item/gear/raid_vessel_colossus_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.102
+   },
+   "model": "mmmo:item/gear/raid_frost_wyvern_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.103
+   },
+   "model": "mmmo:item/gear/raid_grudge_whale_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.104
+   },
+   "model": "mmmo:item/gear/sample_ember_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.105
+   },
+   "model": "mmmo:item/gear/sample_saint_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.106
+   },
+   "model": "mmmo:item/gear/sample_amethyst_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.107
+   },
+   "model": "mmmo:item/gear/sample_dealer_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.108
+   },
+   "model": "mmmo:item/gear/sample_monarch_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.109
+   },
+   "model": "mmmo:item/gear/sample_masque_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.11
+   },
+   "model": "mmmo:item/gear/sample_dice_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.111
+   },
+   "model": "mmmo:item/gear/sample_jester_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.112
+   },
+   "model": "mmmo:item/gear/sample_gale_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.113
+   },
+   "model": "mmmo:item/gear/sample_root_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.114
+   },
+   "model": "mmmo:item/gear/sample_gladiator_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.115
+   },
+   "model": "mmmo:item/gear/sample_champion_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.116
+   },
+   "model": "mmmo:item/gear/sample_verdigris_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.117
+   },
+   "model": "mmmo:item/gear/sample_koi_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.118
+   },
+   "model": "mmmo:item/gear/sample_bones_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.119
+   },
+   "model": "mmmo:item/gear/sample_elder_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.12
+   },
+   "model": "mmmo:item/gear/sample_warden_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.121
+   },
+   "model": "mmmo:item/gear/sample_hat_cavalier_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.122
+   },
+   "model": "mmmo:item/gear/sample_hat_witch_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.123
+   },
+   "model": "mmmo:item/gear/sample_hat_top_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.124
+   },
+   "model": "mmmo:item/gear/sample_hat_crown_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.125
+   },
+   "model": "mmmo:item/gear/sample_cloak_hooded_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.126
+   },
+   "model": "mmmo:item/gear/sample_cloak_half_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.127
+   },
+   "model": "mmmo:item/gear/sample_cloak_casino_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.128
+   },
+   "model": "mmmo:item/gear/sample_hat_tricorne_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.129
+   },
+   "model": "mmmo:item/gear/sample_hat_beret_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.13
+   },
+   "model": "mmmo:item/gear/sample_hat_fox_mask_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.131
+   },
+   "model": "mmmo:item/gear/sample_hat_horns_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.132
+   },
+   "model": "mmmo:item/gear/sample_hat_halo_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.133
+   },
+   "model": "mmmo:item/gear/sample_cloak_raven_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.134
+   },
+   "model": "mmmo:item/gear/sample_cloak_royal_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.135
+   },
+   "model": "mmmo:item/gear/sample_cloak_scarf_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.136
+   },
+   "model": "mmmo:item/gear/sample_cloak_star_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.137
+   },
+   "model": "mmmo:item/gear/sample_hat_laurel_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.138
+   },
+   "model": "mmmo:item/gear/sample_cloak_lion_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.139
+   },
+   "model": "mmmo:item/gear/sample_wing_mech_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.14
+   },
+   "model": "mmmo:item/gear/sample_wing_dragon_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.141
+   },
+   "model": "mmmo:item/gear/sample_wing_angel_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.142
+   },
+   "model": "mmmo:item/gear/sample_back_pack_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.143
+   },
+   "model": "mmmo:item/gear/sample_back_quiver_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.144
+   },
+   "model": "mmmo:item/gear/sample_tail_fox_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.145
+   },
+   "model": "mmmo:item/gear/sample_tail_dragon_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.146
+   },
+   "model": "mmmo:item/gear/sample_pants_sailor_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.147
+   },
+   "model": "mmmo:item/gear/sample_pants_hakama_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.148
+   },
+   "model": "mmmo:item/gear/sample_pants_jester_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.149
+   },
+   "model": "mmmo:item/gear/sample_pants_loin_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.15
+   },
+   "model": "mmmo:item/gear/sample_shoes_curl_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.151
+   },
+   "model": "mmmo:item/gear/sample_shoes_geta_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.152
+   },
+   "model": "mmmo:item/gear/sample_shoes_beast_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.153
+   },
+   "model": "mmmo:item/gear/sample_hat_fox_ears_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.154
+   },
+   "model": "mmmo:item/gear/sample_hat_cat_ears_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.155
+   },
+   "model": "mmmo:item/gear/sample_hat_pirate_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.156
+   },
+   "model": "mmmo:item/gear/sample_hat_mage_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.157
+   },
+   "model": "mmmo:item/gear/sample_hat_kasa_spear"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.01
+   },
+   "model": "simplyswords:item/gloampiercer"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.02
+   },
+   "model": "simplyswords:item/wickpiercer"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.03
+   },
+   "model": "simplyswords:item/stormscale"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.04
+   },
+   "model": "simplyswords:item/ionbound_stormscale"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.05
+   },
+   "model": "simplyswords:item/soulpyre"
+  }
+ ]
+}

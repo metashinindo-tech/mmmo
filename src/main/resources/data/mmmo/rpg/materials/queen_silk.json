@@ -1,0 +1,16 @@
+{
+  "item": "mmmo:queen_silk",
+  "role": "catalyst",
+  "mult": 1.6,
+  "quality": 0.1,
+  "pos": "touching",
+  "affixes": {
+    "dex": 0.3
+  },
+  "level": 18,
+  "stars": 2,
+  "crafts": [
+    "armor",
+    "accessory"
+  ]
+}

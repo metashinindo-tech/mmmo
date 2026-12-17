@@ -1,0 +1,15 @@
+{
+  "item": "mmmo:wish_shard",
+  "role": "catalyst",
+  "mult": 1.8,
+  "pos": "under",
+  "affixes": {
+    "int": 0.3
+  },
+  "level": 18,
+  "stars": 2,
+  "crafts": [
+    "accessory",
+    "potion"
+  ]
+}

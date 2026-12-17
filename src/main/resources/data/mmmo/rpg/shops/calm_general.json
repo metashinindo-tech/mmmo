@@ -1,0 +1,61 @@
+{
+  "items": [
+    {
+      "item": "mmmo:skill_book",
+      "level": 20,
+      "skill": "revive"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 22,
+      "skill": "ground_fissure"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 24,
+      "skill": "substitution"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 22,
+      "skill": "spear_vault"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 22,
+      "skill": "riposte"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 22,
+      "skill": "mana_shield"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 22,
+      "skill": "backstep_shot"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 22,
+      "skill": "execute"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 24,
+      "skill": "multi_barrier"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 25,
+      "skill": "song_mana"
+    },
+    {
+      "item": "mmmo:card_pack",
+      "level": 25
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

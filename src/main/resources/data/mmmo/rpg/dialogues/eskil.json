@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.eskil.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.eskil.idle.c0",
+          "do": [
+            "shop:glacie_smith"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.eskil.idle.c1"
+        }
+      ]
+    }
+  }
+}

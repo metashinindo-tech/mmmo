@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.kusu.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kusu.idle.c0",
+          "do": [
+            "shop:nigayomo_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kusu.idle.c1",
+          "do": [
+            "shop:nigayomo_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kusu.idle.c2",
+          "do": [
+            "shop:nigayomo_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kusu.idle.c4",
+          "do": [
+            "shop:noct_general__nigayomo"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kusu.idle.c5"
+        }
+      ]
+    }
+  }
+}

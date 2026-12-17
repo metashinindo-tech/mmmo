@@ -1,0 +1,15 @@
+{
+  "item": "mmmo:mimic_tooth",
+  "role": "catalyst",
+  "mult": 1.6,
+  "quality": 0.1,
+  "pos": "touching",
+  "affixes": {
+    "loot_bonus": 0.3
+  },
+  "level": 9,
+  "stars": 2,
+  "crafts": [
+    "accessory"
+  ]
+}

@@ -1,0 +1,435 @@
+{
+ "version": 1,
+ "ground": "ashibe_ground",
+ "buildings": [
+  {
+   "id": "shop",
+   "stamp": "ashibe_shop",
+   "kind": "facility",
+   "box": [
+    -37,
+    -19,
+    -28,
+    -11
+   ],
+   "top": 9,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -33,
+     -12,
+     -33,
+     -11
+    ]
+   ],
+   "spots": {
+    "yoshi": [
+     -33,
+     1,
+     -16,
+     0.0
+    ]
+   },
+   "rooms": [
+    [
+     "shop",
+     -35,
+     -17,
+     -30,
+     -13,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "inn",
+   "stamp": "ashibe_inn",
+   "kind": "facility",
+   "box": [
+    -38,
+    10,
+    -27,
+    19
+   ],
+   "top": 9,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -33,
+     11,
+     -33,
+     10
+    ]
+   ],
+   "spots": {
+    "fuki": [
+     -35,
+     1,
+     15,
+     180.0
+    ]
+   },
+   "rooms": [
+    [
+     "inn",
+     -36,
+     12,
+     -29,
+     17,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "house_0",
+   "stamp": "ashibe_house_0",
+   "kind": "house",
+   "box": [
+    10,
+    -15,
+    18,
+    -8
+   ],
+   "top": 7,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     14,
+     -9,
+     14,
+     -8
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     12,
+     -13,
+     16,
+     -10,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "house_1",
+   "stamp": "ashibe_house_1",
+   "kind": "house",
+   "box": [
+    10,
+    8,
+    18,
+    15
+   ],
+   "top": 7,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     14,
+     9,
+     14,
+     8
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     12,
+     10,
+     16,
+     13,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "house_2",
+   "stamp": "ashibe_house_2",
+   "kind": "house",
+   "box": [
+    -10,
+    -15,
+    -2,
+    -8
+   ],
+   "top": 7,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -6,
+     -9,
+     -6,
+     -8
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "bedroom",
+     -8,
+     -13,
+     -4,
+     -10,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "house_3",
+   "stamp": "ashibe_house_3",
+   "kind": "house",
+   "box": [
+    -10,
+    8,
+    -2,
+    15
+   ],
+   "top": 7,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -6,
+     9,
+     -6,
+     8
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -8,
+     10,
+     -4,
+     13,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "house_4",
+   "stamp": "ashibe_house_4",
+   "kind": "house",
+   "box": [
+    20,
+    -16,
+    28,
+    -9
+   ],
+   "top": 7,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     24,
+     -10,
+     24,
+     -9
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     22,
+     -14,
+     26,
+     -11,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "house_5",
+   "stamp": "ashibe_house_5",
+   "kind": "house",
+   "box": [
+    20,
+    9,
+    28,
+    16
+   ],
+   "top": 7,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     24,
+     10,
+     24,
+     9
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "bedroom",
+     22,
+     11,
+     26,
+     14,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "house_6",
+   "stamp": "ashibe_house_6",
+   "kind": "house",
+   "box": [
+    -20,
+    -13,
+    -12,
+    -6
+   ],
+   "top": 7,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -16,
+     -7,
+     -16,
+     -6
+    ]
+   ],
+   "spots": {
+    "nami": [
+     -17,
+     1,
+     -8,
+     0.0
+    ]
+   },
+   "rooms": [
+    [
+     "living",
+     -18,
+     -11,
+     -14,
+     -8,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "house_7",
+   "stamp": "ashibe_house_7",
+   "kind": "house",
+   "box": [
+    -20,
+    6,
+    -12,
+    13
+   ],
+   "top": 7,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -16,
+     7,
+     -16,
+     6
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -18,
+     8,
+     -14,
+     11,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "house_8",
+   "stamp": "ashibe_house_8",
+   "kind": "house",
+   "box": [
+    29,
+    -12,
+    37,
+    -5
+   ],
+   "top": 7,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     33,
+     -6,
+     33,
+     -5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "bedroom",
+     31,
+     -10,
+     35,
+     -7,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "house_9",
+   "stamp": "ashibe_house_9",
+   "kind": "house",
+   "box": [
+    29,
+    5,
+    37,
+    12
+   ],
+   "top": 7,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     33,
+     6,
+     33,
+     5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     31,
+     7,
+     35,
+     10,
+     1
+    ]
+   ],
+   "sale": false
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "level": 36,
+  "requires": [
+    "fish_lord_calm"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:lord_star_ice",
+      "count": 1,
+      "x": 0,
+      "z": 0,
+      "radius": 1
+    }
+  ],
+  "exp_ratio": 0.04,
+  "turn_in": "kai",
+  "chapter": -1,
+  "items": [
+    "mmmo:ice_float"
+  ]
+}

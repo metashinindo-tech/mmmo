@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.hala.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.hala.idle.c0",
+          "do": [
+            "shop:wadia_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.hala.idle.c1",
+          "do": [
+            "shop:wadia_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.hala.idle.c2",
+          "do": [
+            "shop:wadia_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.hala.idle.c4",
+          "do": [
+            "shop:calm_general__wadia"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.hala.idle.c5"
+        }
+      ]
+    }
+  }
+}

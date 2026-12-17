@@ -1,0 +1,27 @@
+{
+  "punch": {
+    "windup": 3,
+    "active": 4,
+    "recover": 6
+  },
+  "grab": {
+    "windup": 4,
+    "active": 6,
+    "recover": 6
+  },
+  "leap": {
+    "windup": 3,
+    "active": 8,
+    "recover": 6
+  },
+  "hurl": {
+    "windup": 5,
+    "active": 4,
+    "recover": 6
+  },
+  "beat": {
+    "windup": 4,
+    "active": 16,
+    "recover": 6
+  }
+}

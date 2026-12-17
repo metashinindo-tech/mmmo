@@ -1,0 +1,16 @@
+{
+  "item": "mmmo:glow_moss",
+  "role": "catalyst",
+  "mult": 0.6,
+  "quality": 0.2,
+  "pos": "not_touching",
+  "affixes": {
+    "mana_regen": 0.21
+  },
+  "level": 1,
+  "stars": 0,
+  "crafts": [
+    "potion",
+    "food"
+  ]
+}

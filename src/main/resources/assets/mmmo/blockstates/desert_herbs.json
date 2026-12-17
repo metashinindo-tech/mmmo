@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "depleted=false": {
+      "model": "mmmo:block/desert_herbs"
+    },
+    "depleted=true": {
+      "model": "mmmo:block/desert_herbs_depleted"
+    }
+  }
+}

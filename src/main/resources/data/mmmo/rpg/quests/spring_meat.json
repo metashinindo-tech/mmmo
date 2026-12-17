@@ -1,0 +1,19 @@
+{
+  "level": 35,
+  "requires": [
+    "ridge_ibex"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:mountain_meat",
+      "count": 4,
+      "x": 1500,
+      "z": -2650,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.04,
+  "turn_in": "yrsa",
+  "chapter": -1
+}

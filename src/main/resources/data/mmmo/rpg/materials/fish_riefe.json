@@ -1,0 +1,8 @@
+{
+  "item": "#mmmo:fish_riefe",
+  "role": "main",
+  "group": "fish",
+  "level_min": 1,
+  "level_max": 10,
+  "icon": "tide:bluegill"
+}

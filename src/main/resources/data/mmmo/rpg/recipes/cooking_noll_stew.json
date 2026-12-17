@@ -1,0 +1,11 @@
+{
+  "line": "cooking",
+  "result": "mmmo:noll_stew",
+  "kind": "meal",
+  "group": "herb",
+  "count": 2,
+  "exp": 10,
+  "buff": "heal",
+  "unlock": "recipe_noll",
+  "nutrition": "produce"
+}

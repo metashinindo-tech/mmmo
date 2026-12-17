@@ -1,0 +1,15 @@
+{
+  "motion": "biped/skill/hunter_ultimate",
+  "effect": "job",
+  "spell": "trap_storm",
+  "ultimate": true,
+  "scale": 1.0,
+  "radius": 3.0,
+  "angle": 360,
+  "knockback": 0.4,
+  "color": 15243850,
+  "status": {
+    "effect": "mmmo:stun",
+    "ticks": 40
+  }
+}

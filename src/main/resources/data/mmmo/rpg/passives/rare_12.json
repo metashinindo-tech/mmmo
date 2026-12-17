@@ -1,0 +1,12 @@
+{
+  "tier": "rare",
+  "level": 37,
+  "effects": [
+    {
+      "type": "stat",
+      "key": "reduction",
+      "value": 0.04
+    }
+  ],
+  "quest": "ape_ice"
+}

@@ -1,0 +1,69 @@
+{
+  "items": [
+    {
+      "item": "mmmo:passive_book",
+      "skill": "rare_05",
+      "level": 40
+    },
+    {
+      "item": "mmmo:passive_book",
+      "skill": "rare_13",
+      "level": 40
+    },
+    {
+      "item": "mmmo:passive_book",
+      "skill": "rare_15",
+      "level": 40
+    },
+    {
+      "item": "mmmo:passive_book",
+      "skill": "rare_18",
+      "level": 40
+    },
+    {
+      "item": "mmmo:skill_book",
+      "skill": "clairvoyance",
+      "level": 40
+    },
+    {
+      "item": "mmmo:skill_book",
+      "skill": "blaze_rush",
+      "level": 40
+    },
+    {
+      "item": "mmmo:glacie_meal_meat",
+      "level": 40
+    },
+    {
+      "item": "mmmo:glacie_meal_herb",
+      "level": 40
+    },
+    {
+      "item": "mmmo:glacie_meal_treat",
+      "level": 40
+    },
+    {
+      "item": "mmmo:serak_tea",
+      "level": 40
+    },
+    {
+      "item": "mmmo:kaldra_jerky",
+      "level": 40
+    },
+    {
+      "item": "mmmo:heal_tonic",
+      "level": 45
+    },
+    {
+      "item": "mmmo:mana_tonic",
+      "level": 45
+    },
+    {
+      "item": "mmmo:cure_tonic",
+      "level": 45
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

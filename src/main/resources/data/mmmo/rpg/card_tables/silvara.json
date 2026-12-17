@@ -1,0 +1,30 @@
+{
+  "skin": "iris",
+  "bet": 200,
+  "skill": 0.65,
+  "deck": [
+    {
+      "suit": "spade",
+      "rank": 14
+    },
+    {
+      "suit": "heart",
+      "rank": 3
+    },
+    {
+      "suit": "diamond",
+      "rank": 9
+    },
+    {
+      "suit": "club",
+      "rank": 11
+    },
+    {
+      "suit": "spade",
+      "rank": 13
+    },
+    {
+      "boss": "hollow_knight"
+    }
+  ]
+}

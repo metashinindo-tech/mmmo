@@ -1,0 +1,26 @@
+{
+  "level": 8,
+  "requires": [
+    "goblin_fort"
+  ],
+  "objectives": [
+    {
+      "type": "reach",
+      "count": 1,
+      "x": 0,
+      "z": -480,
+      "radius": 8
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:gale_warden",
+      "count": 1,
+      "x": 0,
+      "z": -630,
+      "radius": 14
+    }
+  ],
+  "exp_ratio": 0.39,
+  "turn_in": "garou",
+  "chapter": 0
+}

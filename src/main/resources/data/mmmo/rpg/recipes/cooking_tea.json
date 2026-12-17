@@ -1,0 +1,10 @@
+{
+  "line": "cooking",
+  "result": "mmmo:herb_tea",
+  "kind": "meal",
+  "group": "herb",
+  "count": 1,
+  "exp": 6,
+  "buff": "speed",
+  "nutrition": "treat"
+}

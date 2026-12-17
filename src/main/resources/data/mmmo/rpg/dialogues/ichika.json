@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.ichika.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.ichika.idle.c0",
+          "do": [
+            "shop:noct_general__noctia"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.ichika.idle.c1"
+        }
+      ]
+    }
+  }
+}

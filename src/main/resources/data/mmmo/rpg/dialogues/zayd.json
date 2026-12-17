@@ -1,0 +1,183 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_ready:stolen_molds"
+      ],
+      "node": "stolen_molds_done"
+    },
+    {
+      "when": [
+        "quest_ready:coin_crest"
+      ],
+      "node": "coin_crest_done"
+    },
+    {
+      "when": [
+        "quest_active:coin_crest"
+      ],
+      "node": "coin_crest_wait"
+    },
+    {
+      "when": [
+        "quest_active:ruin_gate"
+      ],
+      "node": "ruin_gate_wait"
+    },
+    {
+      "when": [
+        "quest_active:calm_wadi_vultures"
+      ],
+      "node": "calm_wadi_vultures_wait"
+    },
+    {
+      "when": [
+        "quest_active:calm_fire_plumes"
+      ],
+      "node": "calm_fire_plumes_wait"
+    },
+    {
+      "when": [
+        "quest_can:coin_crest"
+      ],
+      "node": "coin_crest_brief"
+    },
+    {
+      "when": [
+        "quest_can:ruin_gate"
+      ],
+      "node": "ruin_gate_brief"
+    },
+    {
+      "when": [
+        "quest_can:calm_wadi_vultures"
+      ],
+      "node": "calm_wadi_vultures_brief"
+    },
+    {
+      "when": [
+        "quest_can:calm_fire_plumes"
+      ],
+      "node": "calm_fire_plumes_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "stolen_molds_done": {
+      "text": "dialogue.mmmo.zayd.stolen_molds_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.zayd.stolen_molds_done.c0",
+          "do": [
+            "complete:stolen_molds"
+          ],
+          "next": "stolen_molds_thanks"
+        }
+      ]
+    },
+    "stolen_molds_thanks": {
+      "text": "dialogue.mmmo.zayd.stolen_molds_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.zayd.stolen_molds_thanks.c0",
+          "next": "coin_crest_brief"
+        }
+      ]
+    },
+    "coin_crest_done": {
+      "text": "dialogue.mmmo.zayd.coin_crest_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.zayd.coin_crest_done.c0",
+          "do": [
+            "complete:coin_crest"
+          ],
+          "next": "coin_crest_thanks"
+        }
+      ]
+    },
+    "coin_crest_thanks": {
+      "text": "dialogue.mmmo.zayd.coin_crest_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.zayd.coin_crest_thanks.c0",
+          "next": "ruin_gate_brief"
+        }
+      ]
+    },
+    "coin_crest_wait": {
+      "text": "dialogue.mmmo.zayd.coin_crest_wait"
+    },
+    "ruin_gate_wait": {
+      "text": "dialogue.mmmo.zayd.ruin_gate_wait"
+    },
+    "calm_wadi_vultures_wait": {
+      "text": "dialogue.mmmo.zayd.calm_wadi_vultures_wait"
+    },
+    "calm_fire_plumes_wait": {
+      "text": "dialogue.mmmo.zayd.calm_fire_plumes_wait"
+    },
+    "coin_crest_brief": {
+      "text": "dialogue.mmmo.zayd.coin_crest_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.zayd.coin_crest_brief.c0",
+          "do": [
+            "accept:coin_crest"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.zayd.coin_crest_brief.c1"
+        }
+      ]
+    },
+    "ruin_gate_brief": {
+      "text": "dialogue.mmmo.zayd.ruin_gate_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.zayd.ruin_gate_brief.c0",
+          "do": [
+            "accept:ruin_gate"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.zayd.ruin_gate_brief.c1"
+        }
+      ]
+    },
+    "calm_wadi_vultures_brief": {
+      "text": "dialogue.mmmo.zayd.calm_wadi_vultures_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.zayd.calm_wadi_vultures_brief.c0",
+          "do": [
+            "accept:calm_wadi_vultures"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.zayd.calm_wadi_vultures_brief.c1"
+        }
+      ]
+    },
+    "calm_fire_plumes_brief": {
+      "text": "dialogue.mmmo.zayd.calm_fire_plumes_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.zayd.calm_fire_plumes_brief.c0",
+          "do": [
+            "accept:calm_fire_plumes"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.zayd.calm_fire_plumes_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.zayd.idle"
+    }
+  }
+}

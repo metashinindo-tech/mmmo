@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.tsuzumi.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tsuzumi.idle.c0",
+          "do": [
+            "shop:narikane_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tsuzumi.idle.c1",
+          "do": [
+            "shop:narikane_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tsuzumi.idle.c2",
+          "do": [
+            "shop:narikane_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tsuzumi.idle.c4",
+          "do": [
+            "shop:noct_general__narikane"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tsuzumi.idle.c5"
+        }
+      ]
+    }
+  }
+}

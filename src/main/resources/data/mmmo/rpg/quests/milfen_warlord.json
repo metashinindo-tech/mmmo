@@ -1,0 +1,19 @@
+{
+  "level": 9,
+  "requires": [
+    "milfen_bees"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:goblin_warlord",
+      "count": 1,
+      "x": -430,
+      "z": -560,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.045,
+  "turn_in": "edmund",
+  "chapter": -1
+}

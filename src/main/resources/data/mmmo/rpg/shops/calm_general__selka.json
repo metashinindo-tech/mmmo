@@ -1,0 +1,35 @@
+{
+  "items": [
+    {
+      "item": "mmmo:skill_book",
+      "level": 22,
+      "skill": "execute"
+    },
+    {
+      "item": "mmmo:passive_book",
+      "level": 28,
+      "skill": "normal_101"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 22,
+      "skill": "ground_fissure"
+    },
+    {
+      "item": "mmmo:passive_book",
+      "level": 22,
+      "skill": "normal_71"
+    },
+    {
+      "item": "mmmo:card_pack",
+      "level": 25
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 28
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

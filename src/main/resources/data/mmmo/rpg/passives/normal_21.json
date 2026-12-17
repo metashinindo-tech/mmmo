@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 15,
+  "effects": [
+    {
+      "type": "hit",
+      "key": "weapon_bow",
+      "value": 0.06
+    }
+  ]
+}

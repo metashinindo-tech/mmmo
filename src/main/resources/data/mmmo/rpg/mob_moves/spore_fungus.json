@@ -1,0 +1,12 @@
+{
+  "headbutt": {
+    "windup": 10,
+    "active": 4,
+    "recover": 10
+  },
+  "spores": {
+    "windup": 18,
+    "active": 8,
+    "recover": 16
+  }
+}

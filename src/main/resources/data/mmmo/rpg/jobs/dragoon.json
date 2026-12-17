@@ -1,0 +1,17 @@
+{
+  "base": "warrior",
+  "advance_level": 30,
+  "trial": "trial_dragoon",
+  "skills": [
+    "dragoon_leap",
+    "dragoon_gale",
+    "dragoon_wing"
+  ],
+  "ultimate": "dragoon_ultimate",
+  "stats": {
+    "attack": 0.04,
+    "crit_damage": 0.2,
+    "hp": -0.05
+  },
+  "trait": "dragoon"
+}

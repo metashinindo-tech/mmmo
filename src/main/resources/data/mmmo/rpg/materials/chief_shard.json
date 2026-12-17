@@ -1,0 +1,19 @@
+{
+  "item": "mmmo:chief_shard",
+  "role": "catalyst",
+  "mult": 1.7,
+  "quality": 0.1,
+  "pos": "right",
+  "affixes": {
+    "walk_speed": 0.36
+  },
+  "level": 7,
+  "stars": 3,
+  "crafts": [
+    "weapon",
+    "armor"
+  ],
+  "req": {
+    "agi": 8
+  }
+}

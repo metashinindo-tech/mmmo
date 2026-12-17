@@ -1,0 +1,8 @@
+{
+  "motion": "biped/skill/staff_cast",
+  "effect": "spell",
+  "mana": 15,
+  "cooldown": 80,
+  "spell": "irons_spellbooks:magic_missile",
+  "spell_level": 8
+}

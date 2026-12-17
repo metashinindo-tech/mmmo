@@ -1,0 +1,23 @@
+{
+  "level": 30,
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:tax_collector",
+      "count": 2,
+      "x": -840,
+      "z": -3880,
+      "radius": 34
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:old_coin",
+      "count": 2,
+      "x": -840,
+      "z": -3880,
+      "radius": 34
+    }
+  ],
+  "exp_ratio": 0.05,
+  "turn_in": "rina"
+}

@@ -1,0 +1,8 @@
+{
+  "item": "#mmmo:fish_glacie",
+  "role": "main",
+  "group": "fish",
+  "level_min": 30,
+  "level_max": 40,
+  "icon": "tide:rainbow_trout"
+}

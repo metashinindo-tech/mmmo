@@ -1,0 +1,12 @@
+.gradle/
+build/
+run/
+out/
+*.iml
+.idea/
+.vscode/
+__pycache__/
+*.log
+tools/preview/
+# 流用元のソース(他MOD)。リポジトリには入れない
+reference/

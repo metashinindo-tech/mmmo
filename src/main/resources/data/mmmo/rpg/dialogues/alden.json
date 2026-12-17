@@ -1,0 +1,183 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_ready:spirit_plea"
+      ],
+      "node": "spirit_plea_done"
+    },
+    {
+      "when": [
+        "quest_ready:hollow_village"
+      ],
+      "node": "hollow_village_done"
+    },
+    {
+      "when": [
+        "quest_active:hollow_village"
+      ],
+      "node": "hollow_village_wait"
+    },
+    {
+      "when": [
+        "quest_active:lost_wishes"
+      ],
+      "node": "lost_wishes_wait"
+    },
+    {
+      "when": [
+        "quest_active:wish_shards"
+      ],
+      "node": "wish_shards_wait"
+    },
+    {
+      "when": [
+        "quest_active:queen_again"
+      ],
+      "node": "queen_again_wait"
+    },
+    {
+      "when": [
+        "quest_can:hollow_village"
+      ],
+      "node": "hollow_village_brief"
+    },
+    {
+      "when": [
+        "quest_can:lost_wishes"
+      ],
+      "node": "lost_wishes_brief"
+    },
+    {
+      "when": [
+        "quest_can:wish_shards"
+      ],
+      "node": "wish_shards_brief"
+    },
+    {
+      "when": [
+        "quest_can:queen_again"
+      ],
+      "node": "queen_again_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "spirit_plea_done": {
+      "text": "dialogue.mmmo.alden.spirit_plea_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.alden.spirit_plea_done.c0",
+          "do": [
+            "complete:spirit_plea"
+          ],
+          "next": "spirit_plea_thanks"
+        }
+      ]
+    },
+    "spirit_plea_thanks": {
+      "text": "dialogue.mmmo.alden.spirit_plea_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.alden.spirit_plea_thanks.c0",
+          "next": "hollow_village_brief"
+        }
+      ]
+    },
+    "hollow_village_done": {
+      "text": "dialogue.mmmo.alden.hollow_village_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.alden.hollow_village_done.c0",
+          "do": [
+            "complete:hollow_village"
+          ],
+          "next": "hollow_village_thanks"
+        }
+      ]
+    },
+    "hollow_village_thanks": {
+      "text": "dialogue.mmmo.alden.hollow_village_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.alden.hollow_village_thanks.c0",
+          "next": "lost_wishes_brief"
+        }
+      ]
+    },
+    "hollow_village_wait": {
+      "text": "dialogue.mmmo.alden.hollow_village_wait"
+    },
+    "lost_wishes_wait": {
+      "text": "dialogue.mmmo.alden.lost_wishes_wait"
+    },
+    "wish_shards_wait": {
+      "text": "dialogue.mmmo.alden.wish_shards_wait"
+    },
+    "queen_again_wait": {
+      "text": "dialogue.mmmo.alden.queen_again_wait"
+    },
+    "hollow_village_brief": {
+      "text": "dialogue.mmmo.alden.hollow_village_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.alden.hollow_village_brief.c0",
+          "do": [
+            "accept:hollow_village"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.alden.hollow_village_brief.c1"
+        }
+      ]
+    },
+    "lost_wishes_brief": {
+      "text": "dialogue.mmmo.alden.lost_wishes_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.alden.lost_wishes_brief.c0",
+          "do": [
+            "accept:lost_wishes"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.alden.lost_wishes_brief.c1"
+        }
+      ]
+    },
+    "wish_shards_brief": {
+      "text": "dialogue.mmmo.alden.wish_shards_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.alden.wish_shards_brief.c0",
+          "do": [
+            "accept:wish_shards"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.alden.wish_shards_brief.c1"
+        }
+      ]
+    },
+    "queen_again_brief": {
+      "text": "dialogue.mmmo.alden.queen_again_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.alden.queen_again_brief.c0",
+          "do": [
+            "accept:queen_again"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.alden.queen_again_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.alden.idle"
+    }
+  }
+}

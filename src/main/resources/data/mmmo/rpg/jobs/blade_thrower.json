@@ -1,0 +1,17 @@
+{
+  "base": "assassin",
+  "advance_level": 30,
+  "trial": "trial_blade_thrower",
+  "skills": [
+    "blade_swap",
+    "blade_burst",
+    "blade_walk"
+  ],
+  "ultimate": "knife_rain",
+  "stats": {
+    "attack": 0.02,
+    "speed": 0.05,
+    "hp": -0.05
+  },
+  "trait": "blade_thrower"
+}

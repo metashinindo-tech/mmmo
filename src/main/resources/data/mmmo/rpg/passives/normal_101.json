@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 28,
+  "effects": [
+    {
+      "type": "special",
+      "key": "gather_rare",
+      "value": 1.0
+    }
+  ]
+}

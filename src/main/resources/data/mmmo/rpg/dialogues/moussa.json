@@ -1,0 +1,115 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:calm_hawa_letter"
+      ],
+      "node": "clue_calm_hawa_letter"
+    },
+    {
+      "when": [
+        "quest_ready:calm_hawa_letter"
+      ],
+      "node": "clue_calm_hawa_letter"
+    },
+    {
+      "when": [
+        "quest_active:recipe_hufra"
+      ],
+      "node": "recipe_hufra_wait"
+    },
+    {
+      "when": [
+        "quest_active:calm_hufra_pans"
+      ],
+      "node": "calm_hufra_pans_wait"
+    },
+    {
+      "when": [
+        "quest_active:calm_glass_fins"
+      ],
+      "node": "calm_glass_fins_wait"
+    },
+    {
+      "when": [
+        "quest_can:recipe_hufra"
+      ],
+      "node": "recipe_hufra_brief"
+    },
+    {
+      "when": [
+        "quest_can:calm_hufra_pans"
+      ],
+      "node": "calm_hufra_pans_brief"
+    },
+    {
+      "when": [
+        "quest_can:calm_glass_fins"
+      ],
+      "node": "calm_glass_fins_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "clue_calm_hawa_letter": {
+      "text": "dialogue.mmmo.moussa.clue_calm_hawa_letter"
+    },
+    "recipe_hufra_wait": {
+      "text": "dialogue.mmmo.moussa.recipe_hufra_wait"
+    },
+    "calm_hufra_pans_wait": {
+      "text": "dialogue.mmmo.moussa.calm_hufra_pans_wait"
+    },
+    "calm_glass_fins_wait": {
+      "text": "dialogue.mmmo.moussa.calm_glass_fins_wait"
+    },
+    "recipe_hufra_brief": {
+      "text": "dialogue.mmmo.moussa.recipe_hufra_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.moussa.recipe_hufra_brief.c0",
+          "do": [
+            "accept:recipe_hufra"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.moussa.recipe_hufra_brief.c1"
+        }
+      ]
+    },
+    "calm_hufra_pans_brief": {
+      "text": "dialogue.mmmo.moussa.calm_hufra_pans_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.moussa.calm_hufra_pans_brief.c0",
+          "do": [
+            "accept:calm_hufra_pans"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.moussa.calm_hufra_pans_brief.c1"
+        }
+      ]
+    },
+    "calm_glass_fins_brief": {
+      "text": "dialogue.mmmo.moussa.calm_glass_fins_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.moussa.calm_glass_fins_brief.c0",
+          "do": [
+            "accept:calm_glass_fins"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.moussa.calm_glass_fins_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.moussa.idle"
+    }
+  }
+}

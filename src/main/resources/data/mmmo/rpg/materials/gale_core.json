@@ -1,0 +1,18 @@
+{
+  "item": "mmmo:gale_core",
+  "role": "catalyst",
+  "mult": 1.6,
+  "quality": 0.1,
+  "pos": "right",
+  "affixes": {
+    "attack_speed": 0.36
+  },
+  "level": 9,
+  "stars": 3,
+  "crafts": [
+    "weapon"
+  ],
+  "req": {
+    "dex": 9
+  }
+}

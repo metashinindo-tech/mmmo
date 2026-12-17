@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.hamid.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.hamid.idle.c0",
+          "do": [
+            "exchange:bandit_fort:open"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.hamid.idle.c1"
+        }
+      ]
+    }
+  }
+}

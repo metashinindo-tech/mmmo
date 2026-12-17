@@ -1,0 +1,13 @@
+{
+  "motion": "biped/skill/mana_release",
+  "effect": "job",
+  "spell": "mana_release",
+  "mana": 20,
+  "cooldown": 600,
+  "scale": 8.0,
+  "radius": 6.0,
+  "angle": 360,
+  "forward": 6.0,
+  "knockback": 1.0,
+  "color": 11569904
+}

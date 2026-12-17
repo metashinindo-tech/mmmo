@@ -1,0 +1,82 @@
+{
+  "bite": {
+    "windup": 16,
+    "active": 4,
+    "recover": 16
+  },
+  "claw": {
+    "windup": 18,
+    "active": 4,
+    "recover": 18
+  },
+  "tail_sweep": {
+    "windup": 22,
+    "active": 6,
+    "recover": 22
+  },
+  "breath": {
+    "windup": 28,
+    "active": 30,
+    "recover": 20
+  },
+  "sweep_breath": {
+    "windup": 26,
+    "active": 30,
+    "recover": 20
+  },
+  "wing_gust": {
+    "windup": 24,
+    "active": 20,
+    "recover": 20
+  },
+  "eruption": {
+    "windup": 26,
+    "active": 34,
+    "recover": 20
+  },
+  "inferno": {
+    "windup": 50,
+    "active": 8,
+    "recover": 44
+  },
+  "takeoff": {
+    "windup": 0,
+    "active": 24,
+    "recover": 0
+  },
+  "dive": {
+    "windup": 24,
+    "active": 30,
+    "recover": 20
+  },
+  "fire_rain": {
+    "windup": 24,
+    "active": 40,
+    "recover": 16
+  },
+  "land": {
+    "windup": 20,
+    "active": 8,
+    "recover": 30
+  },
+  "wake": {
+    "windup": 0,
+    "active": 50,
+    "recover": 10
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 10
+  },
+  "raid_meteor": {
+    "windup": 60,
+    "active": 4,
+    "recover": 30
+  },
+  "raid_great_meteor": {
+    "windup": 100,
+    "active": 4,
+    "recover": 30
+  }
+}

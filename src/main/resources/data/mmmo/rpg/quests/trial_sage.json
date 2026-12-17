@@ -1,0 +1,23 @@
+{
+  "level": 30,
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:mirage_queen",
+      "count": 2,
+      "x": -1380,
+      "z": -4060,
+      "radius": 34
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:fire_plume",
+      "count": 2,
+      "x": -1380,
+      "z": -4060,
+      "radius": 34
+    }
+  ],
+  "exp_ratio": 0.05,
+  "turn_in": "rina"
+}

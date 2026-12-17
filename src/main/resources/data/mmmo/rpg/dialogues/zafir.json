@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.zafir.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.zafir.idle.c0",
+          "do": [
+            "exchange:wish_shrine:open"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.zafir.idle.c1"
+        }
+      ]
+    }
+  }
+}

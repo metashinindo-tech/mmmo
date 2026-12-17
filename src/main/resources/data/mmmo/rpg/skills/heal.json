@@ -1,0 +1,8 @@
+{
+  "motion": "biped/skill/staff_raise",
+  "effect": "spell",
+  "mana": 30,
+  "cooldown": 300,
+  "spell": "irons_spellbooks:heal",
+  "spell_level": 3
+}

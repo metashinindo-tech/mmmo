@@ -1,0 +1,17 @@
+{
+  "swoop": {
+    "windup": 16,
+    "active": 18,
+    "recover": 30
+  },
+  "peck": {
+    "windup": 10,
+    "active": 3,
+    "recover": 10
+  },
+  "feather": {
+    "windup": 14,
+    "active": 4,
+    "recover": 14
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "items": [
+    {
+      "item": "mmmo:passive_book",
+      "level": 21,
+      "skill": "normal_25"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 22,
+      "skill": "backstep_shot"
+    },
+    {
+      "item": "mmmo:passive_book",
+      "level": 21,
+      "skill": "normal_26"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 22,
+      "skill": "execute"
+    },
+    {
+      "item": "mmmo:card_pack",
+      "level": 25
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 20
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

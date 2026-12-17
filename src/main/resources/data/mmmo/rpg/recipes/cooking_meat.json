@@ -1,0 +1,10 @@
+{
+  "line": "cooking",
+  "result": "mmmo:grilled_meat",
+  "kind": "meal",
+  "group": "meat",
+  "count": 1,
+  "exp": 8,
+  "buff": "attack",
+  "nutrition": "protein"
+}

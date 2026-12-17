@@ -1,0 +1,10 @@
+{
+  "motion": "biped/skill/bow_fan",
+  "effect": "projectile",
+  "mana": 15,
+  "cooldown": 100,
+  "scale": 0.78,
+  "color": 15919824,
+  "count": 3,
+  "spread": 12
+}

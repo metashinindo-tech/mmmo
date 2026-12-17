@@ -1,0 +1,19 @@
+{
+  "level": 36,
+  "requires": [
+    "miners_meat"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:glacier_worm",
+      "count": 1,
+      "x": 415,
+      "z": -3180,
+      "radius": 20
+    }
+  ],
+  "exp_ratio": 0.055,
+  "turn_in": "gunnar",
+  "chapter": -1
+}

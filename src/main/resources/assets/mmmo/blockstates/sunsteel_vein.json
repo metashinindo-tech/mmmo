@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "depleted=false": {
+      "model": "mmmo:block/sunsteel_vein"
+    },
+    "depleted=true": {
+      "model": "mmmo:block/sunsteel_vein_depleted"
+    }
+  }
+}

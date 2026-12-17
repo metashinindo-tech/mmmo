@@ -1,0 +1,168 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+    id 'idea'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = mod_id
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+    // 依存MODは Modrinth から取る(版IDは gradle.properties)
+    exclusiveContent {
+        forRepository { maven { name = "Modrinth"; url = "https://api.modrinth.com/maven" } }
+        filter { includeGroup "maven.modrinth" }
+    }
+    // CurseForge にしか無い MOD(Hands-On Fishing)は Curse Maven から
+    exclusiveContent {
+        forRepository { maven { name = "CurseMaven"; url = "https://cursemaven.com" } }
+        filter { includeGroup "curse.maven" }
+    }
+}
+
+neoForge {
+    version = project.neo_version
+
+    parchment {
+        mappingsVersion = project.parchment_mappings_version
+        minecraftVersion = project.parchment_minecraft_version
+    }
+
+    runs {
+        client {
+            client()
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+            // 起動確認用: -PquickPlay=<run/saves のワールド名> で、起動してすぐそのワールドへ入る
+            if (project.hasProperty('quickPlay')) {
+                programArguments.addAll('--quickPlaySingleplayer', project.property('quickPlay').toString())
+            }
+        }
+        // PV の撮影(開発用): ./gradlew runFilm -PfilmScript=<台本の JSON>。run/saves/film へ入り、com/mmmo/client/film/FilmDirector が撮る
+        film {
+            client()
+            systemProperty 'mmmo.film', (project.findProperty('filmScript') ?: '').toString()
+            programArguments.addAll('--quickPlaySingleplayer', 'film', '--width', (project.findProperty('filmW') ?: '1920').toString(), '--height', (project.findProperty('filmH') ?: '1080').toString())
+        }
+        server {
+            server()
+            programArgument '--nogui'
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+        }
+        // 自動テスト: ./gradlew runGameTestServer で全テストを走らせて終わる
+        gameTestServer {
+            type = "gameTestServer"
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+            // 地形の見取り図などのプレビューの出し先(テストの時だけ。配布 jar では書かない)
+            systemProperty 'mmmo.preview', file('tools/preview').absolutePath
+            // 全体地図を焼き直す: ./gradlew runGameTestServer -PbakeMap(world/MapBake。地形の版が上がった時)
+            if (project.hasProperty('bakeMap')) {
+                systemProperty 'mmmo.bakeMap', file('src/main/resources/assets/mmmo/map/world.bin').absolutePath
+            }
+            // 試験の置き場所を原点の近くに固定する(テスト専用の Mixin。配布 jar には入れない)
+            programArguments.addAll('--mixin.config', 'mmmo.gametest.mixins.json')
+        }
+        configureEach {
+            logLevel = org.slf4j.event.Level.INFO
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+configurations {
+    runtimeClasspath.extendsFrom localRuntime
+}
+
+dependencies {
+    // E1 GeckoLib(必須): モブ・NPC の描画。jar には含めない
+    compileOnly "maven.modrinth:geckolib:${geckolib_version}"
+    localRuntime "maven.modrinth:geckolib:${geckolib_version}"
+    // E14 Fantasy Armor・E15 Simply Swords は任意にした(依頼者の決定 2026-12-08「剣と鎧の MOD を必須から外そう」)。開発時の起動にも入れない(無くても動くかを確かめる)。
+    // 形と絵を指すだけで、クラスは読まない(Architectury は Siegeworks の前提として入れていた。Siegeworks を 2026-12-09 に外したので開発時の起動からも外した)
+
+    // E13 Tide 2(任意。釣り): データで繋ぐだけ。開発時の起動に入れて、データが読まれるかを確かめる。jar には含めない
+    localRuntime "maven.modrinth:tide:${tide_version}"
+    localRuntime "maven.modrinth:cloth-config:${cloth_config_version}"
+    // E17 Hands-On Fishing(任意。釣り。前提 Diegesis): クラスは読まない。開発時の起動に入れる。jar には含めない(2026-12-13)
+    localRuntime "curse.maven:hands-on-fishing-1845118:${handson_fishing_file}"
+
+    // Diegesis(任意。料理の台の 3D の試作: craft/diegesis。入っている時だけ読む。jar には含めない)
+    compileOnly "maven.modrinth:diegesis-api:${diegesis_version}"
+    localRuntime "maven.modrinth:diegesis-api:${diegesis_version}"
+
+    // E2 Epic Fight(必須): プレイヤーの戦闘基盤。jar には含めない
+    implementation "maven.modrinth:epic-fight:${epicfight_version}"
+
+    // E3 Iron's Spells 'n Spellbooks(必須): 魔法。前提の Iron's Lib と Player Animator は開発時の起動用
+    implementation "maven.modrinth:irons-spells-n-spellbooks:${isb_version}"
+    localRuntime "maven.modrinth:irons-lib:${irons_lib_version}"
+    localRuntime "maven.modrinth:playeranimator:${playeranimator_version}"
+
+    // E4 Curios(必須): 装飾品枠。jar には含めない
+    implementation "maven.modrinth:curios:${curios_version}"
+
+    // E12 Handcrafted(必須): 街の家具と飾り(world/ の拠点が置く)。前提の Resourceful Lib は開発時の起動用。jar には含めない
+    implementation "maven.modrinth:handcrafted:${handcrafted_version}"
+    localRuntime "maven.modrinth:resourceful-lib:${resourcefullib_version}"
+
+    // E7 Distant Horizons(任意): 本作の世界での動作の確認用。-PwithDh の時だけ開発時の起動に入れる(jar・コードの連携なし)
+    if (project.hasProperty('withDh')) localRuntime "maven.modrinth:distanthorizons:${dh_version}"
+    // E5 Sodium + Iris(任意): シェーダーパック(shaderpacks/MMMO-Anime)の確認用。-PwithIris の時だけ開発時の起動に入れる(jar・コードの連携なし)
+    // E18 ImmediatelyFast(任意の推奨): -PwithImmediatelyFast の時だけ開発時の起動に入れる(jar・コードの連携なし)
+    if (project.hasProperty('withImmediatelyFast')) {
+        localRuntime "maven.modrinth:immediatelyfast:${immediatelyfast_version}"
+    }
+    // E19 Entity Culling(任意の推奨): -PwithEntityCulling の時だけ開発時の起動に入れる(jar・コードの連携なし)
+    if (project.hasProperty('withEntityCulling')) {
+        localRuntime "maven.modrinth:entityculling:${entityculling_version}"
+    }
+    if (project.hasProperty('withIris')) {
+        localRuntime "maven.modrinth:sodium:${sodium_version}"
+        localRuntime "maven.modrinth:iris:${iris_version}"
+    }
+}
+
+var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
+    var replaceProperties = [
+            minecraft_version      : minecraft_version,
+            minecraft_version_range: minecraft_version_range,
+            neo_version            : neo_version,
+            loader_version_range   : loader_version_range,
+            mod_id                 : mod_id,
+            mod_name               : mod_name,
+            mod_license            : mod_license,
+            mod_version            : mod_version,
+    ]
+    inputs.properties replaceProperties
+    expand replaceProperties
+    from "src/main/templates"
+    into "build/generated/sources/modMetadata"
+}
+sourceSets.main.resources.srcDir generateModMetadata
+neoForge.ideSyncTask generateModMetadata
+
+// 配布の jar に開発用の物を入れない(CLAUDE.md「開発用ツールや一時設定を配布 jar に混ぜない」)。
+// GameTest は開発時の起動(runGameTestServer)がクラスのフォルダから読むので、jar から外しても動く
+tasks.named('jar', Jar) {
+    from(rootProject.file('LICENSE'))
+    from(rootProject.file('LICENSE-ASSETS'))
+    exclude 'com/mmmo/gametest/**'
+    exclude 'com/mmmo/client/film/**'
+    exclude 'mmmo.gametest.mixins.json'
+    exclude 'data/mmmo/structure/empty.nbt'
+    exclude 'data/mmmo/structure/empty_wide.nbt'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

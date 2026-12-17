@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.nour.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.nour.idle.c0",
+          "do": [
+            "shop:calmard_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.nour.idle.c1"
+        }
+      ]
+    }
+  }
+}

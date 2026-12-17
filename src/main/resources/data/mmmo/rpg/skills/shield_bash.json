@@ -1,0 +1,18 @@
+{
+  "motion": "biped/skill/shield_bash",
+  "effect": "area",
+  "mana": 15,
+  "cooldown": 160,
+  "scale": 4.71,
+  "radius": 2.2,
+  "angle": 90,
+  "forward": 1.0,
+  "lunge": 0.4,
+  "launch": 0,
+  "knockback": 1.2,
+  "color": 15260064,
+  "status": {
+    "effect": "mmmo:stun",
+    "ticks": 30
+  }
+}

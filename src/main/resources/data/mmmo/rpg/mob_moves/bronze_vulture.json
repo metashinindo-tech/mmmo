@@ -1,0 +1,52 @@
+{
+  "peck": {
+    "windup": 19,
+    "active": 4,
+    "recover": 22
+  },
+  "rake": {
+    "windup": 30,
+    "active": 8,
+    "recover": 30
+  },
+  "wing": {
+    "windup": 33,
+    "active": 4,
+    "recover": 33
+  },
+  "blades": {
+    "windup": 37,
+    "active": 6,
+    "recover": 33
+  },
+  "gust": {
+    "windup": 45,
+    "active": 4,
+    "recover": 37
+  },
+  "drop": {
+    "windup": 37,
+    "active": 40,
+    "recover": 45
+  },
+  "dive": {
+    "windup": 48,
+    "active": 16,
+    "recover": 74
+  },
+  "bath": {
+    "windup": 37,
+    "active": 40,
+    "recover": 37
+  },
+  "spin": {
+    "windup": 26,
+    "active": 10,
+    "recover": 33
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 19
+  }
+}

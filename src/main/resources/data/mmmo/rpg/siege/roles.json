@@ -1,0 +1,53 @@
+{
+  "ram": [
+    "horned_boar",
+    "crystal_bison",
+    "horned_deer",
+    "horn_beetle",
+    "sapling_sentinel",
+    "coin_scarab",
+    "urn_guard",
+    "wander_knight",
+    "fist_twin",
+    "ice_ibex",
+    "frozen_keeper"
+  ],
+  "ladder": [
+    "thorn_spider",
+    "queen_spider",
+    "salt_scorpion",
+    "snow_leopard",
+    "puppet_spider"
+  ],
+  "mantlet": [
+    "goblin",
+    "goblin_warlord",
+    "great_salt_scorpion",
+    "coffin_turtle"
+  ],
+  "mangonel": [
+    "scarecrow",
+    "dust_wraith",
+    "rotten_boatman",
+    "peat_walker"
+  ],
+  "trebuchet": [
+    "ice_ape",
+    "eye_toad"
+  ],
+  "cannon": [
+    "wisp",
+    "fire_vulture",
+    "frost_sprite",
+    "lantern_heron"
+  ],
+  "sapper": [
+    "sand_swimmer",
+    "coin_loach"
+  ],
+  "horn": [
+    "orchestra_harp",
+    "orchestra_horn",
+    "orchestra_violin"
+  ]
+}

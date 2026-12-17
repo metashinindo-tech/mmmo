@@ -1,0 +1,41 @@
+{
+  "display_data": {
+    "entity": "tide:shadow_snapper",
+    "x": -0.05,
+    "y": -0.05
+  },
+  "fish": "tide:shadow_snapper",
+  "journal_profile": {
+    "description": "journal.description.tide.shadow_snapper",
+    "group": "underground",
+    "location": "journal.info.location.underground"
+  },
+  "size": {
+    "record_high_cm": 120.0,
+    "typical_high_cm": 65.0,
+    "typical_low_cm": 35.0
+  },
+  "speed": 1.1,
+  "strength": 0.55,
+  "parent": "tide:shadow_snapper",
+  "show_in_journal": false,
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:nocte_marsh"
+      ]
+    }
+  ],
+  "selection_weight": 30.0
+}

@@ -1,0 +1,19 @@
+{
+  "level": 43,
+  "requires": [
+    "hisoka_q2"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:coin_loach",
+      "count": 3,
+      "x": 1300,
+      "z": -1650,
+      "radius": 60
+    }
+  ],
+  "exp_ratio": 0.024,
+  "turn_in": "gensai",
+  "chapter": -1
+}

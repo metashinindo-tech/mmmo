@@ -1,0 +1,42 @@
+{
+  "display_data": {
+    "entity": "tide:glowfish",
+    "x": -0.05,
+    "y": -0.05
+  },
+  "fish": "tide:glowfish",
+  "journal_profile": {
+    "description": "journal.description.tide.glowfish",
+    "group": "underground",
+    "location": "journal.info.location.underground",
+    "rarity": "uncommon"
+  },
+  "size": {
+    "record_high_cm": 110.0,
+    "typical_high_cm": 75.0,
+    "typical_low_cm": 55.0
+  },
+  "speed": 1.1,
+  "strength": 0.5,
+  "parent": "tide:glowfish",
+  "show_in_journal": false,
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:glacie_mountains"
+      ]
+    }
+  ],
+  "selection_weight": 30.0
+}

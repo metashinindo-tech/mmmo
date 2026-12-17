@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.kasim.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kasim.idle.c0",
+          "do": [
+            "exchange:colossus:open"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kasim.idle.c1"
+        }
+      ]
+    }
+  }
+}

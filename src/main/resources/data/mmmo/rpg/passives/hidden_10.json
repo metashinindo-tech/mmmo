@@ -1,0 +1,13 @@
+{
+  "tier": "hidden",
+  "level": 1,
+  "effects": [
+    {
+      "type": "guard",
+      "key": "surrounded",
+      "value": 0.02
+    }
+  ],
+  "counter": "kill_surrounded",
+  "need": 100
+}

@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 36,
+  "effects": [
+    {
+      "type": "special",
+      "key": "wear",
+      "value": 0.5
+    }
+  ]
+}

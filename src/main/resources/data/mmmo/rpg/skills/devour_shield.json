@@ -1,0 +1,13 @@
+{
+  "motion": "biped/skill/knight_taunt",
+  "effect": "rare",
+  "mana": 15,
+  "cooldown": 900,
+  "scale": 1.0,
+  "radius": 0,
+  "angle": 360,
+  "knockback": 0.4,
+  "color": 8006298,
+  "duration": 160,
+  "spell": "devour_shield"
+}

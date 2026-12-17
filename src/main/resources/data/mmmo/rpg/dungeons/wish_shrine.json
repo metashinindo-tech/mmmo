@@ -1,0 +1,96 @@
+{
+  "cooldown_ticks": 12000,
+  "reward_level": 30,
+  "stages": [
+    {
+      "room": "hall",
+      "enter": "to_hall",
+      "exit": "to_gallery",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:dust_wraith",
+            "count": 3,
+            "level": 28
+          },
+          {
+            "mob": "mmmo:coin_scarab",
+            "count": 2,
+            "level": 28
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:urn_guard",
+            "count": 1,
+            "level": 29
+          },
+          {
+            "mob": "mmmo:dust_wraith",
+            "count": 2,
+            "level": 29
+          }
+        ]
+      ]
+    },
+    {
+      "room": "gallery",
+      "enter": "to_gallery",
+      "exit": "to_boss",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:coin_jackal",
+            "count": 3,
+            "level": 29
+          },
+          {
+            "mob": "mmmo:dust_wraith",
+            "count": 2,
+            "level": 29
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:urn_guard",
+            "count": 1,
+            "level": 29
+          },
+          {
+            "mob": "mmmo:coin_scarab",
+            "count": 2,
+            "level": 29
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:urn_guard",
+            "count": 2,
+            "level": 30
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:tile_pangolin",
+            "count": 1,
+            "level": 30
+          }
+        ]
+      ]
+    },
+    {
+      "room": "boss",
+      "enter": "to_boss",
+      "exit": "to_reward",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:gold_lion",
+            "count": 1,
+            "level": 30
+          }
+        ]
+      ]
+    }
+  ]
+}

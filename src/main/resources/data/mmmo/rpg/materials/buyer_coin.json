@@ -1,0 +1,15 @@
+{
+  "item": "mmmo:buyer_coin",
+  "role": "catalyst",
+  "mult": 1.5,
+  "quality": 0.1,
+  "pos": "touching",
+  "affixes": {
+    "loot_bonus": 0.3
+  },
+  "level": 36,
+  "stars": 2,
+  "crafts": [
+    "accessory"
+  ]
+}

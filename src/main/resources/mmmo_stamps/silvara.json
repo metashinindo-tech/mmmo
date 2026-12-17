@@ -1,0 +1,3200 @@
+{
+ "version": 1,
+ "ground": "silvara_ground",
+ "buildings": [
+  {
+   "id": "inn",
+   "stamp": "silvara_inn",
+   "kind": "facility",
+   "box": [
+    -22,
+    -22,
+    -8,
+    -8
+   ],
+   "top": 22,
+   "facing": "south",
+   "doors": [
+    [
+     -15,
+     -8,
+     -15,
+     -7
+    ]
+   ],
+   "spots": {
+    "elsa": [
+     -11,
+     1,
+     -13,
+     0.0
+    ]
+   },
+   "rooms": [
+    [
+     "none",
+     -21,
+     -21,
+     -9,
+     -9,
+     1
+    ],
+    [
+     "bedroom",
+     -14,
+     -21,
+     -9,
+     -9,
+     5
+    ],
+    [
+     "bedroom",
+     -21,
+     -21,
+     -16,
+     -9,
+     5
+    ],
+    [
+     "bedroom",
+     -14,
+     -21,
+     -9,
+     -9,
+     9
+    ],
+    [
+     "study",
+     -21,
+     -21,
+     -16,
+     -9,
+     9
+    ],
+    [
+     "tavern",
+     -21,
+     -14,
+     -9,
+     -9,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 12
+  },
+  {
+   "id": "guild",
+   "stamp": "silvara_guild",
+   "kind": "facility",
+   "box": [
+    8,
+    -20,
+    23,
+    -8
+   ],
+   "top": 17,
+   "facing": "south",
+   "doors": [
+    [
+     15,
+     -8,
+     15,
+     -7
+    ]
+   ],
+   "spots": {
+    "yunis": [
+     17,
+     1,
+     -15,
+     0.0
+    ]
+   },
+   "rooms": [
+    [
+     "none",
+     9,
+     -19,
+     22,
+     -9,
+     1
+    ],
+    [
+     "study",
+     16,
+     -19,
+     22,
+     -9,
+     5
+    ],
+    [
+     "bedroom",
+     9,
+     -19,
+     14,
+     -9,
+     5
+    ],
+    [
+     "guild",
+     9,
+     -14,
+     22,
+     -9,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "shop",
+   "stamp": "silvara_shop",
+   "kind": "facility",
+   "box": [
+    8,
+    8,
+    19,
+    17
+   ],
+   "top": 15,
+   "facing": "north",
+   "doors": [
+    [
+     14,
+     8,
+     14,
+     7
+    ]
+   ],
+   "spots": {
+    "faro": [
+     14,
+     1,
+     13,
+     180.0
+    ]
+   },
+   "rooms": [
+    [
+     "bedroom",
+     9,
+     9,
+     13,
+     16,
+     5
+    ],
+    [
+     "living",
+     15,
+     9,
+     18,
+     16,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "bank",
+   "stamp": "silvara_bank",
+   "kind": "facility",
+   "box": [
+    -21,
+    8,
+    -9,
+    18
+   ],
+   "top": 16,
+   "facing": "north",
+   "doors": [
+    [
+     -15,
+     8,
+     -15,
+     7
+    ]
+   ],
+   "spots": {
+    "iris": [
+     -15,
+     1,
+     14,
+     180.0
+    ]
+   },
+   "rooms": [
+    [
+     "none",
+     -20,
+     9,
+     -10,
+     17,
+     1
+    ],
+    [
+     "study",
+     -20,
+     9,
+     -16,
+     17,
+     5
+    ],
+    [
+     "bedroom",
+     -14,
+     9,
+     -10,
+     17,
+     5
+    ],
+    [
+     "bank",
+     -20,
+     9,
+     -10,
+     17,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "smithy",
+   "stamp": "silvara_smithy",
+   "kind": "facility",
+   "box": [
+    -42,
+    8,
+    -24,
+    18
+   ],
+   "top": 14,
+   "facing": "north",
+   "doors": [
+    [
+     -37,
+     8,
+     -37,
+     7
+    ]
+   ],
+   "spots": {
+    "bran": [
+     -27,
+     1,
+     13,
+     180.0
+    ]
+   },
+   "rooms": [
+    [
+     "smith",
+     -31,
+     8,
+     -24,
+     18,
+     1
+    ],
+    [
+     "bedroom",
+     -41,
+     9,
+     -38,
+     17,
+     5
+    ],
+    [
+     "living",
+     -36,
+     9,
+     -33,
+     17,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "market_w",
+   "stamp": "silvara_market_w",
+   "kind": "facility",
+   "box": [
+    -17,
+    22,
+    -5,
+    38
+   ],
+   "top": 14,
+   "facing": "north",
+   "doors": [],
+   "spots": {
+    "galen": [
+     -15,
+     1,
+     25,
+     90.0
+    ],
+    "berta": [
+     -7,
+     1,
+     25,
+     -90.0
+    ]
+   },
+   "rooms": [
+    [
+     "market",
+     -16,
+     23,
+     -6,
+     37,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 14
+  },
+  {
+   "id": "market_e",
+   "stamp": "silvara_market_e",
+   "kind": "facility",
+   "box": [
+    5,
+    22,
+    17,
+    38
+   ],
+   "top": 14,
+   "facing": "north",
+   "doors": [],
+   "spots": {
+    "neri": [
+     7,
+     1,
+     25,
+     90.0
+    ],
+    "oska": [
+     15,
+     1,
+     25,
+     -90.0
+    ],
+    "fenna": [
+     7,
+     1,
+     33,
+     90.0
+    ]
+   },
+   "rooms": [
+    [
+     "market",
+     6,
+     23,
+     16,
+     37,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 14
+  },
+  {
+   "id": "appraiser",
+   "stamp": "silvara_appraiser",
+   "kind": "facility",
+   "box": [
+    6,
+    50,
+    16,
+    60
+   ],
+   "top": 18,
+   "facing": "west",
+   "doors": [
+    [
+     6,
+     55,
+     5,
+     55
+    ]
+   ],
+   "spots": {
+    "viktor": [
+     13,
+     1,
+     55,
+     90.0
+    ]
+   },
+   "rooms": [
+    [
+     "living",
+     8,
+     52,
+     14,
+     58,
+     1
+    ],
+    [
+     "bedroom",
+     8,
+     52,
+     14,
+     58,
+     5
+    ],
+    [
+     "appraiser",
+     8,
+     52,
+     14,
+     58,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "h0",
+   "stamp": "silvara_h0",
+   "kind": "house",
+   "box": [
+    -79,
+    -14,
+    -73,
+    -6
+   ],
+   "top": 15,
+   "facing": "south",
+   "doors": [
+    [
+     -76,
+     -6,
+     -76,
+     -5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -78,
+     -13,
+     -74,
+     -7,
+     1
+    ],
+    [
+     "bedroom",
+     -78,
+     -13,
+     -74,
+     -7,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "stone"
+  },
+  {
+   "id": "h1",
+   "stamp": "silvara_h1",
+   "kind": "house",
+   "box": [
+    -71,
+    -13,
+    -65,
+    -6
+   ],
+   "top": 14,
+   "facing": "south",
+   "doors": [
+    [
+     -68,
+     -6,
+     -68,
+     -5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -70,
+     -12,
+     -66,
+     -7,
+     1
+    ],
+    [
+     "bedroom",
+     -70,
+     -12,
+     -66,
+     -7,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "timber"
+  },
+  {
+   "id": "h2",
+   "stamp": "silvara_h2",
+   "kind": "house",
+   "box": [
+    -63,
+    -15,
+    -58,
+    -6
+   ],
+   "top": 15,
+   "facing": "south",
+   "doors": [
+    [
+     -61,
+     -6,
+     -61,
+     -5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -62,
+     -14,
+     -59,
+     -7,
+     1
+    ],
+    [
+     "bedroom",
+     -62,
+     -14,
+     -59,
+     -7,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "stone"
+  },
+  {
+   "id": "h3",
+   "stamp": "silvara_h3",
+   "kind": "house",
+   "box": [
+    -56,
+    -15,
+    -51,
+    -6
+   ],
+   "top": 15,
+   "facing": "south",
+   "doors": [
+    [
+     -54,
+     -6,
+     -54,
+     -5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -55,
+     -14,
+     -52,
+     -7,
+     1
+    ],
+    [
+     "bedroom",
+     -55,
+     -14,
+     -52,
+     -7,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "timber"
+  },
+  {
+   "id": "h4",
+   "stamp": "silvara_h4",
+   "kind": "house",
+   "box": [
+    -43,
+    -13,
+    -36,
+    -6
+   ],
+   "top": 14,
+   "facing": "south",
+   "doors": [
+    [
+     -40,
+     -6,
+     -40,
+     -5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -39,
+     -12,
+     -37,
+     -7,
+     1
+    ],
+    [
+     "living",
+     -42,
+     -12,
+     -41,
+     -7,
+     1
+    ],
+    [
+     "bedroom",
+     -39,
+     -12,
+     -37,
+     -7,
+     5
+    ],
+    [
+     "study",
+     -42,
+     -12,
+     -41,
+     -7,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "timber"
+  },
+  {
+   "id": "h5",
+   "stamp": "silvara_h5",
+   "kind": "house",
+   "box": [
+    -34,
+    -14,
+    -29,
+    -6
+   ],
+   "top": 15,
+   "facing": "south",
+   "doors": [
+    [
+     -32,
+     -6,
+     -32,
+     -5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -33,
+     -13,
+     -30,
+     -7,
+     1
+    ],
+    [
+     "bedroom",
+     -33,
+     -13,
+     -30,
+     -7,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "timber"
+  },
+  {
+   "id": "h6",
+   "stamp": "silvara_h6",
+   "kind": "house",
+   "box": [
+    26,
+    -13,
+    31,
+    -6
+   ],
+   "top": 18,
+   "facing": "south",
+   "doors": [
+    [
+     28,
+     -6,
+     28,
+     -5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     27,
+     -12,
+     30,
+     -7,
+     1
+    ],
+    [
+     "bedroom",
+     27,
+     -12,
+     30,
+     -7,
+     5
+    ],
+    [
+     "bedroom",
+     27,
+     -12,
+     30,
+     -7,
+     9
+    ]
+   ],
+   "sale": false,
+   "wall_top": 12,
+   "style": "timber"
+  },
+  {
+   "id": "h7",
+   "stamp": "silvara_h7",
+   "kind": "house",
+   "box": [
+    33,
+    -15,
+    40,
+    -6
+   ],
+   "top": 15,
+   "facing": "south",
+   "doors": [
+    [
+     36,
+     -6,
+     36,
+     -5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     37,
+     -14,
+     39,
+     -7,
+     1
+    ],
+    [
+     "living",
+     34,
+     -14,
+     35,
+     -7,
+     1
+    ],
+    [
+     "bedroom",
+     37,
+     -14,
+     39,
+     -7,
+     5
+    ],
+    [
+     "study",
+     34,
+     -14,
+     35,
+     -7,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "timber"
+  },
+  {
+   "id": "h8",
+   "stamp": "silvara_h8",
+   "kind": "house",
+   "box": [
+    49,
+    -13,
+    56,
+    -6
+   ],
+   "top": 14,
+   "facing": "south",
+   "doors": [
+    [
+     52,
+     -6,
+     52,
+     -5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     53,
+     -12,
+     55,
+     -7,
+     1
+    ],
+    [
+     "living",
+     50,
+     -12,
+     51,
+     -7,
+     1
+    ],
+    [
+     "bedroom",
+     53,
+     -12,
+     55,
+     -7,
+     5
+    ],
+    [
+     "study",
+     50,
+     -12,
+     51,
+     -7,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "timber"
+  },
+  {
+   "id": "h9",
+   "stamp": "silvara_h9",
+   "kind": "house",
+   "box": [
+    58,
+    -13,
+    63,
+    -6
+   ],
+   "top": 14,
+   "facing": "south",
+   "doors": [
+    [
+     60,
+     -6,
+     60,
+     -5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     59,
+     -12,
+     62,
+     -7,
+     1
+    ],
+    [
+     "bedroom",
+     59,
+     -12,
+     62,
+     -7,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "stone"
+  },
+  {
+   "id": "h10",
+   "stamp": "silvara_h10",
+   "kind": "house",
+   "box": [
+    65,
+    -14,
+    72,
+    -6
+   ],
+   "top": 15,
+   "facing": "south",
+   "doors": [
+    [
+     68,
+     -6,
+     68,
+     -5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     69,
+     -13,
+     71,
+     -7,
+     1
+    ],
+    [
+     "living",
+     66,
+     -13,
+     67,
+     -7,
+     1
+    ],
+    [
+     "bedroom",
+     69,
+     -13,
+     71,
+     -7,
+     5
+    ],
+    [
+     "study",
+     66,
+     -13,
+     67,
+     -7,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "stone"
+  },
+  {
+   "id": "h11",
+   "stamp": "silvara_h11",
+   "kind": "house",
+   "box": [
+    -79,
+    6,
+    -73,
+    15
+   ],
+   "top": 15,
+   "facing": "north",
+   "doors": [
+    [
+     -76,
+     6,
+     -76,
+     5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -78,
+     7,
+     -74,
+     14,
+     1
+    ],
+    [
+     "bedroom",
+     -78,
+     7,
+     -74,
+     14,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "stone"
+  },
+  {
+   "id": "h12",
+   "stamp": "silvara_h12",
+   "kind": "house",
+   "box": [
+    -71,
+    6,
+    -65,
+    15
+   ],
+   "top": 16,
+   "facing": "north",
+   "doors": [
+    [
+     -68,
+     6,
+     -68,
+     5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -70,
+     7,
+     -66,
+     14,
+     1
+    ],
+    [
+     "bedroom",
+     -70,
+     6,
+     -66,
+     14,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "jetty"
+  },
+  {
+   "id": "h13",
+   "stamp": "silvara_h13",
+   "kind": "house",
+   "box": [
+    -63,
+    6,
+    -56,
+    15
+   ],
+   "top": 16,
+   "facing": "north",
+   "doors": [
+    [
+     -59,
+     6,
+     -59,
+     5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -62,
+     7,
+     -60,
+     14,
+     1
+    ],
+    [
+     "living",
+     -58,
+     7,
+     -57,
+     14,
+     1
+    ],
+    [
+     "bedroom",
+     -62,
+     6,
+     -60,
+     14,
+     5
+    ],
+    [
+     "study",
+     -58,
+     6,
+     -57,
+     14,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "jetty"
+  },
+  {
+   "id": "h14",
+   "stamp": "silvara_h14",
+   "kind": "house",
+   "box": [
+    -54,
+    6,
+    -49,
+    13
+   ],
+   "top": 15,
+   "facing": "north",
+   "doors": [
+    [
+     -51,
+     6,
+     -51,
+     5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -53,
+     7,
+     -50,
+     12,
+     1
+    ],
+    [
+     "bedroom",
+     -53,
+     6,
+     -50,
+     12,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "jetty"
+  },
+  {
+   "id": "h15",
+   "stamp": "silvara_h15",
+   "kind": "house",
+   "box": [
+    26,
+    6,
+    31,
+    15
+   ],
+   "top": 15,
+   "facing": "north",
+   "doors": [
+    [
+     29,
+     6,
+     29,
+     5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     27,
+     7,
+     30,
+     14,
+     1
+    ],
+    [
+     "bedroom",
+     27,
+     7,
+     30,
+     14,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "timber"
+  },
+  {
+   "id": "h16",
+   "stamp": "silvara_h16",
+   "kind": "house",
+   "box": [
+    33,
+    6,
+    38,
+    13
+   ],
+   "top": 14,
+   "facing": "north",
+   "doors": [
+    [
+     36,
+     6,
+     36,
+     5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     34,
+     7,
+     37,
+     12,
+     1
+    ],
+    [
+     "bedroom",
+     34,
+     7,
+     37,
+     12,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "timber"
+  },
+  {
+   "id": "h17",
+   "stamp": "silvara_h17",
+   "kind": "house",
+   "box": [
+    49,
+    6,
+    55,
+    13
+   ],
+   "top": 14,
+   "facing": "north",
+   "doors": [
+    [
+     52,
+     6,
+     52,
+     5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     50,
+     7,
+     54,
+     12,
+     1
+    ],
+    [
+     "bedroom",
+     50,
+     7,
+     54,
+     12,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "timber"
+  },
+  {
+   "id": "h18",
+   "stamp": "silvara_h18",
+   "kind": "house",
+   "box": [
+    57,
+    6,
+    64,
+    14
+   ],
+   "top": 15,
+   "facing": "north",
+   "doors": [
+    [
+     61,
+     6,
+     61,
+     5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     58,
+     7,
+     60,
+     13,
+     1
+    ],
+    [
+     "living",
+     62,
+     7,
+     63,
+     13,
+     1
+    ],
+    [
+     "bedroom",
+     58,
+     6,
+     60,
+     13,
+     5
+    ],
+    [
+     "study",
+     62,
+     6,
+     63,
+     13,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "jetty"
+  },
+  {
+   "id": "h19",
+   "stamp": "silvara_h19",
+   "kind": "house",
+   "box": [
+    66,
+    6,
+    73,
+    14
+   ],
+   "top": 15,
+   "facing": "north",
+   "doors": [
+    [
+     70,
+     6,
+     70,
+     5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     67,
+     7,
+     69,
+     13,
+     1
+    ],
+    [
+     "living",
+     71,
+     7,
+     72,
+     13,
+     1
+    ],
+    [
+     "bedroom",
+     67,
+     7,
+     69,
+     13,
+     5
+    ],
+    [
+     "study",
+     71,
+     7,
+     72,
+     13,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "stone"
+  },
+  {
+   "id": "h20",
+   "stamp": "silvara_h20",
+   "kind": "house",
+   "box": [
+    -61,
+    -50,
+    -53,
+    -42
+   ],
+   "top": 8,
+   "facing": "south",
+   "doors": [
+    [
+     -57,
+     -42,
+     -57,
+     -41
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "bedroom",
+     -59,
+     -48,
+     -55,
+     -44,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "stump"
+  },
+  {
+   "id": "h21",
+   "stamp": "silvara_h21",
+   "kind": "house",
+   "box": [
+    -41,
+    -50,
+    -33,
+    -42
+   ],
+   "top": 8,
+   "facing": "south",
+   "doors": [
+    [
+     -37,
+     -42,
+     -37,
+     -41
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "bedroom",
+     -39,
+     -48,
+     -35,
+     -44,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "stump"
+  },
+  {
+   "id": "h22",
+   "stamp": "silvara_h22",
+   "kind": "house",
+   "box": [
+    29,
+    -50,
+    37,
+    -42
+   ],
+   "top": 8,
+   "facing": "south",
+   "doors": [
+    [
+     33,
+     -42,
+     33,
+     -41
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "bedroom",
+     31,
+     -48,
+     35,
+     -44,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "stump"
+  },
+  {
+   "id": "h23",
+   "stamp": "silvara_h23",
+   "kind": "house",
+   "box": [
+    49,
+    -50,
+    57,
+    -42
+   ],
+   "top": 8,
+   "facing": "south",
+   "doors": [
+    [
+     53,
+     -42,
+     53,
+     -41
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "bedroom",
+     51,
+     -48,
+     55,
+     -44,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "stump"
+  },
+  {
+   "id": "h24",
+   "stamp": "silvara_h24",
+   "kind": "house",
+   "box": [
+    -73,
+    -34,
+    -65,
+    -26
+   ],
+   "top": 16,
+   "facing": "north",
+   "doors": [
+    [
+     -69,
+     -34,
+     -69,
+     -35
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -71,
+     -32,
+     -67,
+     -28,
+     1
+    ],
+    [
+     "bedroom",
+     -71,
+     -32,
+     -67,
+     -28,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "tower"
+  },
+  {
+   "id": "h25",
+   "stamp": "silvara_h25",
+   "kind": "house",
+   "box": [
+    -62,
+    -34,
+    -56,
+    -26
+   ],
+   "top": 15,
+   "facing": "north",
+   "doors": [
+    [
+     -59,
+     -34,
+     -59,
+     -35
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -61,
+     -33,
+     -57,
+     -27,
+     1
+    ],
+    [
+     "bedroom",
+     -61,
+     -33,
+     -57,
+     -27,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "stone"
+  },
+  {
+   "id": "h26",
+   "stamp": "silvara_h26",
+   "kind": "house",
+   "box": [
+    -41,
+    -34,
+    -34,
+    -27
+   ],
+   "top": 14,
+   "facing": "north",
+   "doors": [
+    [
+     -37,
+     -34,
+     -37,
+     -35
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -40,
+     -33,
+     -38,
+     -28,
+     1
+    ],
+    [
+     "living",
+     -36,
+     -33,
+     -35,
+     -28,
+     1
+    ],
+    [
+     "bedroom",
+     -40,
+     -33,
+     -38,
+     -28,
+     5
+    ],
+    [
+     "study",
+     -36,
+     -33,
+     -35,
+     -28,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "timber"
+  },
+  {
+   "id": "h27",
+   "stamp": "silvara_h27",
+   "kind": "house",
+   "box": [
+    -31,
+    -34,
+    -23,
+    -27
+   ],
+   "top": 14,
+   "facing": "north",
+   "doors": [
+    [
+     -27,
+     -34,
+     -27,
+     -35
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -30,
+     -33,
+     -28,
+     -28,
+     1
+    ],
+    [
+     "living",
+     -26,
+     -33,
+     -24,
+     -28,
+     1
+    ],
+    [
+     "bedroom",
+     -30,
+     -33,
+     -28,
+     -28,
+     5
+    ],
+    [
+     "study",
+     -26,
+     -33,
+     -24,
+     -28,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "timber"
+  },
+  {
+   "id": "h28",
+   "stamp": "silvara_h28",
+   "kind": "house",
+   "box": [
+    17,
+    -34,
+    23,
+    -26
+   ],
+   "top": 15,
+   "facing": "north",
+   "doors": [
+    [
+     20,
+     -34,
+     20,
+     -35
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     18,
+     -33,
+     22,
+     -27,
+     1
+    ],
+    [
+     "bedroom",
+     18,
+     -33,
+     22,
+     -27,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "timber"
+  },
+  {
+   "id": "h29",
+   "stamp": "silvara_h29",
+   "kind": "house",
+   "box": [
+    26,
+    -34,
+    34,
+    -26
+   ],
+   "top": 15,
+   "facing": "north",
+   "doors": [
+    [
+     30,
+     -34,
+     30,
+     -35
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     27,
+     -33,
+     29,
+     -27,
+     1
+    ],
+    [
+     "living",
+     31,
+     -33,
+     33,
+     -27,
+     1
+    ],
+    [
+     "bedroom",
+     27,
+     -33,
+     29,
+     -27,
+     5
+    ],
+    [
+     "study",
+     31,
+     -33,
+     33,
+     -27,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "timber"
+  },
+  {
+   "id": "h30",
+   "stamp": "silvara_h30",
+   "kind": "house",
+   "box": [
+    49,
+    -34,
+    57,
+    -26
+   ],
+   "top": 15,
+   "facing": "north",
+   "doors": [
+    [
+     53,
+     -34,
+     53,
+     -35
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     50,
+     -33,
+     52,
+     -27,
+     1
+    ],
+    [
+     "living",
+     54,
+     -33,
+     56,
+     -27,
+     1
+    ],
+    [
+     "bedroom",
+     50,
+     -33,
+     52,
+     -27,
+     5
+    ],
+    [
+     "study",
+     54,
+     -33,
+     56,
+     -27,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "timber"
+  },
+  {
+   "id": "h31",
+   "stamp": "silvara_h31",
+   "kind": "house",
+   "box": [
+    60,
+    -34,
+    68,
+    -26
+   ],
+   "top": 16,
+   "facing": "north",
+   "doors": [
+    [
+     64,
+     -34,
+     64,
+     -35
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     62,
+     -32,
+     66,
+     -28,
+     1
+    ],
+    [
+     "bedroom",
+     62,
+     -32,
+     66,
+     -28,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "tower"
+  },
+  {
+   "id": "h32",
+   "stamp": "silvara_h32",
+   "kind": "house",
+   "box": [
+    -70,
+    32,
+    -62,
+    40
+   ],
+   "top": 16,
+   "facing": "south",
+   "doors": [
+    [
+     -66,
+     40,
+     -66,
+     41
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -68,
+     34,
+     -64,
+     38,
+     1
+    ],
+    [
+     "bedroom",
+     -68,
+     34,
+     -64,
+     38,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "tower"
+  },
+  {
+   "id": "h33",
+   "stamp": "silvara_h33",
+   "kind": "house",
+   "box": [
+    -59,
+    33,
+    -52,
+    40
+   ],
+   "top": 10,
+   "facing": "south",
+   "doors": [
+    [
+     -56,
+     40,
+     -56,
+     41
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -55,
+     34,
+     -53,
+     39,
+     1
+    ],
+    [
+     "living",
+     -58,
+     34,
+     -57,
+     39,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "cabin"
+  },
+  {
+   "id": "h34",
+   "stamp": "silvara_h34",
+   "kind": "house",
+   "box": [
+    -43,
+    33,
+    -36,
+    40
+   ],
+   "top": 10,
+   "facing": "south",
+   "doors": [
+    [
+     -40,
+     40,
+     -40,
+     41
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -39,
+     34,
+     -37,
+     39,
+     1
+    ],
+    [
+     "living",
+     -42,
+     34,
+     -41,
+     39,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "cabin"
+  },
+  {
+   "id": "h35",
+   "stamp": "silvara_h35",
+   "kind": "house",
+   "box": [
+    -33,
+    32,
+    -27,
+    40
+   ],
+   "top": 11,
+   "facing": "south",
+   "doors": [
+    [
+     -30,
+     40,
+     -30,
+     41
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -32,
+     33,
+     -28,
+     39,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "cabin"
+  },
+  {
+   "id": "h36",
+   "stamp": "silvara_h36",
+   "kind": "house",
+   "box": [
+    20,
+    32,
+    28,
+    40
+   ],
+   "top": 8,
+   "facing": "south",
+   "doors": [
+    [
+     24,
+     40,
+     24,
+     41
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "bedroom",
+     22,
+     34,
+     26,
+     38,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "stump"
+  },
+  {
+   "id": "h37",
+   "stamp": "silvara_h37",
+   "kind": "house",
+   "box": [
+    31,
+    33,
+    38,
+    40
+   ],
+   "top": 10,
+   "facing": "south",
+   "doors": [
+    [
+     34,
+     40,
+     34,
+     41
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     35,
+     34,
+     37,
+     39,
+     1
+    ],
+    [
+     "living",
+     32,
+     34,
+     33,
+     39,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "cabin"
+  },
+  {
+   "id": "h38",
+   "stamp": "silvara_h38",
+   "kind": "house",
+   "box": [
+    50,
+    32,
+    56,
+    40
+   ],
+   "top": 11,
+   "facing": "south",
+   "doors": [
+    [
+     53,
+     40,
+     53,
+     41
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     51,
+     33,
+     55,
+     39,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "cabin"
+  },
+  {
+   "id": "h39",
+   "stamp": "silvara_h39",
+   "kind": "house",
+   "box": [
+    59,
+    33,
+    68,
+    40
+   ],
+   "top": 10,
+   "facing": "south",
+   "doors": [
+    [
+     63,
+     40,
+     63,
+     41
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     64,
+     34,
+     67,
+     39,
+     1
+    ],
+    [
+     "living",
+     60,
+     34,
+     62,
+     39,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "cabin"
+  },
+  {
+   "id": "h40",
+   "stamp": "silvara_h40",
+   "kind": "house",
+   "box": [
+    -58,
+    48,
+    -49,
+    56
+   ],
+   "top": 11,
+   "facing": "north",
+   "doors": [
+    [
+     -53,
+     48,
+     -53,
+     47
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -57,
+     49,
+     -54,
+     55,
+     1
+    ],
+    [
+     "living",
+     -52,
+     49,
+     -50,
+     55,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "cabin"
+  },
+  {
+   "id": "h41",
+   "stamp": "silvara_h41",
+   "kind": "house",
+   "box": [
+    -43,
+    48,
+    -36,
+    56
+   ],
+   "top": 11,
+   "facing": "north",
+   "doors": [
+    [
+     -39,
+     48,
+     -39,
+     47
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -42,
+     49,
+     -40,
+     55,
+     1
+    ],
+    [
+     "living",
+     -38,
+     49,
+     -37,
+     55,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "cabin"
+  },
+  {
+   "id": "h42",
+   "stamp": "silvara_h42",
+   "kind": "house",
+   "box": [
+    -33,
+    48,
+    -24,
+    55
+   ],
+   "top": 10,
+   "facing": "north",
+   "doors": [
+    [
+     -28,
+     48,
+     -28,
+     47
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -32,
+     49,
+     -29,
+     54,
+     1
+    ],
+    [
+     "living",
+     -27,
+     49,
+     -25,
+     54,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "cabin"
+  },
+  {
+   "id": "h43",
+   "stamp": "silvara_h43",
+   "kind": "house",
+   "box": [
+    -21,
+    48,
+    -12,
+    56
+   ],
+   "top": 11,
+   "facing": "north",
+   "doors": [
+    [
+     -16,
+     48,
+     -16,
+     47
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -20,
+     49,
+     -17,
+     55,
+     1
+    ],
+    [
+     "living",
+     -15,
+     49,
+     -13,
+     55,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "cabin"
+  },
+  {
+   "id": "h44",
+   "stamp": "silvara_h44",
+   "kind": "house",
+   "box": [
+    20,
+    48,
+    29,
+    56
+   ],
+   "top": 11,
+   "facing": "north",
+   "doors": [
+    [
+     25,
+     48,
+     25,
+     47
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     21,
+     49,
+     24,
+     55,
+     1
+    ],
+    [
+     "living",
+     26,
+     49,
+     28,
+     55,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "cabin"
+  },
+  {
+   "id": "h45",
+   "stamp": "silvara_h45",
+   "kind": "house",
+   "box": [
+    32,
+    48,
+    40,
+    56
+   ],
+   "top": 11,
+   "facing": "north",
+   "doors": [
+    [
+     36,
+     48,
+     36,
+     47
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     33,
+     49,
+     35,
+     55,
+     1
+    ],
+    [
+     "living",
+     37,
+     49,
+     39,
+     55,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "cabin"
+  },
+  {
+   "id": "h46",
+   "stamp": "silvara_h46",
+   "kind": "house",
+   "box": [
+    49,
+    48,
+    56,
+    55
+   ],
+   "top": 10,
+   "facing": "north",
+   "doors": [
+    [
+     53,
+     48,
+     53,
+     47
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     50,
+     49,
+     52,
+     54,
+     1
+    ],
+    [
+     "living",
+     54,
+     49,
+     55,
+     54,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "cabin"
+  },
+  {
+   "id": "h47",
+   "stamp": "silvara_h47",
+   "kind": "house",
+   "box": [
+    -13,
+    58,
+    -6,
+    65
+   ],
+   "top": 15,
+   "facing": "east",
+   "doors": [
+    [
+     -6,
+     62,
+     -5,
+     62
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -12,
+     59,
+     -7,
+     61,
+     1
+    ],
+    [
+     "living",
+     -12,
+     63,
+     -7,
+     64,
+     1
+    ],
+    [
+     "bedroom",
+     -12,
+     59,
+     -6,
+     61,
+     5
+    ],
+    [
+     "study",
+     -12,
+     63,
+     -6,
+     64,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "jetty"
+  },
+  {
+   "id": "h48",
+   "stamp": "silvara_h48",
+   "kind": "house",
+   "box": [
+    -14,
+    67,
+    -6,
+    72
+   ],
+   "top": 15,
+   "facing": "east",
+   "doors": [
+    [
+     -6,
+     70,
+     -5,
+     70
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -13,
+     68,
+     -7,
+     71,
+     1
+    ],
+    [
+     "bedroom",
+     -13,
+     68,
+     -6,
+     71,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "jetty"
+  },
+  {
+   "id": "h49",
+   "stamp": "silvara_h49",
+   "kind": "house",
+   "box": [
+    6,
+    62,
+    13,
+    67
+   ],
+   "top": 14,
+   "facing": "west",
+   "doors": [
+    [
+     6,
+     64,
+     5,
+     64
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     7,
+     63,
+     12,
+     66,
+     1
+    ],
+    [
+     "bedroom",
+     7,
+     63,
+     12,
+     66,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "stone"
+  },
+  {
+   "id": "h50",
+   "stamp": "silvara_h50",
+   "kind": "house",
+   "box": [
+    6,
+    69,
+    13,
+    74
+   ],
+   "top": 14,
+   "facing": "west",
+   "doors": [
+    [
+     6,
+     71,
+     5,
+     71
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     7,
+     70,
+     12,
+     73,
+     1
+    ],
+    [
+     "bedroom",
+     7,
+     70,
+     12,
+     73,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "stone"
+  },
+  {
+   "id": "h51",
+   "stamp": "silvara_h51",
+   "kind": "house",
+   "box": [
+    -58,
+    17,
+    -50,
+    25
+   ],
+   "top": 15,
+   "facing": "east",
+   "doors": [
+    [
+     -50,
+     21,
+     -49,
+     21
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -57,
+     18,
+     -51,
+     20,
+     1
+    ],
+    [
+     "living",
+     -57,
+     22,
+     -51,
+     24,
+     1
+    ],
+    [
+     "bedroom",
+     -57,
+     18,
+     -51,
+     20,
+     5
+    ],
+    [
+     "study",
+     -57,
+     22,
+     -51,
+     24,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "timber"
+  },
+  {
+   "id": "h52",
+   "stamp": "silvara_h52",
+   "kind": "house",
+   "box": [
+    -42,
+    -25,
+    -34,
+    -18
+   ],
+   "top": 15,
+   "facing": "west",
+   "doors": [
+    [
+     -42,
+     -22,
+     -43,
+     -22
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -41,
+     -21,
+     -35,
+     -19,
+     1
+    ],
+    [
+     "living",
+     -41,
+     -24,
+     -35,
+     -23,
+     1
+    ],
+    [
+     "bedroom",
+     -41,
+     -21,
+     -35,
+     -19,
+     5
+    ],
+    [
+     "study",
+     -41,
+     -24,
+     -35,
+     -23,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "stone"
+  },
+  {
+   "id": "h53",
+   "stamp": "silvara_h53",
+   "kind": "house",
+   "box": [
+    -42,
+    21,
+    -35,
+    30
+   ],
+   "top": 15,
+   "facing": "west",
+   "doors": [
+    [
+     -42,
+     25,
+     -43,
+     25
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -41,
+     26,
+     -36,
+     29,
+     1
+    ],
+    [
+     "living",
+     -41,
+     22,
+     -36,
+     24,
+     1
+    ],
+    [
+     "bedroom",
+     -42,
+     26,
+     -36,
+     29,
+     5
+    ],
+    [
+     "study",
+     -42,
+     22,
+     -36,
+     24,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "jetty"
+  },
+  {
+   "id": "h54",
+   "stamp": "silvara_h54",
+   "kind": "house",
+   "box": [
+    -42,
+    60,
+    -35,
+    67
+   ],
+   "top": 14,
+   "facing": "west",
+   "doors": [
+    [
+     -42,
+     63,
+     -43,
+     63
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -41,
+     64,
+     -36,
+     66,
+     1
+    ],
+    [
+     "living",
+     -41,
+     61,
+     -36,
+     62,
+     1
+    ],
+    [
+     "bedroom",
+     -41,
+     64,
+     -36,
+     66,
+     5
+    ],
+    [
+     "study",
+     -41,
+     61,
+     -36,
+     62,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "stone"
+  },
+  {
+   "id": "h55",
+   "stamp": "silvara_h55",
+   "kind": "house",
+   "box": [
+    34,
+    17,
+    42,
+    23
+   ],
+   "top": 15,
+   "facing": "east",
+   "doors": [
+    [
+     42,
+     20,
+     43,
+     20
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     35,
+     18,
+     41,
+     22,
+     1
+    ],
+    [
+     "bedroom",
+     35,
+     18,
+     42,
+     22,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "jetty"
+  },
+  {
+   "id": "h56",
+   "stamp": "silvara_h56",
+   "kind": "house",
+   "box": [
+    34,
+    59,
+    42,
+    67
+   ],
+   "top": 15,
+   "facing": "east",
+   "doors": [
+    [
+     42,
+     63,
+     43,
+     63
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     35,
+     60,
+     41,
+     62,
+     1
+    ],
+    [
+     "living",
+     35,
+     64,
+     41,
+     66,
+     1
+    ],
+    [
+     "bedroom",
+     35,
+     60,
+     42,
+     62,
+     5
+    ],
+    [
+     "study",
+     35,
+     64,
+     42,
+     66,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "jetty"
+  },
+  {
+   "id": "h57",
+   "stamp": "silvara_h57",
+   "kind": "house",
+   "box": [
+    50,
+    17,
+    58,
+    26
+   ],
+   "top": 15,
+   "facing": "west",
+   "doors": [
+    [
+     50,
+     21,
+     49,
+     21
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     51,
+     22,
+     57,
+     25,
+     1
+    ],
+    [
+     "living",
+     51,
+     18,
+     57,
+     20,
+     1
+    ],
+    [
+     "bedroom",
+     50,
+     22,
+     57,
+     25,
+     5
+    ],
+    [
+     "study",
+     50,
+     18,
+     57,
+     20,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "jetty"
+  }
+ ]
+}

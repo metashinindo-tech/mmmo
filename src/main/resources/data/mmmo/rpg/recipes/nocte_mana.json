@@ -1,0 +1,11 @@
+{
+  "line": "alchemy",
+  "result": "mmmo:nocte_mana",
+  "group": "herb",
+  "count": 2,
+  "exp": 12,
+  "material": "mmmo:marsh_herb",
+  "kind": "mana",
+  "power": 0.55,
+  "book": true
+}

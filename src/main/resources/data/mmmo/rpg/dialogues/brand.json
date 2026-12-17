@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.brand.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.brand.idle.c0",
+          "do": [
+            "glacie_town:smelt"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.brand.idle.c1"
+        }
+      ]
+    }
+  }
+}

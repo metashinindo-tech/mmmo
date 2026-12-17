@@ -1,0 +1,17 @@
+{
+  "item": "mmmo:wolf_fang",
+  "role": "supplement",
+  "affix": "str",
+  "buff": "attack",
+  "affixes": {
+    "str": 0.408,
+    "melee_raw": 0.255
+  },
+  "level": 3,
+  "stars": 1,
+  "crafts": [
+    "weapon",
+    "food"
+  ],
+  "wear": 0.078
+}

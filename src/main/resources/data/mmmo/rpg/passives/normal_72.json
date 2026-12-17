@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 24,
+  "effects": [
+    {
+      "type": "special",
+      "key": "status_resist",
+      "value": 0.25
+    }
+  ]
+}

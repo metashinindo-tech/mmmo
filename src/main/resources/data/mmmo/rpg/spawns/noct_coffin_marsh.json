@@ -1,0 +1,29 @@
+{
+  "cap": 8,
+  "entries": [
+    {
+      "mob": "mmmo:coffin_turtle",
+      "weight": 3,
+      "level_min": 40,
+      "level_max": 42,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:lantern_heron",
+      "weight": 2,
+      "level_min": 40,
+      "level_max": 42,
+      "group_min": 1,
+      "group_max": 1
+    },
+    {
+      "mob": "mmmo:mire_lich",
+      "weight": 1,
+      "level_min": 42,
+      "level_max": 42,
+      "group_min": 1,
+      "group_max": 1
+    }
+  ]
+}

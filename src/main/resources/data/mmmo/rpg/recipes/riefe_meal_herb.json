@@ -1,0 +1,12 @@
+{
+  "line": "cooking",
+  "result": "mmmo:riefe_meal_herb",
+  "kind": "meal",
+  "group": "herb",
+  "count": 2,
+  "exp": 12,
+  "buff": "hp",
+  "nutrition": "produce",
+  "material": "mmmo:meadow_herb",
+  "book": true
+}

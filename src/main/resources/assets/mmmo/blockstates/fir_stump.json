@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "depleted=false": {
+      "model": "mmmo:block/fir_stump"
+    },
+    "depleted=true": {
+      "model": "mmmo:block/fir_stump_depleted"
+    }
+  }
+}

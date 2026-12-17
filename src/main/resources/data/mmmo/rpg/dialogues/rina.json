@@ -1,0 +1,1183 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_ready:trial_paladin"
+      ],
+      "node": "job_done_paladin"
+    },
+    {
+      "when": [
+        "quest_ready:trial_bastion"
+      ],
+      "node": "job_done_bastion"
+    },
+    {
+      "when": [
+        "quest_ready:trial_dragoon"
+      ],
+      "node": "job_done_dragoon"
+    },
+    {
+      "when": [
+        "quest_ready:trial_heavy_lancer"
+      ],
+      "node": "job_done_heavy_lancer"
+    },
+    {
+      "when": [
+        "quest_ready:trial_shadow_blade"
+      ],
+      "node": "job_done_shadow_blade"
+    },
+    {
+      "when": [
+        "quest_ready:trial_dual_blade"
+      ],
+      "node": "job_done_dual_blade"
+    },
+    {
+      "when": [
+        "quest_ready:trial_venomancer"
+      ],
+      "node": "job_done_venomancer"
+    },
+    {
+      "when": [
+        "quest_ready:trial_sniper"
+      ],
+      "node": "job_done_sniper"
+    },
+    {
+      "when": [
+        "quest_ready:trial_hunter"
+      ],
+      "node": "job_done_hunter"
+    },
+    {
+      "when": [
+        "quest_ready:trial_sage"
+      ],
+      "node": "job_done_sage"
+    },
+    {
+      "when": [
+        "quest_ready:trial_archmage"
+      ],
+      "node": "job_done_archmage"
+    },
+    {
+      "when": [
+        "quest_ready:trial_berserker"
+      ],
+      "node": "job_done_berserker"
+    },
+    {
+      "when": [
+        "quest_ready:trial_blade_thrower"
+      ],
+      "node": "job_done_blade_thrower"
+    },
+    {
+      "when": [
+        "quest_ready:trial_bard"
+      ],
+      "node": "job_done_bard"
+    },
+    {
+      "when": [
+        "quest_ready:trial_spellblade"
+      ],
+      "node": "job_done_spellblade"
+    },
+    {
+      "when": [
+        "quest_ready:trial_necromancer"
+      ],
+      "node": "job_done_necromancer"
+    },
+    {
+      "when": [
+        "quest_ready:trial_elementalist"
+      ],
+      "node": "job_done_elementalist"
+    },
+    {
+      "when": [
+        "no_class"
+      ],
+      "node": "welcome"
+    },
+    {
+      "when": [
+        "quest_ready:slime_trouble"
+      ],
+      "node": "slime_done"
+    },
+    {
+      "when": [
+        "quest_active:guild_register"
+      ],
+      "node": "go_master"
+    },
+    {
+      "when": [
+        "quest_active:slime_trouble"
+      ],
+      "node": "slime_wait"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "welcome": {
+      "text": "dialogue.mmmo.rina.welcome",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rina.welcome.c0",
+          "next": "explain"
+        },
+        {
+          "text": "dialogue.mmmo.rina.welcome.c1"
+        }
+      ]
+    },
+    "explain": {
+      "text": "dialogue.mmmo.rina.explain",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rina.explain.c0",
+          "do": [
+            "class:warrior",
+            "accept:guild_register",
+            "guide"
+          ],
+          "next": "registered"
+        },
+        {
+          "text": "dialogue.mmmo.rina.explain.c1",
+          "do": [
+            "class:knight",
+            "accept:guild_register",
+            "guide"
+          ],
+          "next": "registered"
+        },
+        {
+          "text": "dialogue.mmmo.rina.explain.c2",
+          "do": [
+            "class:assassin",
+            "accept:guild_register",
+            "guide"
+          ],
+          "next": "registered"
+        },
+        {
+          "text": "dialogue.mmmo.rina.explain.c3",
+          "do": [
+            "class:archer",
+            "accept:guild_register",
+            "guide"
+          ],
+          "next": "registered"
+        },
+        {
+          "text": "dialogue.mmmo.rina.explain.c4",
+          "do": [
+            "class:mage",
+            "accept:guild_register",
+            "guide"
+          ],
+          "next": "registered"
+        },
+        {
+          "text": "dialogue.mmmo.rina.explain.c6",
+          "do": [
+            "class:summoner",
+            "accept:guild_register",
+            "guide"
+          ],
+          "next": "registered"
+        },
+        {
+          "text": "dialogue.mmmo.rina.explain.c5"
+        }
+      ]
+    },
+    "registered": {
+      "text": "dialogue.mmmo.rina.registered"
+    },
+    "go_master": {
+      "text": "dialogue.mmmo.rina.go_master",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rina.go_master.c0",
+          "when": [
+            "has_class"
+          ],
+          "do": [
+            "respec_quote"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.rina.go_master.c1",
+          "when": [
+            "has_class"
+          ],
+          "do": [
+            "respec"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.rina.go_master.c2"
+        }
+      ]
+    },
+    "slime_wait": {
+      "text": "dialogue.mmmo.rina.slime_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rina.slime_wait.c0",
+          "when": [
+            "has_class"
+          ],
+          "do": [
+            "respec_quote"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.rina.slime_wait.c1",
+          "when": [
+            "has_class"
+          ],
+          "do": [
+            "respec"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.rina.slime_wait.c2"
+        }
+      ]
+    },
+    "slime_done": {
+      "text": "dialogue.mmmo.rina.slime_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rina.slime_done.c0",
+          "do": [
+            "complete:slime_trouble"
+          ],
+          "next": "slime_thanks"
+        }
+      ]
+    },
+    "slime_thanks": {
+      "text": "dialogue.mmmo.rina.slime_thanks"
+    },
+    "idle": {
+      "text": "dialogue.mmmo.rina.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rina.idle.board",
+          "do": [
+            "board:riefe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.rina.idle.boss",
+          "next": "boss_list"
+        },
+        {
+          "text": "dialogue.mmmo.rina.idle.c0",
+          "when": [
+            "has_class"
+          ],
+          "do": [
+            "respec_quote"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.rina.idle.c1",
+          "when": [
+            "has_class"
+          ],
+          "do": [
+            "respec"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.rina.idle.job",
+          "when": [
+            "has_class",
+            "level_at_least:30"
+          ],
+          "next": "job_menu"
+        },
+        {
+          "text": "dialogue.mmmo.rina.idle.c2"
+        }
+      ]
+    },
+    "job_menu": {
+      "text": "dialogue.mmmo.rina.job_menu",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rina.job_menu.take.paladin",
+          "when": [
+            "class_is:knight",
+            "quest_can:trial_paladin"
+          ],
+          "do": [
+            "accept:trial_paladin"
+          ],
+          "next": "job_given"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.become.paladin",
+          "when": [
+            "class_is:knight",
+            "quest_done:trial_paladin",
+            "job_not:paladin"
+          ],
+          "do": [
+            "job:paladin"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.take.bastion",
+          "when": [
+            "class_is:knight",
+            "quest_can:trial_bastion"
+          ],
+          "do": [
+            "accept:trial_bastion"
+          ],
+          "next": "job_given"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.become.bastion",
+          "when": [
+            "class_is:knight",
+            "quest_done:trial_bastion",
+            "job_not:bastion"
+          ],
+          "do": [
+            "job:bastion"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.take.dragoon",
+          "when": [
+            "class_is:warrior",
+            "quest_can:trial_dragoon"
+          ],
+          "do": [
+            "accept:trial_dragoon"
+          ],
+          "next": "job_given"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.become.dragoon",
+          "when": [
+            "class_is:warrior",
+            "quest_done:trial_dragoon",
+            "job_not:dragoon"
+          ],
+          "do": [
+            "job:dragoon"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.take.heavy_lancer",
+          "when": [
+            "class_is:warrior",
+            "quest_can:trial_heavy_lancer"
+          ],
+          "do": [
+            "accept:trial_heavy_lancer"
+          ],
+          "next": "job_given"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.become.heavy_lancer",
+          "when": [
+            "class_is:warrior",
+            "quest_done:trial_heavy_lancer",
+            "job_not:heavy_lancer"
+          ],
+          "do": [
+            "job:heavy_lancer"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.take.shadow_blade",
+          "when": [
+            "class_is:assassin",
+            "quest_can:trial_shadow_blade"
+          ],
+          "do": [
+            "accept:trial_shadow_blade"
+          ],
+          "next": "job_given"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.become.shadow_blade",
+          "when": [
+            "class_is:assassin",
+            "quest_done:trial_shadow_blade",
+            "job_not:shadow_blade"
+          ],
+          "do": [
+            "job:shadow_blade"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.take.dual_blade",
+          "when": [
+            "class_is:knight",
+            "quest_can:trial_dual_blade"
+          ],
+          "do": [
+            "accept:trial_dual_blade"
+          ],
+          "next": "job_given"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.become.dual_blade",
+          "when": [
+            "class_is:knight",
+            "quest_done:trial_dual_blade",
+            "job_not:dual_blade"
+          ],
+          "do": [
+            "job:dual_blade"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.take.venomancer",
+          "when": [
+            "class_is:assassin",
+            "quest_can:trial_venomancer"
+          ],
+          "do": [
+            "accept:trial_venomancer"
+          ],
+          "next": "job_given"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.become.venomancer",
+          "when": [
+            "class_is:assassin",
+            "quest_done:trial_venomancer",
+            "job_not:venomancer"
+          ],
+          "do": [
+            "job:venomancer"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.take.sniper",
+          "when": [
+            "class_is:archer",
+            "quest_can:trial_sniper"
+          ],
+          "do": [
+            "accept:trial_sniper"
+          ],
+          "next": "job_given"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.become.sniper",
+          "when": [
+            "class_is:archer",
+            "quest_done:trial_sniper",
+            "job_not:sniper"
+          ],
+          "do": [
+            "job:sniper"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.take.hunter",
+          "when": [
+            "class_is:archer",
+            "quest_can:trial_hunter"
+          ],
+          "do": [
+            "accept:trial_hunter"
+          ],
+          "next": "job_given"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.become.hunter",
+          "when": [
+            "class_is:archer",
+            "quest_done:trial_hunter",
+            "job_not:hunter"
+          ],
+          "do": [
+            "job:hunter"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.take.sage",
+          "when": [
+            "class_is:mage",
+            "quest_can:trial_sage"
+          ],
+          "do": [
+            "accept:trial_sage"
+          ],
+          "next": "job_given"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.become.sage",
+          "when": [
+            "class_is:mage",
+            "quest_done:trial_sage",
+            "job_not:sage"
+          ],
+          "do": [
+            "job:sage"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.take.archmage",
+          "when": [
+            "class_is:mage",
+            "quest_can:trial_archmage"
+          ],
+          "do": [
+            "accept:trial_archmage"
+          ],
+          "next": "job_given"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.become.archmage",
+          "when": [
+            "class_is:mage",
+            "quest_done:trial_archmage",
+            "job_not:archmage"
+          ],
+          "do": [
+            "job:archmage"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.take.berserker",
+          "when": [
+            "class_is:warrior",
+            "quest_can:trial_berserker"
+          ],
+          "do": [
+            "accept:trial_berserker"
+          ],
+          "next": "job_given"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.become.berserker",
+          "when": [
+            "class_is:warrior",
+            "quest_done:trial_berserker",
+            "job_not:berserker"
+          ],
+          "do": [
+            "job:berserker"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.take.blade_thrower",
+          "when": [
+            "class_is:assassin",
+            "quest_can:trial_blade_thrower"
+          ],
+          "do": [
+            "accept:trial_blade_thrower"
+          ],
+          "next": "job_given"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.become.blade_thrower",
+          "when": [
+            "class_is:assassin",
+            "quest_done:trial_blade_thrower",
+            "job_not:blade_thrower"
+          ],
+          "do": [
+            "job:blade_thrower"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.take.bard",
+          "when": [
+            "class_is:archer",
+            "quest_can:trial_bard"
+          ],
+          "do": [
+            "accept:trial_bard"
+          ],
+          "next": "job_given"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.become.bard",
+          "when": [
+            "class_is:archer",
+            "quest_done:trial_bard",
+            "job_not:bard"
+          ],
+          "do": [
+            "job:bard"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.take.spellblade",
+          "when": [
+            "class_is:mage",
+            "quest_can:trial_spellblade"
+          ],
+          "do": [
+            "accept:trial_spellblade"
+          ],
+          "next": "job_given"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.become.spellblade",
+          "when": [
+            "class_is:mage",
+            "quest_done:trial_spellblade",
+            "job_not:spellblade"
+          ],
+          "do": [
+            "job:spellblade"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.take.necromancer",
+          "when": [
+            "class_is:summoner",
+            "quest_can:trial_necromancer"
+          ],
+          "do": [
+            "accept:trial_necromancer"
+          ],
+          "next": "job_given"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.become.necromancer",
+          "when": [
+            "class_is:summoner",
+            "quest_done:trial_necromancer",
+            "job_not:necromancer"
+          ],
+          "do": [
+            "job:necromancer"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.take.elementalist",
+          "when": [
+            "class_is:summoner",
+            "quest_can:trial_elementalist"
+          ],
+          "do": [
+            "accept:trial_elementalist"
+          ],
+          "next": "job_given"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.become.elementalist",
+          "when": [
+            "class_is:summoner",
+            "quest_done:trial_elementalist",
+            "job_not:elementalist"
+          ],
+          "do": [
+            "job:elementalist"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.become.puppeteer",
+          "when": [
+            "class_is:summoner",
+            "quest_done:wish_shards",
+            "job_not:puppeteer"
+          ],
+          "do": [
+            "job:puppeteer"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.cost",
+          "when": [
+            "has_job"
+          ],
+          "do": [
+            "job_quote"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_menu.back",
+          "next": "idle"
+        }
+      ]
+    },
+    "job_given": {
+      "text": "dialogue.mmmo.rina.job_given"
+    },
+    "job_set": {
+      "text": "dialogue.mmmo.rina.job_set"
+    },
+    "job_done_paladin": {
+      "text": "dialogue.mmmo.rina.job_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rina.job_done.become.paladin",
+          "do": [
+            "complete:trial_paladin",
+            "job:paladin"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_done.later",
+          "do": [
+            "complete:trial_paladin"
+          ],
+          "next": "idle"
+        }
+      ]
+    },
+    "job_done_bastion": {
+      "text": "dialogue.mmmo.rina.job_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rina.job_done.become.bastion",
+          "do": [
+            "complete:trial_bastion",
+            "job:bastion"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_done.later",
+          "do": [
+            "complete:trial_bastion"
+          ],
+          "next": "idle"
+        }
+      ]
+    },
+    "job_done_dragoon": {
+      "text": "dialogue.mmmo.rina.job_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rina.job_done.become.dragoon",
+          "do": [
+            "complete:trial_dragoon",
+            "job:dragoon"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_done.later",
+          "do": [
+            "complete:trial_dragoon"
+          ],
+          "next": "idle"
+        }
+      ]
+    },
+    "job_done_heavy_lancer": {
+      "text": "dialogue.mmmo.rina.job_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rina.job_done.become.heavy_lancer",
+          "do": [
+            "complete:trial_heavy_lancer",
+            "job:heavy_lancer"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_done.later",
+          "do": [
+            "complete:trial_heavy_lancer"
+          ],
+          "next": "idle"
+        }
+      ]
+    },
+    "job_done_shadow_blade": {
+      "text": "dialogue.mmmo.rina.job_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rina.job_done.become.shadow_blade",
+          "do": [
+            "complete:trial_shadow_blade",
+            "job:shadow_blade"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_done.later",
+          "do": [
+            "complete:trial_shadow_blade"
+          ],
+          "next": "idle"
+        }
+      ]
+    },
+    "job_done_dual_blade": {
+      "text": "dialogue.mmmo.rina.job_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rina.job_done.become.dual_blade",
+          "do": [
+            "complete:trial_dual_blade",
+            "job:dual_blade"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_done.later",
+          "do": [
+            "complete:trial_dual_blade"
+          ],
+          "next": "idle"
+        }
+      ]
+    },
+    "job_done_venomancer": {
+      "text": "dialogue.mmmo.rina.job_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rina.job_done.become.venomancer",
+          "do": [
+            "complete:trial_venomancer",
+            "job:venomancer"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_done.later",
+          "do": [
+            "complete:trial_venomancer"
+          ],
+          "next": "idle"
+        }
+      ]
+    },
+    "job_done_sniper": {
+      "text": "dialogue.mmmo.rina.job_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rina.job_done.become.sniper",
+          "do": [
+            "complete:trial_sniper",
+            "job:sniper"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_done.later",
+          "do": [
+            "complete:trial_sniper"
+          ],
+          "next": "idle"
+        }
+      ]
+    },
+    "job_done_hunter": {
+      "text": "dialogue.mmmo.rina.job_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rina.job_done.become.hunter",
+          "do": [
+            "complete:trial_hunter",
+            "job:hunter"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_done.later",
+          "do": [
+            "complete:trial_hunter"
+          ],
+          "next": "idle"
+        }
+      ]
+    },
+    "job_done_sage": {
+      "text": "dialogue.mmmo.rina.job_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rina.job_done.become.sage",
+          "do": [
+            "complete:trial_sage",
+            "job:sage"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_done.later",
+          "do": [
+            "complete:trial_sage"
+          ],
+          "next": "idle"
+        }
+      ]
+    },
+    "job_done_archmage": {
+      "text": "dialogue.mmmo.rina.job_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rina.job_done.become.archmage",
+          "do": [
+            "complete:trial_archmage",
+            "job:archmage"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_done.later",
+          "do": [
+            "complete:trial_archmage"
+          ],
+          "next": "idle"
+        }
+      ]
+    },
+    "job_done_berserker": {
+      "text": "dialogue.mmmo.rina.job_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rina.job_done.become.berserker",
+          "do": [
+            "complete:trial_berserker",
+            "job:berserker"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_done.later",
+          "do": [
+            "complete:trial_berserker"
+          ],
+          "next": "idle"
+        }
+      ]
+    },
+    "job_done_blade_thrower": {
+      "text": "dialogue.mmmo.rina.job_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rina.job_done.become.blade_thrower",
+          "do": [
+            "complete:trial_blade_thrower",
+            "job:blade_thrower"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_done.later",
+          "do": [
+            "complete:trial_blade_thrower"
+          ],
+          "next": "idle"
+        }
+      ]
+    },
+    "job_done_bard": {
+      "text": "dialogue.mmmo.rina.job_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rina.job_done.become.bard",
+          "do": [
+            "complete:trial_bard",
+            "job:bard"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_done.later",
+          "do": [
+            "complete:trial_bard"
+          ],
+          "next": "idle"
+        }
+      ]
+    },
+    "job_done_spellblade": {
+      "text": "dialogue.mmmo.rina.job_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rina.job_done.become.spellblade",
+          "do": [
+            "complete:trial_spellblade",
+            "job:spellblade"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_done.later",
+          "do": [
+            "complete:trial_spellblade"
+          ],
+          "next": "idle"
+        }
+      ]
+    },
+    "job_done_necromancer": {
+      "text": "dialogue.mmmo.rina.job_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rina.job_done.become.necromancer",
+          "do": [
+            "complete:trial_necromancer",
+            "job:necromancer"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_done.later",
+          "do": [
+            "complete:trial_necromancer"
+          ],
+          "next": "idle"
+        }
+      ]
+    },
+    "job_done_elementalist": {
+      "text": "dialogue.mmmo.rina.job_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rina.job_done.become.elementalist",
+          "do": [
+            "complete:trial_elementalist",
+            "job:elementalist"
+          ],
+          "next": "job_set"
+        },
+        {
+          "text": "dialogue.mmmo.rina.job_done.later",
+          "do": [
+            "complete:trial_elementalist"
+          ],
+          "next": "idle"
+        }
+      ]
+    },
+    "boss_meadow_slime_lord_brief": {
+      "text": "dialogue.mmmo.rina.boss_meadow_slime_lord_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rina.boss_meadow_slime_lord_brief.c0",
+          "do": [
+            "accept:boss_meadow_slime_lord"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.rina.boss_meadow_slime_lord_brief.c1"
+        }
+      ]
+    },
+    "boss_plains_wolf_lord_brief": {
+      "text": "dialogue.mmmo.rina.boss_plains_wolf_lord_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rina.boss_plains_wolf_lord_brief.c0",
+          "do": [
+            "accept:boss_plains_wolf_lord"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.rina.boss_plains_wolf_lord_brief.c1"
+        }
+      ]
+    },
+    "boss_horned_boar_lord_brief": {
+      "text": "dialogue.mmmo.rina.boss_horned_boar_lord_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rina.boss_horned_boar_lord_brief.c0",
+          "do": [
+            "accept:boss_horned_boar_lord"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.rina.boss_horned_boar_lord_brief.c1"
+        }
+      ]
+    },
+    "boss_star_ram_brief": {
+      "text": "dialogue.mmmo.rina.boss_star_ram_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rina.boss_star_ram_brief.c0",
+          "do": [
+            "accept:boss_star_ram"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.rina.boss_star_ram_brief.c1"
+        }
+      ]
+    },
+    "boss_list": {
+      "text": "dialogue.mmmo.rina.boss_list",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rina.boss_list.c0",
+          "when": [
+            "quest_can:boss_meadow_slime_lord"
+          ],
+          "next": "boss_meadow_slime_lord_brief"
+        },
+        {
+          "text": "dialogue.mmmo.rina.boss_list.c1",
+          "when": [
+            "quest_can:boss_plains_wolf_lord"
+          ],
+          "next": "boss_plains_wolf_lord_brief"
+        },
+        {
+          "text": "dialogue.mmmo.rina.boss_list.c2",
+          "when": [
+            "quest_can:boss_horned_boar_lord"
+          ],
+          "next": "boss_horned_boar_lord_brief"
+        },
+        {
+          "text": "dialogue.mmmo.rina.boss_list.c3",
+          "when": [
+            "quest_can:boss_star_ram"
+          ],
+          "next": "boss_star_ram_brief"
+        },
+        {
+          "text": "dialogue.mmmo.rina.boss_list.c4"
+        }
+      ]
+    }
+  }
+}

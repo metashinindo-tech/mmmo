@@ -1,0 +1,91 @@
+{
+  "cooldown_ticks": 12000,
+  "reward_level": 9,
+  "stages": [
+    {
+      "room": "hall1",
+      "enter": "to_hall1",
+      "exit": "to_hall2",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:plains_wolf",
+            "count": 3,
+            "level": 6
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:goblin",
+            "count": 2,
+            "level": 7
+          },
+          {
+            "mob": "mmmo:horned_boar",
+            "count": 1,
+            "level": 7
+          }
+        ]
+      ]
+    },
+    {
+      "room": "hall2",
+      "enter": "to_hall2",
+      "exit": "to_boss",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:goblin",
+            "count": 3,
+            "level": 8
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:horned_boar",
+            "count": 2,
+            "level": 8
+          },
+          {
+            "mob": "mmmo:plains_wolf",
+            "count": 2,
+            "level": 8
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:goblin",
+            "count": 2,
+            "level": 9
+          },
+          {
+            "mob": "mmmo:horned_boar",
+            "count": 1,
+            "level": 9
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:crystal_mole",
+            "count": 1,
+            "level": 9
+          }
+        ]
+      ]
+    },
+    {
+      "room": "boss",
+      "enter": "to_boss",
+      "exit": "to_reward",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:gale_warden",
+            "count": 1,
+            "level": 9
+          }
+        ]
+      ]
+    }
+  ]
+}

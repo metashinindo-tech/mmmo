@@ -1,0 +1,17 @@
+{
+  "level": 25,
+  "requires": [],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:dust_wraith",
+      "count": 4,
+      "x": -775,
+      "z": -3625,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.04,
+  "turn_in": "farah",
+  "chapter": -1
+}

@@ -1,0 +1,67 @@
+{
+  "smash": {
+    "windup": 35,
+    "active": 4,
+    "recover": 38
+  },
+  "sweep": {
+    "windup": 31,
+    "active": 6,
+    "recover": 31
+  },
+  "beam": {
+    "windup": 42,
+    "active": 10,
+    "recover": 31
+  },
+  "coin_rain": {
+    "windup": 45,
+    "active": 24,
+    "recover": 28
+  },
+  "fissure": {
+    "windup": 38,
+    "active": 14,
+    "recover": 31
+  },
+  "call": {
+    "windup": 35,
+    "active": 20,
+    "recover": 21
+  },
+  "stomp": {
+    "windup": 38,
+    "active": 4,
+    "recover": 35
+  },
+  "guard": {
+    "windup": 10,
+    "active": 60,
+    "recover": 10
+  },
+  "torrent": {
+    "windup": 52,
+    "active": 40,
+    "recover": 35
+  },
+  "voice": {
+    "windup": 69,
+    "active": 40,
+    "recover": 42
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 17
+  },
+  "raid_seal": {
+    "windup": 30,
+    "active": 6,
+    "recover": 22
+  },
+  "raid_well": {
+    "windup": 40,
+    "active": 6,
+    "recover": 26
+  }
+}

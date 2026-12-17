@@ -1,0 +1,52 @@
+{
+  "bite": {
+    "windup": 15,
+    "active": 4,
+    "recover": 17
+  },
+  "whisker": {
+    "windup": 20,
+    "active": 6,
+    "recover": 20
+  },
+  "hip": {
+    "windup": 22,
+    "active": 4,
+    "recover": 27
+  },
+  "tail": {
+    "windup": 17,
+    "active": 4,
+    "recover": 20
+  },
+  "beam": {
+    "windup": 29,
+    "active": 20,
+    "recover": 24
+  },
+  "leap": {
+    "windup": 27,
+    "active": 18,
+    "recover": 49
+  },
+  "dive": {
+    "windup": 24,
+    "active": 46,
+    "recover": 29
+  },
+  "hail": {
+    "windup": 29,
+    "active": 30,
+    "recover": 24
+  },
+  "mane": {
+    "windup": 27,
+    "active": 4,
+    "recover": 29
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 12
+  }
+}

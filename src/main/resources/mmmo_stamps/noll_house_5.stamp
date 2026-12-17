@@ -1,0 +1,32 @@
+9 10 14 -11 0 -38
+23
+minecraft:birch_planks
+minecraft:stone_bricks
+minecraft:grass_block[snowy=false]
+minecraft:dirt_path
+minecraft:air
+handcrafted:birch_couch[color=yellow,facing=east,shape=single,waterlogged=false]
+minecraft:bookshelf
+handcrafted:birch_side_table[color=none,facing=east,waterlogged=false]
+minecraft:brown_carpet
+handcrafted:birch_shelf[facing=west,shape=single,type=1]
+minecraft:stripped_oak_log[axis=z]
+minecraft:oak_door[facing=south,half=lower,hinge=left,open=false,powered=false]
+minecraft:mossy_stone_bricks
+minecraft:oak_fence[east=false,north=false,south=false,waterlogged=false,west=false]
+minecraft:dandelion
+minecraft:poppy
+minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]
+minecraft:oak_door[facing=south,half=upper,hinge=left,open=false,powered=false]
+minecraft:lantern[hanging=false,waterlogged=false]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:mossy_cobblestone
+minecraft:cobblestone
+minecraft:cobblestone_wall[east=none,north=none,south=none,up=true,waterlogged=false,west=none]
+0x2 1x5 0x3 1x7 0 1x45 0 1x7 0x3 1x5 0x5 1x3 0x4 2x7 0x2 3x2 4x3 3x2 0x2 3x2 4x3 3x2 0x2 3x2 4x3 3x2 0x3 1x5 0x3 1x2 5x3 1x2 0 1x2 6 5x3 7 1x3 5 8
+9x3 7 5 1x2 5x2 9 5 9 10 5 1x2 5x2 9x3 5x2 1x3 5x5 1x2 0 1x2 5x3 1x2 0x3 1x2 5 1x2 0x5 1 5 1 0x4 1 11x2 12 11x2 1 0 13 14 15 5x3
+16 14 13 0 15x2 5x3 15 16 13 0 5x7 13 0x2 1x5 0x3 1x2 5x3 1x2 0 1x2 5x5 1x3 5x7 1x2 5x7 1x2 5x7 1x3 5x5 1x2 0 1x2 5x3 1x2 0x3 1x2 5 1x2 0x5 1
+5 1 0x4 1 17 1 18 1 17 1 0 13 19 5x5 19 13 0x2 5x6 13 0x4 5x4 13 0x2 1x5 0x3 1x2 5x3 1x2 0 1x2 5x5 1x3 5x7 1x2 5x3 20 5x3 1x2 5x7 1x3
+5x5 1x2 0 1x2 5x3 1x2 0x3 1x5 0x5 1x3 0x4 1 11 1x3 11 1 0x2 5x7 13 0x2 5x6 13 0x5 5x3 13 0x2 1x5 0x3 1x7 0 1x45 0 1x7 0x3 1x5 0x5 1x3 0x4 1 11x2
+1 11x2 1 0x2 5x7 21 0x2 5x6 13 0x6 5x2 13 0x22 22 0x77 5x7 13 0x3 5x5 13 0x7 5 0x23 22 0x79 5x5 13 0x5 5x3 21 0x31 22 0x80 5x4 13 0x40 23 0x83 5 0x41
+23 0x103

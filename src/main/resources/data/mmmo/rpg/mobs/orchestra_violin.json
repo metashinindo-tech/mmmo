@@ -1,0 +1,12 @@
+{
+  "role": "elite",
+  "level": 46,
+  "tier": "heavy",
+  "hp_scale": 0.6,
+  "atk_scale": 0.8,
+  "speed": 0.27,
+  "resist": {
+    "poison": 0.6,
+    "bleed": 0.6
+  }
+}

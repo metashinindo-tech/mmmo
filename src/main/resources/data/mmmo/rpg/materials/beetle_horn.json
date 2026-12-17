@@ -1,0 +1,17 @@
+{
+  "item": "mmmo:beetle_horn",
+  "role": "supplement",
+  "affix": "def",
+  "buff": "reduction",
+  "affixes": {
+    "def": 0.408,
+    "thorns": 0.255,
+    "agi": -0.255
+  },
+  "level": 14,
+  "stars": 1,
+  "crafts": [
+    "armor"
+  ],
+  "wear": 0.063
+}

@@ -1,0 +1,31 @@
+{
+  "level": 30,
+  "requires": [
+    "ruin_gate",
+    "boss_sand_serpent",
+    "boss_moth_swarm",
+    "boss_mirage_queen",
+    "boss_tax_collector"
+  ],
+  "objectives": [
+    {
+      "type": "reach",
+      "target": "wish_shrine",
+      "count": 1,
+      "x": -1500,
+      "z": -4087,
+      "radius": 22
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:gold_lion",
+      "count": 1,
+      "x": -1500,
+      "z": -4087,
+      "radius": 22
+    }
+  ],
+  "exp_ratio": 0.39,
+  "turn_in": "orhan",
+  "chapter": 2
+}

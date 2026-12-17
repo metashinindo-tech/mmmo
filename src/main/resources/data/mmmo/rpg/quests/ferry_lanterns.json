@@ -1,0 +1,27 @@
+{
+  "level": 42,
+  "requires": [
+    "black_coins"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:lantern_heron",
+      "count": 5,
+      "x": 1300,
+      "z": -1650,
+      "radius": 60
+    },
+    {
+      "type": "talk",
+      "target": "ashio",
+      "count": 1,
+      "x": 1036,
+      "z": -1911,
+      "radius": 3
+    }
+  ],
+  "exp_ratio": 0.21,
+  "turn_in": "ashio",
+  "chapter": 4
+}

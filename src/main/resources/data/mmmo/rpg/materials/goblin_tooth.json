@@ -1,0 +1,17 @@
+{
+  "item": "mmmo:goblin_tooth",
+  "role": "supplement",
+  "affix": "str",
+  "buff": "attack",
+  "affixes": {
+    "str": 0.408,
+    "loot_bonus": 0.255,
+    "def": -0.255
+  },
+  "level": 7,
+  "stars": 1,
+  "crafts": [
+    "weapon"
+  ],
+  "wear": 0.063
+}

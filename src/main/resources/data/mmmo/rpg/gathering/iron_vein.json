@@ -1,0 +1,17 @@
+{
+  "drops": [
+    {
+      "item": "mmmo:iron_ore",
+      "min": 1,
+      "max": 2,
+      "chance": 1.0
+    },
+    {
+      "item": "mmmo:quartz_gem",
+      "min": 1,
+      "max": 1,
+      "chance": 0.6
+    }
+  ],
+  "respawn": 1200
+}

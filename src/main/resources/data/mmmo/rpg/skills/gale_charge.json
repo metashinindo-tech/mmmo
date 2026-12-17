@@ -1,0 +1,14 @@
+{
+  "motion": "biped/skill/shadow_step",
+  "effect": "area",
+  "mana": 18,
+  "cooldown": 120,
+  "scale": 2.4,
+  "radius": 2.6,
+  "angle": 80,
+  "forward": 1.5,
+  "lunge": 3.0,
+  "launch": 0.5,
+  "knockback": 0.6,
+  "color": 12120288
+}

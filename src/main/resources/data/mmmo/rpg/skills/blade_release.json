@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/blade_release",
+  "effect": "job",
+  "spell": "blade_release",
+  "ultimate": true,
+  "scale": 4.0,
+  "radius": 5.0,
+  "angle": 360,
+  "knockback": 1.0,
+  "color": 11563248,
+  "duration": 100
+}

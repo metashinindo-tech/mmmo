@@ -1,0 +1,34 @@
+{
+  "style": "空中",
+  "weights": {
+    "swoop": 1.6,
+    "firerain": 1.4,
+    "tornado": 1.3,
+    "wing": 0.8,
+    "flap": 0.8
+  },
+  "combos": [
+    {
+      "from": "wing",
+      "to": "swoop",
+      "chance": 0.4,
+      "at": 3
+    },
+    {
+      "from": "flap",
+      "to": "pages",
+      "chance": 0.4,
+      "at": 2
+    }
+  ],
+  "holds": {
+    "swoop": {
+      "chance": 0.3,
+      "min": 8,
+      "max": 14
+    }
+  },
+  "windup": 1.0,
+  "recover": 1.25,
+  "area": 1.0
+}

@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.berta.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.berta.idle.c0",
+          "do": [
+            "shop:silvara_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.berta.idle.c1"
+        }
+      ]
+    }
+  }
+}

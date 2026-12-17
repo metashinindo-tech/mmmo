@@ -1,0 +1,11 @@
+{
+  "line": "alchemy",
+  "result": "mmmo:calm_mana",
+  "group": "herb",
+  "count": 2,
+  "exp": 12,
+  "material": "mmmo:desert_herb",
+  "kind": "mana",
+  "power": 0.45,
+  "book": true
+}

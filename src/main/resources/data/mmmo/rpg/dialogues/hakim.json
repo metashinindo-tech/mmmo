@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.hakim.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.hakim.idle.c0",
+          "do": [
+            "shop:calmard_identify"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.hakim.idle.c1"
+        }
+      ]
+    }
+  }
+}

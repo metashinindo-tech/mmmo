@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 26,
+  "effects": [
+    {
+      "type": "special",
+      "key": "streak_speed",
+      "value": 0.2
+    }
+  ]
+}

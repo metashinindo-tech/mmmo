@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 37,
+  "effects": [
+    {
+      "type": "special",
+      "key": "parry_next",
+      "value": 0.15
+    }
+  ]
+}

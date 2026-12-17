@@ -1,0 +1,39 @@
+{
+  "style": "突進",
+  "weights": {
+    "charge": 1.8,
+    "rampage": 1.5,
+    "gore": 1.2,
+    "bristle": 0.6,
+    "uproot": 0.8
+  },
+  "combos": [
+    {
+      "from": "gore",
+      "to": "sweep",
+      "chance": 0.5,
+      "at": 2
+    },
+    {
+      "from": "sweep",
+      "to": "stomp",
+      "chance": 0.35,
+      "at": 3
+    }
+  ],
+  "holds": {
+    "charge": {
+      "chance": 0.35,
+      "min": 8,
+      "max": 14
+    },
+    "stomp": {
+      "chance": 0.35,
+      "min": 6,
+      "max": 12
+    }
+  },
+  "windup": 0.9,
+  "recover": 1.15,
+  "area": 1.0
+}

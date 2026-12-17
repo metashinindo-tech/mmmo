@@ -1,0 +1,37 @@
+{
+  "loved": [
+    "mmmo:spore_sac"
+  ],
+  "liked": [
+    "mmmo:grilled_meat",
+    "mmmo:grilled_fish",
+    "mmmo:mushroom_soup",
+    "mmmo:herb_porridge",
+    "mmmo:wolf_fang",
+    "mmmo:moss_pelt",
+    "mmmo:deer_antler"
+  ],
+  "disliked": [
+    "mmmo:meadow_herb",
+    "mmmo:forest_herb",
+    "mmmo:sun_petal"
+  ],
+  "returns": [
+    {
+      "item": "mmmo:heal_tonic",
+      "count": 2
+    },
+    {
+      "item": "mmmo:enhance_stone",
+      "count": 1
+    },
+    {
+      "item": "mmmo:card_pack",
+      "count": 1
+    },
+    {
+      "item": "mmmo:enhance_stone",
+      "count": 3
+    }
+  ]
+}

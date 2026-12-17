@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.touko.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.touko.idle.c0",
+          "do": [
+            "shop:noctia_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.touko.idle.c1"
+        }
+      ]
+    }
+  }
+}

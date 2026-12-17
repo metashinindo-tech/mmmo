@@ -1,0 +1,17 @@
+{
+  "level": 25,
+  "requires": [],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:coin_jackal",
+      "count": 6,
+      "x": -2125,
+      "z": -3550,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.04,
+  "turn_in": "aziz",
+  "chapter": -1
+}

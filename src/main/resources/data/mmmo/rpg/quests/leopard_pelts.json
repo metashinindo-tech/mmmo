@@ -1,0 +1,19 @@
+{
+  "level": 35,
+  "requires": [
+    "moor_leopards"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:leopard_pelt",
+      "count": 3,
+      "x": 1000,
+      "z": -3250,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.04,
+  "turn_in": "dolma",
+  "chapter": -1
+}

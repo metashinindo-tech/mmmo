@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "item": "handson_fishing:prismarine_reel",
+      "level": 45
+    },
+    {
+      "item": "tide:golden_line",
+      "level": 45
+    },
+    {
+      "item": "tide:netherite_bobber",
+      "level": 45
+    },
+    {
+      "item": "tide:heart_bobber",
+      "level": 45
+    },
+    {
+      "item": "tide:abyss_bait",
+      "level": 45
+    },
+    {
+      "item": "mmmo:wisp_float",
+      "level": 45
+    },
+    {
+      "item": "mmmo:lord_bait_nocte",
+      "level": 45
+    }
+  ]
+}

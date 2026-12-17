@@ -1,0 +1,17 @@
+{
+  "level": 13,
+  "requires": [],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:wisp_ember",
+      "count": 4,
+      "x": -1430,
+      "z": -1740,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.035,
+  "turn_in": "tsubaki",
+  "chapter": -1
+}

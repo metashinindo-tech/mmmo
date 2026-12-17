@@ -1,0 +1,37 @@
+{
+  "cap": 8,
+  "entries": [
+    {
+      "mob": "mmmo:frost_sprite",
+      "weight": 3,
+      "level_min": 34,
+      "level_max": 35,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:snow_leopard",
+      "weight": 2,
+      "level_min": 34,
+      "level_max": 35,
+      "group_min": 1,
+      "group_max": 1
+    },
+    {
+      "mob": "mmmo:key_hunter",
+      "weight": 2,
+      "level_min": 34,
+      "level_max": 35,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:obsidian_gargoyle",
+      "weight": 2,
+      "level_min": 34,
+      "level_max": 35,
+      "group_min": 1,
+      "group_max": 2
+    }
+  ]
+}

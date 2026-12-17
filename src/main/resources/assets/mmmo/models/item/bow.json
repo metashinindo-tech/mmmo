@@ -1,0 +1,7937 @@
+{
+ "loader": "mmmo:lazy_obj",
+ "model": "mmmo:models/item/gear/base/bb_bow_rest.obj",
+ "flip_v": true,
+ "automatic_culling": false,
+ "shade_quads": true,
+ "gui_light": "front",
+ "textures": {
+  "weapon": "mmmo:item/gear/base_bbw_bow",
+  "particle": "mmmo:item/gear/base_bbw_bow"
+ },
+ "display": {
+  "thirdperson_righthand": {
+   "rotation": [
+    -80,
+    260,
+    -40
+   ],
+   "translation": [
+    -1,
+    -2,
+    2.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    -80,
+    -280,
+    40
+   ],
+   "translation": [
+    -1,
+    -2,
+    2.5
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    -90,
+    25
+   ],
+   "translation": [
+    1.13,
+    3.2,
+    1.13
+   ],
+   "scale": [
+    0.68,
+    0.68,
+    0.68
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    0,
+    90,
+    -25
+   ],
+   "translation": [
+    1.13,
+    3.2,
+    1.13
+   ],
+   "scale": [
+    0.68,
+    0.68,
+    0.68
+   ]
+  },
+  "gui": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "ground": {
+   "translation": [
+    0,
+    2,
+    0
+   ],
+   "scale": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    0.6,
+    0.6,
+    0.6
+   ]
+  }
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/base_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/base_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/base_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/base_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/base_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/base_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.001
+   },
+   "model": "mmmo:item/gear/craft_riefe_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.001,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/craft_riefe_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.001,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/craft_riefe_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.001,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/craft_riefe_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.001,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/craft_riefe_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.001,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/craft_riefe_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.001,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/craft_riefe_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.002
+   },
+   "model": "mmmo:item/gear/craft_elda_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.002,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/craft_elda_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.002,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/craft_elda_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.002,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/craft_elda_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.002,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/craft_elda_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.002,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/craft_elda_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.002,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/craft_elda_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.003
+   },
+   "model": "mmmo:item/gear/craft_calm_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.003,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/craft_calm_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.003,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/craft_calm_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.003,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/craft_calm_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.003,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/craft_calm_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.003,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/craft_calm_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.003,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/craft_calm_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.004
+   },
+   "model": "mmmo:item/gear/craft_glacie_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.004,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/craft_glacie_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.004,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/craft_glacie_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.004,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/craft_glacie_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.004,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/craft_glacie_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.004,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/craft_glacie_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.004,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/craft_glacie_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.005
+   },
+   "model": "mmmo:item/gear/craft_nocte_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.005,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/craft_nocte_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.005,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/craft_nocte_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.005,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/craft_nocte_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.005,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/craft_nocte_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.005,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/craft_nocte_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.005,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/craft_nocte_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.006
+   },
+   "model": "mmmo:item/gear/amethyst_geode_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.006,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/amethyst_geode_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.006,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/amethyst_geode_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.006,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/amethyst_geode_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.006,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/amethyst_geode_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.006,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/amethyst_geode_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.006,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/amethyst_geode_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.007
+   },
+   "model": "mmmo:item/gear/bandit_fort_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.007,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/bandit_fort_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.007,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/bandit_fort_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.007,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/bandit_fort_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.007,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/bandit_fort_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.007,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/bandit_fort_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.007,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/bandit_fort_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.008
+   },
+   "model": "mmmo:item/gear/bandit_hideout_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.008,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/bandit_hideout_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.008,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/bandit_hideout_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.008,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/bandit_hideout_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.008,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/bandit_hideout_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.008,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/bandit_hideout_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.008,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/bandit_hideout_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.009
+   },
+   "model": "mmmo:item/gear/bergholm_mine_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.009,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/bergholm_mine_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.009,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/bergholm_mine_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.009,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/bergholm_mine_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.009,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/bergholm_mine_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.009,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/bergholm_mine_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.009,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/bergholm_mine_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.01
+   },
+   "model": "mmmo:item/gear/bone_cave_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.01,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/bone_cave_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.01,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/bone_cave_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.01,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/bone_cave_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.01,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/bone_cave_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.01,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/bone_cave_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.01,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/bone_cave_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.011
+   },
+   "model": "mmmo:item/gear/calm_border_dunes_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.011,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/calm_border_dunes_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.011,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/calm_border_dunes_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.011,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/calm_border_dunes_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.011,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/calm_border_dunes_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.011,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/calm_border_dunes_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.011,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/calm_border_dunes_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.012
+   },
+   "model": "mmmo:item/gear/calm_caravan_track_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.012,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/calm_caravan_track_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.012,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/calm_caravan_track_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.012,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/calm_caravan_track_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.012,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/calm_caravan_track_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.012,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/calm_caravan_track_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.012,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/calm_caravan_track_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.013
+   },
+   "model": "mmmo:item/gear/calm_dig_outskirts_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.013,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/calm_dig_outskirts_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.013,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/calm_dig_outskirts_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.013,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/calm_dig_outskirts_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.013,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/calm_dig_outskirts_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.013,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/calm_dig_outskirts_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.013,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/calm_dig_outskirts_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.014
+   },
+   "model": "mmmo:item/gear/calm_east_sands_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.014,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/calm_east_sands_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.014,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/calm_east_sands_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.014,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/calm_east_sands_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.014,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/calm_east_sands_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.014,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/calm_east_sands_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.014,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/calm_east_sands_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.015
+   },
+   "model": "mmmo:item/gear/calm_grain_road_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.015,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/calm_grain_road_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.015,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/calm_grain_road_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.015,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/calm_grain_road_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.015,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/calm_grain_road_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.015,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/calm_grain_road_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.015,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/calm_grain_road_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.016
+   },
+   "model": "mmmo:item/gear/calm_hufra_pans_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.016,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/calm_hufra_pans_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.016,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/calm_hufra_pans_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.016,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/calm_hufra_pans_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.016,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/calm_hufra_pans_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.016,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/calm_hufra_pans_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.016,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/calm_hufra_pans_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.017
+   },
+   "model": "mmmo:item/gear/calm_nomad_dunes_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.017,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/calm_nomad_dunes_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.017,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/calm_nomad_dunes_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.017,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/calm_nomad_dunes_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.017,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/calm_nomad_dunes_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.017,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/calm_nomad_dunes_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.017,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/calm_nomad_dunes_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.018
+   },
+   "model": "mmmo:item/gear/calm_red_mesa_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.018,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/calm_red_mesa_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.018,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/calm_red_mesa_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.018,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/calm_red_mesa_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.018,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/calm_red_mesa_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.018,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/calm_red_mesa_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.018,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/calm_red_mesa_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.019
+   },
+   "model": "mmmo:item/gear/calm_salt_flats_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.019,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/calm_salt_flats_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.019,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/calm_salt_flats_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.019,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/calm_salt_flats_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.019,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/calm_salt_flats_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.019,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/calm_salt_flats_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.019,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/calm_salt_flats_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.02
+   },
+   "model": "mmmo:item/gear/calm_sunken_court_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.02,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/calm_sunken_court_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.02,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/calm_sunken_court_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.02,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/calm_sunken_court_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.02,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/calm_sunken_court_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.02,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/calm_sunken_court_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.02,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/calm_sunken_court_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.021
+   },
+   "model": "mmmo:item/gear/calm_wadi_bed_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.021,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/calm_wadi_bed_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.021,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/calm_wadi_bed_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.021,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/calm_wadi_bed_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.021,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/calm_wadi_bed_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.021,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/calm_wadi_bed_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.021,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/calm_wadi_bed_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.022
+   },
+   "model": "mmmo:item/gear/calm_windward_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.022,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/calm_windward_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.022,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/calm_windward_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.022,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/calm_windward_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.022,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/calm_windward_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.022,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/calm_windward_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.022,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/calm_windward_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.023
+   },
+   "model": "mmmo:item/gear/catacomb_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.023,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/catacomb_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.023,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/catacomb_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.023,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/catacomb_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.023,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/catacomb_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.023,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/catacomb_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.023,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/catacomb_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.024
+   },
+   "model": "mmmo:item/gear/coffin_vault_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.024,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/coffin_vault_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.024,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/coffin_vault_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.024,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/coffin_vault_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.024,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/coffin_vault_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.024,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/coffin_vault_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.024,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/coffin_vault_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.025
+   },
+   "model": "mmmo:item/gear/coin_pool_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.025,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/coin_pool_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.025,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/coin_pool_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.025,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/coin_pool_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.025,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/coin_pool_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.025,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/coin_pool_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.025,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/coin_pool_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.026
+   },
+   "model": "mmmo:item/gear/crevasse_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.026,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/crevasse_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.026,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/crevasse_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.026,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/crevasse_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.026,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/crevasse_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.026,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/crevasse_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.026,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/crevasse_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.027
+   },
+   "model": "mmmo:item/gear/dead_city_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.027,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/dead_city_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.027,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/dead_city_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.027,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/dead_city_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.027,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/dead_city_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.027,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/dead_city_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.027,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/dead_city_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.028
+   },
+   "model": "mmmo:item/gear/drip_cavern_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.028,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/drip_cavern_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.028,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/drip_cavern_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.028,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/drip_cavern_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.028,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/drip_cavern_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.028,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/drip_cavern_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.028,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/drip_cavern_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.029
+   },
+   "model": "mmmo:item/gear/elda_blossom_bank_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.029,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/elda_blossom_bank_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.029,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/elda_blossom_bank_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.029,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/elda_blossom_bank_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.029,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/elda_blossom_bank_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.029,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/elda_blossom_bank_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.029,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/elda_blossom_bank_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.03
+   },
+   "model": "mmmo:item/gear/elda_cap_wilds_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.03,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/elda_cap_wilds_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.03,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/elda_cap_wilds_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.03,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/elda_cap_wilds_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.03,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/elda_cap_wilds_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.03,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/elda_cap_wilds_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.03,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/elda_cap_wilds_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.031
+   },
+   "model": "mmmo:item/gear/elda_divide_foot_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.031,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/elda_divide_foot_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.031,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/elda_divide_foot_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.031,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/elda_divide_foot_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.031,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/elda_divide_foot_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.031,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/elda_divide_foot_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.031,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/elda_divide_foot_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.032
+   },
+   "model": "mmmo:item/gear/elda_east_heights_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.032,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/elda_east_heights_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.032,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/elda_east_heights_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.032,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/elda_east_heights_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.032,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/elda_east_heights_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.032,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/elda_east_heights_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.032,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/elda_east_heights_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.033
+   },
+   "model": "mmmo:item/gear/elda_fen_lights_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.033,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/elda_fen_lights_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.033,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/elda_fen_lights_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.033,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/elda_fen_lights_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.033,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/elda_fen_lights_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.033,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/elda_fen_lights_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.033,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/elda_fen_lights_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.034
+   },
+   "model": "mmmo:item/gear/elda_hollow_wood_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.034,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/elda_hollow_wood_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.034,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/elda_hollow_wood_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.034,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/elda_hollow_wood_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.034,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/elda_hollow_wood_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.034,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/elda_hollow_wood_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.034,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/elda_hollow_wood_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.035
+   },
+   "model": "mmmo:item/gear/elda_mossy_trail_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.035,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/elda_mossy_trail_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.035,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/elda_mossy_trail_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.035,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/elda_mossy_trail_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.035,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/elda_mossy_trail_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.035,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/elda_mossy_trail_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.035,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/elda_mossy_trail_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.036
+   },
+   "model": "mmmo:item/gear/elda_rootdeep_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.036,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/elda_rootdeep_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.036,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/elda_rootdeep_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.036,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/elda_rootdeep_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.036,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/elda_rootdeep_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.036,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/elda_rootdeep_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.036,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/elda_rootdeep_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.037
+   },
+   "model": "mmmo:item/gear/elda_spore_hollow_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.037,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/elda_spore_hollow_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.037,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/elda_spore_hollow_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.037,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/elda_spore_hollow_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.037,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/elda_spore_hollow_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.037,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/elda_spore_hollow_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.037,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/elda_spore_hollow_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.038
+   },
+   "model": "mmmo:item/gear/elda_webwood_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.038,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/elda_webwood_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.038,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/elda_webwood_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.038,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/elda_webwood_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.038,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/elda_webwood_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.038,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/elda_webwood_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.038,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/elda_webwood_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.039
+   },
+   "model": "mmmo:item/gear/elda_west_glade_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.039,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/elda_west_glade_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.039,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/elda_west_glade_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.039,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/elda_west_glade_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.039,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/elda_west_glade_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.039,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/elda_west_glade_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.039,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/elda_west_glade_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.04
+   },
+   "model": "mmmo:item/gear/elda_wild_caps_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.04,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/elda_wild_caps_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.04,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/elda_wild_caps_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.04,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/elda_wild_caps_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.04,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/elda_wild_caps_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.04,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/elda_wild_caps_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.04,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/elda_wild_caps_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.041
+   },
+   "model": "mmmo:item/gear/ember_cave_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.041,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/ember_cave_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.041,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/ember_cave_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.041,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/ember_cave_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.041,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/ember_cave_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.041,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/ember_cave_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.041,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/ember_cave_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.042
+   },
+   "model": "mmmo:item/gear/falls_cave_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.042,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/falls_cave_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.042,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/falls_cave_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.042,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/falls_cave_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.042,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/falls_cave_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.042,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/falls_cave_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.042,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/falls_cave_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.043
+   },
+   "model": "mmmo:item/gear/firefly_cave_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.043,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/firefly_cave_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.043,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/firefly_cave_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.043,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/firefly_cave_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.043,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/firefly_cave_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.043,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/firefly_cave_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.043,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/firefly_cave_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.044
+   },
+   "model": "mmmo:item/gear/flooded_mine_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.044,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/flooded_mine_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.044,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/flooded_mine_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.044,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/flooded_mine_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.044,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/flooded_mine_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.044,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/flooded_mine_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.044,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/flooded_mine_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.045
+   },
+   "model": "mmmo:item/gear/frost_geode_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.045,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/frost_geode_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.045,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/frost_geode_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.045,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/frost_geode_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.045,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/frost_geode_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.045,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/frost_geode_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.045,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/frost_geode_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.046
+   },
+   "model": "mmmo:item/gear/frozen_lake_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.046,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/frozen_lake_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.046,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/frozen_lake_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.046,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/frozen_lake_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.046,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/frozen_lake_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.046,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/frozen_lake_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.046,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/frozen_lake_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.047
+   },
+   "model": "mmmo:item/gear/frozen_mine_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.047,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/frozen_mine_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.047,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/frozen_mine_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.047,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/frozen_mine_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.047,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/frozen_mine_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.047,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/frozen_mine_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.047,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/frozen_mine_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.048
+   },
+   "model": "mmmo:item/gear/glacie_bergholm_slopes_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.048,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/glacie_bergholm_slopes_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.048,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/glacie_bergholm_slopes_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.048,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/glacie_bergholm_slopes_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.048,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/glacie_bergholm_slopes_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.048,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/glacie_bergholm_slopes_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.048,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/glacie_bergholm_slopes_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.049
+   },
+   "model": "mmmo:item/gear/glacie_frost_plateau_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.049,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/glacie_frost_plateau_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.049,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/glacie_frost_plateau_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.049,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/glacie_frost_plateau_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.049,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/glacie_frost_plateau_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.049,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/glacie_frost_plateau_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.049,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/glacie_frost_plateau_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.05
+   },
+   "model": "mmmo:item/gear/glacie_glacion_east_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.05,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/glacie_glacion_east_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.05,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/glacie_glacion_east_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.05,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/glacie_glacion_east_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.05,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/glacie_glacion_east_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.05,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/glacie_glacion_east_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.05,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/glacie_glacion_east_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.051
+   },
+   "model": "mmmo:item/gear/glacie_isholt_fields_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.051,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/glacie_isholt_fields_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.051,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/glacie_isholt_fields_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.051,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/glacie_isholt_fields_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.051,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/glacie_isholt_fields_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.051,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/glacie_isholt_fields_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.051,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/glacie_isholt_fields_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.052
+   },
+   "model": "mmmo:item/gear/glacie_lake_hills_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.052,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/glacie_lake_hills_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.052,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/glacie_lake_hills_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.052,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/glacie_lake_hills_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.052,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/glacie_lake_hills_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.052,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/glacie_lake_hills_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.052,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/glacie_lake_hills_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.053
+   },
+   "model": "mmmo:item/gear/glacie_north_cols_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.053,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/glacie_north_cols_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.053,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/glacie_north_cols_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.053,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/glacie_north_cols_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.053,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/glacie_north_cols_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.053,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/glacie_north_cols_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.053,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/glacie_north_cols_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.054
+   },
+   "model": "mmmo:item/gear/glacie_north_plateau_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.054,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/glacie_north_plateau_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.054,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/glacie_north_plateau_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.054,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/glacie_north_plateau_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.054,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/glacie_north_plateau_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.054,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/glacie_north_plateau_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.054,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/glacie_north_plateau_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.055
+   },
+   "model": "mmmo:item/gear/glacie_pass_fields_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.055,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/glacie_pass_fields_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.055,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/glacie_pass_fields_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.055,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/glacie_pass_fields_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.055,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/glacie_pass_fields_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.055,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/glacie_pass_fields_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.055,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/glacie_pass_fields_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.056
+   },
+   "model": "mmmo:item/gear/glacie_south_ridge_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.056,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/glacie_south_ridge_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.056,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/glacie_south_ridge_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.056,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/glacie_south_ridge_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.056,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/glacie_south_ridge_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.056,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/glacie_south_ridge_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.056,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/glacie_south_ridge_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.057
+   },
+   "model": "mmmo:item/gear/glacie_tarun_flats_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.057,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/glacie_tarun_flats_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.057,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/glacie_tarun_flats_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.057,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/glacie_tarun_flats_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.057,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/glacie_tarun_flats_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.057,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/glacie_tarun_flats_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.057,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/glacie_tarun_flats_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.058
+   },
+   "model": "mmmo:item/gear/glacie_valme_moor_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.058,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/glacie_valme_moor_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.058,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/glacie_valme_moor_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.058,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/glacie_valme_moor_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.058,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/glacie_valme_moor_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.058,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/glacie_valme_moor_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.058,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/glacie_valme_moor_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.059
+   },
+   "model": "mmmo:item/gear/glacie_west_ridge_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.059,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/glacie_west_ridge_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.059,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/glacie_west_ridge_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.059,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/glacie_west_ridge_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.059,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/glacie_west_ridge_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.059,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/glacie_west_ridge_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.059,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/glacie_west_ridge_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.06
+   },
+   "model": "mmmo:item/gear/glass_cave_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.06,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/glass_cave_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.06,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/glass_cave_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.06,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/glass_cave_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.06,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/glass_cave_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.06,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/glass_cave_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.06,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/glass_cave_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.061
+   },
+   "model": "mmmo:item/gear/glow_grotto_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.061,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/glow_grotto_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.061,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/glow_grotto_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.061,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/glow_grotto_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.061,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/glow_grotto_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.061,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/glow_grotto_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.061,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/glow_grotto_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.062
+   },
+   "model": "mmmo:item/gear/gold_mine_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.062,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/gold_mine_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.062,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/gold_mine_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.062,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/gold_mine_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.062,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/gold_mine_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.062,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/gold_mine_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.062,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/gold_mine_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.063
+   },
+   "model": "mmmo:item/gear/hot_spring_cave_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.063,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/hot_spring_cave_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.063,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/hot_spring_cave_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.063,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/hot_spring_cave_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.063,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/hot_spring_cave_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.063,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/hot_spring_cave_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.063,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/hot_spring_cave_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.064
+   },
+   "model": "mmmo:item/gear/hunter_hideout_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.064,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/hunter_hideout_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.064,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/hunter_hideout_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.064,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/hunter_hideout_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.064,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/hunter_hideout_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.064,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/hunter_hideout_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.064,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/hunter_hideout_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.065
+   },
+   "model": "mmmo:item/gear/ice_fortress_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.065,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/ice_fortress_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.065,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/ice_fortress_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.065,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/ice_fortress_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.065,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/ice_fortress_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.065,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/ice_fortress_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.065,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/ice_fortress_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.066
+   },
+   "model": "mmmo:item/gear/ice_tomb_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.066,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/ice_tomb_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.066,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/ice_tomb_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.066,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/ice_tomb_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.066,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/ice_tomb_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.066,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/ice_tomb_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.066,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/ice_tomb_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.067
+   },
+   "model": "mmmo:item/gear/icicle_grotto_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.067,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/icicle_grotto_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.067,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/icicle_grotto_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.067,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/icicle_grotto_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.067,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/icicle_grotto_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.067,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/icicle_grotto_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.067,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/icicle_grotto_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.068
+   },
+   "model": "mmmo:item/gear/leopard_den_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.068,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/leopard_den_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.068,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/leopard_den_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.068,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/leopard_den_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.068,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/leopard_den_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.068,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/leopard_den_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.068,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/leopard_den_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.069
+   },
+   "model": "mmmo:item/gear/magma_rift_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.069,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/magma_rift_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.069,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/magma_rift_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.069,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/magma_rift_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.069,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/magma_rift_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.069,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/magma_rift_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.069,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/magma_rift_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.07
+   },
+   "model": "mmmo:item/gear/moss_lake_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.07,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/moss_lake_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.07,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/moss_lake_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.07,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/moss_lake_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.07,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/moss_lake_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.07,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/moss_lake_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.07,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/moss_lake_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.071
+   },
+   "model": "mmmo:item/gear/mud_roots_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.071,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/mud_roots_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.071,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/mud_roots_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.071,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/mud_roots_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.071,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/mud_roots_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.071,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/mud_roots_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.071,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/mud_roots_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.072
+   },
+   "model": "mmmo:item/gear/noct_boat_graves_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.072,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/noct_boat_graves_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.072,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/noct_boat_graves_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.072,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/noct_boat_graves_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.072,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/noct_boat_graves_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.072,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/noct_boat_graves_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.072,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/noct_boat_graves_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.073
+   },
+   "model": "mmmo:item/gear/noct_coffin_marsh_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.073,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/noct_coffin_marsh_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.073,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/noct_coffin_marsh_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.073,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/noct_coffin_marsh_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.073,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/noct_coffin_marsh_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.073,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/noct_coffin_marsh_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.073,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/noct_coffin_marsh_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.074
+   },
+   "model": "mmmo:item/gear/noct_grave_flats_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.074,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/noct_grave_flats_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.074,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/noct_grave_flats_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.074,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/noct_grave_flats_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.074,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/noct_grave_flats_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.074,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/noct_grave_flats_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.074,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/noct_grave_flats_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.075
+   },
+   "model": "mmmo:item/gear/noct_peat_moor_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.075,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/noct_peat_moor_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.075,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/noct_peat_moor_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.075,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/noct_peat_moor_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.075,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/noct_peat_moor_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.075,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/noct_peat_moor_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.075,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/noct_peat_moor_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.076
+   },
+   "model": "mmmo:item/gear/noct_puppet_wood_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.076,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/noct_puppet_wood_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.076,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/noct_puppet_wood_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.076,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/noct_puppet_wood_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.076,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/noct_puppet_wood_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.076,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/noct_puppet_wood_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.076,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/noct_puppet_wood_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.077
+   },
+   "model": "mmmo:item/gear/noct_reed_flats_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.077,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/noct_reed_flats_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.077,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/noct_reed_flats_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.077,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/noct_reed_flats_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.077,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/noct_reed_flats_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.077,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/noct_reed_flats_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.077,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/noct_reed_flats_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.078
+   },
+   "model": "mmmo:item/gear/noct_toad_pond_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.078,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/noct_toad_pond_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.078,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/noct_toad_pond_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.078,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/noct_toad_pond_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.078,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/noct_toad_pond_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.078,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/noct_toad_pond_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.078,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/noct_toad_pond_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.079
+   },
+   "model": "mmmo:item/gear/noct_weed_shallows_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.079,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/noct_weed_shallows_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.079,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/noct_weed_shallows_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.079,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/noct_weed_shallows_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.079,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/noct_weed_shallows_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.079,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/noct_weed_shallows_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.079,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/noct_weed_shallows_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.08
+   },
+   "model": "mmmo:item/gear/old_mine_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.08,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/old_mine_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.08,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/old_mine_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.08,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/old_mine_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.08,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/old_mine_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.08,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/old_mine_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.08,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/old_mine_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.081
+   },
+   "model": "mmmo:item/gear/ossuary_cave_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.081,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/ossuary_cave_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.081,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/ossuary_cave_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.081,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/ossuary_cave_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.081,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/ossuary_cave_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.081,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/ossuary_cave_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.081,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/ossuary_cave_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.082
+   },
+   "model": "mmmo:item/gear/overgrown_temple_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.082,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/overgrown_temple_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.082,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/overgrown_temple_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.082,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/overgrown_temple_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.082,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/overgrown_temple_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.082,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/overgrown_temple_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.082,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/overgrown_temple_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.083
+   },
+   "model": "mmmo:item/gear/peat_pit_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.083,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/peat_pit_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.083,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/peat_pit_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.083,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/peat_pit_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.083,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/peat_pit_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.083,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/peat_pit_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.083,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/peat_pit_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.084
+   },
+   "model": "mmmo:item/gear/puppet_manor_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.084,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/puppet_manor_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.084,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/puppet_manor_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.084,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/puppet_manor_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.084,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/puppet_manor_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.084,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/puppet_manor_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.084,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/puppet_manor_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.085
+   },
+   "model": "mmmo:item/gear/qanat_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.085,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/qanat_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.085,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/qanat_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.085,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/qanat_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.085,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/qanat_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.085,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/qanat_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.085,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/qanat_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.086
+   },
+   "model": "mmmo:item/gear/root_hollow_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.086,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/root_hollow_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.086,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/root_hollow_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.086,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/root_hollow_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.086,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/root_hollow_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.086,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/root_hollow_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.086,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/root_hollow_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.087
+   },
+   "model": "mmmo:item/gear/root_shaft_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.087,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/root_shaft_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.087,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/root_shaft_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.087,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/root_shaft_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.087,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/root_shaft_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.087,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/root_shaft_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.087,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/root_shaft_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.088
+   },
+   "model": "mmmo:item/gear/salt_grotto_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.088,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/salt_grotto_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.088,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/salt_grotto_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.088,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/salt_grotto_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.088,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/salt_grotto_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.088,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/salt_grotto_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.088,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/salt_grotto_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.089
+   },
+   "model": "mmmo:item/gear/sand_tomb_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.089,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sand_tomb_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.089,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sand_tomb_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.089,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sand_tomb_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.089,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sand_tomb_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.089,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sand_tomb_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.089,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sand_tomb_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.09
+   },
+   "model": "mmmo:item/gear/scorpion_nest_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.09,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/scorpion_nest_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.09,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/scorpion_nest_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.09,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/scorpion_nest_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.09,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/scorpion_nest_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.09,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/scorpion_nest_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.09,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/scorpion_nest_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.091
+   },
+   "model": "mmmo:item/gear/seal_shrine_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.091,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/seal_shrine_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.091,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/seal_shrine_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.091,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/seal_shrine_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.091,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/seal_shrine_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.091,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/seal_shrine_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.091,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/seal_shrine_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.092
+   },
+   "model": "mmmo:item/gear/sludge_pool_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.092,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sludge_pool_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.092,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sludge_pool_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.092,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sludge_pool_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.092,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sludge_pool_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.092,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sludge_pool_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.092,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sludge_pool_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.093
+   },
+   "model": "mmmo:item/gear/spirit_grotto_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.093,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/spirit_grotto_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.093,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/spirit_grotto_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.093,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/spirit_grotto_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.093,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/spirit_grotto_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.093,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/spirit_grotto_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.093,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/spirit_grotto_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.094
+   },
+   "model": "mmmo:item/gear/sunken_chapel_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.094,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sunken_chapel_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.094,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sunken_chapel_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.094,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sunken_chapel_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.094,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sunken_chapel_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.094,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sunken_chapel_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.094,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sunken_chapel_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.095
+   },
+   "model": "mmmo:item/gear/web_hollow_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.095,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/web_hollow_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.095,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/web_hollow_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.095,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/web_hollow_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.095,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/web_hollow_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.095,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/web_hollow_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.095,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/web_hollow_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.096
+   },
+   "model": "mmmo:item/gear/wish_shrine_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.096,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/wish_shrine_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.096,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/wish_shrine_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.096,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/wish_shrine_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.096,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/wish_shrine_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.096,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/wish_shrine_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.096,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/wish_shrine_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.097
+   },
+   "model": "mmmo:item/gear/wolf_den_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.097,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/wolf_den_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.097,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/wolf_den_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.097,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/wolf_den_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.097,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/wolf_den_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.097,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/wolf_den_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.097,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/wolf_den_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.098
+   },
+   "model": "mmmo:item/gear/raid_crater_dragon_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.098,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/raid_crater_dragon_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.098,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/raid_crater_dragon_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.098,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/raid_crater_dragon_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.098,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/raid_crater_dragon_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.098,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/raid_crater_dragon_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.098,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/raid_crater_dragon_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.099
+   },
+   "model": "mmmo:item/gear/raid_star_ram_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.099,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/raid_star_ram_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.099,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/raid_star_ram_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.099,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/raid_star_ram_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.099,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/raid_star_ram_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.099,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/raid_star_ram_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.099,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/raid_star_ram_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.1
+   },
+   "model": "mmmo:item/gear/raid_mask_owl_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.1,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/raid_mask_owl_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.1,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/raid_mask_owl_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.1,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/raid_mask_owl_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.1,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/raid_mask_owl_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.1,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/raid_mask_owl_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.1,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/raid_mask_owl_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.101
+   },
+   "model": "mmmo:item/gear/raid_vessel_colossus_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.101,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/raid_vessel_colossus_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.101,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/raid_vessel_colossus_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.101,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/raid_vessel_colossus_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.101,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/raid_vessel_colossus_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.101,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/raid_vessel_colossus_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.101,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/raid_vessel_colossus_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.102
+   },
+   "model": "mmmo:item/gear/raid_frost_wyvern_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.102,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/raid_frost_wyvern_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.102,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/raid_frost_wyvern_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.102,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/raid_frost_wyvern_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.102,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/raid_frost_wyvern_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.102,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/raid_frost_wyvern_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.102,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/raid_frost_wyvern_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.103
+   },
+   "model": "mmmo:item/gear/raid_grudge_whale_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.103,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/raid_grudge_whale_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.103,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/raid_grudge_whale_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.103,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/raid_grudge_whale_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.103,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/raid_grudge_whale_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.103,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/raid_grudge_whale_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.103,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/raid_grudge_whale_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.104
+   },
+   "model": "mmmo:item/gear/sample_ember_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.104,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_ember_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.104,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_ember_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.104,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_ember_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.104,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_ember_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.104,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_ember_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.104,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_ember_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.105
+   },
+   "model": "mmmo:item/gear/sample_saint_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.105,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_saint_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.105,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_saint_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.105,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_saint_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.105,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_saint_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.105,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_saint_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.105,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_saint_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.106
+   },
+   "model": "mmmo:item/gear/sample_amethyst_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.106,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_amethyst_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.106,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_amethyst_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.106,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_amethyst_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.106,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_amethyst_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.106,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_amethyst_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.106,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_amethyst_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.107
+   },
+   "model": "mmmo:item/gear/sample_dealer_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.107,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_dealer_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.107,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_dealer_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.107,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_dealer_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.107,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_dealer_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.107,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_dealer_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.107,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_dealer_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.108
+   },
+   "model": "mmmo:item/gear/sample_monarch_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.108,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_monarch_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.108,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_monarch_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.108,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_monarch_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.108,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_monarch_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.108,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_monarch_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.108,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_monarch_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.109
+   },
+   "model": "mmmo:item/gear/sample_masque_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.109,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_masque_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.109,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_masque_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.109,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_masque_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.109,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_masque_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.109,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_masque_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.109,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_masque_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.11
+   },
+   "model": "mmmo:item/gear/sample_dice_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.11,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_dice_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.11,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_dice_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.11,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_dice_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.11,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_dice_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.11,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_dice_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.11,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_dice_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.111
+   },
+   "model": "mmmo:item/gear/sample_jester_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.111,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_jester_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.111,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_jester_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.111,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_jester_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.111,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_jester_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.111,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_jester_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.111,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_jester_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.112
+   },
+   "model": "mmmo:item/gear/sample_gale_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.112,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_gale_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.112,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_gale_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.112,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_gale_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.112,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_gale_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.112,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_gale_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.112,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_gale_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.113
+   },
+   "model": "mmmo:item/gear/sample_root_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.113,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_root_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.113,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_root_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.113,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_root_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.113,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_root_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.113,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_root_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.113,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_root_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.114
+   },
+   "model": "mmmo:item/gear/sample_gladiator_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.114,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_gladiator_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.114,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_gladiator_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.114,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_gladiator_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.114,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_gladiator_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.114,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_gladiator_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.114,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_gladiator_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.115
+   },
+   "model": "mmmo:item/gear/sample_champion_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.115,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_champion_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.115,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_champion_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.115,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_champion_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.115,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_champion_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.115,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_champion_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.115,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_champion_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.116
+   },
+   "model": "mmmo:item/gear/sample_verdigris_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.116,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_verdigris_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.116,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_verdigris_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.116,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_verdigris_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.116,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_verdigris_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.116,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_verdigris_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.116,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_verdigris_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.117
+   },
+   "model": "mmmo:item/gear/sample_koi_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.117,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_koi_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.117,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_koi_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.117,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_koi_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.117,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_koi_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.117,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_koi_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.117,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_koi_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.118
+   },
+   "model": "mmmo:item/gear/sample_bones_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.118,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_bones_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.118,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_bones_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.118,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_bones_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.118,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_bones_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.118,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_bones_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.118,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_bones_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.119
+   },
+   "model": "mmmo:item/gear/sample_elder_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.119,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_elder_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.119,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_elder_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.119,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_elder_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.119,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_elder_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.119,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_elder_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.119,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_elder_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.12
+   },
+   "model": "mmmo:item/gear/sample_warden_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.12,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_warden_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.12,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_warden_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.12,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_warden_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.12,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_warden_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.12,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_warden_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.12,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_warden_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.121
+   },
+   "model": "mmmo:item/gear/sample_hat_cavalier_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.121,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_hat_cavalier_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.121,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_hat_cavalier_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.121,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_hat_cavalier_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.121,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_hat_cavalier_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.121,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_hat_cavalier_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.121,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_hat_cavalier_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.122
+   },
+   "model": "mmmo:item/gear/sample_hat_witch_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.122,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_hat_witch_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.122,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_hat_witch_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.122,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_hat_witch_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.122,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_hat_witch_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.122,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_hat_witch_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.122,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_hat_witch_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.123
+   },
+   "model": "mmmo:item/gear/sample_hat_top_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.123,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_hat_top_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.123,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_hat_top_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.123,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_hat_top_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.123,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_hat_top_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.123,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_hat_top_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.123,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_hat_top_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.124
+   },
+   "model": "mmmo:item/gear/sample_hat_crown_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.124,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_hat_crown_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.124,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_hat_crown_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.124,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_hat_crown_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.124,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_hat_crown_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.124,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_hat_crown_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.124,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_hat_crown_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.125
+   },
+   "model": "mmmo:item/gear/sample_cloak_hooded_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.125,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_cloak_hooded_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.125,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_cloak_hooded_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.125,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_cloak_hooded_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.125,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_cloak_hooded_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.125,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_cloak_hooded_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.125,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_cloak_hooded_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.126
+   },
+   "model": "mmmo:item/gear/sample_cloak_half_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.126,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_cloak_half_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.126,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_cloak_half_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.126,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_cloak_half_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.126,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_cloak_half_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.126,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_cloak_half_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.126,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_cloak_half_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.127
+   },
+   "model": "mmmo:item/gear/sample_cloak_casino_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.127,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_cloak_casino_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.127,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_cloak_casino_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.127,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_cloak_casino_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.127,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_cloak_casino_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.127,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_cloak_casino_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.127,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_cloak_casino_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.128
+   },
+   "model": "mmmo:item/gear/sample_hat_tricorne_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.128,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_hat_tricorne_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.128,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_hat_tricorne_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.128,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_hat_tricorne_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.128,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_hat_tricorne_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.128,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_hat_tricorne_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.128,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_hat_tricorne_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.129
+   },
+   "model": "mmmo:item/gear/sample_hat_beret_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.129,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_hat_beret_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.129,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_hat_beret_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.129,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_hat_beret_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.129,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_hat_beret_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.129,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_hat_beret_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.129,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_hat_beret_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.13
+   },
+   "model": "mmmo:item/gear/sample_hat_fox_mask_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.13,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_hat_fox_mask_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.13,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_hat_fox_mask_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.13,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_hat_fox_mask_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.13,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_hat_fox_mask_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.13,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_hat_fox_mask_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.13,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_hat_fox_mask_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.131
+   },
+   "model": "mmmo:item/gear/sample_hat_horns_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.131,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_hat_horns_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.131,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_hat_horns_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.131,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_hat_horns_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.131,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_hat_horns_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.131,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_hat_horns_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.131,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_hat_horns_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.132
+   },
+   "model": "mmmo:item/gear/sample_hat_halo_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.132,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_hat_halo_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.132,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_hat_halo_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.132,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_hat_halo_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.132,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_hat_halo_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.132,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_hat_halo_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.132,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_hat_halo_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.133
+   },
+   "model": "mmmo:item/gear/sample_cloak_raven_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.133,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_cloak_raven_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.133,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_cloak_raven_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.133,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_cloak_raven_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.133,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_cloak_raven_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.133,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_cloak_raven_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.133,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_cloak_raven_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.134
+   },
+   "model": "mmmo:item/gear/sample_cloak_royal_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.134,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_cloak_royal_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.134,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_cloak_royal_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.134,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_cloak_royal_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.134,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_cloak_royal_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.134,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_cloak_royal_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.134,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_cloak_royal_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.135
+   },
+   "model": "mmmo:item/gear/sample_cloak_scarf_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.135,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_cloak_scarf_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.135,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_cloak_scarf_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.135,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_cloak_scarf_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.135,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_cloak_scarf_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.135,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_cloak_scarf_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.135,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_cloak_scarf_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.136
+   },
+   "model": "mmmo:item/gear/sample_cloak_star_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.136,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_cloak_star_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.136,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_cloak_star_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.136,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_cloak_star_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.136,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_cloak_star_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.136,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_cloak_star_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.136,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_cloak_star_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.137
+   },
+   "model": "mmmo:item/gear/sample_hat_laurel_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.137,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_hat_laurel_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.137,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_hat_laurel_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.137,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_hat_laurel_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.137,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_hat_laurel_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.137,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_hat_laurel_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.137,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_hat_laurel_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.138
+   },
+   "model": "mmmo:item/gear/sample_cloak_lion_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.138,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_cloak_lion_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.138,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_cloak_lion_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.138,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_cloak_lion_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.138,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_cloak_lion_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.138,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_cloak_lion_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.138,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_cloak_lion_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.139
+   },
+   "model": "mmmo:item/gear/sample_wing_mech_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.139,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_wing_mech_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.139,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_wing_mech_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.139,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_wing_mech_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.139,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_wing_mech_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.139,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_wing_mech_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.139,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_wing_mech_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.14
+   },
+   "model": "mmmo:item/gear/sample_wing_dragon_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.14,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_wing_dragon_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.14,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_wing_dragon_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.14,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_wing_dragon_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.14,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_wing_dragon_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.14,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_wing_dragon_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.14,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_wing_dragon_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.141
+   },
+   "model": "mmmo:item/gear/sample_wing_angel_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.141,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_wing_angel_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.141,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_wing_angel_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.141,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_wing_angel_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.141,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_wing_angel_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.141,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_wing_angel_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.141,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_wing_angel_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.142
+   },
+   "model": "mmmo:item/gear/sample_back_pack_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.142,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_back_pack_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.142,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_back_pack_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.142,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_back_pack_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.142,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_back_pack_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.142,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_back_pack_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.142,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_back_pack_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.143
+   },
+   "model": "mmmo:item/gear/sample_back_quiver_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.143,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_back_quiver_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.143,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_back_quiver_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.143,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_back_quiver_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.143,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_back_quiver_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.143,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_back_quiver_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.143,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_back_quiver_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.144
+   },
+   "model": "mmmo:item/gear/sample_tail_fox_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.144,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_tail_fox_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.144,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_tail_fox_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.144,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_tail_fox_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.144,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_tail_fox_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.144,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_tail_fox_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.144,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_tail_fox_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.145
+   },
+   "model": "mmmo:item/gear/sample_tail_dragon_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.145,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_tail_dragon_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.145,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_tail_dragon_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.145,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_tail_dragon_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.145,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_tail_dragon_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.145,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_tail_dragon_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.145,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_tail_dragon_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.146
+   },
+   "model": "mmmo:item/gear/sample_pants_sailor_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.146,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_pants_sailor_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.146,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_pants_sailor_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.146,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_pants_sailor_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.146,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_pants_sailor_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.146,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_pants_sailor_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.146,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_pants_sailor_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.147
+   },
+   "model": "mmmo:item/gear/sample_pants_hakama_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.147,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_pants_hakama_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.147,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_pants_hakama_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.147,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_pants_hakama_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.147,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_pants_hakama_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.147,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_pants_hakama_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.147,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_pants_hakama_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.148
+   },
+   "model": "mmmo:item/gear/sample_pants_jester_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.148,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_pants_jester_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.148,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_pants_jester_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.148,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_pants_jester_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.148,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_pants_jester_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.148,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_pants_jester_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.148,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_pants_jester_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.149
+   },
+   "model": "mmmo:item/gear/sample_pants_loin_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.149,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_pants_loin_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.149,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_pants_loin_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.149,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_pants_loin_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.149,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_pants_loin_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.149,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_pants_loin_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.149,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_pants_loin_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.15
+   },
+   "model": "mmmo:item/gear/sample_shoes_curl_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.15,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_shoes_curl_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.15,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_shoes_curl_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.15,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_shoes_curl_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.15,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_shoes_curl_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.15,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_shoes_curl_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.15,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_shoes_curl_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.151
+   },
+   "model": "mmmo:item/gear/sample_shoes_geta_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.151,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_shoes_geta_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.151,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_shoes_geta_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.151,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_shoes_geta_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.151,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_shoes_geta_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.151,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_shoes_geta_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.151,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_shoes_geta_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.152
+   },
+   "model": "mmmo:item/gear/sample_shoes_beast_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.152,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_shoes_beast_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.152,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_shoes_beast_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.152,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_shoes_beast_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.152,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_shoes_beast_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.152,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_shoes_beast_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.152,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_shoes_beast_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.153
+   },
+   "model": "mmmo:item/gear/sample_hat_fox_ears_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.153,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_hat_fox_ears_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.153,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_hat_fox_ears_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.153,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_hat_fox_ears_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.153,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_hat_fox_ears_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.153,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_hat_fox_ears_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.153,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_hat_fox_ears_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.154
+   },
+   "model": "mmmo:item/gear/sample_hat_cat_ears_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.154,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_hat_cat_ears_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.154,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_hat_cat_ears_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.154,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_hat_cat_ears_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.154,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_hat_cat_ears_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.154,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_hat_cat_ears_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.154,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_hat_cat_ears_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.155
+   },
+   "model": "mmmo:item/gear/sample_hat_pirate_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.155,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_hat_pirate_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.155,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_hat_pirate_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.155,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_hat_pirate_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.155,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_hat_pirate_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.155,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_hat_pirate_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.155,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_hat_pirate_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.156
+   },
+   "model": "mmmo:item/gear/sample_hat_mage_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.156,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_hat_mage_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.156,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_hat_mage_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.156,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_hat_mage_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.156,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_hat_mage_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.156,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_hat_mage_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.156,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_hat_mage_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.157
+   },
+   "model": "mmmo:item/gear/sample_hat_kasa_bow_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.157,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/gear/sample_hat_kasa_bow_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.157,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/gear/sample_hat_kasa_bow_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.157,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/gear/sample_hat_kasa_bow_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.157,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/gear/sample_hat_kasa_bow_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.157,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/gear/sample_hat_kasa_bow_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:look": 0.157,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/gear/sample_hat_kasa_bow_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.01
+   },
+   "model": "mmmo:item/desaria_bow_rift_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.01,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/desaria_bow_rift_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.01,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/desaria_bow_rift_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.01,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/desaria_bow_rift_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.01,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/desaria_bow_rift_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.01,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/desaria_bow_rift_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.01,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/desaria_bow_rift_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.02
+   },
+   "model": "mmmo:item/desaria_bow_wing_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.02,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/desaria_bow_wing_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.02,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/desaria_bow_wing_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.02,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/desaria_bow_wing_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.02,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/desaria_bow_wing_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.02,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/desaria_bow_wing_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.02,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/desaria_bow_wing_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.03
+   },
+   "model": "mmmo:item/desaria_bow_crescent_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.03,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/desaria_bow_crescent_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.03,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/desaria_bow_crescent_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.03,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/desaria_bow_crescent_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.03,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/desaria_bow_crescent_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.03,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/desaria_bow_crescent_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.03,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/desaria_bow_crescent_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.04
+   },
+   "model": "mmmo:item/desaria_bow_halo_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.04,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/desaria_bow_halo_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.04,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/desaria_bow_halo_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.04,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/desaria_bow_halo_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.04,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/desaria_bow_halo_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.04,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/desaria_bow_halo_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.04,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/desaria_bow_halo_pull_4"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.05
+   },
+   "model": "mmmo:item/desaria_bow_spine_rest"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.05,
+    "mmmo:draw": 0.05
+   },
+   "model": "mmmo:item/desaria_bow_spine_snap"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.05,
+    "mmmo:draw": 0.1
+   },
+   "model": "mmmo:item/desaria_bow_spine_nock"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.05,
+    "mmmo:draw": 0.235
+   },
+   "model": "mmmo:item/desaria_bow_spine_pull_1"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.05,
+    "mmmo:draw": 0.46
+   },
+   "model": "mmmo:item/desaria_bow_spine_pull_2"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.05,
+    "mmmo:draw": 0.685
+   },
+   "model": "mmmo:item/desaria_bow_spine_pull_3"
+  },
+  {
+   "predicate": {
+    "mmmo:desaria": 0.05,
+    "mmmo:draw": 0.892
+   },
+   "model": "mmmo:item/desaria_bow_spine_pull_4"
+  }
+ ]
+}

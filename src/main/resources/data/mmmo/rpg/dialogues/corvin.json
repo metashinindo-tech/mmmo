@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.corvin.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.corvin.idle.c0",
+          "do": [
+            "shop:milfen_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.corvin.idle.c1",
+          "do": [
+            "shop:milfen_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.corvin.idle.c2",
+          "do": [
+            "shop:milfen_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.corvin.idle.c4",
+          "do": [
+            "shop:general__milfen"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.corvin.idle.c5"
+        }
+      ]
+    }
+  }
+}

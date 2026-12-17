@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.nils.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.nils.idle.c0",
+          "do": [
+            "shop:frosvale_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.nils.idle.c1"
+        }
+      ]
+    }
+  }
+}

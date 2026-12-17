@@ -1,0 +1,8 @@
+{
+  "motion": "biped/skill/sword_wave",
+  "effect": "projectile",
+  "mana": 20,
+  "cooldown": 120,
+  "scale": 2.4,
+  "color": 14545663
+}

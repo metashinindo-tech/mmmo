@@ -1,0 +1,17 @@
+{
+  "item": "mmmo:sun_petal",
+  "role": "supplement",
+  "affix": "max_mana",
+  "buff": "mana",
+  "affixes": {
+    "max_mana": 0.336,
+    "spell_pct": 0.21
+  },
+  "level": 1,
+  "stars": 0,
+  "crafts": [
+    "potion",
+    "food"
+  ],
+  "wear": 0.052
+}

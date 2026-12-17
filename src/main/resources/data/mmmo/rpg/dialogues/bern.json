@@ -1,0 +1,71 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:miel_bees"
+      ],
+      "node": "miel_bees_wait"
+    },
+    {
+      "when": [
+        "quest_active:miel_stingers"
+      ],
+      "node": "miel_stingers_wait"
+    },
+    {
+      "when": [
+        "quest_can:miel_bees"
+      ],
+      "node": "miel_bees_brief"
+    },
+    {
+      "when": [
+        "quest_can:miel_stingers"
+      ],
+      "node": "miel_stingers_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "miel_bees_wait": {
+      "text": "dialogue.mmmo.bern.miel_bees_wait"
+    },
+    "miel_stingers_wait": {
+      "text": "dialogue.mmmo.bern.miel_stingers_wait"
+    },
+    "miel_bees_brief": {
+      "text": "dialogue.mmmo.bern.miel_bees_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.bern.miel_bees_brief.c0",
+          "do": [
+            "accept:miel_bees"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.bern.miel_bees_brief.c1"
+        }
+      ]
+    },
+    "miel_stingers_brief": {
+      "text": "dialogue.mmmo.bern.miel_stingers_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.bern.miel_stingers_brief.c0",
+          "do": [
+            "accept:miel_stingers"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.bern.miel_stingers_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.bern.idle"
+    }
+  }
+}

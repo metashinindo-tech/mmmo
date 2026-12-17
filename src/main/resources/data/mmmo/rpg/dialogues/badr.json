@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.badr.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.badr.idle.c0",
+          "do": [
+            "arena:queue"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.badr.idle.c1",
+          "do": [
+            "arena:leave"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.badr.idle.c2",
+          "do": [
+            "arena:rank"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.badr.idle.c3",
+          "do": [
+            "arena:shop"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.badr.idle.c4"
+        }
+      ]
+    }
+  }
+}

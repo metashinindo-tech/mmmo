@@ -1,0 +1,18 @@
+{
+  "motion": "biped/skill/sword_lunge",
+  "effect": "area",
+  "mana": 20,
+  "cooldown": 200,
+  "scale": 2.0,
+  "radius": 3.0,
+  "angle": 70,
+  "forward": 1.5,
+  "lunge": 0.6,
+  "launch": 0,
+  "knockback": 0.8,
+  "color": 15915146,
+  "status": {
+    "effect": "mmmo:stun",
+    "ticks": 20
+  }
+}

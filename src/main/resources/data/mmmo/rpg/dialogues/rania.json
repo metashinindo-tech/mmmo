@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.rania.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rania.idle.c0",
+          "do": [
+            "shop:hufra_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.rania.idle.c1",
+          "do": [
+            "shop:hufra_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.rania.idle.c2",
+          "do": [
+            "shop:hufra_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.rania.idle.c4",
+          "do": [
+            "shop:calm_general__hufra"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.rania.idle.c5"
+        }
+      ]
+    }
+  }
+}

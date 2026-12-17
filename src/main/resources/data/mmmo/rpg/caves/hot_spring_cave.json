@@ -1,0 +1,23 @@
+{
+  "cap": 5,
+  "entries": [
+    {
+      "mob": "mmmo:snow_leopard",
+      "weight": 3,
+      "level_min": 34,
+      "level_max": 35,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:ice_ibex",
+      "weight": 2,
+      "level_min": 34,
+      "level_max": 35,
+      "group_min": 1,
+      "group_max": 2
+    }
+  ],
+  "elite": "mmmo:ice_ape",
+  "elite_level": 35
+}

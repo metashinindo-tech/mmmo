@@ -1,0 +1,67 @@
+7 19 7 -34 0 44
+49
+minecraft:sandstone
+minecraft:acacia_planks
+minecraft:smooth_sandstone
+minecraft:calcite
+minecraft:barrel[facing=up,open=false]
+minecraft:air
+minecraft:composter[level=0]
+minecraft:spruce_door[facing=west,half=lower,hinge=left,open=false,powered=false]
+handcrafted:acacia_shelf[facing=east,shape=single,type=1]
+minecraft:jungle_fence[east=false,north=false,south=false,waterlogged=false,west=false]
+handcrafted:oven[facing=north,lit=false]
+handcrafted:acacia_counter[counter=smooth_stone,facing=north,type=1]
+minecraft:ladder[facing=west,waterlogged=false]
+minecraft:brown_stained_glass
+minecraft:spruce_door[facing=west,half=upper,hinge=left,open=false,powered=false]
+handcrafted:kitchen_hood[facing=north]
+handcrafted:white_cup[facing=north,pieces=2,waterlogged=false]
+minecraft:spruce_slab[type=bottom,waterlogged=false]
+minecraft:chiseled_sandstone
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:lantern[hanging=false,waterlogged=false]
+minecraft:polished_granite
+minecraft:spruce_planks
+handcrafted:acacia_cupboard[facing=south,type=1]
+handcrafted:acacia_drawer[facing=south,shape=single,type=1]
+handcrafted:acacia_desk[color=none,facing=south,waterlogged=false]
+minecraft:pink_carpet
+handcrafted:acacia_chair[color=none,facing=north,waterlogged=false]
+handcrafted:acacia_fancy_bed[color=green,facing=south,occupied=false,part=foot,shape=single]
+handcrafted:acacia_fancy_bed[color=green,facing=south,occupied=false,part=head,shape=single]
+handcrafted:acacia_nightstand[color=none,facing=north,waterlogged=false]
+handcrafted:stackable_book[books=2,facing=south,seed=40]
+minecraft:yellow_candle[candles=1,lit=true,waterlogged=false]
+handcrafted:acacia_couch[color=blue,facing=east,shape=single,waterlogged=false]
+minecraft:bookshelf
+handcrafted:acacia_side_table[color=none,facing=east,waterlogged=false]
+handcrafted:acacia_chair[color=none,facing=south,waterlogged=false]
+minecraft:green_carpet
+handcrafted:acacia_chair[color=red,facing=east,waterlogged=false]
+handcrafted:acacia_table[color=none,shape=single,waterlogged=false]
+handcrafted:acacia_chair[color=green,facing=west,waterlogged=false]
+handcrafted:acacia_shelf[facing=west,shape=single,type=1]
+handcrafted:wood_cup[facing=north,pieces=2,waterlogged=false]
+minecraft:hay_block[axis=y]
+minecraft:light_blue_glazed_terracotta[facing=north]
+minecraft:blue_glazed_terracotta[facing=north]
+minecraft:moss_block
+minecraft:dandelion
+minecraft:poppy
+0 1x6 0 1 2x4 1 0 1 2x4 1 0 1 2x4 1 0 1 2x4 1 0 1 2x4 1 0 1x6 0 1 3 4x2 3 1 0 3 5 6x3 1 0 3 7 6x3 3
+0 8 6x4 3 0 3 9 6x3 3 10 1 11 12 6 13 4 0 1 3x4 1 0 1 14 4x2 14 1 0 14 6x4 14 0 3 6x4 3 0 15 6x4 3 0 14
+6x4 14 10 4 16 17 6 13 3 0 1 14 4 3 14 1 0 1 4 1 4 3 1 0 3 6x4 3 0 1 6x4 4 18 19 6x2 20 6 3 0 4 6x4
+3 21 3 6x3 13 1 0 1 4x2 3 4 1 0 22x6 0 22 23x4 22 0 22 23x4 22 0 22 23x4 22 0 22 23x4 22 0 22 23x3 13 22 0 22x6 0 1 3
+4 1 3 1 0 1 24 25 6 26 3 0 4 6 27x2 28 3 0 3 6 27x2 6 3 0 3 29 27x2 6 1 0 3 30 31 6 13 3 0 1 3 4x2
+3 1 0 1 14 3 4 14 1 0 14 6x3 32 14 0 3 6x4 4 0 3 6x4 1 0 14 6x4 14 0 4 6 33 6 13 1 0 1 14 3x2 14 1 0
+1 3 1 3x2 1 0 3 6x4 3 0 4 6x4 3 0 4 6x2 20 6 4 0 3 6x4 3 0 4 6x3 13 4 0 1 3x2 4 3 1 0 22x6 0 22 23x4 22
+0 22 23x4 22 0 22 23x4 22 0 22 23x4 22 0 22 23x3 13 22 0 22x6 0 1 3 4 3x2 1 0 4 34 6x2 35 3 0 3 36 37 38 35 3 0 3
+39 40 41 42 3 0 3 6 28 38 6 4 0 4 6x3 13 1 0 1 3x2 1 3 1 0 1 14 3 1 14 1 0 14 6x4 14 0 4 6x4 1 0 1
+6 43 6x2 3 0 14 6x4 14 0 3 6x3 13 4 0 1 14 3 4 14 1 0 1 3 4x2 3 1 0 3 6x4 3 0 3 6x4 1 0 4 6x2 20 6 4
+0 3 6x4 3 0 1 6x3 13 1 0 1 3 4 3x2 1 0 22x6 0 22 23x4 22 0 22 23x4 22 0 22 23x4 22 0 22 23x4 22 0 22 23x3 13 22 0 22x6
+0 1 3x4 1 0 3 5 6 5x2 1 0 3 44 6x3 1 0 3 5 6x2 5 3 0 3 6x4 3 0 1 5x2 6 13 4 0 1 4 1 4 3 1 0 1
+14 1 3 14 1 0 14 6x3 5 14 0 3 6x4 4 0 4 6x4 3 0 14 6x4 14 0 3 6 5 6 13 4 0 1 14 3 4 14 1 0 45 46 45
+46 45 46 0 46 6x4 45 0 45 6x4 46 0 46 6x2 20 6 45 0 45 6x4 46 0 46 6x3 13 45 0 45 46 45 46 45 46 0 22x6 0 22 47x4 22 0
+22 47x4 22 0 22 47x4 22 0 22 47x4 22 0 22 47x3 13 22 0 22x6 0 3x6 0 3 0x2 48 0 3 0 3 0 49 0x2 3 0 3 48 0x2 49 3 0 3
+0x2 49 0 3 0 3 0 48 0 6 3 0 3x6 0 1 0 1 0 1x2 0x8 1 0x4 1 0x8 1 0x4 1 0x8 1 0 1 0 1x2

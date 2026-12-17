@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "depleted=false": {
+      "model": "mmmo:block/jet_cluster"
+    },
+    "depleted=true": {
+      "model": "mmmo:block/jet_cluster_depleted"
+    }
+  }
+}

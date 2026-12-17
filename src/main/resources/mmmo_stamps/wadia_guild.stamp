@@ -1,0 +1,39 @@
+13 9 10 -6 0 -35
+28
+minecraft:smooth_sandstone
+minecraft:cut_sandstone
+minecraft:sandstone
+minecraft:smooth_red_sandstone
+minecraft:lectern[facing=south,has_book=false,powered=false]
+minecraft:bookshelf
+minecraft:air
+handcrafted:spruce_desk[color=none,facing=west,waterlogged=false]
+handcrafted:spruce_counter[counter=spruce_planks,facing=south,type=1]
+handcrafted:spruce_counter[counter=spruce_planks,facing=south,type=2]
+handcrafted:spruce_counter[counter=spruce_planks,facing=south,type=3]
+minecraft:lectern[facing=west,has_book=true,powered=false]
+handcrafted:spruce_table[color=none,shape=single,waterlogged=false]
+minecraft:potted_white_tulip
+minecraft:potted_allium
+minecraft:brown_stained_glass
+mmmo:guild_board[facing=south,sheet=2]
+mmmo:guild_board[facing=south,sheet=1]
+mmmo:guild_board[facing=south,sheet=0]
+mmmo:guild_board[facing=south,sheet=3]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:chain[axis=y,waterlogged=false]
+minecraft:yellow_wool
+minecraft:light_blue_glazed_terracotta[facing=north]
+minecraft:blue_glazed_terracotta[facing=north]
+minecraft:chiseled_red_sandstone
+minecraft:blue_wool
+minecraft:packed_mud
+1x117 0x13 1 2 3 2 4 3 2x3 3 4 2 1 3 5 6x2 5 6x2 5 6x2 5 6 3x2 7x10 6 2 3 7x10 8 3x2 9 10 11 7 10 7x5 12 2 4 7x11
+2x2 7x9 13 7 3 4 14 7x9 15 2 1 3 2 3 2 7x3 2 3 2x2 1 0x13 1 4 16 2 3x2 16 2x2 3 16 2 1 3 7x2 17 18 19 7x6 4 16
+7x11 16 2 7x11 2 3 7x11 3 2 7x11 2 16 7x11 16 3 7x11 2 1 2 16 2x2 7x3 2 3 16 3 1 0x13 1 2x5 3x6 1 3 7x2 20 17 18 7x6 2 3
+7 21 7x3 21 7x3 21 7 2x2 7x11 2x2 7x11 2 4 7x11 2 3 7 21 7x3 21 7x3 21 7 4 2 7x11 2 1 2x4 7x3 3x2 4 3 1 0x13 2x14 7x11 2x2 7 22
+7x3 22 7x3 22 7 2x2 7x11 2x2 7x11 2x2 7x11 2x2 7 22 7x3 22 7x3 22 7 2x2 7x11 2x6 7x3 2x5 0x3 23 0x5 23 0x3 24 25 24 25 24 25 24 25 24 25 24
+25 24 25 7x11 25 24 7 22 7x3 22 7x3 22 7 24 25 7x11 25 24 7x11 24 25 7x11 25 24 7 22 7x3 22 7x3 22 7 24 25 7x11 25 24 25 24 25 24
+26x3 24 25 24 25 24 0x3 27 0 23x3 0 27 0x3 2x14 28x11 2x2 28x11 2x2 28x11 2x2 28x11 2x2 28x11 2x2 28x11 2x2 28x11 2x14 0x13 1x14 0x11 1x2 0x11 1x2 0x11 1x2 0x11 1x2 0x11 1x2
+0x11 1x2 0x11 1x14 0x13 1 0 1 0 1 0 1 0 1 0 1 0 1 0x13 1 0x11 1 0x13 1 0x11 1 0x13 1 0x11 1 0x13 1 0 1 0 1 0 1 0 1
+0 1 0 1 0x13

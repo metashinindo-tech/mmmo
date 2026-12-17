@@ -1,0 +1,4 @@
+# tools/gen_armor_shared.py が書く
+newmtl gear
+Kd 1.0 1.0 1.0
+map_Kd #gear

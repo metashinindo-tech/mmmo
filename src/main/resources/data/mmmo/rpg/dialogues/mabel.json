@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.mabel.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.mabel.idle.c0",
+          "do": [
+            "shop:town_identify"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.mabel.idle.c1"
+        }
+      ]
+    }
+  }
+}

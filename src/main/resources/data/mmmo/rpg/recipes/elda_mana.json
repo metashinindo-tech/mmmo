@@ -1,0 +1,11 @@
+{
+  "line": "alchemy",
+  "result": "mmmo:elda_mana",
+  "group": "herb",
+  "count": 2,
+  "exp": 12,
+  "material": "mmmo:forest_herb",
+  "kind": "mana",
+  "power": 0.4,
+  "book": true
+}

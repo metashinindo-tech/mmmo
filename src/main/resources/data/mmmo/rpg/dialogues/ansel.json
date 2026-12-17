@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.ansel.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.ansel.idle.c0",
+          "do": [
+            "exchange:gale_cave:open"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.ansel.idle.c1"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 7,
+  "effects": [
+    {
+      "type": "stat",
+      "key": "crit_chance",
+      "value": 0.02
+    }
+  ]
+}

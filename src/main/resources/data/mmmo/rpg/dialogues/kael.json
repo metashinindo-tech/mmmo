@@ -1,0 +1,71 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:river_silk"
+      ],
+      "node": "river_silk_wait"
+    },
+    {
+      "when": [
+        "quest_active:east_heights_herd"
+      ],
+      "node": "east_heights_herd_wait"
+    },
+    {
+      "when": [
+        "quest_can:river_silk"
+      ],
+      "node": "river_silk_brief"
+    },
+    {
+      "when": [
+        "quest_can:east_heights_herd"
+      ],
+      "node": "east_heights_herd_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "river_silk_wait": {
+      "text": "dialogue.mmmo.kael.river_silk_wait"
+    },
+    "east_heights_herd_wait": {
+      "text": "dialogue.mmmo.kael.east_heights_herd_wait"
+    },
+    "river_silk_brief": {
+      "text": "dialogue.mmmo.kael.river_silk_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kael.river_silk_brief.c0",
+          "do": [
+            "accept:river_silk"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kael.river_silk_brief.c1"
+        }
+      ]
+    },
+    "east_heights_herd_brief": {
+      "text": "dialogue.mmmo.kael.east_heights_herd_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kael.east_heights_herd_brief.c0",
+          "do": [
+            "accept:east_heights_herd"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kael.east_heights_herd_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.kael.idle"
+    }
+  }
+}

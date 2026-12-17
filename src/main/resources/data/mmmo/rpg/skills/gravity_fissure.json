@@ -1,0 +1,8 @@
+{
+  "motion": "biped/skill/staff_cast",
+  "effect": "spell",
+  "mana": 30,
+  "cooldown": 300,
+  "spell": "irons_spellbooks:gravity_fissure",
+  "spell_level": 5
+}

@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.mino.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.mino.idle.c0",
+          "do": [
+            "shop:namori_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.mino.idle.c1",
+          "do": [
+            "shop:namori_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.mino.idle.c2",
+          "do": [
+            "shop:namori_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.mino.idle.c4",
+          "do": [
+            "shop:noct_general__namori"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.mino.idle.c5"
+        }
+      ]
+    }
+  }
+}

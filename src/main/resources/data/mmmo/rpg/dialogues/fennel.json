@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.fennel.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.fennel.idle.c0",
+          "do": [
+            "exchange:root_hollow:open"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.fennel.idle.c1"
+        }
+      ]
+    }
+  }
+}

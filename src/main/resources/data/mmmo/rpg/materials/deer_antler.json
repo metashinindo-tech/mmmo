@@ -1,0 +1,15 @@
+{
+  "item": "mmmo:deer_antler",
+  "role": "supplement",
+  "affix": "def",
+  "buff": "reduction",
+  "affixes": {
+    "def": 0.51
+  },
+  "level": 12,
+  "stars": 1,
+  "crafts": [
+    "armor"
+  ],
+  "wear": 0.06
+}

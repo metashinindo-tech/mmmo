@@ -1,0 +1,17 @@
+{
+  "level": 21,
+  "requires": [],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:mirage_fox",
+      "count": 4,
+      "x": -1450,
+      "z": -2875,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.035,
+  "turn_in": "rahim",
+  "chapter": -1
+}

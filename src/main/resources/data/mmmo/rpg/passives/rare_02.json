@@ -1,0 +1,12 @@
+{
+  "tier": "rare",
+  "level": 15,
+  "effects": [
+    {
+      "type": "special",
+      "key": "undying",
+      "value": 180
+    }
+  ],
+  "quest": "heartwood_tonic"
+}

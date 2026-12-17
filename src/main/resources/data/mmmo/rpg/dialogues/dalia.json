@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.dalia.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.dalia.idle.c0",
+          "do": [
+            "shop:zahra_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.dalia.idle.c1",
+          "do": [
+            "shop:zahra_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.dalia.idle.c2",
+          "do": [
+            "shop:zahra_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.dalia.idle.c4",
+          "do": [
+            "shop:calm_general__zahra"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.dalia.idle.c5"
+        }
+      ]
+    }
+  }
+}

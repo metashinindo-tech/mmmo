@@ -1,0 +1,19 @@
+{
+  "level": 24,
+  "requires": [
+    "calm_wadi_vultures"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:fire_plume",
+      "count": 3,
+      "x": -2125,
+      "z": -3100,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.04,
+  "turn_in": "zayd",
+  "chapter": -1
+}

@@ -1,0 +1,27 @@
+{
+  "level": 28,
+  "requires": [
+    "bandit_den"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:bandit",
+      "count": 6,
+      "x": -1450,
+      "z": -3775,
+      "radius": 55
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:bandit_chief",
+      "count": 1,
+      "x": -1450,
+      "z": -3775,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.05,
+  "turn_in": "tariq",
+  "chapter": -1
+}

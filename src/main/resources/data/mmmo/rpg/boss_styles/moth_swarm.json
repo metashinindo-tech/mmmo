@@ -1,0 +1,39 @@
+{
+  "style": "狩人",
+  "weights": {
+    "claws": 1.3,
+    "rush": 1.3,
+    "pounce": 1.3,
+    "volley": 1.2
+  },
+  "combos": [
+    {
+      "from": "claws",
+      "to": "pounce",
+      "chance": 0.45,
+      "at": 2
+    },
+    {
+      "from": "thrust",
+      "to": "cleave",
+      "chance": 0.45,
+      "at": 2
+    },
+    {
+      "from": "fan",
+      "to": "volley",
+      "chance": 0.35,
+      "at": 3
+    }
+  ],
+  "holds": {
+    "pounce": {
+      "chance": 0.3,
+      "min": 6,
+      "max": 10
+    }
+  },
+  "windup": 0.85,
+  "recover": 0.85,
+  "area": 1.0
+}

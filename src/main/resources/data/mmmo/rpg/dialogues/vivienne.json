@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.vivienne.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.vivienne.idle.c0",
+          "do": [
+            "casino:exchange"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.vivienne.idle.c1"
+        }
+      ]
+    }
+  }
+}

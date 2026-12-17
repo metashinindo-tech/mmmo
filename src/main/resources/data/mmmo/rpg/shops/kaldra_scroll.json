@@ -1,0 +1,67 @@
+{
+  "items": [
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 30,
+      "target": "glacion"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 34,
+      "target": "frosvale"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 30,
+      "target": "bergholm"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 32,
+      "target": "seelinde"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 34,
+      "target": "valme"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 32,
+      "target": "findel"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 34,
+      "target": "serak"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 36,
+      "target": "isholt"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 34,
+      "target": "tarun"
+    },
+    {
+      "item": "mmmo:passive_book",
+      "level": 31,
+      "skill": "normal_37"
+    },
+    {
+      "item": "mmmo:passive_book",
+      "level": 38,
+      "skill": "normal_47"
+    },
+    {
+      "item": "mmmo:passive_book",
+      "level": 38,
+      "skill": "normal_93"
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

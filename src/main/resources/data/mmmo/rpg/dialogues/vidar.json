@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.vidar.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.vidar.idle.c0",
+          "do": [
+            "shop:frosvale_identify"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.vidar.idle.c1"
+        }
+      ]
+    }
+  }
+}

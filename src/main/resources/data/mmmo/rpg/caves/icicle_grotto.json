@@ -1,0 +1,23 @@
+{
+  "cap": 5,
+  "entries": [
+    {
+      "mob": "mmmo:frost_wolf",
+      "weight": 4,
+      "level_min": 30,
+      "level_max": 31,
+      "group_min": 2,
+      "group_max": 3
+    },
+    {
+      "mob": "mmmo:frost_sprite",
+      "weight": 2,
+      "level_min": 30,
+      "level_max": 31,
+      "group_min": 1,
+      "group_max": 2
+    }
+  ],
+  "elite": "mmmo:ice_ape",
+  "elite_level": 31
+}

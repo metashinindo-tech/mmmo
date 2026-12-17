@@ -1,0 +1,16 @@
+{
+  "item": "mmmo:horn_reed",
+  "role": "catalyst",
+  "mult": 1.6,
+  "quality": 0.15,
+  "pos": "not_touching",
+  "affixes": {
+    "max_mana": 0.3
+  },
+  "level": 46,
+  "stars": 2,
+  "crafts": [
+    "accessory",
+    "potion"
+  ]
+}

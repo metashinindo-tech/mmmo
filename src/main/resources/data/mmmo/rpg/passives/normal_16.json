@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 13,
+  "effects": [
+    {
+      "type": "stat",
+      "key": "evasion",
+      "value": 0.05
+    }
+  ]
+}

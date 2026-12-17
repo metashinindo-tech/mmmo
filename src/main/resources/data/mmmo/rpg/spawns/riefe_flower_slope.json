@@ -1,0 +1,45 @@
+{
+  "cap": 8,
+  "entries": [
+    {
+      "mob": "mmmo:horned_boar",
+      "weight": 2,
+      "level_min": 6,
+      "level_max": 8,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:goblin",
+      "weight": 2,
+      "level_min": 6,
+      "level_max": 8,
+      "group_min": 2,
+      "group_max": 3
+    },
+    {
+      "mob": "mmmo:plains_wolf",
+      "weight": 1,
+      "level_min": 6,
+      "level_max": 7,
+      "group_min": 2,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:flower_bee",
+      "weight": 3,
+      "level_min": 6,
+      "level_max": 8,
+      "group_min": 2,
+      "group_max": 3
+    },
+    {
+      "mob": "mmmo:flower_pixie",
+      "weight": 2,
+      "level_min": 6,
+      "level_max": 8,
+      "group_min": 1,
+      "group_max": 2
+    }
+  ]
+}

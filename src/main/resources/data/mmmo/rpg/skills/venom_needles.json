@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/shadow_step",
+  "effect": "trick",
+  "spell": "venom_burst",
+  "mana": 20,
+  "cooldown": 200,
+  "scale": 0.3,
+  "radius": 6,
+  "angle": 120,
+  "knockback": 0.2,
+  "color": 8046666
+}

@@ -1,0 +1,13 @@
+{
+  "motion": "biped/skill/desaria_cast",
+  "effect": "rare",
+  "mana": 20,
+  "cooldown": 900,
+  "scale": 1.0,
+  "radius": 0,
+  "angle": 360,
+  "knockback": 0.4,
+  "color": 13152511,
+  "duration": 300,
+  "spell": "clairvoyance"
+}

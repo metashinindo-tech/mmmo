@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "item": "mmmo:heal_tonic",
+      "level": 20
+    },
+    {
+      "item": "mmmo:mana_tonic",
+      "level": 20
+    },
+    {
+      "item": "mmmo:cure_tonic",
+      "level": 20
+    },
+    {
+      "item": "mmmo:heal_tonic",
+      "level": 22
+    },
+    {
+      "item": "mmmo:mana_tonic",
+      "level": 22
+    },
+    {
+      "item": "mmmo:cure_tonic",
+      "level": 22
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

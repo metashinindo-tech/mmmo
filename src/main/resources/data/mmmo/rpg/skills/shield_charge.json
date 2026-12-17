@@ -1,0 +1,16 @@
+{
+  "motion": "biped/skill/shield_bash",
+  "effect": "trick",
+  "mana": 20,
+  "cooldown": 360,
+  "scale": 1.4,
+  "radius": 5,
+  "angle": 360,
+  "knockback": 1.0,
+  "color": 15260064,
+  "status": {
+    "effect": "mmmo:stun",
+    "ticks": 20
+  },
+  "spell": "shield_charge"
+}

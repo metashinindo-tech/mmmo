@@ -1,0 +1,20 @@
+{
+  "item": "mmmo:drowned_weed",
+  "role": "supplement",
+  "affix": "max_mana",
+  "buff": "mana",
+  "affixes": {
+    "max_mana": 0.408,
+    "mana_regen": 0.255,
+    "walk_speed": -0.255
+  },
+  "level": 45,
+  "stars": 1,
+  "crafts": [
+    "potion"
+  ],
+  "req": {
+    "int": 10
+  },
+  "wear": 0.063
+}

@@ -1,0 +1,100 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:ridge_ibex"
+      ],
+      "node": "ridge_ibex_wait"
+    },
+    {
+      "when": [
+        "quest_active:spring_meat"
+      ],
+      "node": "spring_meat_wait"
+    },
+    {
+      "when": [
+        "quest_can:ridge_ibex"
+      ],
+      "node": "ridge_ibex_brief"
+    },
+    {
+      "when": [
+        "quest_can:spring_meat"
+      ],
+      "node": "spring_meat_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "ridge_ibex_wait": {
+      "text": "dialogue.mmmo.yrsa.ridge_ibex_wait"
+    },
+    "spring_meat_wait": {
+      "text": "dialogue.mmmo.yrsa.spring_meat_wait"
+    },
+    "ridge_ibex_brief": {
+      "text": "dialogue.mmmo.yrsa.ridge_ibex_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yrsa.ridge_ibex_brief.c0",
+          "do": [
+            "accept:ridge_ibex"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yrsa.ridge_ibex_brief.c1"
+        }
+      ]
+    },
+    "spring_meat_brief": {
+      "text": "dialogue.mmmo.yrsa.spring_meat_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yrsa.spring_meat_brief.c0",
+          "do": [
+            "accept:spring_meat"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yrsa.spring_meat_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.yrsa.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yrsa.idle.c0",
+          "do": [
+            "shop:valme_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yrsa.idle.c1",
+          "do": [
+            "shop:valme_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yrsa.idle.c2",
+          "do": [
+            "shop:valme_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yrsa.idle.c4",
+          "do": [
+            "shop:glacie_general__valme"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yrsa.idle.c5"
+        }
+      ]
+    }
+  }
+}

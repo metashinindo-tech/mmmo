@@ -1,0 +1,10 @@
+{
+  "line": "cooking",
+  "result": "mmmo:mushroom_cookie",
+  "kind": "meal",
+  "group": "mushroom",
+  "count": 1,
+  "exp": 6,
+  "buff": "evasion",
+  "nutrition": "treat"
+}

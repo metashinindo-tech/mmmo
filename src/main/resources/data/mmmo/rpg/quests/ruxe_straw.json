@@ -1,0 +1,19 @@
+{
+  "level": 6,
+  "requires": [
+    "wolf_fangs"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:cursed_straw",
+      "count": 3,
+      "x": 520,
+      "z": -120,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.035,
+  "turn_in": "maris",
+  "chapter": -1
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "depleted=false": {
+      "model": "mmmo:block/glass_cluster"
+    },
+    "depleted=true": {
+      "model": "mmmo:block/glass_cluster_depleted"
+    }
+  }
+}

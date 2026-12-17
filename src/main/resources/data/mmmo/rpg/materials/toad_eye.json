@@ -1,0 +1,21 @@
+{
+  "item": "mmmo:toad_eye",
+  "role": "supplement",
+  "affix": "int",
+  "buff": "spell",
+  "affixes": {
+    "int": 0.408,
+    "spell_raw": 0.255,
+    "def": -0.255
+  },
+  "level": 44,
+  "stars": 1,
+  "crafts": [
+    "weapon",
+    "potion"
+  ],
+  "req": {
+    "int": 10
+  },
+  "wear": 0.063
+}

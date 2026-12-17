@@ -1,0 +1,27 @@
+{
+  "level": 12,
+  "requires": [
+    "elda_call"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:forest_herb",
+      "count": 3,
+      "x": -1650,
+      "z": -1080,
+      "radius": 55
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:bitter_root",
+      "count": 2,
+      "x": -1650,
+      "z": -1080,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.035,
+  "turn_in": "hob",
+  "chapter": -1
+}

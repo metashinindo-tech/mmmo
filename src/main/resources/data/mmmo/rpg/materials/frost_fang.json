@@ -1,0 +1,19 @@
+{
+  "item": "mmmo:frost_fang",
+  "role": "supplement",
+  "affix": "dex",
+  "buff": "crit_chance",
+  "affixes": {
+    "dex": 0.408,
+    "melee_raw": 0.255
+  },
+  "level": 31,
+  "stars": 1,
+  "crafts": [
+    "weapon"
+  ],
+  "req": {
+    "dex": 8
+  },
+  "wear": 0.078
+}

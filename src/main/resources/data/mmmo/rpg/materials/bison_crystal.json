@@ -1,0 +1,16 @@
+{
+  "item": "mmmo:bison_crystal",
+  "role": "catalyst",
+  "mult": 1.5,
+  "quality": 0.1,
+  "pos": "not_touching",
+  "affixes": {
+    "def": 0.3
+  },
+  "level": 9,
+  "stars": 2,
+  "crafts": [
+    "armor",
+    "accessory"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "item": "#mmmo:fish_nocte",
+  "role": "main",
+  "group": "fish",
+  "level_min": 40,
+  "level_max": 50,
+  "icon": "tide:shadow_snapper"
+}

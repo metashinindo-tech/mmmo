@@ -1,0 +1,11 @@
+{
+  "motion": "biped/skill/revive",
+  "effect": "revive",
+  "mana": 30,
+  "cooldown": 1200,
+  "scale": 0.3,
+  "radius": 4,
+  "angle": 360,
+  "knockback": 0,
+  "color": 11990472
+}

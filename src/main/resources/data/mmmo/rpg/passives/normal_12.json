@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 9,
+  "effects": [
+    {
+      "type": "special",
+      "key": "shop_buy",
+      "value": 0.03
+    }
+  ]
+}

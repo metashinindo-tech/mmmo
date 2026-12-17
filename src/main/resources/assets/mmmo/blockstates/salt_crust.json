@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "depleted=false": {
+      "model": "mmmo:block/salt_crust"
+    },
+    "depleted=true": {
+      "model": "mmmo:block/salt_crust_depleted"
+    }
+  }
+}

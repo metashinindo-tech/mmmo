@@ -1,0 +1,11 @@
+{
+  "motion": "biped/skill/knife_rain",
+  "effect": "job",
+  "spell": "knife_rain",
+  "ultimate": true,
+  "scale": 6.0,
+  "radius": 5.0,
+  "angle": 360,
+  "knockback": 0.4,
+  "color": 14213360
+}

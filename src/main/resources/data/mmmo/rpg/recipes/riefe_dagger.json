@@ -1,0 +1,10 @@
+{
+  "line": "smith",
+  "result": "mmmo:riefe_dagger",
+  "kind": "gear",
+  "group": "metal",
+  "count": 2,
+  "exp": 16,
+  "material": "mmmo:iron_ore",
+  "book": true
+}

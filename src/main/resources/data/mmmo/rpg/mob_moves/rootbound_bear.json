@@ -1,0 +1,47 @@
+{
+  "gore": {
+    "windup": 16,
+    "active": 4,
+    "recover": 16
+  },
+  "charge": {
+    "windup": 24,
+    "active": 20,
+    "recover": 37
+  },
+  "bristle": {
+    "windup": 5,
+    "active": 40,
+    "recover": 8
+  },
+  "rear": {
+    "windup": 29,
+    "active": 4,
+    "recover": 29
+  },
+  "roots": {
+    "windup": 21,
+    "active": 18,
+    "recover": 21
+  },
+  "spores": {
+    "windup": 18,
+    "active": 24,
+    "recover": 16
+  },
+  "bellow": {
+    "windup": 24,
+    "active": 6,
+    "recover": 21
+  },
+  "grove": {
+    "windup": 34,
+    "active": 24,
+    "recover": 26
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 13
+  }
+}

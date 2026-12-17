@@ -1,0 +1,34 @@
+9 12 8 20 -4 -16
+25
+minecraft:stripped_spruce_log[axis=y]
+minecraft:spruce_planks
+minecraft:mangrove_planks
+minecraft:barrel[facing=up,open=false]
+minecraft:air
+handcrafted:mangrove_chair[color=none,facing=south,waterlogged=false]
+minecraft:composter[level=0]
+handcrafted:mangrove_chair[color=green,facing=east,waterlogged=false]
+handcrafted:mangrove_table[color=none,shape=single,waterlogged=false]
+handcrafted:mangrove_chair[color=red,facing=west,waterlogged=false]
+handcrafted:mangrove_shelf[facing=east,shape=single,type=1]
+handcrafted:oven[facing=north,lit=false]
+handcrafted:mangrove_counter[counter=smooth_stone,facing=north,type=1]
+minecraft:mangrove_door[facing=south,half=lower,hinge=left,open=false,powered=false]
+minecraft:glass_pane[east=true,north=false,south=false,waterlogged=false,west=true]
+minecraft:glass_pane[east=false,north=true,south=true,waterlogged=false,west=false]
+handcrafted:wood_crockery_combo[facing=north,waterlogged=false]
+handcrafted:kitchen_hood[facing=north]
+handcrafted:berry_jam_jar[facing=north,jars=2]
+minecraft:mangrove_door[facing=south,half=upper,hinge=left,open=false,powered=false]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:spruce_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+minecraft:chain[axis=y,waterlogged=false]
+minecraft:spruce_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+minecraft:hay_block[axis=y]
+0x10 1 0x2 1 0x2 1 0x20 1 0x5 1 0x11 1 0x2 1 0x2 1 0x20 1 0x2 1 0x2 1 0x20 1 0x5 1 0x11 1 0x2 1 0x2 1 0x20 1 0x2 1 0x2 1 0x20 1
+0x5 1 0x11 1 0x2 1 0x2 1 0x20 1 0x2 1 0x2 1 0x20 1 0x5 1 0x11 1 0x2 1 0x2 1 0x20 2x7 0x2 2x7 0x2 2x7 0x2 2x7 0x2 2x7 0x2 2x7 0x20 1 3x5 1
+0x2 3 4 5 6 5x2 3 0x2 3 7 8 9 10 5 3 0x2 3 11 5x4 3 0x2 3 12 13 5 13 4 3 0x2 1 3x2 14 3x2 1 0x20 1 15 3x2 15 3
+1 0x2 16 5x5 16 0x2 3 5x2 17 5x2 3 0x2 3 5x5 3 0x2 16 18 19 5 19 5 16 0x2 1 15 3 20 15 3 1 0x20 1 3x5 1 0x2 3 5x5 3 0x2
+3 5x5 3 0x2 3 5x2 21 5x2 3 0x2 3 5x5 3 0x2 1 3x5 1 0x10 22x9 0 1 3x5 1 0x2 3 5x5 3 0x2 3 5x5 3 0x2 3 5x2 23 5x2 3 0x2 3 5x5
+3 0x2 1 3x5 1 0 24x9 0x9 25x9 0 3 5x5 3 0x2 3 5x5 3 0x2 3 5x2 23 5x2 3 0x2 3 5x5 3 0 25x9 0x27 25x9 0 3 5x5 3 0x2 3 5x2 23 5x2
+3 0 25x9 0x45 25x18 0x27

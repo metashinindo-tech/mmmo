@@ -1,0 +1,12 @@
+{
+  "line": "cooking",
+  "result": "mmmo:glacie_meal_herb",
+  "kind": "meal",
+  "group": "herb",
+  "count": 2,
+  "exp": 12,
+  "buff": "mana",
+  "nutrition": "produce",
+  "material": "mmmo:snow_herb",
+  "book": true
+}

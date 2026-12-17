@@ -1,0 +1,19 @@
+{
+  "level": 42,
+  "requires": [
+    "noct_call"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:ferry_coin",
+      "count": 4,
+      "x": 1300,
+      "z": -1650,
+      "radius": 60
+    }
+  ],
+  "exp_ratio": 0.021,
+  "turn_in": "hinoe",
+  "chapter": -1
+}

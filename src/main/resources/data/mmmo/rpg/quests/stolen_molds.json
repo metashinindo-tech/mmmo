@@ -1,0 +1,35 @@
+{
+  "level": 26,
+  "requires": [
+    "bandit_den"
+  ],
+  "objectives": [
+    {
+      "type": "reach",
+      "target": "bandit_fort",
+      "count": 1,
+      "x": -1850,
+      "z": -3214,
+      "radius": 10
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:bandit_lord",
+      "count": 1,
+      "x": -1850,
+      "z": -3286,
+      "radius": 16
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:coin_mold",
+      "count": 1,
+      "x": -1850,
+      "z": -3286,
+      "radius": 16
+    }
+  ],
+  "exp_ratio": 0.35,
+  "turn_in": "zayd",
+  "chapter": 2
+}

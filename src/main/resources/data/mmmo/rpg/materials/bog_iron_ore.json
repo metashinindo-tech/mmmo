@@ -1,0 +1,7 @@
+{
+  "item": "mmmo:bog_iron_ore",
+  "role": "main",
+  "group": "metal",
+  "level_min": 40,
+  "level_max": 50
+}

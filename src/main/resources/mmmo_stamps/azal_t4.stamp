@@ -1,0 +1,19 @@
+5 6 7 16 0 -14
+14
+minecraft:orange_wool
+minecraft:yellow_wool
+minecraft:red_wool
+minecraft:spruce_fence[east=false,north=false,south=false,waterlogged=false,west=false]
+minecraft:black_wool
+minecraft:brown_wool
+minecraft:air
+minecraft:barrel[facing=up,open=false]
+minecraft:hay_block[axis=y]
+handcrafted:jungle_table[color=none,shape=single,waterlogged=false]
+handcrafted:jungle_shelf[facing=west,shape=single,type=1]
+handcrafted:jungle_chair[color=red,facing=north,waterlogged=false]
+handcrafted:wood_cup[facing=north,pieces=2,waterlogged=false]
+minecraft:lantern[hanging=true,waterlogged=false]
+0x6 1x3 0x2 2x3 0x2 3x3 0x2 1x3 0x2 2x3 0x6 4 5x2 6 5 7x3 8 5 7x3 9 6 7x4 5 7x2 10 11 5 7x2 12 8 6 4 5x2 6 5 4 5x2 6 5 7x4
+5 7x4 6 7x4 5 7x2 13 7 5 7x4 6 4 5x2 6 5 6 5x2 6 5x2 7x3 5x2 7x3 6x2 7x2 14 5x2 7x3 5x2 7x3 6x2 5x2 6 5 0 5x2 6 0x2 5 7 5
+0x2 6 7 5 0x2 5 14 6 0x2 5 7 5 0x2 6 7 5 0x2 5x2 6 0x3 5 0x4 6 0x4 5 0x4 5 0x4 6 0x4 5 0x4 5 0x2

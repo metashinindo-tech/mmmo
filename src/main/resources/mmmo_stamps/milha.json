@@ -1,0 +1,1292 @@
+{
+ "version": 1,
+ "ground": "milha_ground",
+ "buildings": [
+  {
+   "id": "guild",
+   "stamp": "milha_guild",
+   "kind": "facility",
+   "box": [
+    -10,
+    -18,
+    8,
+    -5
+   ],
+   "top": 29,
+   "base": 6,
+   "facing": "north",
+   "doors": [
+    [
+     1,
+     -5,
+     1,
+     -4
+    ]
+   ],
+   "spots": {
+    "nasra": [
+     -4,
+     7,
+     -10,
+     0.0
+    ],
+    "safiya": [
+     5,
+     7,
+     -9,
+     0.0
+    ]
+   },
+   "rooms": [
+    [
+     "study",
+     -5,
+     -17,
+     7,
+     -6,
+     11
+    ],
+    [
+     "guild",
+     -5,
+     -17,
+     7,
+     -6,
+     7
+    ]
+   ],
+   "sale": false,
+   "wall_top": 14
+  },
+  {
+   "id": "inn",
+   "stamp": "milha_inn",
+   "kind": "facility",
+   "box": [
+    34,
+    -8,
+    47,
+    8
+   ],
+   "top": 10,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     34,
+     0,
+     33,
+     0
+    ]
+   ],
+   "spots": {
+    "nabil": [
+     45,
+     1,
+     -5,
+     90.0
+    ]
+   },
+   "rooms": [
+    [
+     "bedroom",
+     35,
+     -7,
+     46,
+     7,
+     5
+    ],
+    [
+     "inn",
+     35,
+     -7,
+     46,
+     7,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "shop",
+   "stamp": "milha_shop",
+   "kind": "facility",
+   "box": [
+    -20,
+    25,
+    -10,
+    31
+   ],
+   "top": 10,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -10,
+     28,
+     -9,
+     28
+    ]
+   ],
+   "spots": {
+    "kamal": [
+     -17,
+     1,
+     27,
+     -90.0
+    ]
+   },
+   "rooms": [
+    [
+     "bedroom",
+     -19,
+     26,
+     -11,
+     30,
+     5
+    ],
+    [
+     "shop",
+     -19,
+     26,
+     -11,
+     30,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "smith",
+   "stamp": "milha_smith",
+   "kind": "facility",
+   "box": [
+    10,
+    25,
+    22,
+    31
+   ],
+   "top": 10,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     10,
+     28,
+     9,
+     28
+    ]
+   ],
+   "spots": {
+    "idris": [
+     20,
+     1,
+     28,
+     90.0
+    ]
+   },
+   "rooms": [
+    [
+     "smithy",
+     11,
+     26,
+     21,
+     30,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 6
+  },
+  {
+   "id": "house_m0",
+   "stamp": "milha_house_m0",
+   "kind": "house",
+   "box": [
+    16,
+    -11,
+    21,
+    -6
+   ],
+   "top": 9,
+   "base": 3,
+   "facing": "north",
+   "doors": [
+    [
+     21,
+     -9,
+     22,
+     -9
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     17,
+     -10,
+     20,
+     -7,
+     4
+    ]
+   ],
+   "sale": false,
+   "wall_top": 7,
+   "style": "mound"
+  },
+  {
+   "id": "house_m1",
+   "stamp": "milha_house_m1",
+   "kind": "house",
+   "box": [
+    16,
+    -4,
+    20,
+    0
+   ],
+   "top": 11,
+   "base": 3,
+   "facing": "north",
+   "doors": [
+    [
+     20,
+     -2,
+     21,
+     -2
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "storage",
+     17,
+     -3,
+     19,
+     -1,
+     4
+    ]
+   ],
+   "sale": false,
+   "wall_top": 7,
+   "style": "mound"
+  },
+  {
+   "id": "house_m2",
+   "stamp": "milha_house_m2",
+   "kind": "house",
+   "box": [
+    7,
+    4,
+    12,
+    9
+   ],
+   "top": 13,
+   "base": 3,
+   "facing": "north",
+   "doors": [
+    [
+     9,
+     9,
+     9,
+     10
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "workshop",
+     8,
+     5,
+     11,
+     8,
+     4
+    ]
+   ],
+   "sale": false,
+   "wall_top": 7,
+   "style": "mound"
+  },
+  {
+   "id": "house_m3",
+   "stamp": "milha_house_m3",
+   "kind": "house",
+   "box": [
+    -11,
+    5,
+    -6,
+    10
+   ],
+   "top": 9,
+   "base": 3,
+   "facing": "north",
+   "doors": [
+    [
+     -9,
+     10,
+     -9,
+     11
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "storage",
+     -10,
+     6,
+     -7,
+     9,
+     4
+    ]
+   ],
+   "sale": false,
+   "wall_top": 7,
+   "style": "mound"
+  },
+  {
+   "id": "house_m4",
+   "stamp": "milha_house_m4",
+   "kind": "house",
+   "box": [
+    -20,
+    -3,
+    -15,
+    2
+   ],
+   "top": 9,
+   "base": 3,
+   "facing": "north",
+   "doors": [
+    [
+     -20,
+     -1,
+     -21,
+     -1
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -19,
+     -2,
+     -16,
+     1,
+     4
+    ]
+   ],
+   "sale": false,
+   "wall_top": 7,
+   "style": "mound"
+  },
+  {
+   "id": "house_m5",
+   "stamp": "milha_house_m5",
+   "kind": "house",
+   "box": [
+    -22,
+    -15,
+    -17,
+    -10
+   ],
+   "top": 9,
+   "base": 3,
+   "facing": "north",
+   "doors": [
+    [
+     -22,
+     -13,
+     -23,
+     -13
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -21,
+     -14,
+     -18,
+     -11,
+     4
+    ]
+   ],
+   "sale": false,
+   "wall_top": 7,
+   "style": "mound"
+  },
+  {
+   "id": "house_m6",
+   "stamp": "milha_house_m6",
+   "kind": "house",
+   "box": [
+    -17,
+    -25,
+    -13,
+    -21
+   ],
+   "top": 11,
+   "base": 3,
+   "facing": "north",
+   "doors": [
+    [
+     -17,
+     -23,
+     -18,
+     -23
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "storage",
+     -16,
+     -24,
+     -14,
+     -22,
+     4
+    ]
+   ],
+   "sale": false,
+   "wall_top": 7,
+   "style": "mound"
+  },
+  {
+   "id": "house_m7",
+   "stamp": "milha_house_m7",
+   "kind": "house",
+   "box": [
+    5,
+    -31,
+    10,
+    -26
+   ],
+   "top": 13,
+   "base": 3,
+   "facing": "north",
+   "doors": [
+    [
+     7,
+     -31,
+     7,
+     -32
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "storage",
+     6,
+     -30,
+     9,
+     -27,
+     4
+    ]
+   ],
+   "sale": false,
+   "wall_top": 7,
+   "style": "mound"
+  },
+  {
+   "id": "house_m8",
+   "stamp": "milha_house_m8",
+   "kind": "house",
+   "box": [
+    14,
+    -23,
+    19,
+    -18
+   ],
+   "top": 9,
+   "base": 3,
+   "facing": "north",
+   "doors": [
+    [
+     19,
+     -21,
+     20,
+     -21
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     15,
+     -22,
+     18,
+     -19,
+     4
+    ]
+   ],
+   "sale": false,
+   "wall_top": 7,
+   "style": "mound"
+  },
+  {
+   "id": "house_0",
+   "stamp": "milha_house_0",
+   "kind": "house",
+   "box": [
+    -13,
+    -52,
+    -5,
+    -45
+   ],
+   "top": 10,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -5,
+     -49,
+     -4,
+     -49
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -12,
+     -51,
+     -6,
+     -46,
+     1
+    ],
+    [
+     "bedroom",
+     -12,
+     -51,
+     -6,
+     -46,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "low"
+  },
+  {
+   "id": "house_1",
+   "stamp": "milha_house_1",
+   "kind": "house",
+   "box": [
+    5,
+    -52,
+    13,
+    -45
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     5,
+     -49,
+     4,
+     -49
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     6,
+     -51,
+     12,
+     -46,
+     1
+    ],
+    [
+     "study",
+     6,
+     -51,
+     12,
+     -46,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "low"
+  },
+  {
+   "id": "house_2",
+   "stamp": "milha_house_2",
+   "kind": "house",
+   "box": [
+    -21,
+    -49,
+    -16,
+    -43
+   ],
+   "top": 14,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -19,
+     -43,
+     -19,
+     -42
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "shop",
+     -20,
+     -48,
+     -17,
+     -44,
+     1
+    ],
+    [
+     "bedroom",
+     -20,
+     -48,
+     -17,
+     -44,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "low"
+  },
+  {
+   "id": "house_3",
+   "stamp": "milha_house_3",
+   "kind": "house",
+   "box": [
+    16,
+    -49,
+    21,
+    -43
+   ],
+   "top": 10,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     18,
+     -43,
+     18,
+     -42
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     17,
+     -48,
+     20,
+     -44,
+     1
+    ],
+    [
+     "study",
+     17,
+     -48,
+     20,
+     -44,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "low"
+  },
+  {
+   "id": "house_4",
+   "stamp": "milha_house_4",
+   "kind": "house",
+   "box": [
+    -29,
+    -45,
+    -24,
+    -39
+   ],
+   "top": 6,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -27,
+     -39,
+     -27,
+     -38
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -28,
+     -44,
+     -25,
+     -40,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "low"
+  },
+  {
+   "id": "house_5",
+   "stamp": "milha_house_5",
+   "kind": "house",
+   "box": [
+    24,
+    -45,
+    29,
+    -39
+   ],
+   "top": 6,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     26,
+     -39,
+     26,
+     -38
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     25,
+     -44,
+     28,
+     -40,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "low"
+  },
+  {
+   "id": "house_6",
+   "stamp": "milha_house_6",
+   "kind": "house",
+   "box": [
+    -37,
+    -38,
+    -32,
+    -32
+   ],
+   "top": 8,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -32,
+     -35,
+     -31,
+     -35
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "shop",
+     -36,
+     -37,
+     -33,
+     -33,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "low"
+  },
+  {
+   "id": "house_7",
+   "stamp": "milha_house_7",
+   "kind": "house",
+   "box": [
+    32,
+    -38,
+    37,
+    -32
+   ],
+   "top": 10,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     32,
+     -35,
+     31,
+     -35
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     33,
+     -37,
+     36,
+     -33,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "low"
+  },
+  {
+   "id": "house_8",
+   "stamp": "milha_house_8",
+   "kind": "house",
+   "box": [
+    33,
+    -29,
+    39,
+    -23
+   ],
+   "top": 6,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     33,
+     -26,
+     32,
+     -26
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     34,
+     -28,
+     38,
+     -24,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "low"
+  },
+  {
+   "id": "house_9",
+   "stamp": "milha_house_9",
+   "kind": "house",
+   "box": [
+    42,
+    -25,
+    47,
+    -19
+   ],
+   "top": 6,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     42,
+     -22,
+     41,
+     -22
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     43,
+     -24,
+     46,
+     -20,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "low"
+  },
+  {
+   "id": "house_10",
+   "stamp": "milha_house_10",
+   "kind": "house",
+   "box": [
+    29,
+    11,
+    37,
+    18
+   ],
+   "top": 10,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     29,
+     14,
+     28,
+     14
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "shop",
+     30,
+     12,
+     36,
+     17,
+     1
+    ],
+    [
+     "bedroom",
+     30,
+     12,
+     36,
+     17,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "low"
+  },
+  {
+   "id": "house_11",
+   "stamp": "milha_house_11",
+   "kind": "house",
+   "box": [
+    40,
+    11,
+    48,
+    18
+   ],
+   "top": 8,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     44,
+     18,
+     44,
+     19
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     41,
+     12,
+     47,
+     17,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "low"
+  },
+  {
+   "id": "house_12",
+   "stamp": "milha_house_12",
+   "kind": "house",
+   "box": [
+    25,
+    21,
+    33,
+    28
+   ],
+   "top": 14,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     29,
+     28,
+     29,
+     29
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     26,
+     22,
+     32,
+     27,
+     1
+    ],
+    [
+     "bedroom",
+     26,
+     22,
+     32,
+     27,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "low"
+  },
+  {
+   "id": "house_13",
+   "stamp": "milha_house_13",
+   "kind": "house",
+   "box": [
+    36,
+    21,
+    44,
+    28
+   ],
+   "top": 10,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     40,
+     28,
+     40,
+     29
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     37,
+     22,
+     43,
+     27,
+     1
+    ],
+    [
+     "study",
+     37,
+     22,
+     43,
+     27,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "low"
+  },
+  {
+   "id": "house_14",
+   "stamp": "milha_house_14",
+   "kind": "house",
+   "box": [
+    -43,
+    26,
+    -37,
+    32
+   ],
+   "top": 13,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -40,
+     32,
+     -40,
+     33
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "shop",
+     -42,
+     27,
+     -38,
+     31,
+     1
+    ],
+    [
+     "bedroom",
+     -42,
+     27,
+     -38,
+     31,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "low"
+  },
+  {
+   "id": "house_15",
+   "stamp": "milha_house_15",
+   "kind": "house",
+   "box": [
+    -27,
+    40,
+    -21,
+    46
+   ],
+   "top": 10,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -24,
+     40,
+     -24,
+     39
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -26,
+     41,
+     -22,
+     45,
+     1
+    ],
+    [
+     "study",
+     -26,
+     41,
+     -22,
+     45,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "low"
+  },
+  {
+   "id": "house_16",
+   "stamp": "milha_house_16",
+   "kind": "house",
+   "box": [
+    -18,
+    40,
+    -10,
+    47
+   ],
+   "top": 8,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -14,
+     40,
+     -14,
+     39
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -17,
+     41,
+     -11,
+     46,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "low"
+  },
+  {
+   "id": "house_17",
+   "stamp": "milha_house_17",
+   "kind": "house",
+   "box": [
+    8,
+    40,
+    16,
+    47
+   ],
+   "top": 14,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     12,
+     40,
+     12,
+     39
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     9,
+     41,
+     15,
+     46,
+     1
+    ],
+    [
+     "study",
+     9,
+     41,
+     15,
+     46,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "low"
+  },
+  {
+   "id": "house_18",
+   "stamp": "milha_house_18",
+   "kind": "house",
+   "box": [
+    19,
+    40,
+    25,
+    46
+   ],
+   "top": 6,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     22,
+     40,
+     22,
+     39
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "shop",
+     20,
+     41,
+     24,
+     45,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4,
+   "style": "low"
+  }
+ ]
+}

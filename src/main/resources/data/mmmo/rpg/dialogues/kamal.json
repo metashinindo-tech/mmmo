@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.kamal.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kamal.idle.c0",
+          "do": [
+            "shop:milha_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kamal.idle.c1",
+          "do": [
+            "shop:milha_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kamal.idle.c2",
+          "do": [
+            "shop:milha_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kamal.idle.c4",
+          "do": [
+            "shop:calm_general__milha"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kamal.idle.c5"
+        }
+      ]
+    }
+  }
+}

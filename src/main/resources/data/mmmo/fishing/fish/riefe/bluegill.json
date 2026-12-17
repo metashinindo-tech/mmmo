@@ -1,0 +1,41 @@
+{
+  "display_data": {
+    "entity": "tide:bluegill",
+    "x": -0.05,
+    "y": -0.05
+  },
+  "fish": "tide:bluegill",
+  "journal_profile": {
+    "description": "journal.description.tide.bluegill",
+    "group": "freshwater",
+    "location": "journal.info.location.freshwater"
+  },
+  "size": {
+    "record_high_cm": 40.0,
+    "typical_high_cm": 30.0,
+    "typical_low_cm": 15.0
+  },
+  "speed": 0.7,
+  "strength": 0.35,
+  "parent": "tide:bluegill",
+  "show_in_journal": false,
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:riefe_plains"
+      ]
+    }
+  ],
+  "selection_weight": 30.0
+}

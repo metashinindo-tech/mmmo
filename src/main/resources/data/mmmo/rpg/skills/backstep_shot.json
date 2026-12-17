@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/triple_shot",
+  "effect": "trick",
+  "mana": 20,
+  "cooldown": 280,
+  "scale": 1.0,
+  "radius": 3,
+  "angle": 360,
+  "knockback": 0.4,
+  "color": 13160664,
+  "spell": "backstep_shot"
+}

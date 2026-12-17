@@ -1,0 +1,29 @@
+{
+  "cap": 8,
+  "entries": [
+    {
+      "mob": "mmmo:weed_embracer",
+      "weight": 3,
+      "level_min": 45,
+      "level_max": 47,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:eye_toad",
+      "weight": 2,
+      "level_min": 45,
+      "level_max": 47,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:mire_troll",
+      "weight": 2,
+      "level_min": 45,
+      "level_max": 47,
+      "group_min": 1,
+      "group_max": 2
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "level": 4,
+  "requires": [
+    "wataribe_wolves"
+  ],
+  "objectives": [
+    {
+      "type": "reach",
+      "target": "wataribe_windmill",
+      "count": 1,
+      "x": -200,
+      "z": 250,
+      "radius": 10
+    }
+  ],
+  "exp_ratio": 0.03,
+  "turn_in": "sendo",
+  "chapter": -1
+}

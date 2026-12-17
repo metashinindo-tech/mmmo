@@ -1,0 +1,17 @@
+{
+  "base": "archer",
+  "advance_level": 30,
+  "trial": "trial_bard",
+  "skills": [
+    "bard_valor",
+    "bard_calm",
+    "dragon_song"
+  ],
+  "ultimate": "bard_finale",
+  "stats": {
+    "mana": 0.15,
+    "mana_regen": 0.15,
+    "attack": -0.1
+  },
+  "trait": "bard"
+}

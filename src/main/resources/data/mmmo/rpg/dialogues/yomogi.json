@@ -1,0 +1,210 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_ready:bitter_remedy"
+      ],
+      "node": "bitter_remedy_done"
+    },
+    {
+      "when": [
+        "quest_can:peat_dead"
+      ],
+      "node": "peat_dead_brief"
+    },
+    {
+      "when": [
+        "quest_active:bitter_remedy"
+      ],
+      "node": "clue_bitter_remedy"
+    },
+    {
+      "when": [
+        "quest_ready:bitter_remedy"
+      ],
+      "node": "clue_bitter_remedy"
+    },
+    {
+      "when": [
+        "quest_active:peat_dead"
+      ],
+      "node": "peat_dead_wait"
+    },
+    {
+      "when": [
+        "quest_active:sludge_antidote"
+      ],
+      "node": "sludge_antidote_wait"
+    },
+    {
+      "when": [
+        "quest_active:peat_for_drying"
+      ],
+      "node": "peat_for_drying_wait"
+    },
+    {
+      "when": [
+        "quest_can:sludge_antidote"
+      ],
+      "node": "sludge_antidote_brief"
+    },
+    {
+      "when": [
+        "quest_can:peat_for_drying"
+      ],
+      "node": "peat_for_drying_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "bitter_remedy_done": {
+      "text": "dialogue.mmmo.yomogi.bitter_remedy_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yomogi.bitter_remedy_done.c0",
+          "do": [
+            "complete:bitter_remedy"
+          ],
+          "next": "bitter_remedy_thanks"
+        }
+      ]
+    },
+    "bitter_remedy_thanks": {
+      "text": "dialogue.mmmo.yomogi.bitter_remedy_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yomogi.bitter_remedy_thanks.c0",
+          "next": "peat_dead_brief"
+        }
+      ]
+    },
+    "peat_dead_brief": {
+      "text": "dialogue.mmmo.yomogi.peat_dead_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yomogi.peat_dead_brief.c0",
+          "do": [
+            "accept:peat_dead"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yomogi.peat_dead_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.yomogi.peat_dead_brief.c2",
+          "next": "idle"
+        }
+      ]
+    },
+    "clue_bitter_remedy": {
+      "text": "dialogue.mmmo.yomogi.clue_bitter_remedy"
+    },
+    "peat_dead_wait": {
+      "text": "dialogue.mmmo.yomogi.peat_dead_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yomogi.peat_dead_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.yomogi.peat_dead_wait.c1",
+          "next": "idle"
+        }
+      ]
+    },
+    "sludge_antidote_wait": {
+      "text": "dialogue.mmmo.yomogi.sludge_antidote_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yomogi.sludge_antidote_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.yomogi.sludge_antidote_wait.c1",
+          "next": "idle"
+        }
+      ]
+    },
+    "peat_for_drying_wait": {
+      "text": "dialogue.mmmo.yomogi.peat_for_drying_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yomogi.peat_for_drying_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.yomogi.peat_for_drying_wait.c1",
+          "next": "idle"
+        }
+      ]
+    },
+    "sludge_antidote_brief": {
+      "text": "dialogue.mmmo.yomogi.sludge_antidote_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yomogi.sludge_antidote_brief.c0",
+          "do": [
+            "accept:sludge_antidote"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yomogi.sludge_antidote_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.yomogi.sludge_antidote_brief.c2",
+          "next": "idle"
+        }
+      ]
+    },
+    "peat_for_drying_brief": {
+      "text": "dialogue.mmmo.yomogi.peat_for_drying_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yomogi.peat_for_drying_brief.c0",
+          "do": [
+            "accept:peat_for_drying"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yomogi.peat_for_drying_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.yomogi.peat_for_drying_brief.c2",
+          "next": "idle"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.yomogi.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yomogi.idle.c0",
+          "do": [
+            "ward:quote"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yomogi.idle.c1",
+          "do": [
+            "ward:poison"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yomogi.idle.c2",
+          "do": [
+            "ward:bleed"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yomogi.idle.c3",
+          "do": [
+            "ward:stun"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yomogi.idle.c4"
+        }
+      ]
+    }
+  }
+}

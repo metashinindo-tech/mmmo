@@ -1,0 +1,20 @@
+{
+  "level": 46,
+  "requires": [
+    "minamo_relic_2",
+    "peat_dead"
+  ],
+  "objectives": [
+    {
+      "type": "talk",
+      "target": "houji",
+      "count": 1,
+      "x": 1748,
+      "z": -1954,
+      "radius": 3
+    }
+  ],
+  "exp_ratio": 0.027,
+  "turn_in": "houji",
+  "chapter": -1
+}

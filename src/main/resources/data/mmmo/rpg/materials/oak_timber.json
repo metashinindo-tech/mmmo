@@ -1,0 +1,7 @@
+{
+  "item": "mmmo:oak_timber",
+  "role": "main",
+  "group": "wood",
+  "level_min": 1,
+  "level_max": 10
+}

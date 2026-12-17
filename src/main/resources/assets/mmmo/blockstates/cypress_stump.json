@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "depleted=false": {
+      "model": "mmmo:block/cypress_stump"
+    },
+    "depleted=true": {
+      "model": "mmmo:block/cypress_stump_depleted"
+    }
+  }
+}

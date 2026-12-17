@@ -1,0 +1,38 @@
+9 8 8 27 10 -11
+31
+minecraft:stone_brick_slab[type=double,waterlogged=false]
+minecraft:cobblestone
+minecraft:spruce_planks
+minecraft:potted_oxeye_daisy
+minecraft:stone_bricks
+minecraft:dark_oak_door[facing=south,half=lower,hinge=left,open=false,powered=false]
+minecraft:barrel[facing=up,open=false]
+minecraft:air
+minecraft:potted_white_tulip
+minecraft:composter[level=0]
+handcrafted:dark_oak_shelf[facing=east,shape=single,type=1]
+handcrafted:oven[facing=north,lit=false]
+handcrafted:dark_oak_counter[counter=smooth_stone,facing=north,type=1]
+handcrafted:dark_oak_cupboard[facing=north,type=1]
+minecraft:potted_azalea_bush
+minecraft:potted_red_tulip
+minecraft:dark_oak_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]
+minecraft:dark_oak_door[facing=south,half=upper,hinge=left,open=false,powered=false]
+minecraft:dark_oak_trapdoor[facing=west,half=bottom,open=true,powered=false,waterlogged=false]
+minecraft:dark_oak_trapdoor[facing=east,half=bottom,open=true,powered=false,waterlogged=false]
+handcrafted:kitchen_hood[facing=north]
+handcrafted:berry_jam_jar[facing=north,jars=2]
+handcrafted:white_plate[facing=north,pieces=2,waterlogged=false]
+minecraft:dark_oak_trapdoor[facing=south,half=bottom,open=true,powered=false,waterlogged=false]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:spruce_log[axis=x]
+minecraft:deepslate_brick_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]
+minecraft:calcite
+minecraft:deepslate_brick_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]
+minecraft:deepslate_brick_stairs[facing=north,half=top,shape=straight,waterlogged=false]
+minecraft:deepslate_brick_stairs[facing=south,half=top,shape=straight,waterlogged=false]
+0x4 1 0x5 2x7 0x2 2 3x5 2 0x2 2 3x5 2 0x2 2 3x5 2 0x2 2 3x5 2 0x2 2x7 0x12 4 0x7 2 5x2 6 5x2 2 0x2 5 7 8x4 5 0 9 5 10 8x4
+5 9 0 5 11 8x4 5 0x2 5 12 13x2 7 14 5 0x2 2 5x5 2 0x3 15 0x2 16 0x13 2 17 5 18 5x2 2 0x2 5 8x5 5 0x2 19 8x5 20 0x2 5 8x5
+5 0x2 5 21 22 23 8x2 5 0x2 2 24 5x2 24 5 2 0x13 25 0x6 2 17 5 26 5x2 2 0x2 5 8x5 5 0x2 19 8x5 20 0x2 5 8 25 8 25 8 5
+0x2 5 8x5 5 0x2 2 24 5x2 24 5 2 0x10 27x9 0 28 26x5 28 0x2 28 8x5 28 0x2 28 8x5 28 0x2 28 8x5 28 0x2 28 8x5 28 0x2 28 26x5 28 0 29x9 0x9
+27x9 0 28 30x5 28 0x2 19 8x5 20 0x2 28 8x5 28 0x2 28 31x5 28 0 29x9 0x27 27x9 0 28 30x5 28 0x2 28 31x5 28 0 29x9 0x45 27x9 29x9 0x27

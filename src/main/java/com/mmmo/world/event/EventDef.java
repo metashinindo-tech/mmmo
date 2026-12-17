@@ -1,0 +1,45 @@
+package com.mmmo.world.event;
+
+import com.mojang.serialization.Codec;
+import com.mojang.serialization.codecs.RecordCodecBuilder;
+import java.util.List;
+import net.minecraft.resources.ResourceLocation;
+
+/**
+ * 情勢イベントの定義(data/mmmo/rpg/events/&lt;名前&gt;.json。依頼者の決定 2026-11-14: 襲撃・異変・恵み。時間で乱数に起きる、襲撃だけ頻度が低い。
+ * 仕組みは全地域共通、中身は序章とエルダだけ)。名前は event.mmmo.&lt;名前&gt;。
+ *
+ * @param type     raid(襲撃: 町へ波で敵が来る)・anomaly(異変: 狩場に強い敵)・blessing(恵み: 経験値・落とし物・採集が増える)
+ * @param x        場所(襲撃 = 町の真ん中、異変 = 狩場、恵み = 地域の真ん中)
+ * @param radius   広さ(襲撃は町の半径、恵みは効く範囲。起こすのはこの中か近くにプレイヤーが居る時だけ)
+ * @param perDay   ゲーム内 1 日あたりの起きる回数の目安
+ * @param duration 長さ(tick)
+ * @param waves    襲撃の波(波ごとの敵)。異変は 1 つ目の波の敵が強くなって出る
+ * @param exp      恵みの経験値の倍率(drop・gather も同じ)
+ */
+public record EventDef(String type, int x, int z, int radius, float perDay, int duration, List<List<Spawn>> waves, float exp, float drop, float gather) {
+
+    public static final String RAID = "raid", ANOMALY = "anomaly", BLESSING = "blessing";
+
+    /** 出す敵(level = 強さ。異変は WorldEvents が上乗せする)。 */
+    public record Spawn(ResourceLocation mob, int count, int level) {
+        public static final Codec<Spawn> CODEC = RecordCodecBuilder.create(i -> i.group(
+                ResourceLocation.CODEC.fieldOf("mob").forGetter(Spawn::mob),
+                Codec.intRange(1, 30).optionalFieldOf("count", 1).forGetter(Spawn::count),
+                Codec.intRange(1, 100).fieldOf("level").forGetter(Spawn::level)
+        ).apply(i, Spawn::new));
+    }
+
+    public static final Codec<EventDef> CODEC = RecordCodecBuilder.create(i -> i.group(
+            Codec.STRING.fieldOf("type").forGetter(EventDef::type),
+            Codec.INT.fieldOf("x").forGetter(EventDef::x),
+            Codec.INT.fieldOf("z").forGetter(EventDef::z),
+            Codec.intRange(4, 2000).fieldOf("radius").forGetter(EventDef::radius),
+            Codec.floatRange(0F, 24F).fieldOf("per_day").forGetter(EventDef::perDay),
+            Codec.intRange(200, 72000).fieldOf("duration").forGetter(EventDef::duration),
+            Spawn.CODEC.listOf().listOf().optionalFieldOf("waves", List.of()).forGetter(EventDef::waves),
+            Codec.floatRange(1F, 5F).optionalFieldOf("exp", 1F).forGetter(EventDef::exp),
+            Codec.floatRange(1F, 5F).optionalFieldOf("drop", 1F).forGetter(EventDef::drop),
+            Codec.floatRange(1F, 5F).optionalFieldOf("gather", 1F).forGetter(EventDef::gather)
+    ).apply(i, EventDef::new));
+}

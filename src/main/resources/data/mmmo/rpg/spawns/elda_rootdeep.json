@@ -1,0 +1,29 @@
+{
+  "cap": 8,
+  "entries": [
+    {
+      "mob": "mmmo:thorn_spider",
+      "weight": 3,
+      "level_min": 13,
+      "level_max": 15,
+      "group_min": 2,
+      "group_max": 3
+    },
+    {
+      "mob": "mmmo:moss_wolf",
+      "weight": 2,
+      "level_min": 13,
+      "level_max": 15,
+      "group_min": 2,
+      "group_max": 3
+    },
+    {
+      "mob": "mmmo:sapling_sentinel",
+      "weight": 1,
+      "level_min": 14,
+      "level_max": 15,
+      "group_min": 1,
+      "group_max": 1
+    }
+  ]
+}

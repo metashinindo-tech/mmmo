@@ -1,0 +1,27 @@
+{
+  "level": 50,
+  "requires": [
+    "ash_ferry_call"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:lantern_glass",
+      "count": 4,
+      "x": 1300,
+      "z": -1650,
+      "radius": 60
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:boat_splinter",
+      "count": 4,
+      "x": 1100,
+      "z": -2400,
+      "radius": 60
+    }
+  ],
+  "exp_ratio": 0.462,
+  "turn_in": "tomori",
+  "chapter": 5
+}

@@ -1,0 +1,252 @@
+{
+ "version": 1,
+ "ground": "miel_ground",
+ "buildings": [
+  {
+   "id": "shop",
+   "stamp": "miel_shop",
+   "kind": "facility",
+   "box": [
+    -12,
+    -31,
+    11,
+    -12
+   ],
+   "top": 36,
+   "base": 0,
+   "facing": "south",
+   "doors": [
+    [
+     -1,
+     -17,
+     -1,
+     -16
+    ]
+   ],
+   "spots": {
+    "melli": [
+     -3,
+     5,
+     -21,
+     0.0
+    ]
+   },
+   "rooms": [
+    [
+     "storage",
+     3,
+     -27,
+     8,
+     -24,
+     5
+    ],
+    [
+     "shop",
+     -6,
+     -20,
+     8,
+     -18,
+     5
+    ],
+    [
+     "bedroom",
+     3,
+     -26,
+     8,
+     -18,
+     10
+    ],
+    [
+     "living",
+     -6,
+     -28,
+     -1,
+     -18,
+     10
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "house_w",
+   "stamp": "miel_house_w",
+   "kind": "facility",
+   "box": [
+    -29,
+    -6,
+    -16,
+    13
+   ],
+   "top": 16,
+   "base": 0,
+   "facing": "east",
+   "doors": [
+    [
+     -18,
+     2,
+     -17,
+     2
+    ]
+   ],
+   "spots": {
+    "bern": [
+     -20,
+     1,
+     1,
+     -90.0
+    ]
+   },
+   "rooms": [
+    [
+     "kitchen",
+     -25,
+     -3,
+     -19,
+     1,
+     1
+    ],
+    [
+     "living",
+     -25,
+     3,
+     -19,
+     8,
+     1
+    ],
+    [
+     "bedroom",
+     -25,
+     -3,
+     -19,
+     1,
+     6
+    ],
+    [
+     "study",
+     -24,
+     3,
+     -19,
+     8,
+     6
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "house_e",
+   "stamp": "miel_house_e",
+   "kind": "house",
+   "box": [
+    20,
+    -5,
+    33,
+    14
+   ],
+   "top": 16,
+   "base": 0,
+   "facing": "west",
+   "doors": [
+    [
+     22,
+     6,
+     21,
+     6
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     23,
+     7,
+     29,
+     11,
+     1
+    ],
+    [
+     "living",
+     23,
+     0,
+     29,
+     5,
+     1
+    ],
+    [
+     "bedroom",
+     23,
+     7,
+     29,
+     11,
+     6
+    ],
+    [
+     "study",
+     23,
+     0,
+     28,
+     5,
+     6
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "house_s",
+   "stamp": "miel_house_s",
+   "kind": "house",
+   "box": [
+    -8,
+    20,
+    11,
+    33
+   ],
+   "top": 16,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     0,
+     22,
+     0,
+     21
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -5,
+     23,
+     -1,
+     29,
+     1
+    ],
+    [
+     "living",
+     1,
+     23,
+     6,
+     29,
+     1
+    ],
+    [
+     "bedroom",
+     -5,
+     23,
+     -1,
+     29,
+     6
+    ],
+    [
+     "study",
+     1,
+     23,
+     6,
+     28,
+     6
+    ]
+   ],
+   "sale": false
+  }
+ ]
+}

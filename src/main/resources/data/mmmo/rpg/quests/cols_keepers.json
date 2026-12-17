@@ -1,0 +1,27 @@
+{
+  "level": 39,
+  "requires": [
+    "keeper_shards"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:frozen_keeper",
+      "count": 4,
+      "x": 1400,
+      "z": -3650,
+      "radius": 55
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:key_hunter",
+      "count": 4,
+      "x": 1400,
+      "z": -3650,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.05,
+  "turn_in": "eira",
+  "chapter": -1
+}

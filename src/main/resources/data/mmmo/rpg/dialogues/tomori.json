@@ -1,0 +1,156 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_ready:ash_ferry_call"
+      ],
+      "node": "ash_ferry_call_done"
+    },
+    {
+      "when": [
+        "quest_ready:maw_lantern"
+      ],
+      "node": "maw_lantern_done"
+    },
+    {
+      "when": [
+        "quest_can:maw_lantern"
+      ],
+      "node": "maw_lantern_brief"
+    },
+    {
+      "when": [
+        "quest_can:cross_ash_lake"
+      ],
+      "node": "cross_ash_lake_brief"
+    },
+    {
+      "when": [
+        "quest_active:maw_lantern"
+      ],
+      "node": "maw_lantern_wait"
+    },
+    {
+      "when": [
+        "quest_active:cross_ash_lake"
+      ],
+      "node": "cross_ash_lake_wait"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "ash_ferry_call_done": {
+      "text": "dialogue.mmmo.tomori.ash_ferry_call_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tomori.ash_ferry_call_done.c0",
+          "do": [
+            "complete:ash_ferry_call"
+          ],
+          "next": "ash_ferry_call_thanks"
+        }
+      ]
+    },
+    "ash_ferry_call_thanks": {
+      "text": "dialogue.mmmo.tomori.ash_ferry_call_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tomori.ash_ferry_call_thanks.c0",
+          "next": "maw_lantern_brief"
+        }
+      ]
+    },
+    "maw_lantern_done": {
+      "text": "dialogue.mmmo.tomori.maw_lantern_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tomori.maw_lantern_done.c0",
+          "do": [
+            "complete:maw_lantern"
+          ],
+          "next": "maw_lantern_thanks"
+        }
+      ]
+    },
+    "maw_lantern_thanks": {
+      "text": "dialogue.mmmo.tomori.maw_lantern_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tomori.maw_lantern_thanks.c0",
+          "next": "cross_ash_lake_brief"
+        }
+      ]
+    },
+    "maw_lantern_brief": {
+      "text": "dialogue.mmmo.tomori.maw_lantern_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tomori.maw_lantern_brief.c0",
+          "do": [
+            "accept:maw_lantern"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tomori.maw_lantern_brief.c1"
+        }
+      ]
+    },
+    "cross_ash_lake_brief": {
+      "text": "dialogue.mmmo.tomori.cross_ash_lake_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tomori.cross_ash_lake_brief.c0",
+          "do": [
+            "accept:cross_ash_lake"
+          ],
+          "next": "cross_ash_lake_wait"
+        },
+        {
+          "text": "dialogue.mmmo.tomori.cross_ash_lake_brief.c1"
+        }
+      ]
+    },
+    "maw_lantern_wait": {
+      "text": "dialogue.mmmo.tomori.maw_lantern_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tomori.maw_lantern_wait.c0"
+        }
+      ]
+    },
+    "cross_ash_lake_wait": {
+      "text": "dialogue.mmmo.tomori.cross_ash_lake_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tomori.cross_ash_lake_wait.c0",
+          "do": [
+            "ashferry:ride"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tomori.cross_ash_lake_wait.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.tomori.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tomori.idle.c0",
+          "when": [
+            "quest_done:maw_lantern"
+          ],
+          "do": [
+            "ashferry:ride"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tomori.idle.c1"
+        }
+      ]
+    }
+  }
+}

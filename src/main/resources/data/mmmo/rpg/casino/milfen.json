@@ -1,0 +1,1904 @@
+{
+  "coin_price": 100,
+  "prizes": [
+    {
+      "goods": {
+        "item": "mmmo:wisdom_tonic",
+        "level": 1
+      },
+      "coins": 50
+    },
+    {
+      "goods": {
+        "item": "mmmo:fortune_tonic",
+        "level": 1
+      },
+      "coins": 10
+    },
+    {
+      "goods": {
+        "item": "mmmo:fest_tonic",
+        "level": 1
+      },
+      "coins": 150
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 32,
+        "skill": "time_slow"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 34,
+        "skill": "aerial_slash"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 42,
+        "skill": "thunder_mark"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 44,
+        "skill": "charged_cannon"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 26,
+        "skill": "overdrive"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 16,
+        "skill": "clairvoyance"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 36,
+        "skill": "time_debt"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 46,
+        "skill": "madness"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 28,
+        "skill": "blaze_rush"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 18,
+        "skill": "burst_orb"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 38,
+        "skill": "oracle"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 20,
+        "skill": "devour_shield"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 32,
+        "skill": "hunter_volley"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 20,
+        "skill": "gamble_strike"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 22,
+        "skill": "chip_scatter"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 24,
+        "skill": "seven_roll"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 30,
+        "skill": "double_up"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 34,
+        "skill": "poker_face"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 40,
+        "skill": "fever_time"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:heal_tonic",
+        "level": 20
+      },
+      "coins": 2
+    },
+    {
+      "goods": {
+        "item": "mmmo:mana_tonic",
+        "level": 20
+      },
+      "coins": 2
+    },
+    {
+      "goods": {
+        "item": "mmmo:heal_tonic",
+        "level": 40
+      },
+      "coins": 4
+    },
+    {
+      "goods": {
+        "item": "mmmo:mana_tonic",
+        "level": 40
+      },
+      "coins": 4
+    },
+    {
+      "goods": {
+        "item": "mmmo:heal_tonic",
+        "level": 60
+      },
+      "coins": 6
+    },
+    {
+      "goods": {
+        "item": "mmmo:mana_tonic",
+        "level": 60
+      },
+      "coins": 6
+    },
+    {
+      "goods": {
+        "item": "mmmo:card_pack",
+        "level": 30
+      },
+      "coins": 5
+    },
+    {
+      "goods": {
+        "item": "handcrafted:red_cushion",
+        "level": 1
+      },
+      "coins": 3
+    },
+    {
+      "goods": {
+        "item": "handcrafted:golden_medium_pot",
+        "level": 1
+      },
+      "coins": 20
+    },
+    {
+      "goods": {
+        "item": "handcrafted:fancy_painting",
+        "level": 1
+      },
+      "coins": 30
+    },
+    {
+      "goods": {
+        "item": "handcrafted:dark_oak_couch",
+        "level": 1
+      },
+      "coins": 40
+    },
+    {
+      "goods": {
+        "item": "handcrafted:cherry_fancy_bed",
+        "level": 1
+      },
+      "coins": 60
+    },
+    {
+      "goods": {
+        "item": "mmmo:trophy_shelf",
+        "level": 1
+      },
+      "coins": 100
+    },
+    {
+      "goods": {
+        "item": "mmmo:wyvern_whistle",
+        "level": 40
+      },
+      "coins": 1000
+    },
+    {
+      "goods": {
+        "item": "mmmo:bison_crystal",
+        "level": 9
+      },
+      "coins": 30
+    },
+    {
+      "goods": {
+        "item": "mmmo:warlord_badge",
+        "level": 9
+      },
+      "coins": 30
+    },
+    {
+      "goods": {
+        "item": "mmmo:heartwood",
+        "level": 17
+      },
+      "coins": 30
+    },
+    {
+      "goods": {
+        "item": "mmmo:wish_shard",
+        "level": 18
+      },
+      "coins": 30
+    },
+    {
+      "goods": {
+        "item": "mmmo:coin_mold",
+        "level": 26
+      },
+      "coins": 30
+    },
+    {
+      "goods": {
+        "item": "mmmo:buyer_coin",
+        "level": 36
+      },
+      "coins": 30
+    },
+    {
+      "goods": {
+        "item": "mmmo:seal_key_shard",
+        "level": 38
+      },
+      "coins": 30
+    },
+    {
+      "goods": {
+        "item": "mmmo:ape_ice",
+        "level": 39
+      },
+      "coins": 30
+    },
+    {
+      "goods": {
+        "item": "mmmo:puppet_string",
+        "level": 48
+      },
+      "coins": 30
+    },
+    {
+      "goods": {
+        "item": "mmmo:chief_shard",
+        "level": 7
+      },
+      "coins": 60
+    },
+    {
+      "goods": {
+        "item": "mmmo:gale_core",
+        "level": 9
+      },
+      "coins": 60
+    },
+    {
+      "goods": {
+        "item": "mmmo:spirit_seed",
+        "level": 20
+      },
+      "coins": 60
+    },
+    {
+      "goods": {
+        "item": "mmmo:worm_fang",
+        "level": 36
+      },
+      "coins": 60
+    },
+    {
+      "goods": {
+        "item": "mmmo:wyvern_scale",
+        "level": 40
+      },
+      "coins": 60
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 22,
+        "skill": "rare_01"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 15,
+        "skill": "rare_02"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 33,
+        "skill": "rare_03"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 25,
+        "skill": "rare_04"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 14,
+        "skill": "rare_05"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 44,
+        "skill": "rare_06"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 42,
+        "skill": "rare_07"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 35,
+        "skill": "rare_08"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 8,
+        "skill": "rare_09"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 46,
+        "skill": "rare_10"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 28,
+        "skill": "rare_11"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 37,
+        "skill": "rare_12"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 36,
+        "skill": "rare_13"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 48,
+        "skill": "rare_14"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 24,
+        "skill": "rare_15"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 17,
+        "skill": "rare_16"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 18,
+        "skill": "rare_17"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 29,
+        "skill": "rare_18"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 39,
+        "skill": "rare_19"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 6,
+        "skill": "rare_20"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 38,
+        "skill": "rare_21"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 27,
+        "skill": "rare_22"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 47,
+        "skill": "rare_23"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 16,
+        "skill": "rare_24"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 36,
+        "skill": "rare_25"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 19,
+        "skill": "rare_26"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 27,
+        "skill": "rare_27"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 9,
+        "skill": "rare_28"
+      },
+      "coins": 300
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "gray_tobiano"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "chestnut_socks"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "dark_bay"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "mist"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "blanket_spots"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "golden"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "leopard"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "galaxy"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "opal"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "abyss"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "slate"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "angel"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "chestnut_overo"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "antique"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "tricolor"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "snow"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "star_dapple"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "avalanche"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "bandit"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "speckled_brown"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "blue_roan"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "piebald"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "dark_cocoa"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "dark_zorse"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "carnelian"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "sand"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "dun_paint"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "cream"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "calico"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "dahlia"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "ash"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "chocolate"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "domino"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "dust"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "hunter"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "red_mane"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "striped_chestnut"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "striped_tan"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "charcoal"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "brown_paint"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "soot_bay"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "pale_moon"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "iron"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "bay_gray"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "honey"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "sun_dun"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "ivory"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "storm"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "gold_mane"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "flame_paint"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "night_paint"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "smoke"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "copper"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "cream_dun"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "stardust_black"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "rust_paint"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "deep_bay"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "moon_shadow"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "red_chestnut"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "maple"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "blush_paint"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "masque"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "striped_legs"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "cinnamon"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "walnut"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "gold_palomino"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "ink"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "pearl"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "black_legs"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "haze_paint"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "bright_chestnut"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "chestnut_flecks"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "ghost_dapple"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "red_bay"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "starry_night"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "yellow_bay"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "blossom_paint"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "ripple"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "whirl"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "snow_flecks"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "auburn"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "ink_flow"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "lilac"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "brindle"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "thunder_roan"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "spotted_chestnut"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "zebra_paint"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "blaze_chestnut"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "sorrel"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "nightmare"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "dusk_gray"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "fawn"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "doe"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "umber"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "tan_paint"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "frost"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "flaxen"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "rose_bay"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "bronze"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "midnight_bay"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "ember_bay"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:mount_whistle",
+        "level": 1,
+        "target": "earth"
+      },
+      "coins": 350
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_hat_cavalier"
+      },
+      "coins": 60
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_hat_witch"
+      },
+      "coins": 60
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_hat_top"
+      },
+      "coins": 60
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_hat_crown"
+      },
+      "coins": 60
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_cloak_hooded"
+      },
+      "coins": 90
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_cloak_half"
+      },
+      "coins": 90
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_cloak_casino"
+      },
+      "coins": 90
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_hat_tricorne"
+      },
+      "coins": 60
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_hat_beret"
+      },
+      "coins": 60
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_hat_fox_mask"
+      },
+      "coins": 60
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_hat_horns"
+      },
+      "coins": 60
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_hat_halo"
+      },
+      "coins": 60
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_cloak_raven"
+      },
+      "coins": 90
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_cloak_royal"
+      },
+      "coins": 90
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_cloak_scarf"
+      },
+      "coins": 90
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_cloak_star"
+      },
+      "coins": 90
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_wing_mech"
+      },
+      "coins": 90
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_wing_dragon"
+      },
+      "coins": 90
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_wing_angel"
+      },
+      "coins": 90
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_back_pack"
+      },
+      "coins": 90
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_back_quiver"
+      },
+      "coins": 90
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_tail_fox"
+      },
+      "coins": 90
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_tail_dragon"
+      },
+      "coins": 90
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_pants_sailor"
+      },
+      "coins": 90
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_pants_hakama"
+      },
+      "coins": 90
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_pants_jester"
+      },
+      "coins": 90
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_pants_loin"
+      },
+      "coins": 90
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_shoes_curl"
+      },
+      "coins": 90
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_shoes_geta"
+      },
+      "coins": 90
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_shoes_beast"
+      },
+      "coins": 90
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_hat_fox_ears"
+      },
+      "coins": 60
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_hat_cat_ears"
+      },
+      "coins": 60
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_hat_pirate"
+      },
+      "coins": 60
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_hat_mage"
+      },
+      "coins": 60
+    },
+    {
+      "goods": {
+        "item": "mmmo:look_book",
+        "level": 1,
+        "target": "sample_hat_kasa"
+      },
+      "coins": 60
+    },
+    {
+      "goods": {
+        "item": "mmmo:coin_float",
+        "level": 45
+      },
+      "coins": 750
+    },
+    {
+      "goods": {
+        "item": "handson_fishing:neptunium_reel",
+        "level": 45
+      },
+      "coins": 600
+    },
+    {
+      "goods": {
+        "item": "tide:enchanted_golden_apple_bobber",
+        "level": 45
+      },
+      "coins": 225
+    },
+    {
+      "goods": {
+        "item": "tide:echo_bobber",
+        "level": 45
+      },
+      "coins": 90
+    },
+    {
+      "goods": {
+        "item": "tide:nautilus_bobber",
+        "level": 45
+      },
+      "coins": 90
+    },
+    {
+      "goods": {
+        "item": "handson_fishing:duck_float",
+        "level": 45
+      },
+      "coins": 60
+    },
+    {
+      "goods": {
+        "item": "handson_fishing:puffer_float",
+        "level": 45
+      },
+      "coins": 60
+    },
+    {
+      "goods": {
+        "item": "tide:golden_apple_bobber",
+        "level": 45
+      },
+      "coins": 45
+    },
+    {
+      "goods": {
+        "item": "tide:apple_bobber",
+        "level": 45
+      },
+      "coins": 23
+    },
+    {
+      "goods": {
+        "item": "tide:white_bobber",
+        "level": 45
+      },
+      "coins": 8
+    },
+    {
+      "goods": {
+        "item": "tide:orange_bobber",
+        "level": 45
+      },
+      "coins": 8
+    },
+    {
+      "goods": {
+        "item": "tide:magenta_bobber",
+        "level": 45
+      },
+      "coins": 8
+    },
+    {
+      "goods": {
+        "item": "tide:light_blue_bobber",
+        "level": 45
+      },
+      "coins": 8
+    },
+    {
+      "goods": {
+        "item": "tide:yellow_bobber",
+        "level": 45
+      },
+      "coins": 8
+    },
+    {
+      "goods": {
+        "item": "tide:lime_bobber",
+        "level": 45
+      },
+      "coins": 8
+    },
+    {
+      "goods": {
+        "item": "tide:pink_bobber",
+        "level": 45
+      },
+      "coins": 8
+    },
+    {
+      "goods": {
+        "item": "tide:gray_bobber",
+        "level": 45
+      },
+      "coins": 8
+    },
+    {
+      "goods": {
+        "item": "tide:light_gray_bobber",
+        "level": 45
+      },
+      "coins": 8
+    },
+    {
+      "goods": {
+        "item": "tide:cyan_bobber",
+        "level": 45
+      },
+      "coins": 8
+    },
+    {
+      "goods": {
+        "item": "tide:purple_bobber",
+        "level": 45
+      },
+      "coins": 8
+    },
+    {
+      "goods": {
+        "item": "tide:blue_bobber",
+        "level": 45
+      },
+      "coins": 8
+    },
+    {
+      "goods": {
+        "item": "tide:brown_bobber",
+        "level": 45
+      },
+      "coins": 8
+    },
+    {
+      "goods": {
+        "item": "tide:green_bobber",
+        "level": 45
+      },
+      "coins": 8
+    },
+    {
+      "goods": {
+        "item": "tide:red_bobber",
+        "level": 45
+      },
+      "coins": 8
+    },
+    {
+      "goods": {
+        "item": "tide:black_bobber",
+        "level": 45
+      },
+      "coins": 8
+    },
+    {
+      "goods": {
+        "item": "mmmo:lord_bait_riefe",
+        "level": 45
+      },
+      "coins": 30
+    },
+    {
+      "goods": {
+        "item": "mmmo:lord_bait_elda",
+        "level": 45
+      },
+      "coins": 30
+    },
+    {
+      "goods": {
+        "item": "mmmo:lord_bait_calm",
+        "level": 45
+      },
+      "coins": 30
+    },
+    {
+      "goods": {
+        "item": "mmmo:lord_bait_glacie",
+        "level": 45
+      },
+      "coins": 30
+    },
+    {
+      "goods": {
+        "item": "mmmo:lord_bait_nocte",
+        "level": 45
+      },
+      "coins": 30
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "line": "cooking",
+  "result": "mmmo:elda_meal_fish",
+  "kind": "meal",
+  "group": "fish",
+  "count": 1,
+  "exp": 24,
+  "buff": "hp",
+  "nutrition": "protein",
+  "material": "mmmo:fish_lord_elda",
+  "power": 1.6,
+  "book": true
+}

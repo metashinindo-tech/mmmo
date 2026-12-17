@@ -1,0 +1,7 @@
+{
+  "item": "mmmo:frost_crystal",
+  "role": "main",
+  "group": "gem",
+  "level_min": 30,
+  "level_max": 40
+}

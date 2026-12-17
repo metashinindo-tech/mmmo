@@ -1,0 +1,17 @@
+{
+  "tier": "rare",
+  "level": 24,
+  "effects": [
+    {
+      "type": "stat",
+      "key": "hp",
+      "value": 0.06
+    },
+    {
+      "type": "guard",
+      "key": "boss",
+      "value": 0.04
+    }
+  ],
+  "quest": "calm_fire_plumes"
+}

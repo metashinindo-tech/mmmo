@@ -1,0 +1,356 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_ready:grave_names"
+      ],
+      "node": "grave_names_done"
+    },
+    {
+      "when": [
+        "quest_can:dead_city_toll"
+      ],
+      "node": "dead_city_toll_brief"
+    },
+    {
+      "when": [
+        "quest_active:grave_names"
+      ],
+      "node": "clue_grave_names"
+    },
+    {
+      "when": [
+        "quest_ready:grave_names"
+      ],
+      "node": "clue_grave_names"
+    },
+    {
+      "when": [
+        "quest_active:dead_city_toll"
+      ],
+      "node": "clue_dead_city_toll"
+    },
+    {
+      "when": [
+        "quest_ready:dead_city_toll"
+      ],
+      "node": "clue_dead_city_toll"
+    },
+    {
+      "when": [
+        "quest_active:dead_city_toll"
+      ],
+      "node": "dead_city_toll_wait"
+    },
+    {
+      "when": [
+        "quest_active:namori_name_1"
+      ],
+      "node": "namori_name_1_wait"
+    },
+    {
+      "when": [
+        "quest_active:namori_name_3"
+      ],
+      "node": "namori_name_3_wait"
+    },
+    {
+      "when": [
+        "quest_active:skull_flowers"
+      ],
+      "node": "skull_flowers_wait"
+    },
+    {
+      "when": [
+        "quest_active:peat_graves"
+      ],
+      "node": "peat_graves_wait"
+    },
+    {
+      "when": [
+        "quest_done:namori_name_2",
+        "quest_can:namori_name_3"
+      ],
+      "node": "namori_name_2_after"
+    },
+    {
+      "when": [
+        "quest_done:namori_name_3"
+      ],
+      "node": "namori_name_3_after"
+    },
+    {
+      "when": [
+        "quest_done:namori_name_2",
+        "quest_none:namori_name_3"
+      ],
+      "node": "namori_name_2_after_plain"
+    },
+    {
+      "when": [
+        "quest_done:minamo_relic_3"
+      ],
+      "node": "minamo_relic_3_after"
+    },
+    {
+      "when": [
+        "quest_can:namori_name_1"
+      ],
+      "node": "namori_name_1_brief"
+    },
+    {
+      "when": [
+        "quest_can:namori_name_3"
+      ],
+      "node": "namori_name_3_brief"
+    },
+    {
+      "when": [
+        "quest_can:skull_flowers"
+      ],
+      "node": "skull_flowers_brief"
+    },
+    {
+      "when": [
+        "quest_can:peat_graves"
+      ],
+      "node": "peat_graves_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "grave_names_done": {
+      "text": "dialogue.mmmo.houji.grave_names_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.houji.grave_names_done.c0",
+          "do": [
+            "complete:grave_names"
+          ],
+          "next": "grave_names_thanks"
+        }
+      ]
+    },
+    "grave_names_thanks": {
+      "text": "dialogue.mmmo.houji.grave_names_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.houji.grave_names_thanks.c0",
+          "next": "dead_city_toll_brief",
+          "when": [
+            "quest_can:dead_city_toll"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.houji.grave_names_thanks.c1",
+          "when": [
+            "quest_locked:dead_city_toll"
+          ]
+        }
+      ]
+    },
+    "dead_city_toll_brief": {
+      "text": "dialogue.mmmo.houji.dead_city_toll_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.houji.dead_city_toll_brief.c0",
+          "do": [
+            "accept:dead_city_toll"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.houji.dead_city_toll_brief.c1"
+        }
+      ]
+    },
+    "clue_grave_names": {
+      "text": "dialogue.mmmo.houji.clue_grave_names"
+    },
+    "clue_dead_city_toll": {
+      "text": "dialogue.mmmo.houji.clue_dead_city_toll"
+    },
+    "dead_city_toll_wait": {
+      "text": "dialogue.mmmo.houji.dead_city_toll_wait"
+    },
+    "namori_name_1_wait": {
+      "text": "dialogue.mmmo.houji.namori_name_1_wait"
+    },
+    "namori_name_3_wait": {
+      "text": "dialogue.mmmo.houji.namori_name_3_wait"
+    },
+    "skull_flowers_wait": {
+      "text": "dialogue.mmmo.houji.skull_flowers_wait"
+    },
+    "peat_graves_wait": {
+      "text": "dialogue.mmmo.houji.peat_graves_wait"
+    },
+    "minamo_relic_3_after": {
+      "text": "dialogue.mmmo.houji.minamo_relic_3_after",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.houji.minamo_relic_3_after.c0",
+          "when": [
+            "quest_can:namori_name_1"
+          ],
+          "next": "namori_name_1_brief"
+        },
+        {
+          "text": "dialogue.mmmo.houji.minamo_relic_3_after.c1",
+          "when": [
+            "quest_can:namori_name_3"
+          ],
+          "next": "namori_name_3_brief"
+        },
+        {
+          "text": "dialogue.mmmo.houji.minamo_relic_3_after.c2",
+          "when": [
+            "quest_can:skull_flowers"
+          ],
+          "next": "skull_flowers_brief"
+        },
+        {
+          "text": "dialogue.mmmo.houji.minamo_relic_3_after.c3",
+          "when": [
+            "quest_can:peat_graves"
+          ],
+          "next": "peat_graves_brief"
+        },
+        {
+          "text": "dialogue.mmmo.houji.minamo_relic_3_after.c4"
+        }
+      ]
+    },
+    "namori_name_2_after": {
+      "text": "dialogue.mmmo.houji.namori_name_2_after",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.houji.namori_name_2_after.c0",
+          "next": "namori_name_3_brief"
+        },
+        {
+          "text": "dialogue.mmmo.houji.namori_name_2_after.c1",
+          "when": [
+            "quest_can:skull_flowers"
+          ],
+          "next": "skull_flowers_brief"
+        },
+        {
+          "text": "dialogue.mmmo.houji.namori_name_2_after.c2",
+          "when": [
+            "quest_can:peat_graves"
+          ],
+          "next": "peat_graves_brief"
+        },
+        {
+          "text": "dialogue.mmmo.houji.namori_name_2_after.c3"
+        }
+      ]
+    },
+    "namori_name_2_after_plain": {
+      "text": "dialogue.mmmo.houji.namori_name_2_after_plain",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.houji.namori_name_2_after_plain.c0",
+          "when": [
+            "quest_can:skull_flowers"
+          ],
+          "next": "skull_flowers_brief"
+        },
+        {
+          "text": "dialogue.mmmo.houji.namori_name_2_after_plain.c1",
+          "when": [
+            "quest_can:peat_graves"
+          ],
+          "next": "peat_graves_brief"
+        },
+        {
+          "text": "dialogue.mmmo.houji.namori_name_2_after_plain.c2"
+        }
+      ]
+    },
+    "namori_name_3_after": {
+      "text": "dialogue.mmmo.houji.namori_name_3_after",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.houji.namori_name_3_after.c0",
+          "when": [
+            "quest_can:skull_flowers"
+          ],
+          "next": "skull_flowers_brief"
+        },
+        {
+          "text": "dialogue.mmmo.houji.namori_name_3_after.c1",
+          "when": [
+            "quest_can:peat_graves"
+          ],
+          "next": "peat_graves_brief"
+        },
+        {
+          "text": "dialogue.mmmo.houji.namori_name_3_after.c2"
+        }
+      ]
+    },
+    "namori_name_1_brief": {
+      "text": "dialogue.mmmo.houji.namori_name_1_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.houji.namori_name_1_brief.c0",
+          "do": [
+            "accept:namori_name_1"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.houji.namori_name_1_brief.c1"
+        }
+      ]
+    },
+    "namori_name_3_brief": {
+      "text": "dialogue.mmmo.houji.namori_name_3_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.houji.namori_name_3_brief.c0",
+          "do": [
+            "accept:namori_name_3"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.houji.namori_name_3_brief.c1"
+        }
+      ]
+    },
+    "skull_flowers_brief": {
+      "text": "dialogue.mmmo.houji.skull_flowers_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.houji.skull_flowers_brief.c0",
+          "do": [
+            "accept:skull_flowers"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.houji.skull_flowers_brief.c1"
+        }
+      ]
+    },
+    "peat_graves_brief": {
+      "text": "dialogue.mmmo.houji.peat_graves_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.houji.peat_graves_brief.c0",
+          "do": [
+            "accept:peat_graves"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.houji.peat_graves_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.houji.idle"
+    }
+  }
+}

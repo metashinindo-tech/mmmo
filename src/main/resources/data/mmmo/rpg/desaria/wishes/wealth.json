@@ -1,0 +1,34 @@
+{
+  "growth": {
+    "vel": 0.003,
+    "drop": 0.003
+  },
+  "records": {
+    "kill": 1
+  },
+  "stats": {
+    "dex": 1.0,
+    "agi": 0.4
+  },
+  "titles": [
+    "wealth_0",
+    "wealth_1",
+    "wealth_2",
+    "wealth_3",
+    "wealth_4",
+    "wealth_5"
+  ],
+  "motifs": [
+    "wealth_0",
+    "wealth_1",
+    "wealth_2",
+    "wealth_3",
+    "wealth_4",
+    "wealth_5"
+  ],
+  "ultimate": "summon",
+  "hidden": [
+    "kill:1500",
+    "skill:300"
+  ]
+}

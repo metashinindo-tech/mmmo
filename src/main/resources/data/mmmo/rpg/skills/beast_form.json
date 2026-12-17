@@ -1,0 +1,13 @@
+{
+  "motion": "biped/skill/desaria_cast",
+  "effect": "job",
+  "spell": "beast_form",
+  "mana": 0,
+  "cooldown": 100,
+  "scale": 0.0,
+  "radius": 0,
+  "angle": 360,
+  "knockback": 0,
+  "color": 13136956,
+  "duration": 0
+}

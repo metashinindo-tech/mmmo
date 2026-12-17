@@ -1,0 +1,78 @@
+{
+  "requests": [
+    {
+      "type": "deliver",
+      "target": "tide:cave_crawler",
+      "count_min": 3,
+      "count_max": 6,
+      "level": 41,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "tide:shadow_snapper",
+      "count_min": 3,
+      "count_max": 6,
+      "level": 42,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "tide:abyss_angler",
+      "count_min": 3,
+      "count_max": 6,
+      "level": 43,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "tide:anglerfish",
+      "count_min": 3,
+      "count_max": 6,
+      "level": 44,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "tide:bedrock_tetra",
+      "count_min": 3,
+      "count_max": 6,
+      "level": 45,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "tide:slimy_salmon",
+      "count_min": 1,
+      "count_max": 2,
+      "level": 47,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "tide:luminescent_jellyfish",
+      "count_min": 1,
+      "count_max": 2,
+      "level": 48,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "tide:chasm_eel",
+      "count_min": 1,
+      "count_max": 2,
+      "level": 49,
+      "rank": 0
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:lord_silt_ancient",
+      "count_min": 1,
+      "count_max": 1,
+      "level": 50,
+      "rank": 0
+    }
+  ],
+  "exchange": [],
+  "home": ""
+}

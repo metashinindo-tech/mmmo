@@ -1,0 +1,16 @@
+{
+  "item": "mmmo:slime_gel",
+  "role": "catalyst",
+  "mult": 0.6,
+  "quality": 0.15,
+  "pos": "touching",
+  "affixes": {
+    "hp_regen": 0.255
+  },
+  "level": 1,
+  "stars": 1,
+  "crafts": [
+    "potion",
+    "food"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "display_data": {
+    "entity": "tide:deep_grouper",
+    "x": -0.05,
+    "y": -0.1
+  },
+  "fish": "tide:deep_grouper",
+  "journal_profile": {
+    "description": "journal.description.tide.deep_grouper",
+    "group": "underground",
+    "location": "journal.info.location.underground"
+  },
+  "size": {
+    "record_high_cm": 115.0,
+    "typical_high_cm": 75.0,
+    "typical_low_cm": 55.0
+  },
+  "speed": 1.2,
+  "strength": 0.5,
+  "parent": "tide:deep_grouper",
+  "show_in_journal": false,
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:calm_wastes"
+      ]
+    }
+  ],
+  "selection_weight": 30.0
+}

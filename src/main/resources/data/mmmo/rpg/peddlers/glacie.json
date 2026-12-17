@@ -1,0 +1,119 @@
+{
+  "spots": [
+    {
+      "x": 364,
+      "z": -3351
+    },
+    {
+      "x": 606,
+      "z": -3554
+    },
+    {
+      "x": 608,
+      "z": -3594
+    },
+    {
+      "x": 624,
+      "z": -3035
+    },
+    {
+      "x": 756,
+      "z": -3322
+    },
+    {
+      "x": 1127,
+      "z": -2706
+    },
+    {
+      "x": 1287,
+      "z": -3536
+    },
+    {
+      "x": 1309,
+      "z": -3898
+    },
+    {
+      "x": 1470,
+      "z": -2756
+    },
+    {
+      "x": 1543,
+      "z": -3244
+    }
+  ],
+  "count": 4,
+  "items": [
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 33,
+        "skill": "rare_03"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 35,
+        "skill": "rare_08"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 37,
+        "skill": "rare_12"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 36,
+        "skill": "rare_13"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 39,
+        "skill": "rare_19"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 38,
+        "skill": "rare_21"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:passive_book",
+        "level": 36,
+        "skill": "rare_25"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 36,
+        "skill": "time_debt"
+      },
+      "weight": 1
+    },
+    {
+      "goods": {
+        "item": "mmmo:skill_book",
+        "level": 38,
+        "skill": "oracle"
+      },
+      "weight": 1
+    }
+  ]
+}

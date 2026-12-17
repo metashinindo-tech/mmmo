@@ -1,0 +1,34 @@
+{
+  "style": "守り",
+  "weights": {
+    "guard": 1.5,
+    "toll": 1.4,
+    "pinch": 1.2,
+    "hug": 1.2,
+    "burrow": 0.8
+  },
+  "combos": [
+    {
+      "from": "pinch",
+      "to": "sweep",
+      "chance": 0.5,
+      "at": 2
+    },
+    {
+      "from": "sweep",
+      "to": "hug",
+      "chance": 0.35,
+      "at": 3
+    }
+  ],
+  "holds": {
+    "toll": {
+      "chance": 0.35,
+      "min": 8,
+      "max": 14
+    }
+  },
+  "windup": 1.0,
+  "recover": 0.9,
+  "area": 1.0
+}

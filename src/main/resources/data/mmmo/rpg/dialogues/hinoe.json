@@ -1,0 +1,218 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_ready:noct_call"
+      ],
+      "node": "noct_call_done"
+    },
+    {
+      "when": [
+        "quest_ready:dead_city_toll"
+      ],
+      "node": "dead_city_toll_done"
+    },
+    {
+      "when": [
+        "quest_can:black_coins"
+      ],
+      "node": "black_coins_brief"
+    },
+    {
+      "when": [
+        "quest_active:noct_call"
+      ],
+      "node": "clue_noct_call"
+    },
+    {
+      "when": [
+        "quest_ready:noct_call"
+      ],
+      "node": "clue_noct_call"
+    },
+    {
+      "when": [
+        "quest_active:namori_name_3"
+      ],
+      "node": "clue_namori_name_3"
+    },
+    {
+      "when": [
+        "quest_ready:namori_name_3"
+      ],
+      "node": "clue_namori_name_3"
+    },
+    {
+      "when": [
+        "quest_can:ash_ferry_call"
+      ],
+      "node": "ash_ferry_call_brief"
+    },
+    {
+      "when": [
+        "quest_active:ash_ferry_call"
+      ],
+      "node": "ash_ferry_call_wait"
+    },
+    {
+      "when": [
+        "quest_active:black_coins"
+      ],
+      "node": "black_coins_wait"
+    },
+    {
+      "when": [
+        "quest_active:lantern_rites"
+      ],
+      "node": "lantern_rites_wait"
+    },
+    {
+      "when": [
+        "quest_active:grave_flats_clear"
+      ],
+      "node": "grave_flats_clear_wait"
+    },
+    {
+      "when": [
+        "quest_can:lantern_rites"
+      ],
+      "node": "lantern_rites_brief"
+    },
+    {
+      "when": [
+        "quest_can:grave_flats_clear"
+      ],
+      "node": "grave_flats_clear_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "noct_call_done": {
+      "text": "dialogue.mmmo.hinoe.noct_call_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.hinoe.noct_call_done.c0",
+          "do": [
+            "complete:noct_call"
+          ],
+          "next": "noct_call_thanks"
+        }
+      ]
+    },
+    "noct_call_thanks": {
+      "text": "dialogue.mmmo.hinoe.noct_call_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.hinoe.noct_call_thanks.c0",
+          "next": "black_coins_brief"
+        }
+      ]
+    },
+    "dead_city_toll_done": {
+      "text": "dialogue.mmmo.hinoe.dead_city_toll_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.hinoe.dead_city_toll_done.c0",
+          "do": [
+            "complete:dead_city_toll"
+          ],
+          "next": "dead_city_toll_thanks"
+        }
+      ]
+    },
+    "dead_city_toll_thanks": {
+      "text": "dialogue.mmmo.hinoe.dead_city_toll_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.hinoe.dead_city_toll_thanks.c0",
+          "next": "ash_ferry_call_brief"
+        }
+      ]
+    },
+    "black_coins_brief": {
+      "text": "dialogue.mmmo.hinoe.black_coins_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.hinoe.black_coins_brief.c0",
+          "do": [
+            "accept:black_coins"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.hinoe.black_coins_brief.c1"
+        }
+      ]
+    },
+    "clue_noct_call": {
+      "text": "dialogue.mmmo.hinoe.clue_noct_call"
+    },
+    "clue_namori_name_3": {
+      "text": "dialogue.mmmo.hinoe.clue_namori_name_3"
+    },
+    "black_coins_wait": {
+      "text": "dialogue.mmmo.hinoe.black_coins_wait"
+    },
+    "lantern_rites_wait": {
+      "text": "dialogue.mmmo.hinoe.lantern_rites_wait"
+    },
+    "grave_flats_clear_wait": {
+      "text": "dialogue.mmmo.hinoe.grave_flats_clear_wait"
+    },
+    "lantern_rites_brief": {
+      "text": "dialogue.mmmo.hinoe.lantern_rites_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.hinoe.lantern_rites_brief.c0",
+          "do": [
+            "accept:lantern_rites"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.hinoe.lantern_rites_brief.c1"
+        }
+      ]
+    },
+    "grave_flats_clear_brief": {
+      "text": "dialogue.mmmo.hinoe.grave_flats_clear_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.hinoe.grave_flats_clear_brief.c0",
+          "do": [
+            "accept:grave_flats_clear"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.hinoe.grave_flats_clear_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.hinoe.idle"
+    },
+    "ash_ferry_call_brief": {
+      "text": "dialogue.mmmo.hinoe.ash_ferry_call_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.hinoe.ash_ferry_call_brief.c0",
+          "do": [
+            "accept:ash_ferry_call"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.hinoe.ash_ferry_call_brief.c1"
+        }
+      ]
+    },
+    "ash_ferry_call_wait": {
+      "text": "dialogue.mmmo.hinoe.ash_ferry_call_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.hinoe.ash_ferry_call_wait.c0"
+        }
+      ]
+    }
+  }
+}

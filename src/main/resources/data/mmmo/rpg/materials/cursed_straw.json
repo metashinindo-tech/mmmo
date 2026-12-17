@@ -1,0 +1,17 @@
+{
+  "item": "mmmo:cursed_straw",
+  "role": "supplement",
+  "affix": "dex",
+  "buff": "evasion",
+  "affixes": {
+    "dex": 0.408,
+    "loot_bonus": 0.255,
+    "max_hp": -0.255
+  },
+  "level": 4,
+  "stars": 1,
+  "crafts": [
+    "accessory"
+  ],
+  "wear": 0.063
+}

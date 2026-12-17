@@ -1,0 +1,33 @@
+{
+  "loved": [
+    "mmmo:herb_tea"
+  ],
+  "liked": [
+    "mmmo:quartz_gem",
+    "mmmo:moss_crystal",
+    "mmmo:mushroom_cookie"
+  ],
+  "disliked": [
+    "mmmo:wolf_fang",
+    "mmmo:moss_pelt",
+    "mmmo:deer_antler"
+  ],
+  "returns": [
+    {
+      "item": "mmmo:heal_tonic",
+      "count": 2
+    },
+    {
+      "item": "mmmo:mana_tonic",
+      "count": 1
+    },
+    {
+      "item": "mmmo:enhance_stone",
+      "count": 1
+    },
+    {
+      "item": "mmmo:card_pack",
+      "count": 1
+    }
+  ]
+}

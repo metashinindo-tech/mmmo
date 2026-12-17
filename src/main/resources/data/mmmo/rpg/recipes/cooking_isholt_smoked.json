@@ -1,0 +1,10 @@
+{
+  "line": "cooking",
+  "result": "mmmo:isholt_smoked",
+  "kind": "meal",
+  "group": "meat",
+  "count": 2,
+  "exp": 12,
+  "buff": "reduction",
+  "unlock": "recipe_isholt"
+}

@@ -1,0 +1,14 @@
+{
+  "item": "mmmo:knight_plume",
+  "role": "catalyst",
+  "mult": 1.7,
+  "pos": "above",
+  "affixes": {
+    "def": 0.3
+  },
+  "level": 28,
+  "stars": 2,
+  "crafts": [
+    "armor"
+  ]
+}

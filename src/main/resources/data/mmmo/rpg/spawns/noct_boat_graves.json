@@ -1,0 +1,29 @@
+{
+  "cap": 8,
+  "entries": [
+    {
+      "mob": "mmmo:rotten_boatman",
+      "weight": 3,
+      "level_min": 46,
+      "level_max": 48,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:coffin_turtle",
+      "weight": 2,
+      "level_min": 46,
+      "level_max": 48,
+      "group_min": 1,
+      "group_max": 1
+    },
+    {
+      "mob": "mmmo:banshee",
+      "weight": 2,
+      "level_min": 46,
+      "level_max": 48,
+      "group_min": 1,
+      "group_max": 2
+    }
+  ]
+}

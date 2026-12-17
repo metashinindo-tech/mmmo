@@ -1,0 +1,40 @@
+{
+  "display_data": {
+    "entity": "tide:catfish",
+    "x": -0.05
+  },
+  "fish": "tide:catfish",
+  "journal_profile": {
+    "description": "journal.description.tide.catfish",
+    "group": "freshwater",
+    "location": "journal.info.location.freshwater",
+    "rarity": "uncommon"
+  },
+  "size": {
+    "record_high_cm": 155.0,
+    "typical_high_cm": 75.0,
+    "typical_low_cm": 40.0
+  },
+  "strength": 0.4,
+  "parent": "tide:catfish",
+  "show_in_journal": false,
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:calm_wastes"
+      ]
+    }
+  ],
+  "selection_weight": 30.0
+}

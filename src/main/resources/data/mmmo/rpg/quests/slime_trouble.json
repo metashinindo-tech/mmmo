@@ -1,0 +1,19 @@
+{
+  "level": 1,
+  "requires": [
+    "guild_register"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:meadow_slime",
+      "count": 3,
+      "x": 0,
+      "z": 280,
+      "radius": 60
+    }
+  ],
+  "exp_ratio": 0.208,
+  "turn_in": "rina",
+  "chapter": 0
+}

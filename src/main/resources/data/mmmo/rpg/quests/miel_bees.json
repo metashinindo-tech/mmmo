@@ -1,0 +1,19 @@
+{
+  "level": 7,
+  "requires": [
+    "wolf_fangs"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:flower_bee",
+      "count": 6,
+      "x": 330,
+      "z": -380,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.035,
+  "turn_in": "bern",
+  "chapter": -1
+}

@@ -1,0 +1,13 @@
+{
+  "cap": 8,
+  "entries": [
+    {
+      "mob": "mmmo:meadow_slime",
+      "weight": 1,
+      "level_min": 1,
+      "level_max": 3,
+      "group_min": 2,
+      "group_max": 3
+    }
+  ]
+}

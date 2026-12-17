@@ -1,0 +1,13 @@
+{
+  "tier": "hidden",
+  "level": 1,
+  "effects": [
+    {
+      "type": "special",
+      "key": "phoenix",
+      "value": 0.05
+    }
+  ],
+  "counter": "hurt_low",
+  "need": 300
+}

@@ -1,0 +1,13 @@
+{
+  "motion": "biped/skill/desaria_cast",
+  "effect": "trick",
+  "mana": 30,
+  "cooldown": 500,
+  "scale": 3.5,
+  "radius": 3,
+  "angle": 360,
+  "knockback": 1.0,
+  "color": 16747066,
+  "duration": 20,
+  "spell": "charged_cannon"
+}

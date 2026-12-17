@@ -1,0 +1,257 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_ready:cross_ash_lake"
+      ],
+      "node": "cross_ash_lake_done"
+    },
+    {
+      "when": [
+        "quest_ready:sky_isles_pages"
+      ],
+      "node": "sky_isles_pages_done"
+    },
+    {
+      "when": [
+        "quest_ready:burned_archive"
+      ],
+      "node": "burned_archive_done"
+    },
+    {
+      "when": [
+        "quest_ready:crater_key"
+      ],
+      "node": "crater_key_done"
+    },
+    {
+      "when": [
+        "quest_can:sky_isles_pages"
+      ],
+      "node": "sky_isles_pages_brief"
+    },
+    {
+      "when": [
+        "quest_can:burned_archive"
+      ],
+      "node": "burned_archive_brief"
+    },
+    {
+      "when": [
+        "quest_can:crater_key"
+      ],
+      "node": "crater_key_brief"
+    },
+    {
+      "when": [
+        "quest_can:throne_gate"
+      ],
+      "node": "throne_gate_brief"
+    },
+    {
+      "when": [
+        "quest_active:sky_isles_pages"
+      ],
+      "node": "sky_isles_pages_wait"
+    },
+    {
+      "when": [
+        "quest_active:burned_archive"
+      ],
+      "node": "burned_archive_wait"
+    },
+    {
+      "when": [
+        "quest_active:crater_key"
+      ],
+      "node": "crater_key_wait"
+    },
+    {
+      "when": [
+        "quest_active:throne_gate"
+      ],
+      "node": "throne_gate_wait"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "cross_ash_lake_done": {
+      "text": "dialogue.mmmo.uta.cross_ash_lake_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.uta.cross_ash_lake_done.c0",
+          "do": [
+            "complete:cross_ash_lake"
+          ],
+          "next": "cross_ash_lake_thanks"
+        }
+      ]
+    },
+    "cross_ash_lake_thanks": {
+      "text": "dialogue.mmmo.uta.cross_ash_lake_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.uta.cross_ash_lake_thanks.c0",
+          "next": "sky_isles_pages_brief"
+        }
+      ]
+    },
+    "sky_isles_pages_done": {
+      "text": "dialogue.mmmo.uta.sky_isles_pages_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.uta.sky_isles_pages_done.c0",
+          "do": [
+            "complete:sky_isles_pages"
+          ],
+          "next": "sky_isles_pages_thanks"
+        }
+      ]
+    },
+    "sky_isles_pages_thanks": {
+      "text": "dialogue.mmmo.uta.sky_isles_pages_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.uta.sky_isles_pages_thanks.c0",
+          "next": "burned_archive_brief"
+        }
+      ]
+    },
+    "burned_archive_done": {
+      "text": "dialogue.mmmo.uta.burned_archive_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.uta.burned_archive_done.c0",
+          "do": [
+            "complete:burned_archive"
+          ],
+          "next": "burned_archive_thanks"
+        }
+      ]
+    },
+    "burned_archive_thanks": {
+      "text": "dialogue.mmmo.uta.burned_archive_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.uta.burned_archive_thanks.c0",
+          "next": "crater_key_brief"
+        }
+      ]
+    },
+    "crater_key_done": {
+      "text": "dialogue.mmmo.uta.crater_key_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.uta.crater_key_done.c0",
+          "do": [
+            "complete:crater_key"
+          ],
+          "next": "crater_key_thanks"
+        }
+      ]
+    },
+    "crater_key_thanks": {
+      "text": "dialogue.mmmo.uta.crater_key_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.uta.crater_key_thanks.c0",
+          "next": "throne_gate_brief"
+        }
+      ]
+    },
+    "sky_isles_pages_brief": {
+      "text": "dialogue.mmmo.uta.sky_isles_pages_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.uta.sky_isles_pages_brief.c0",
+          "do": [
+            "accept:sky_isles_pages"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.uta.sky_isles_pages_brief.c1"
+        }
+      ]
+    },
+    "burned_archive_brief": {
+      "text": "dialogue.mmmo.uta.burned_archive_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.uta.burned_archive_brief.c0",
+          "do": [
+            "accept:burned_archive"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.uta.burned_archive_brief.c1"
+        }
+      ]
+    },
+    "crater_key_brief": {
+      "text": "dialogue.mmmo.uta.crater_key_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.uta.crater_key_brief.c0",
+          "do": [
+            "accept:crater_key"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.uta.crater_key_brief.c1"
+        }
+      ]
+    },
+    "throne_gate_brief": {
+      "text": "dialogue.mmmo.uta.throne_gate_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.uta.throne_gate_brief.c0",
+          "do": [
+            "accept:throne_gate"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.uta.throne_gate_brief.c1"
+        }
+      ]
+    },
+    "sky_isles_pages_wait": {
+      "text": "dialogue.mmmo.uta.sky_isles_pages_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.uta.sky_isles_pages_wait.c0"
+        }
+      ]
+    },
+    "burned_archive_wait": {
+      "text": "dialogue.mmmo.uta.burned_archive_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.uta.burned_archive_wait.c0"
+        }
+      ]
+    },
+    "crater_key_wait": {
+      "text": "dialogue.mmmo.uta.crater_key_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.uta.crater_key_wait.c0"
+        }
+      ]
+    },
+    "throne_gate_wait": {
+      "text": "dialogue.mmmo.uta.throne_gate_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.uta.throne_gate_wait.c0"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.uta.idle"
+    }
+  }
+}

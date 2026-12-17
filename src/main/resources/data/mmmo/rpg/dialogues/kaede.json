@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.kaede.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kaede.idle.c0",
+          "do": [
+            "town:reidentify"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kaede.idle.c1"
+        }
+      ]
+    }
+  }
+}

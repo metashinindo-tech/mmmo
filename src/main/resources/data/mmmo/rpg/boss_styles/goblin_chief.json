@@ -1,0 +1,39 @@
+{
+  "style": "重撃",
+  "weights": {
+    "cleave": 1.4,
+    "leap": 1.4,
+    "rush": 1.3,
+    "call": 0.6,
+    "scrap": 0.8
+  },
+  "combos": [
+    {
+      "from": "cleave",
+      "to": "spin",
+      "chance": 0.5,
+      "at": 2
+    },
+    {
+      "from": "spin",
+      "to": "leap",
+      "chance": 0.35,
+      "at": 3
+    }
+  ],
+  "holds": {
+    "cleave": {
+      "chance": 0.35,
+      "min": 6,
+      "max": 12
+    },
+    "leap": {
+      "chance": 0.3,
+      "min": 8,
+      "max": 12
+    }
+  },
+  "windup": 1.1,
+  "recover": 1.3,
+  "area": 1.1
+}

@@ -1,0 +1,16 @@
+{
+  "motion": "biped/skill/dual_ultimate",
+  "effect": "dual",
+  "spell": "thousand",
+  "ultimate": true,
+  "mana": 0,
+  "cooldown": 0,
+  "scale": 7.2,
+  "radius": 3.5,
+  "angle": 120,
+  "forward": 0,
+  "lunge": 0.3,
+  "launch": 0,
+  "knockback": 0.6,
+  "color": 14215423
+}

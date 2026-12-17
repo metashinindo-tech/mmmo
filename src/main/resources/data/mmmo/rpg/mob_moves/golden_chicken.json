@@ -1,0 +1,7 @@
+{
+  "burst": {
+    "windup": 60,
+    "active": 2,
+    "recover": 2
+  }
+}

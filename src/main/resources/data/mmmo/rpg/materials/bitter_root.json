@@ -1,0 +1,18 @@
+{
+  "item": "mmmo:bitter_root",
+  "role": "supplement",
+  "affix": "crit_damage",
+  "buff": "crit_damage",
+  "affixes": {
+    "crit_damage": 0.336,
+    "hp_regen": 0.21,
+    "mana_regen": -0.21
+  },
+  "level": 1,
+  "stars": 0,
+  "crafts": [
+    "potion",
+    "food"
+  ],
+  "wear": 0.042
+}

@@ -1,0 +1,12 @@
+{
+  "smash": {
+    "windup": 22,
+    "active": 4,
+    "recover": 24
+  },
+  "roots": {
+    "windup": 26,
+    "active": 10,
+    "recover": 22
+  }
+}

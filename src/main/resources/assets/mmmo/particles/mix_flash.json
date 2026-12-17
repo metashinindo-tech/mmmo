@@ -1,0 +1,25 @@
+{
+  "textures": [
+    "mmmo:mix_flash_phys_0",
+    "mmmo:mix_flash_phys_1",
+    "mmmo:mix_flash_phys_2",
+    "mmmo:mix_flash_fire_0",
+    "mmmo:mix_flash_fire_1",
+    "mmmo:mix_flash_fire_2",
+    "mmmo:mix_flash_ice_0",
+    "mmmo:mix_flash_ice_1",
+    "mmmo:mix_flash_ice_2",
+    "mmmo:mix_flash_thunder_0",
+    "mmmo:mix_flash_thunder_1",
+    "mmmo:mix_flash_thunder_2",
+    "mmmo:mix_flash_wind_0",
+    "mmmo:mix_flash_wind_1",
+    "mmmo:mix_flash_wind_2",
+    "mmmo:mix_flash_dark_0",
+    "mmmo:mix_flash_dark_1",
+    "mmmo:mix_flash_dark_2",
+    "mmmo:mix_flash_holy_0",
+    "mmmo:mix_flash_holy_1",
+    "mmmo:mix_flash_holy_2"
+  ]
+}

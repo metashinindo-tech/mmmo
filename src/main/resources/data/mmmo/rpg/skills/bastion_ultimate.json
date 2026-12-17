@@ -1,0 +1,15 @@
+{
+  "motion": "biped/skill/sword_ultimate",
+  "effect": "buff",
+  "ultimate": true,
+  "scale": 1.0,
+  "radius": 8,
+  "angle": 360,
+  "knockback": 0,
+  "color": 12109016,
+  "status": {
+    "effect": "mmmo:bulwark",
+    "ticks": 300
+  },
+  "count": 3
+}

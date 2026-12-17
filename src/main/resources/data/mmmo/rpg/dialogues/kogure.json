@@ -1,0 +1,30 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.kogure.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kogure.idle.c0",
+          "do": [
+            "ferry:quote"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kogure.idle.c1",
+          "do": [
+            "ferry:ride"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kogure.idle.c2"
+        }
+      ]
+    }
+  }
+}

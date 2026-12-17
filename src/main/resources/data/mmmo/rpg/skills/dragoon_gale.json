@@ -1,0 +1,14 @@
+{
+  "motion": "biped/skill/spear_sweep",
+  "effect": "area",
+  "mana": 15,
+  "cooldown": 160,
+  "scale": 2.52,
+  "radius": 3.5,
+  "angle": 360,
+  "forward": 0,
+  "lunge": 0,
+  "launch": 0.8,
+  "knockback": 0.3,
+  "color": 6986472
+}

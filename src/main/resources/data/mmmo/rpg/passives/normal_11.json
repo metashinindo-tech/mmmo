@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 8,
+  "effects": [
+    {
+      "type": "special",
+      "key": "dodge_speed",
+      "value": 0.15
+    }
+  ]
+}

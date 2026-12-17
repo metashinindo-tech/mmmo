@@ -1,0 +1,33 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.kazue.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kazue.idle.c0",
+          "do": [
+            "inn:kazue"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kazue.idle.c2",
+          "when": [
+            "quest_done:secret_inn_regular"
+          ],
+          "do": [
+            "shop:secret_inn"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kazue.idle.c1"
+        }
+      ]
+    }
+  }
+}

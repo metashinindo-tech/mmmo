@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.suzu.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.suzu.idle.c0",
+          "do": [
+            "shop:sumika_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.suzu.idle.c1",
+          "do": [
+            "shop:sumika_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.suzu.idle.c2",
+          "do": [
+            "shop:sumika_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.suzu.idle.c4",
+          "do": [
+            "shop:elda_general__sumika"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.suzu.idle.c5"
+        }
+      ]
+    }
+  }
+}

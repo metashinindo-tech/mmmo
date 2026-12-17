@@ -1,0 +1,815 @@
+{
+  "hit.light": {
+    "sounds": [
+      {
+        "name": "mmmo:hit/crunch_light"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.hit"
+  },
+  "hit.heavy": {
+    "sounds": [
+      {
+        "name": "mmmo:hit/crunch_heavy"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.hit"
+  },
+  "hit.ultimate": {
+    "sounds": [
+      {
+        "name": "mmmo:hit/crunch_ultimate"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.hit"
+  },
+  "hit.blade": {
+    "sounds": [
+      {
+        "name": "mmmo:hit/blade"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.hit"
+  },
+  "hit.arcane": {
+    "sounds": [
+      {
+        "name": "mmmo:hit/arcane"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.hit"
+  },
+  "mat.flesh": {
+    "sounds": [
+      {
+        "name": "mmmo:mat/crunch_flesh"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.hit"
+  },
+  "mat.slime": {
+    "sounds": [
+      {
+        "name": "mmmo:mat/slime"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.hit"
+  },
+  "mat.hard": {
+    "sounds": [
+      {
+        "name": "mmmo:mat/hard"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.hit"
+  },
+  "swing.light": {
+    "sounds": [
+      {
+        "name": "mmmo:swing/crunch_light"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.swing"
+  },
+  "swing.heavy": {
+    "sounds": [
+      {
+        "name": "mmmo:swing/crunch_heavy"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.swing"
+  },
+  "cast.light": {
+    "sounds": [
+      {
+        "name": "mmmo:cast/light"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.cast"
+  },
+  "cast.heavy": {
+    "sounds": [
+      {
+        "name": "mmmo:cast/heavy"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.cast"
+  },
+  "ui.open": {
+    "sounds": [
+      {
+        "name": "mmmo:ui/open"
+      }
+    ]
+  },
+  "ui.close": {
+    "sounds": [
+      {
+        "name": "mmmo:ui/close"
+      }
+    ]
+  },
+  "ui.click": {
+    "sounds": [
+      {
+        "name": "mmmo:ui/click"
+      }
+    ]
+  },
+  "mob.telegraph": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/telegraph"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.star_ram": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/star_ram"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.gale_warden": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/gale_warden"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.moss_wolf_king": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/moss_wolf_king"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.beetle_queen": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/beetle_queen"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.shadow_puppet": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/shadow_puppet"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.walking_ancient": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/walking_ancient"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.mask_owl": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/mask_owl"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.blighted_spirit": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/blighted_spirit"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.hollow_knight": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/hollow_knight"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.sand_serpent": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/sand_serpent"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.bandit_lord": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/bandit_lord"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.gold_lion": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/gold_lion"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.moth_swarm": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/moth_swarm"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.mirage_queen": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/mirage_queen"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.vessel_colossus": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/vessel_colossus"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.tax_collector": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/tax_collector"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.snow_leopard_queen": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/snow_leopard_queen"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.glacier_worm": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/glacier_worm"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.ice_ape_king": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/ice_ape_king"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.coin_agent": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/coin_agent"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.frost_wyvern": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/frost_wyvern"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.endless_procession": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/endless_procession"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.puppet_queen": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/puppet_queen"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.bell_hermit": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/bell_hermit"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.mist_rider": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/mist_rider"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.orchestra_conductor": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/orchestra_conductor"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.grudge_whale": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/grudge_whale"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.coin_serpent": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/coin_serpent"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.ash_phoenix": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/ash_phoenix"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.ash_lancer": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/ash_lancer"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.crater_dragon": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/crater_dragon"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.sunken_ash_king": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/sunken_ash_king"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.plains_wolf_lord": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/plains_wolf_lord"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.horned_boar_lord": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/horned_boar_lord"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.meadow_slime_lord": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/meadow_slime_lord"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.goblin_chief": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/goblin_chief"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.crystal_mole": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/crystal_mole"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.rootbound_bear": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/rootbound_bear"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.glacier_mammoth": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/glacier_mammoth"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.soul_crocodile": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/soul_crocodile"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.bronze_vulture": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/bronze_vulture"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.frost_koi": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/frost_koi"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.wisp_shroud": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/wisp_shroud"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.canopy_weaver": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/canopy_weaver"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.sky_warden": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/sky_warden"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.roar.tile_pangolin": {
+    "sounds": [
+      {
+        "name": "mmmo:mob/roar/tile_pangolin"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.mob"
+  },
+  "mob.fall": {
+    "sounds": [
+      "mmmo:mob/fall"
+    ],
+    "subtitle": "subtitles.mmmo.mob_fall"
+  },
+  "skill.heal": {
+    "sounds": [
+      "mmmo:skill/heal"
+    ],
+    "subtitle": "subtitles.mmmo.skill_heal"
+  },
+  "ui.board_stat": {
+    "sounds": [
+      "mmmo:ui/board_stat"
+    ],
+    "subtitle": "subtitles.mmmo.ui_board_stat"
+  },
+  "ui.board_passive": {
+    "sounds": [
+      "mmmo:ui/board_passive"
+    ],
+    "subtitle": "subtitles.mmmo.ui_board_passive"
+  },
+  "ui.board_keystone": {
+    "sounds": [
+      "mmmo:ui/board_keystone"
+    ],
+    "subtitle": "subtitles.mmmo.ui_board_keystone"
+  },
+  "hit.spear": {
+    "sounds": [
+      {
+        "name": "mmmo:hit/spear"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.hit"
+  },
+  "hit.staff": {
+    "sounds": [
+      {
+        "name": "mmmo:hit/staff"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.hit"
+  },
+  "hit.fist": {
+    "sounds": [
+      {
+        "name": "mmmo:hit/fist"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.hit"
+  },
+  "hit.blade_normal": {
+    "sounds": [
+      {
+        "name": "mmmo:hit/blade_normal1"
+      },
+      {
+        "name": "mmmo:hit/blade_normal2"
+      },
+      {
+        "name": "mmmo:hit/blade_normal3"
+      },
+      {
+        "name": "mmmo:hit/blade_normal4"
+      },
+      {
+        "name": "mmmo:hit/blade_normal5"
+      },
+      {
+        "name": "mmmo:hit/blade_normal6"
+      },
+      {
+        "name": "mmmo:hit/blade_normal7"
+      },
+      {
+        "name": "mmmo:hit/blade_normal8"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.hit"
+  },
+  "swing.blade_normal": {
+    "sounds": [
+      {
+        "name": "mmmo:swing/blade_normal1"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.swing"
+  },
+  "swing.spear_normal": {
+    "sounds": [
+      {
+        "name": "mmmo:hit/normal1",
+        "volume": 1.0
+      },
+      {
+        "name": "mmmo:hit/normal2",
+        "volume": 1.0
+      },
+      {
+        "name": "mmmo:hit/normal3",
+        "volume": 1.0
+      },
+      {
+        "name": "mmmo:hit/normal4",
+        "volume": 1.0
+      },
+      {
+        "name": "mmmo:hit/normal5",
+        "volume": 1.0
+      },
+      {
+        "name": "mmmo:hit/normal6",
+        "volume": 1.0
+      },
+      {
+        "name": "mmmo:hit/normal7",
+        "volume": 1.0
+      },
+      {
+        "name": "mmmo:hit/normal8",
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.mmmo.swing"
+  },
+  "music.riefe_plains": {
+    "sounds": [
+      {
+        "name": "mmmo:music/riefe_plains",
+        "stream": true
+      }
+    ]
+  },
+  "music.city": {
+    "sounds": [
+      {
+        "name": "mmmo:music/city",
+        "stream": true
+      }
+    ]
+  },
+  "music.town": {
+    "sounds": [
+      {
+        "name": "mmmo:music/town",
+        "stream": true
+      }
+    ]
+  },
+  "music.village": {
+    "sounds": [
+      {
+        "name": "mmmo:music/village",
+        "stream": true
+      }
+    ]
+  },
+  "music.dungeon": {
+    "sounds": [
+      {
+        "name": "mmmo:music/dungeon",
+        "stream": true
+      }
+    ]
+  },
+  "music.boss": {
+    "sounds": [
+      {
+        "name": "mmmo:music/boss",
+        "stream": true
+      }
+    ]
+  },
+  "music.raid_crater_dragon": {
+    "sounds": [
+      {
+        "name": "mmmo:music/raid_crater_dragon",
+        "stream": true
+      }
+    ]
+  },
+  "music.raid_star_ram": {
+    "sounds": [
+      {
+        "name": "mmmo:music/raid_star_ram",
+        "stream": true
+      }
+    ]
+  },
+  "music.raid_mask_owl": {
+    "sounds": [
+      {
+        "name": "mmmo:music/raid_mask_owl",
+        "stream": true
+      }
+    ]
+  },
+  "music.raid_frost_wyvern": {
+    "sounds": [
+      {
+        "name": "mmmo:music/raid_frost_wyvern",
+        "stream": true
+      }
+    ]
+  },
+  "music.raid_grudge_whale": {
+    "sounds": [
+      {
+        "name": "mmmo:music/raid_grudge_whale",
+        "stream": true
+      }
+    ]
+  },
+  "music.ash_king": {
+    "sounds": [
+      {
+        "name": "mmmo:music/ash_king",
+        "stream": true
+      }
+    ]
+  },
+  "music.raid_vessel_colossus": {
+    "sounds": [
+      {
+        "name": "mmmo:music/raid_vessel_colossus",
+        "stream": true
+      }
+    ]
+  },
+  "music.elda_forest": {
+    "sounds": [
+      {
+        "name": "mmmo:music/elda_forest",
+        "stream": true
+      }
+    ]
+  },
+  "music.calm_wastes": {
+    "sounds": [
+      {
+        "name": "mmmo:music/calm_wastes",
+        "stream": true
+      }
+    ]
+  },
+  "music.glacie_mountains": {
+    "sounds": [
+      {
+        "name": "mmmo:music/glacie_mountains",
+        "stream": true
+      }
+    ]
+  },
+  "music.nocte_marsh": {
+    "sounds": [
+      {
+        "name": "mmmo:music/nocte_marsh",
+        "stream": true
+      }
+    ]
+  },
+  "fist.slam": {
+    "sounds": [
+      {
+        "name": "mmmo:fist/slam"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.fist"
+  },
+  "fist.rush": {
+    "sounds": [
+      {
+        "name": "mmmo:fist/rush"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.fist"
+  },
+  "fist.hit": {
+    "sounds": [
+      {
+        "name": "mmmo:fist/hit"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.fist"
+  },
+  "fist.crack": {
+    "sounds": [
+      {
+        "name": "mmmo:fist/crack"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.fist"
+  },
+  "blade.throw": {
+    "sounds": [
+      {
+        "name": "mmmo:blade/throw"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.blade_throw"
+  },
+  "blade.hit": {
+    "sounds": [
+      {
+        "name": "mmmo:blade/hit"
+      }
+    ],
+    "subtitle": "subtitles.mmmo.blade_hit"
+  }
+}

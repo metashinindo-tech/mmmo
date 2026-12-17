@@ -1,0 +1,17 @@
+{
+  "type": "anomaly",
+  "x": -1650,
+  "z": -1930,
+  "radius": 55,
+  "per_day": 1.0,
+  "duration": 6000,
+  "waves": [
+    [
+      {
+        "mob": "mmmo:queen_spider",
+        "count": 1,
+        "level": 17
+      }
+    ]
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "biome": "mmmo:elda_forest",
+  "level": 15,
+  "tier": 1,
+  "fish": [
+    "tide:brook_trout",
+    "tide:smallmouth_bass",
+    "tide:black_crappie",
+    "tide:guppy",
+    "tide:walleye",
+    "tide:blossom_bass",
+    "tide:spore_stalker",
+    "tide:sturgeon"
+  ],
+  "rare": [
+    "tide:blossom_bass",
+    "tide:spore_stalker",
+    "tide:sturgeon"
+  ],
+  "lord": "mmmo:lord_moss_ancient",
+  "materials": [
+    "mmmo:forest_herb",
+    "mmmo:bitter_root",
+    "mmmo:glow_moss",
+    "mmmo:elder_timber",
+    "mmmo:heartwood",
+    "mmmo:sylvan_ore",
+    "mmmo:moss_crystal",
+    "mmmo:wild_mushroom"
+  ]
+}

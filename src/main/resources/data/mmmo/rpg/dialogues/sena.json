@@ -1,0 +1,190 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_ready:elda_call"
+      ],
+      "node": "elda_call_done"
+    },
+    {
+      "when": [
+        "quest_ready:queen_nest"
+      ],
+      "node": "queen_nest_done"
+    },
+    {
+      "when": [
+        "quest_ready:root_source"
+      ],
+      "node": "root_source_done"
+    },
+    {
+      "when": [
+        "quest_active:spirit_plea"
+      ],
+      "node": "spirit_plea_wait"
+    },
+    {
+      "when": [
+        "quest_active:root_source"
+      ],
+      "node": "root_source_wait"
+    },
+    {
+      "when": [
+        "quest_active:calm_call"
+      ],
+      "node": "calm_call_wait"
+    },
+    {
+      "when": [
+        "quest_can:spirit_plea"
+      ],
+      "node": "spirit_plea_brief"
+    },
+    {
+      "when": [
+        "quest_can:root_source"
+      ],
+      "node": "root_source_brief"
+    },
+    {
+      "when": [
+        "quest_can:calm_call"
+      ],
+      "node": "calm_call_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "elda_call_done": {
+      "text": "dialogue.mmmo.sena.elda_call_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sena.elda_call_done.c0",
+          "do": [
+            "complete:elda_call"
+          ],
+          "next": "elda_call_thanks"
+        }
+      ]
+    },
+    "elda_call_thanks": {
+      "text": "dialogue.mmmo.sena.elda_call_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sena.elda_call_thanks.c0",
+          "next": "spirit_plea_brief"
+        }
+      ]
+    },
+    "queen_nest_done": {
+      "text": "dialogue.mmmo.sena.queen_nest_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sena.queen_nest_done.c0",
+          "do": [
+            "complete:queen_nest"
+          ],
+          "next": "queen_nest_thanks"
+        }
+      ]
+    },
+    "queen_nest_thanks": {
+      "text": "dialogue.mmmo.sena.queen_nest_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sena.queen_nest_thanks.c0",
+          "next": "root_source_brief",
+          "when": [
+            "quest_can:root_source"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.sena.queen_nest_thanks.c1",
+          "when": [
+            "quest_locked:root_source"
+          ]
+        }
+      ]
+    },
+    "root_source_done": {
+      "text": "dialogue.mmmo.sena.root_source_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sena.root_source_done.c0",
+          "do": [
+            "complete:root_source"
+          ],
+          "next": "root_source_thanks"
+        }
+      ]
+    },
+    "root_source_thanks": {
+      "text": "dialogue.mmmo.sena.root_source_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sena.root_source_thanks.c0",
+          "next": "calm_call_brief"
+        }
+      ]
+    },
+    "spirit_plea_wait": {
+      "text": "dialogue.mmmo.sena.spirit_plea_wait"
+    },
+    "root_source_wait": {
+      "text": "dialogue.mmmo.sena.root_source_wait"
+    },
+    "calm_call_wait": {
+      "text": "dialogue.mmmo.sena.calm_call_wait"
+    },
+    "spirit_plea_brief": {
+      "text": "dialogue.mmmo.sena.spirit_plea_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sena.spirit_plea_brief.c0",
+          "do": [
+            "accept:spirit_plea"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.sena.spirit_plea_brief.c1"
+        }
+      ]
+    },
+    "root_source_brief": {
+      "text": "dialogue.mmmo.sena.root_source_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sena.root_source_brief.c0",
+          "do": [
+            "accept:root_source"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.sena.root_source_brief.c1"
+        }
+      ]
+    },
+    "calm_call_brief": {
+      "text": "dialogue.mmmo.sena.calm_call_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sena.calm_call_brief.c0",
+          "do": [
+            "accept:calm_call"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.sena.calm_call_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.sena.idle"
+    }
+  }
+}

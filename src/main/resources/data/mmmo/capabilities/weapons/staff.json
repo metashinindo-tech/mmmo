@@ -1,0 +1,9 @@
+{
+  "type": "mmmo:staff",
+  "attributes": {
+    "common": {
+      "impact": 0.5,
+      "max_strikes": 1
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "style": "騎士",
+  "weights": {},
+  "combos": [
+    {
+      "from": "mist",
+      "to": "phantom",
+      "chance": 0.35,
+      "at": 3
+    }
+  ],
+  "holds": {
+    "phantom": {
+      "chance": 0.3,
+      "min": 8,
+      "max": 12
+    }
+  },
+  "windup": 1.0,
+  "recover": 1.1,
+  "area": 1.0
+}

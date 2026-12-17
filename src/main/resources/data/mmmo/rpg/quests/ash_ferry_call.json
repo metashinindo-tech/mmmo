@@ -1,0 +1,27 @@
+{
+  "level": 50,
+  "requires": [
+    "dead_city_toll"
+  ],
+  "objectives": [
+    {
+      "type": "reach",
+      "target": "ash_ferry",
+      "count": 1,
+      "x": 762,
+      "z": -1585,
+      "radius": 14
+    },
+    {
+      "type": "talk",
+      "target": "tomori",
+      "count": 1,
+      "x": 753,
+      "z": -1589,
+      "radius": 3
+    }
+  ],
+  "exp_ratio": 0.462,
+  "turn_in": "tomori",
+  "chapter": 5
+}

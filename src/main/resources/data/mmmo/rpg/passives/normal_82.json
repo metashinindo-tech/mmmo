@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 15,
+  "effects": [
+    {
+      "type": "special",
+      "key": "quick_draw",
+      "value": 0.2
+    }
+  ]
+}

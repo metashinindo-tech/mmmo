@@ -1,0 +1,36 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.oddvar.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.oddvar.idle.tackle",
+          "do": [
+            "shop:fisher_tackle_glacie"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.oddvar.idle.board",
+          "do": [
+            "board:fisher_glacie"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.oddvar.idle.log",
+          "do": [
+            "fishlog"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.oddvar.idle.bye"
+        }
+      ]
+    }
+  }
+}

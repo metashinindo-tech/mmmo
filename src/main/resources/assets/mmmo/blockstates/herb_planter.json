@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "stage=0": {
+      "model": "mmmo:block/herb_planter_0"
+    },
+    "stage=1": {
+      "model": "mmmo:block/herb_planter_1"
+    },
+    "stage=2": {
+      "model": "mmmo:block/herb_planter_2"
+    }
+  }
+}

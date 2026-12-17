@@ -1,0 +1,12 @@
+{
+  "tier": "rare",
+  "level": 29,
+  "effects": [
+    {
+      "type": "special",
+      "key": "gauge",
+      "value": 0.15
+    }
+  ],
+  "quest": "calm_vessel_shards"
+}

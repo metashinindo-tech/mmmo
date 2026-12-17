@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/blade_walk",
+  "effect": "job",
+  "spell": "blade_walk",
+  "mana": 10,
+  "cooldown": 120,
+  "scale": 2.5,
+  "radius": 0,
+  "angle": 360,
+  "knockback": 0.3,
+  "color": 13160672
+}

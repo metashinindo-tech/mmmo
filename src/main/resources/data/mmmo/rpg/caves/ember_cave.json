@@ -1,0 +1,23 @@
+{
+  "cap": 4,
+  "entries": [
+    {
+      "mob": "mmmo:mirage_fox",
+      "weight": 3,
+      "level_min": 21,
+      "level_max": 23,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:coin_scarab",
+      "weight": 2,
+      "level_min": 21,
+      "level_max": 23,
+      "group_min": 1,
+      "group_max": 2
+    }
+  ],
+  "elite": "mmmo:bandit_chief",
+  "elite_level": 23
+}

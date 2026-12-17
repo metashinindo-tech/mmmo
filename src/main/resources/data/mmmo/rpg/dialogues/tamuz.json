@@ -1,0 +1,36 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.tamuz.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tamuz.idle.tackle",
+          "do": [
+            "shop:fisher_tackle_calm"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tamuz.idle.board",
+          "do": [
+            "board:fisher_calm"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tamuz.idle.log",
+          "do": [
+            "fishlog"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tamuz.idle.bye"
+        }
+      ]
+    }
+  }
+}

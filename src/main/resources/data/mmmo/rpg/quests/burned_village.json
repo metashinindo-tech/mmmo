@@ -1,0 +1,35 @@
+{
+  "level": 33,
+  "requires": [
+    "coin_buyer"
+  ],
+  "objectives": [
+    {
+      "type": "reach",
+      "target": "findel_well",
+      "count": 1,
+      "x": 570,
+      "z": -3570,
+      "radius": 5
+    },
+    {
+      "type": "reach",
+      "target": "findel_tower",
+      "count": 1,
+      "x": 588,
+      "z": -3545,
+      "radius": 5
+    },
+    {
+      "type": "talk",
+      "target": "sigrid",
+      "count": 1,
+      "x": 592,
+      "z": -3562,
+      "radius": 3
+    }
+  ],
+  "exp_ratio": 0.286,
+  "turn_in": "sigrid",
+  "chapter": 3
+}

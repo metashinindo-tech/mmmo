@@ -1,0 +1,39 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:false_coins"
+      ],
+      "node": "clue_false_coins"
+    },
+    {
+      "when": [
+        "quest_ready:false_coins"
+      ],
+      "node": "clue_false_coins"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "clue_false_coins": {
+      "text": "dialogue.mmmo.jamil.clue_false_coins"
+    },
+    "idle": {
+      "text": "dialogue.mmmo.jamil.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.jamil.idle.c0",
+          "do": [
+            "shop:calmard_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.jamil.idle.c1"
+        }
+      ]
+    }
+  }
+}

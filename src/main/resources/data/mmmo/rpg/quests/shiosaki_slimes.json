@@ -1,0 +1,19 @@
+{
+  "level": 2,
+  "requires": [
+    "slime_trouble"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:meadow_slime",
+      "count": 6,
+      "x": -420,
+      "z": 380,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.03,
+  "turn_in": "kai",
+  "chapter": -1
+}

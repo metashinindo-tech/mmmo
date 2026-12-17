@@ -1,0 +1,156 @@
+{
+ "version": 1,
+ "ground": "ashihara_ground",
+ "buildings": [
+  {
+   "id": "hut0",
+   "stamp": "ashihara_hut0",
+   "kind": "facility",
+   "box": [
+    3,
+    -28,
+    14,
+    -19
+   ],
+   "top": 14,
+   "base": 0,
+   "facing": "west",
+   "doors": [
+    [
+     6,
+     -23,
+     5,
+     -23
+    ]
+   ],
+   "spots": {
+    "kaya": [
+     10,
+     2,
+     -25,
+     90.0
+    ]
+   },
+   "rooms": [
+    [
+     "hut",
+     7,
+     -26,
+     12,
+     -21,
+     2
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "hut1",
+   "stamp": "ashihara_hut1",
+   "kind": "facility",
+   "box": [
+    15,
+    -14,
+    26,
+    -5
+   ],
+   "top": 14,
+   "base": 0,
+   "facing": "west",
+   "doors": [
+    [
+     18,
+     -9,
+     17,
+     -9
+    ]
+   ],
+   "spots": {
+    "gen": [
+     21,
+     2,
+     -8,
+     90.0
+    ]
+   },
+   "rooms": [
+    [
+     "hut",
+     19,
+     -12,
+     24,
+     -7,
+     2
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "hut2",
+   "stamp": "ashihara_hut2",
+   "kind": "house",
+   "box": [
+    5,
+    0,
+    16,
+    9
+   ],
+   "top": 14,
+   "base": 0,
+   "facing": "west",
+   "doors": [
+    [
+     8,
+     5,
+     7,
+     5
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "hut",
+     9,
+     2,
+     14,
+     7,
+     2
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "hut3",
+   "stamp": "ashihara_hut3",
+   "kind": "house",
+   "box": [
+    17,
+    12,
+    28,
+    21
+   ],
+   "top": 14,
+   "base": 0,
+   "facing": "west",
+   "doors": [
+    [
+     20,
+     17,
+     19,
+     17
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "hut",
+     21,
+     14,
+     26,
+     19,
+     2
+    ]
+   ],
+   "sale": false
+  }
+ ]
+}

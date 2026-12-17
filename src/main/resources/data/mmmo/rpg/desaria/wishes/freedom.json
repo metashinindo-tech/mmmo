@@ -1,0 +1,34 @@
+{
+  "growth": {
+    "speed": 0.001,
+    "evasion": 0.001
+  },
+  "records": {
+    "dodge": 3
+  },
+  "stats": {
+    "agi": 1.0,
+    "dex": 0.5
+  },
+  "titles": [
+    "freedom_0",
+    "freedom_1",
+    "freedom_2",
+    "freedom_3",
+    "freedom_4",
+    "freedom_5"
+  ],
+  "motifs": [
+    "freedom_0",
+    "freedom_1",
+    "freedom_2",
+    "freedom_3",
+    "freedom_4",
+    "freedom_5"
+  ],
+  "ultimate": "strike",
+  "hidden": [
+    "dodge:400",
+    "kill_low:20"
+  ]
+}

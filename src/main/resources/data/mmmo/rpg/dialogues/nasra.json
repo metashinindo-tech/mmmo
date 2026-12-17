@@ -1,0 +1,86 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:coin_crest"
+      ],
+      "node": "clue_coin_crest"
+    },
+    {
+      "when": [
+        "quest_ready:coin_crest"
+      ],
+      "node": "clue_coin_crest"
+    },
+    {
+      "when": [
+        "quest_active:calm_salt_flats"
+      ],
+      "node": "calm_salt_flats_wait"
+    },
+    {
+      "when": [
+        "quest_active:calm_great_scorpion"
+      ],
+      "node": "calm_great_scorpion_wait"
+    },
+    {
+      "when": [
+        "quest_can:calm_salt_flats"
+      ],
+      "node": "calm_salt_flats_brief"
+    },
+    {
+      "when": [
+        "quest_can:calm_great_scorpion"
+      ],
+      "node": "calm_great_scorpion_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "clue_coin_crest": {
+      "text": "dialogue.mmmo.nasra.clue_coin_crest"
+    },
+    "calm_salt_flats_wait": {
+      "text": "dialogue.mmmo.nasra.calm_salt_flats_wait"
+    },
+    "calm_great_scorpion_wait": {
+      "text": "dialogue.mmmo.nasra.calm_great_scorpion_wait"
+    },
+    "calm_salt_flats_brief": {
+      "text": "dialogue.mmmo.nasra.calm_salt_flats_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.nasra.calm_salt_flats_brief.c0",
+          "do": [
+            "accept:calm_salt_flats"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.nasra.calm_salt_flats_brief.c1"
+        }
+      ]
+    },
+    "calm_great_scorpion_brief": {
+      "text": "dialogue.mmmo.nasra.calm_great_scorpion_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.nasra.calm_great_scorpion_brief.c0",
+          "do": [
+            "accept:calm_great_scorpion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.nasra.calm_great_scorpion_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.nasra.idle"
+    }
+  }
+}

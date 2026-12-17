@@ -1,0 +1,27 @@
+{
+  "level": 38,
+  "requires": [
+    "glacie_call"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:mountain_meat",
+      "count": 4,
+      "x": 1500,
+      "z": -2650,
+      "radius": 55
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:snow_herb",
+      "count": 2,
+      "x": 1500,
+      "z": -2650,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.04,
+  "turn_in": "gerd",
+  "chapter": -1
+}

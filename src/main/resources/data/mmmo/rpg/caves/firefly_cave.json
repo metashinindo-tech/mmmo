@@ -1,0 +1,23 @@
+{
+  "cap": 4,
+  "entries": [
+    {
+      "mob": "mmmo:lantern_heron",
+      "weight": 1,
+      "level_min": 46,
+      "level_max": 48,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:eye_toad",
+      "weight": 1,
+      "level_min": 46,
+      "level_max": 48,
+      "group_min": 1,
+      "group_max": 2
+    }
+  ],
+  "elite": "mmmo:puppet_spider",
+  "elite_level": 48
+}

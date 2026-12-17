@@ -1,0 +1,15 @@
+{
+  "cap": 5,
+  "entries": [
+    {
+      "mob": "mmmo:thorn_spider",
+      "weight": 1,
+      "level_min": 17,
+      "level_max": 19,
+      "group_min": 2,
+      "group_max": 3
+    }
+  ],
+  "elite": "mmmo:queen_spider",
+  "elite_level": 19
+}

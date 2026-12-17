@@ -1,0 +1,17 @@
+{
+  "drops": [
+    {
+      "item": "mmmo:bog_iron_ore",
+      "min": 1,
+      "max": 2,
+      "chance": 1.0
+    },
+    {
+      "item": "mmmo:mourning_jet",
+      "min": 1,
+      "max": 1,
+      "chance": 0.15
+    }
+  ],
+  "respawn": 1200
+}

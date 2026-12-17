@@ -1,0 +1,1003 @@
+{
+ "version": 1,
+ "ground": "zahra_ground",
+ "buildings": [
+  {
+   "id": "inn",
+   "stamp": "zahra_inn",
+   "kind": "facility",
+   "box": [
+    12,
+    -36,
+    36,
+    -10
+   ],
+   "top": 19,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     24,
+     -12,
+     24,
+     -11
+    ]
+   ],
+   "spots": {
+    "jamila": [
+     14,
+     1,
+     -14,
+     180.0
+    ],
+    "rahim": [
+     30,
+     1,
+     -15,
+     0.0
+    ]
+   },
+   "rooms": [
+    [
+     "tavern",
+     13,
+     -17,
+     22,
+     -13,
+     1
+    ],
+    [
+     "dining",
+     26,
+     -17,
+     35,
+     -13,
+     1
+    ],
+    [
+     "bedroom",
+     13,
+     -29,
+     17,
+     -19,
+     1
+    ],
+    [
+     "bedroom",
+     31,
+     -29,
+     35,
+     -19,
+     1
+    ],
+    [
+     "bedroom",
+     13,
+     -35,
+     35,
+     -31,
+     1
+    ],
+    [
+     "bedroom",
+     13,
+     -29,
+     17,
+     -19,
+     5
+    ],
+    [
+     "bedroom",
+     31,
+     -29,
+     35,
+     -19,
+     5
+    ],
+    [
+     "bedroom",
+     13,
+     -35,
+     35,
+     -31,
+     5
+    ],
+    [
+     "bedroom",
+     13,
+     -17,
+     35,
+     -13,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "guild",
+   "stamp": "zahra_guild",
+   "kind": "facility",
+   "box": [
+    -34,
+    -30,
+    -18,
+    -14
+   ],
+   "top": 16,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -18,
+     -22,
+     -17,
+     -22
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "guild",
+     -33,
+     -29,
+     -19,
+     -15,
+     1
+    ],
+    [
+     "study",
+     -33,
+     -29,
+     -27,
+     -15,
+     7
+    ]
+   ],
+   "sale": false,
+   "wall_top": 6
+  },
+  {
+   "id": "shop",
+   "stamp": "zahra_shop",
+   "kind": "facility",
+   "box": [
+    -24,
+    24,
+    -12,
+    34
+   ],
+   "top": 10,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -12,
+     29,
+     -11,
+     29
+    ]
+   ],
+   "spots": {
+    "dalia": [
+     -20,
+     1,
+     26,
+     -90.0
+    ]
+   },
+   "rooms": [
+    [
+     "bedroom",
+     -23,
+     25,
+     -13,
+     33,
+     5
+    ],
+    [
+     "shop",
+     -23,
+     25,
+     -13,
+     33,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "smith",
+   "stamp": "zahra_smith",
+   "kind": "facility",
+   "box": [
+    12,
+    24,
+    24,
+    34
+   ],
+   "top": 11,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     12,
+     29,
+     11,
+     29
+    ]
+   ],
+   "spots": {
+    "basim": [
+     22,
+     1,
+     29,
+     90.0
+    ]
+   },
+   "rooms": [
+    [
+     "smithy",
+     13,
+     25,
+     23,
+     33,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 7
+  },
+  {
+   "id": "house_0",
+   "stamp": "zahra_house_0",
+   "kind": "house",
+   "box": [
+    -16,
+    -46,
+    -5,
+    -37
+   ],
+   "top": 13,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -8,
+     -42,
+     -7,
+     -42
+    ],
+    [
+     -5,
+     -42,
+     -4,
+     -42
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -15,
+     -45,
+     -9,
+     -38,
+     1
+    ],
+    [
+     "bedroom",
+     -15,
+     -45,
+     -9,
+     -38,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "villa"
+  },
+  {
+   "id": "house_1",
+   "stamp": "zahra_house_1",
+   "kind": "house",
+   "box": [
+    -15,
+    -34,
+    -6,
+    -26
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -9,
+     -30,
+     -8,
+     -30
+    ],
+    [
+     -6,
+     -30,
+     -5,
+     -30
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -14,
+     -33,
+     -10,
+     -27,
+     1
+    ],
+    [
+     "study",
+     -14,
+     -33,
+     -10,
+     -27,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "villa"
+  },
+  {
+   "id": "house_2",
+   "stamp": "zahra_house_2",
+   "kind": "house",
+   "box": [
+    -46,
+    -16,
+    -37,
+    -5
+   ],
+   "top": 14,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -42,
+     -8,
+     -42,
+     -7
+    ],
+    [
+     -42,
+     -5,
+     -42,
+     -4
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -45,
+     -15,
+     -38,
+     -9,
+     1
+    ],
+    [
+     "bedroom",
+     -45,
+     -15,
+     -38,
+     -9,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "villa"
+  },
+  {
+   "id": "house_3",
+   "stamp": "zahra_house_3",
+   "kind": "house",
+   "box": [
+    -34,
+    -11,
+    -23,
+    -2
+   ],
+   "top": 10,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -26,
+     -7,
+     -25,
+     -7
+    ],
+    [
+     -23,
+     -7,
+     -22,
+     -7
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -33,
+     -10,
+     -27,
+     -3,
+     1
+    ],
+    [
+     "study",
+     -33,
+     -10,
+     -27,
+     -3,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "villa"
+  },
+  {
+   "id": "house_4",
+   "stamp": "zahra_house_4",
+   "kind": "house",
+   "box": [
+    39,
+    -8,
+    48,
+    3
+   ],
+   "top": 13,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     43,
+     0,
+     43,
+     1
+    ],
+    [
+     43,
+     3,
+     43,
+     4
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     40,
+     -7,
+     47,
+     -1,
+     1
+    ],
+    [
+     "bedroom",
+     40,
+     -7,
+     47,
+     -1,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "villa"
+  },
+  {
+   "id": "house_5",
+   "stamp": "zahra_house_5",
+   "kind": "house",
+   "box": [
+    18,
+    -7,
+    29,
+    2
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     21,
+     -3,
+     20,
+     -3
+    ],
+    [
+     18,
+     -3,
+     17,
+     -3
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     22,
+     -6,
+     28,
+     1,
+     1
+    ],
+    [
+     "study",
+     22,
+     -6,
+     28,
+     1,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "villa"
+  },
+  {
+   "id": "house_6",
+   "stamp": "zahra_house_6",
+   "kind": "house",
+   "box": [
+    -48,
+    -2,
+    -37,
+    7
+   ],
+   "top": 14,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -43,
+     4,
+     -43,
+     5
+    ],
+    [
+     -43,
+     7,
+     -43,
+     8
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -47,
+     -1,
+     -38,
+     3,
+     1
+    ],
+    [
+     "bedroom",
+     -47,
+     -1,
+     -38,
+     3,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "villa"
+  },
+  {
+   "id": "house_7",
+   "stamp": "zahra_house_7",
+   "kind": "house",
+   "box": [
+    -34,
+    1,
+    -23,
+    10
+   ],
+   "top": 10,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -29,
+     7,
+     -29,
+     8
+    ],
+    [
+     -29,
+     10,
+     -29,
+     11
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -33,
+     2,
+     -24,
+     6,
+     1
+    ],
+    [
+     "study",
+     -33,
+     2,
+     -24,
+     6,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "villa"
+  },
+  {
+   "id": "house_8",
+   "stamp": "zahra_house_8",
+   "kind": "house",
+   "box": [
+    12,
+    5,
+    23,
+    14
+   ],
+   "top": 13,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     17,
+     11,
+     17,
+     12
+    ],
+    [
+     17,
+     14,
+     17,
+     15
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     13,
+     6,
+     22,
+     10,
+     1
+    ],
+    [
+     "bedroom",
+     13,
+     6,
+     22,
+     10,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "villa"
+  },
+  {
+   "id": "house_9",
+   "stamp": "zahra_house_9",
+   "kind": "house",
+   "box": [
+    26,
+    5,
+    35,
+    13
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     30,
+     10,
+     30,
+     11
+    ],
+    [
+     30,
+     13,
+     30,
+     14
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     27,
+     6,
+     34,
+     9,
+     1
+    ],
+    [
+     "study",
+     27,
+     6,
+     34,
+     9,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "villa"
+  },
+  {
+   "id": "house_10",
+   "stamp": "zahra_house_10",
+   "kind": "house",
+   "box": [
+    -20,
+    6,
+    -11,
+    14
+   ],
+   "top": 14,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -16,
+     11,
+     -16,
+     12
+    ],
+    [
+     -16,
+     14,
+     -16,
+     15
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -19,
+     7,
+     -12,
+     10,
+     1
+    ],
+    [
+     "bedroom",
+     -19,
+     7,
+     -12,
+     10,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "villa"
+  },
+  {
+   "id": "house_11",
+   "stamp": "zahra_house_11",
+   "kind": "house",
+   "box": [
+    -38,
+    22,
+    -29,
+    30
+   ],
+   "top": 10,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -34,
+     25,
+     -34,
+     24
+    ],
+    [
+     -34,
+     22,
+     -34,
+     21
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -37,
+     26,
+     -30,
+     29,
+     1
+    ],
+    [
+     "study",
+     -37,
+     26,
+     -30,
+     29,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "villa"
+  },
+  {
+   "id": "house_12",
+   "stamp": "zahra_house_12",
+   "kind": "house",
+   "box": [
+    27,
+    22,
+    36,
+    30
+   ],
+   "top": 10,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     31,
+     25,
+     31,
+     24
+    ],
+    [
+     31,
+     22,
+     31,
+     21
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     28,
+     26,
+     35,
+     29,
+     1
+    ],
+    [
+     "bedroom",
+     28,
+     26,
+     35,
+     29,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "villa"
+  },
+  {
+   "id": "house_13",
+   "stamp": "zahra_house_13",
+   "kind": "house",
+   "box": [
+    -18,
+    37,
+    -9,
+    45
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -12,
+     41,
+     -11,
+     41
+    ],
+    [
+     -9,
+     41,
+     -8,
+     41
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -17,
+     38,
+     -13,
+     44,
+     1
+    ],
+    [
+     "study",
+     -17,
+     38,
+     -13,
+     44,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "villa"
+  },
+  {
+   "id": "house_14",
+   "stamp": "zahra_house_14",
+   "kind": "house",
+   "box": [
+    5,
+    37,
+    16,
+    46
+   ],
+   "top": 14,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     8,
+     41,
+     7,
+     41
+    ],
+    [
+     5,
+     41,
+     4,
+     41
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     9,
+     38,
+     15,
+     45,
+     1
+    ],
+    [
+     "bedroom",
+     9,
+     38,
+     15,
+     45,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "style": "villa"
+  }
+ ]
+}

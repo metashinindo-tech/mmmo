@@ -1,0 +1,13 @@
+{
+  "tier": "hidden",
+  "level": 1,
+  "effects": [
+    {
+      "type": "hit",
+      "key": "full_self",
+      "value": 0.1
+    }
+  ],
+  "counter": "kill_boss_full",
+  "need": 3
+}

@@ -1,0 +1,72 @@
+{
+  "talon": {
+    "windup": 28,
+    "active": 4,
+    "recover": 24
+  },
+  "wing": {
+    "windup": 28,
+    "active": 5,
+    "recover": 28
+  },
+  "grab": {
+    "windup": 38,
+    "active": 8,
+    "recover": 38
+  },
+  "glide": {
+    "windup": 38,
+    "active": 14,
+    "recover": 31
+  },
+  "rain": {
+    "windup": 35,
+    "active": 24,
+    "recover": 28
+  },
+  "hoot": {
+    "windup": 31,
+    "active": 6,
+    "recover": 24
+  },
+  "beam": {
+    "windup": 31,
+    "active": 10,
+    "recover": 24
+  },
+  "powder": {
+    "windup": 35,
+    "active": 8,
+    "recover": 28
+  },
+  "claws": {
+    "windup": 17,
+    "active": 12,
+    "recover": 21
+  },
+  "dive": {
+    "windup": 28,
+    "active": 8,
+    "recover": 35
+  },
+  "swap": {
+    "windup": 24,
+    "active": 6,
+    "recover": 17
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 17
+  },
+  "raid_watch": {
+    "windup": 34,
+    "active": 176,
+    "recover": 24
+  },
+  "raid_storm": {
+    "windup": 40,
+    "active": 192,
+    "recover": 30
+  }
+}

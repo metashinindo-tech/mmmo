@@ -1,0 +1,40 @@
+{
+  "style": "狩人",
+  "weights": {
+    "bite": 1.3,
+    "claw": 1.3,
+    "lunge": 1.4,
+    "rush": 1.4,
+    "howl": 0.7
+  },
+  "combos": [
+    {
+      "from": "bite",
+      "to": "claw",
+      "chance": 0.55,
+      "at": 2
+    },
+    {
+      "from": "claw",
+      "to": "lunge",
+      "chance": 0.45,
+      "at": 3
+    },
+    {
+      "from": "tail",
+      "to": "rush",
+      "chance": 0.3,
+      "at": 3
+    }
+  ],
+  "holds": {
+    "lunge": {
+      "chance": 0.3,
+      "min": 6,
+      "max": 10
+    }
+  },
+  "windup": 0.85,
+  "recover": 0.85,
+  "area": 1.0
+}

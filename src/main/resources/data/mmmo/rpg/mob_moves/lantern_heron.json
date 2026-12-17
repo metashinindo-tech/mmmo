@@ -1,0 +1,17 @@
+{
+  "peck": {
+    "windup": 10,
+    "active": 3,
+    "recover": 10
+  },
+  "glare": {
+    "windup": 20,
+    "active": 6,
+    "recover": 18
+  },
+  "flit": {
+    "windup": 6,
+    "active": 8,
+    "recover": 8
+  }
+}

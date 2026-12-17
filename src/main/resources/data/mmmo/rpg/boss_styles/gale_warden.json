@@ -1,0 +1,33 @@
+{
+  "style": "重撃",
+  "weights": {
+    "slam": 1.5,
+    "stomp": 1.5,
+    "charge": 1.2,
+    "gale_shot": 0.8
+  },
+  "combos": [
+    {
+      "from": "slam",
+      "to": "sweep",
+      "chance": 0.5,
+      "at": 2
+    },
+    {
+      "from": "sweep",
+      "to": "stomp",
+      "chance": 0.4,
+      "at": 3
+    }
+  ],
+  "holds": {
+    "stomp": {
+      "chance": 0.4,
+      "min": 8,
+      "max": 14
+    }
+  },
+  "windup": 1.1,
+  "recover": 1.3,
+  "area": 1.1
+}

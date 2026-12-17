@@ -1,0 +1,14 @@
+{
+  "motion": "biped/skill/dual_rise",
+  "effect": "area",
+  "mana": 20,
+  "cooldown": 200,
+  "scale": 3.5,
+  "radius": 3.0,
+  "angle": 110,
+  "forward": 1.0,
+  "lunge": 0.4,
+  "launch": 0.25,
+  "knockback": 0.1,
+  "color": 12114175
+}

@@ -1,0 +1,12 @@
+{
+  "arrow": {
+    "windup": 14,
+    "active": 2,
+    "recover": 12
+  },
+  "trample": {
+    "windup": 18,
+    "active": 12,
+    "recover": 22
+  }
+}

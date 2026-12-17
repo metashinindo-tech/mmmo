@@ -1,0 +1,57 @@
+{
+  "bite": {
+    "windup": 19,
+    "active": 3,
+    "recover": 19
+  },
+  "claw": {
+    "windup": 27,
+    "active": 5,
+    "recover": 27
+  },
+  "lunge": {
+    "windup": 34,
+    "active": 6,
+    "recover": 30
+  },
+  "rush": {
+    "windup": 34,
+    "active": 22,
+    "recover": 49
+  },
+  "tail": {
+    "windup": 19,
+    "active": 4,
+    "recover": 19
+  },
+  "coins": {
+    "windup": 30,
+    "active": 6,
+    "recover": 30
+  },
+  "slam": {
+    "windup": 38,
+    "active": 4,
+    "recover": 42
+  },
+  "guard": {
+    "windup": 11,
+    "active": 50,
+    "recover": 11
+  },
+  "sunburst": {
+    "windup": 68,
+    "active": 8,
+    "recover": 57
+  },
+  "meteor": {
+    "windup": 46,
+    "active": 20,
+    "recover": 46
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 19
+  }
+}

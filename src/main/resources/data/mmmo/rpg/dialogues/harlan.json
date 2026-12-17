@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.harlan.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.harlan.idle.c0",
+          "do": [
+            "shop:town_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.harlan.idle.c1"
+        }
+      ]
+    }
+  }
+}

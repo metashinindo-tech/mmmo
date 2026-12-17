@@ -1,0 +1,23 @@
+{
+  "cap": 4,
+  "entries": [
+    {
+      "mob": "mmmo:sand_swimmer",
+      "weight": 3,
+      "level_min": 25,
+      "level_max": 27,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:mirage_fox",
+      "weight": 2,
+      "level_min": 25,
+      "level_max": 27,
+      "group_min": 1,
+      "group_max": 2
+    }
+  ],
+  "elite": "mmmo:great_salt_scorpion",
+  "elite_level": 27
+}

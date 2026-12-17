@@ -1,0 +1,22 @@
+{
+  "thrust": {
+    "windup": 14,
+    "active": 4,
+    "recover": 14
+  },
+  "sweep": {
+    "windup": 16,
+    "active": 5,
+    "recover": 16
+  },
+  "charge": {
+    "windup": 24,
+    "active": 30,
+    "recover": 20
+  },
+  "rear": {
+    "windup": 20,
+    "active": 6,
+    "recover": 20
+  }
+}

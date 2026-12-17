@@ -1,0 +1,214 @@
+{
+ "version": 1,
+ "ground": "shiosaki_ground",
+ "buildings": [
+  {
+   "id": "house",
+   "stamp": "shiosaki_house",
+   "kind": "facility",
+   "box": [
+    -6,
+    -1,
+    38,
+    20
+   ],
+   "top": 34,
+   "base": -3,
+   "facing": "north",
+   "doors": [
+    [
+     11,
+     4,
+     11,
+     3
+    ]
+   ],
+   "spots": {
+    "umi": [
+     11,
+     3,
+     10,
+     180.0
+    ]
+   },
+   "rooms": [
+    [
+     "storage",
+     7,
+     11,
+     18,
+     14,
+     3
+    ],
+    [
+     "shop",
+     7,
+     5,
+     18,
+     9,
+     3
+    ],
+    [
+     "bedroom",
+     6,
+     4,
+     12,
+     14,
+     8
+    ],
+    [
+     "living",
+     14,
+     4,
+     19,
+     14,
+     8
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "hut_w",
+   "stamp": "shiosaki_hut_w",
+   "kind": "facility",
+   "box": [
+    -35,
+    11,
+    -26,
+    22
+   ],
+   "top": 12,
+   "base": -2,
+   "facing": "north",
+   "doors": [
+    [
+     -31,
+     14,
+     -31,
+     13
+    ]
+   ],
+   "spots": {
+    "kai": [
+     -32,
+     0,
+     17,
+     180.0
+    ]
+   },
+   "rooms": [
+    [
+     "hut",
+     -33,
+     15,
+     -28,
+     20,
+     0
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "hut_s",
+   "stamp": "shiosaki_hut_s",
+   "kind": "house",
+   "box": [
+    -15,
+    17,
+    -6,
+    28
+   ],
+   "top": 12,
+   "base": -2,
+   "facing": "north",
+   "doors": [
+    [
+     -11,
+     20,
+     -11,
+     19
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "hut",
+     -13,
+     21,
+     -8,
+     26,
+     0
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "hut_nw",
+   "stamp": "shiosaki_hut_nw",
+   "kind": "house",
+   "box": [
+    -24,
+    -28,
+    -15,
+    -17
+   ],
+   "top": 14,
+   "base": 0,
+   "facing": "south",
+   "doors": [
+    [
+     -19,
+     -20,
+     -19,
+     -19
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "hut",
+     -22,
+     -26,
+     -17,
+     -21,
+     2
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "hut_n",
+   "stamp": "shiosaki_hut_n",
+   "kind": "house",
+   "box": [
+    4,
+    -38,
+    13,
+    -27
+   ],
+   "top": 14,
+   "base": 0,
+   "facing": "south",
+   "doors": [
+    [
+     9,
+     -30,
+     9,
+     -29
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "hut",
+     6,
+     -36,
+     11,
+     -31,
+     2
+    ]
+   ],
+   "sale": false
+  }
+ ]
+}

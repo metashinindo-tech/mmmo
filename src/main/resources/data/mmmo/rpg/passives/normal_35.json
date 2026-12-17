@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 28,
+  "effects": [
+    {
+      "type": "affix",
+      "key": "life_steal",
+      "value": 0.003
+    }
+  ]
+}

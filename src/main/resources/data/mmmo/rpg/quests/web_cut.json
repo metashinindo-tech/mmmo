@@ -1,0 +1,17 @@
+{
+  "level": 15,
+  "requires": [],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:thorn_spider",
+      "count": 6,
+      "x": -1650,
+      "z": -1930,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.04,
+  "turn_in": "willow",
+  "chapter": -1
+}

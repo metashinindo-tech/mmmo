@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:fishing",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mmmo:fishing_crate",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{region:\"nocte\"}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "claw": {
+    "windup": 12,
+    "active": 5,
+    "recover": 12
+  },
+  "grab": {
+    "windup": 20,
+    "active": 8,
+    "recover": 24
+  }
+}

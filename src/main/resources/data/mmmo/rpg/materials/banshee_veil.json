@@ -1,0 +1,21 @@
+{
+  "item": "mmmo:banshee_veil",
+  "role": "supplement",
+  "affix": "max_mana",
+  "buff": "mana_regen",
+  "affixes": {
+    "max_mana": 0.408,
+    "mana_steal": 0.255,
+    "def": -0.255
+  },
+  "level": 46,
+  "stars": 1,
+  "crafts": [
+    "armor",
+    "accessory"
+  ],
+  "req": {
+    "int": 10
+  },
+  "wear": 0.063
+}

@@ -1,0 +1,19 @@
+{
+  "level": 7,
+  "requires": [
+    "wolf_fangs"
+  ],
+  "objectives": [
+    {
+      "type": "reach",
+      "target": "grania_old_pit",
+      "count": 1,
+      "x": 590,
+      "z": -720,
+      "radius": 10
+    }
+  ],
+  "exp_ratio": 0.03,
+  "turn_in": "magnus",
+  "chapter": -1
+}

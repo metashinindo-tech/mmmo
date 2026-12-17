@@ -1,0 +1,21 @@
+{
+  "cap": 8,
+  "entries": [
+    {
+      "mob": "mmmo:goblin",
+      "weight": 3,
+      "level_min": 5,
+      "level_max": 9,
+      "group_min": 2,
+      "group_max": 3
+    },
+    {
+      "mob": "mmmo:horned_boar",
+      "weight": 1,
+      "level_min": 6,
+      "level_max": 8,
+      "group_min": 1,
+      "group_max": 1
+    }
+  ]
+}

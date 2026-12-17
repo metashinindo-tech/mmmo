@@ -1,0 +1,29 @@
+{
+  "cap": 8,
+  "entries": [
+    {
+      "mob": "mmmo:eye_toad",
+      "weight": 3,
+      "level_min": 43,
+      "level_max": 45,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:coin_loach",
+      "weight": 2,
+      "level_min": 43,
+      "level_max": 45,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:mire_hydra",
+      "weight": 1,
+      "level_min": 45,
+      "level_max": 45,
+      "group_min": 1,
+      "group_max": 1
+    }
+  ]
+}

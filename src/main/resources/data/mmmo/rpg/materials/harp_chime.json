@@ -1,0 +1,14 @@
+{
+  "item": "mmmo:harp_chime",
+  "role": "catalyst",
+  "mult": 1.8,
+  "pos": "under",
+  "affixes": {
+    "mana_regen": 0.3
+  },
+  "level": 46,
+  "stars": 2,
+  "crafts": [
+    "accessory"
+  ]
+}

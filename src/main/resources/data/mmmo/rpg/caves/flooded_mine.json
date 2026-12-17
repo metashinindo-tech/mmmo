@@ -1,0 +1,23 @@
+{
+  "cap": 4,
+  "entries": [
+    {
+      "mob": "mmmo:weed_embracer",
+      "weight": 1,
+      "level_min": 44,
+      "level_max": 46,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:coin_loach",
+      "weight": 1,
+      "level_min": 44,
+      "level_max": 46,
+      "group_min": 1,
+      "group_max": 2
+    }
+  ],
+  "elite": "mmmo:puppet_spider",
+  "elite_level": 46
+}

@@ -1,0 +1,71 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:calm_mirage_foxes"
+      ],
+      "node": "calm_mirage_foxes_wait"
+    },
+    {
+      "when": [
+        "quest_active:calm_caravan_salt"
+      ],
+      "node": "calm_caravan_salt_wait"
+    },
+    {
+      "when": [
+        "quest_can:calm_mirage_foxes"
+      ],
+      "node": "calm_mirage_foxes_brief"
+    },
+    {
+      "when": [
+        "quest_can:calm_caravan_salt"
+      ],
+      "node": "calm_caravan_salt_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "calm_mirage_foxes_wait": {
+      "text": "dialogue.mmmo.rahim.calm_mirage_foxes_wait"
+    },
+    "calm_caravan_salt_wait": {
+      "text": "dialogue.mmmo.rahim.calm_caravan_salt_wait"
+    },
+    "calm_mirage_foxes_brief": {
+      "text": "dialogue.mmmo.rahim.calm_mirage_foxes_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rahim.calm_mirage_foxes_brief.c0",
+          "do": [
+            "accept:calm_mirage_foxes"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.rahim.calm_mirage_foxes_brief.c1"
+        }
+      ]
+    },
+    "calm_caravan_salt_brief": {
+      "text": "dialogue.mmmo.rahim.calm_caravan_salt_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rahim.calm_caravan_salt_brief.c0",
+          "do": [
+            "accept:calm_caravan_salt"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.rahim.calm_caravan_salt_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.rahim.idle"
+    }
+  }
+}

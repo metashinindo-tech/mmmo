@@ -1,0 +1,20 @@
+{
+  "item": "mmmo:ibex_horn",
+  "role": "supplement",
+  "affix": "def",
+  "buff": "reduction",
+  "affixes": {
+    "def": 0.408,
+    "thorns": 0.255,
+    "agi": -0.255
+  },
+  "level": 33,
+  "stars": 1,
+  "crafts": [
+    "armor"
+  ],
+  "req": {
+    "def": 8
+  },
+  "wear": 0.063
+}

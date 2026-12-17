@@ -1,0 +1,40 @@
+{
+  "display_data": {
+    "entity": "tide:ocean_perch",
+    "x": -0.05
+  },
+  "fish": "tide:ocean_perch",
+  "journal_profile": {
+    "description": "journal.description.tide.ocean_perch",
+    "group": "saltwater",
+    "location": "journal.info.location.saltwater"
+  },
+  "size": {
+    "record_high_cm": 67.0,
+    "typical_high_cm": 50.0,
+    "typical_low_cm": 40.0
+  },
+  "speed": 1.1,
+  "strength": 0.4,
+  "parent": "tide:ocean_perch",
+  "show_in_journal": false,
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:glacie_mountains"
+      ]
+    }
+  ],
+  "selection_weight": 30.0
+}

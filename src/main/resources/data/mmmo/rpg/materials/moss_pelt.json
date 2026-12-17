@@ -1,0 +1,16 @@
+{
+  "item": "mmmo:moss_pelt",
+  "role": "supplement",
+  "affix": "agi",
+  "buff": "speed",
+  "affixes": {
+    "agi": 0.51
+  },
+  "level": 11,
+  "stars": 1,
+  "crafts": [
+    "weapon",
+    "armor"
+  ],
+  "wear": 0.06
+}

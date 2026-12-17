@@ -1,0 +1,17 @@
+{
+  "type": "anomaly",
+  "x": -260,
+  "z": 60,
+  "radius": 70,
+  "per_day": 1.0,
+  "duration": 6000,
+  "waves": [
+    [
+      {
+        "mob": "mmmo:plains_wolf",
+        "count": 1,
+        "level": 6
+      }
+    ]
+  ]
+}

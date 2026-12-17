@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.umi.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.umi.idle.c0",
+          "do": [
+            "shop:fishing_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.umi.idle.c1",
+          "do": [
+            "shop:fishing_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.umi.idle.c2",
+          "do": [
+            "shop:fishing_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.umi.idle.c4",
+          "do": [
+            "shop:general__fishing"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.umi.idle.c5"
+        }
+      ]
+    }
+  }
+}

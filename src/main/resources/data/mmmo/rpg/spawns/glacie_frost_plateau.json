@@ -1,0 +1,37 @@
+{
+  "cap": 8,
+  "entries": [
+    {
+      "mob": "mmmo:snow_leopard",
+      "weight": 3,
+      "level_min": 36,
+      "level_max": 37,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:frost_sprite",
+      "weight": 2,
+      "level_min": 36,
+      "level_max": 37,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:ice_ape",
+      "weight": 1,
+      "level_min": 37,
+      "level_max": 37,
+      "group_min": 1,
+      "group_max": 1
+    },
+    {
+      "mob": "mmmo:rime_elemental",
+      "weight": 2,
+      "level_min": 36,
+      "level_max": 37,
+      "group_min": 1,
+      "group_max": 2
+    }
+  ]
+}

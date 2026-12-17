@@ -1,0 +1,34 @@
+{
+  "growth": {
+    "hp": 0.003,
+    "low_hp_reduction": 0.002
+  },
+  "records": {
+    "hurt": 1
+  },
+  "stats": {
+    "def": 1.0,
+    "str": 0.5
+  },
+  "titles": [
+    "tenacity_0",
+    "tenacity_1",
+    "tenacity_2",
+    "tenacity_3",
+    "tenacity_4",
+    "tenacity_5"
+  ],
+  "motifs": [
+    "tenacity_0",
+    "tenacity_1",
+    "tenacity_2",
+    "tenacity_3",
+    "tenacity_4",
+    "tenacity_5"
+  ],
+  "ultimate": "state",
+  "hidden": [
+    "kill_low:20",
+    "hurt:800"
+  ]
+}

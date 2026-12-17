@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 47,
+  "effects": [
+    {
+      "type": "special",
+      "key": "cooldown",
+      "value": 0.3
+    }
+  ]
+}

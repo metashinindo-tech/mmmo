@@ -1,0 +1,33 @@
+{
+  "style": "突進",
+  "weights": {
+    "charge": 1.7,
+    "rear": 1.4,
+    "gore": 1.2,
+    "bristle": 0.7
+  },
+  "combos": [
+    {
+      "from": "gore",
+      "to": "trunk",
+      "chance": 0.5,
+      "at": 2
+    },
+    {
+      "from": "trunk",
+      "to": "rear",
+      "chance": 0.35,
+      "at": 3
+    }
+  ],
+  "holds": {
+    "rear": {
+      "chance": 0.4,
+      "min": 8,
+      "max": 16
+    }
+  },
+  "windup": 0.9,
+  "recover": 1.15,
+  "area": 1.0
+}

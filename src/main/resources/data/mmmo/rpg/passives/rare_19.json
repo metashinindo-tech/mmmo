@@ -1,0 +1,17 @@
+{
+  "tier": "rare",
+  "level": 39,
+  "effects": [
+    {
+      "type": "affix",
+      "key": "mana_steal",
+      "value": 0.01
+    },
+    {
+      "type": "stat",
+      "key": "mana_regen",
+      "value": 0.1
+    }
+  ],
+  "quest": "cols_keepers"
+}

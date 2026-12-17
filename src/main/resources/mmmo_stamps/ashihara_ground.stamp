@@ -1,0 +1,6 @@
+11 3 25 -14 1 -12
+3
+minecraft:cobblestone_wall[east=none,north=none,south=none,up=true,waterlogged=false,west=none]
+minecraft:stripped_oak_log[axis=y]
+minecraft:lantern[hanging=false,waterlogged=false]
+0x10 1 0x55 1 0x131 1 0x75 1 0x10 2 0x55 2 0x131 2 0x75 2 0x10 3 0x55 3 0x131 3 0x75 3

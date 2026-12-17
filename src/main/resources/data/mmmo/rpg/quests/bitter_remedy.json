@@ -1,0 +1,19 @@
+{
+  "level": 43,
+  "requires": [
+    "ferry_lanterns"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:toad_eye",
+      "count": 4,
+      "x": 1150,
+      "z": -1250,
+      "radius": 60
+    }
+  ],
+  "exp_ratio": 0.231,
+  "turn_in": "yomogi",
+  "chapter": 4
+}

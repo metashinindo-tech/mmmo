@@ -1,0 +1,29 @@
+{
+  "cap": 8,
+  "entries": [
+    {
+      "mob": "mmmo:frost_wolf",
+      "weight": 3,
+      "level_min": 30,
+      "level_max": 32,
+      "group_min": 2,
+      "group_max": 3
+    },
+    {
+      "mob": "mmmo:frost_sprite",
+      "weight": 2,
+      "level_min": 30,
+      "level_max": 32,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:blizzard_harpy",
+      "weight": 2,
+      "level_min": 30,
+      "level_max": 32,
+      "group_min": 1,
+      "group_max": 2
+    }
+  ]
+}

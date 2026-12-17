@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 31,
+  "effects": [
+    {
+      "type": "guard",
+      "key": "taunting",
+      "value": 0.2
+    }
+  ]
+}

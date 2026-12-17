@@ -1,0 +1,23 @@
+{
+  "level": 30,
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:salt_scorpion",
+      "count": 10,
+      "x": -1825,
+      "z": -3700,
+      "radius": 55
+    },
+    {
+      "type": "deliver",
+      "target": "mmmo:salt_crystal",
+      "count": 5,
+      "x": -1825,
+      "z": -3700,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.05,
+  "turn_in": "rina"
+}

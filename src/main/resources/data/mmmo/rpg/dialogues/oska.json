@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.oska.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.oska.idle.c0",
+          "do": [
+            "shop:elda_general__silvara"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.oska.idle.c1"
+        }
+      ]
+    }
+  }
+}

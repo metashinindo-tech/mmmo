@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 44,
+  "effects": [
+    {
+      "type": "special",
+      "key": "empty_regen",
+      "value": 5
+    }
+  ]
+}

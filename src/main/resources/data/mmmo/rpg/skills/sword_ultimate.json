@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/sword_ultimate",
+  "effect": "area",
+  "ultimate": true,
+  "scale": 6.0,
+  "radius": 5.0,
+  "angle": 360,
+  "forward": 1.5,
+  "launch": 0.3,
+  "knockback": 1.2,
+  "color": 16765514
+}

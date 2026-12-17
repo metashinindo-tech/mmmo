@@ -1,0 +1,19 @@
+{
+  "base": "knight",
+  "advance_level": 30,
+  "trial": "trial_dual_blade",
+  "skills": [
+    "dual_cross",
+    "dual_flurry",
+    "dual_parry"
+  ],
+  "ultimate": "dual_ultimate",
+  "stats": {
+    "attack": 0.04,
+    "crit_chance": 0.04,
+    "speed": 0.04,
+    "hp": -0.3,
+    "mana": -0.2
+  },
+  "trait": "dual_blade"
+}

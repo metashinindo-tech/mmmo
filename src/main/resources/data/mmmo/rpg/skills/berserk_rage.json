@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/berserk_rage",
+  "effect": "job",
+  "spell": "berserk_rage",
+  "ultimate": true,
+  "scale": 3.0,
+  "radius": 4.0,
+  "angle": 360,
+  "knockback": 1.0,
+  "color": 15220778,
+  "duration": 120
+}

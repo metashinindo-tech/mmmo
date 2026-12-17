@@ -1,0 +1,49 @@
+13 9 9 -28 0 16
+38
+minecraft:cut_sandstone
+minecraft:spruce_planks
+minecraft:orange_terracotta
+minecraft:smooth_sandstone
+minecraft:sandstone
+minecraft:ladder[facing=south,waterlogged=false]
+minecraft:air
+minecraft:barrel[facing=up,open=false]
+handcrafted:jungle_shelf[facing=south,shape=single,type=1]
+handcrafted:jungle_counter[counter=jungle_planks,facing=south,type=1]
+handcrafted:jungle_counter[counter=jungle_planks,facing=south,type=2]
+handcrafted:jungle_counter[counter=jungle_planks,facing=south,type=3]
+minecraft:decorated_pot[cracked=false,facing=south,waterlogged=false]
+minecraft:spruce_door[facing=south,half=lower,hinge=left,open=false,powered=false]
+minecraft:brown_stained_glass
+handcrafted:wood_crockery_combo[facing=north,waterlogged=false]
+minecraft:candle[candles=2,lit=true,waterlogged=false]
+handcrafted:berry_jam_jar[facing=north,jars=2]
+minecraft:spruce_door[facing=south,half=upper,hinge=left,open=false,powered=false]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:spruce_slab[type=bottom,waterlogged=false]
+minecraft:chain[axis=y,waterlogged=false]
+handcrafted:spruce_cupboard[facing=south,type=1]
+handcrafted:spruce_drawer[facing=south,shape=single,type=1]
+handcrafted:spruce_desk[color=none,facing=south,waterlogged=false]
+minecraft:white_carpet
+handcrafted:spruce_chair[color=none,facing=north,waterlogged=false]
+handcrafted:spruce_fancy_bed[color=yellow,facing=south,occupied=false,part=foot,shape=single]
+handcrafted:spruce_fancy_bed[color=yellow,facing=south,occupied=false,part=head,shape=single]
+handcrafted:spruce_nightstand[color=none,facing=north,waterlogged=false]
+minecraft:dark_oak_fence[east=false,north=true,south=true,waterlogged=false,west=false]
+minecraft:dark_oak_fence[east=false,north=true,south=false,waterlogged=false,west=false]
+handcrafted:stackable_book[books=2,facing=south,seed=23]
+minecraft:yellow_candle[candles=1,lit=true,waterlogged=false]
+minecraft:blue_glazed_terracotta[facing=north]
+minecraft:light_blue_glazed_terracotta[facing=north]
+minecraft:stripped_spruce_log[axis=z]
+minecraft:packed_mud
+1x14 2x11 1x2 2x11 1x2 2x11 1x2 2x11 1x2 2x11 1x14 0x26 3 4x2 5 4x3 5 3 5x2 4x2 3 6 7 8 9 8 9 8 9 8 9 8 4x2 7x11 4x2 10 11 12 10 11
+12 10 11 12 10 7 4x2 7x11 3 4 13 7x9 13 4 5 4 5 3 4 3 14 5 4 5x2 4 5 0x26 4x3 5x3 4x2 5x2 4 5 4 5 6 7x10 15 4 7x11
+4 5 16 7 17 7 16 7 17 7 18 7x2 4 3 7x11 15 5 7x11 3x2 15 4x2 15 5 19 15 4x2 15 3 4 0x26 5 4 5 4 3 4x2 5 4 5x4 4
+6 7x10 4 3 7x11 4 5 7 20 7x3 20 7x3 20 7 4x2 7x11 4x2 7x11 4x2 3 4x2 5x2 1 5x2 4x2 5 4 0x6 21 0x15 8 0x3 4x5 3 5 3 5x2 4x2 5 4
+6 2x10 4x2 2x11 5x2 2x11 4x2 2x11 4x2 2x11 3 4 5 4x2 5x2 4 5x2 4x4 0x22 22 0x3 3x2 5 4x2 5x2 4 3 5 4x2 5x2 6 7 23 24 7 25 7x5 4x2 7 26x4
+27 26x4 7 5 4 7 26x9 7 4 5 28 26x2 28 26x6 7 4x2 29 30 7 29 30 7x6 5x2 4x2 3 4 3 5 4x4 5x2 0x9 31 0x12 32 0x3 5 15 4 5 15
+3 4 15 4x2 15 4x3 6 7x4 33 7x5 15 4 7x11 4x2 7x11 4x2 7x11 15 4 7 34 7x2 34 7x6 4x2 15 5x2 15 4 5 15 4x2 15 4x2 0x26 3 4x2 5x2 3 4
+5 3 4x5 6 7x10 4x2 7x11 4x2 7 20 7x3 20 7x3 20 7 5 3 7x11 3 4 7x11 4 5 4 35 3 36 5 35 4 36 4 35 4x2 0 37 0x9 37 0x14 1x13
+5 6 38x10 1 4 38x11 1 4 38x11 1 4 38x11 1 5 38x11 1x14 0x26

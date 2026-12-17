@@ -1,0 +1,378 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "town_houses": {
+      "text": "dialogue.mmmo.clara.town_houses",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.clara.town_houses.c0",
+          "do": [
+            "house:quote"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.town_houses.c1",
+          "do": [
+            "house:buy:manor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.town_houses.c2",
+          "do": [
+            "house:buy:merchant"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.town_houses.c3",
+          "do": [
+            "house:buy:villa"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.town_houses.c4",
+          "do": [
+            "house:buy:brick"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.town_houses.c5",
+          "do": [
+            "house:buy:rectory"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.town_houses.c6"
+        }
+      ]
+    },
+    "cities": {
+      "text": "dialogue.mmmo.clara.cities",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.clara.cities.c0",
+          "next": "city_milfen"
+        },
+        {
+          "text": "dialogue.mmmo.clara.cities.c1",
+          "next": "city_silvara"
+        },
+        {
+          "text": "dialogue.mmmo.clara.cities.c2",
+          "next": "city_calmard"
+        },
+        {
+          "text": "dialogue.mmmo.clara.cities.c3",
+          "next": "city_glacion"
+        },
+        {
+          "text": "dialogue.mmmo.clara.cities.c4",
+          "next": "city_frosvale"
+        },
+        {
+          "text": "dialogue.mmmo.clara.cities.c5",
+          "next": "city_noctia"
+        },
+        {
+          "text": "dialogue.mmmo.clara.cities.c6"
+        }
+      ]
+    },
+    "city_milfen": {
+      "text": "dialogue.mmmo.clara.city_milfen",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.clara.city_milfen.c0",
+          "do": [
+            "house:quote:milfen"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_milfen.c1",
+          "do": [
+            "house:buy:milfen_1"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_milfen.c2",
+          "do": [
+            "house:buy:milfen_2"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_milfen.c3",
+          "do": [
+            "house:buy:milfen_3"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_milfen.c4",
+          "next": "cities"
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_milfen.c5"
+        }
+      ]
+    },
+    "city_silvara": {
+      "text": "dialogue.mmmo.clara.city_silvara",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.clara.city_silvara.c0",
+          "do": [
+            "house:quote:silvara"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_silvara.c1",
+          "do": [
+            "house:buy:silvara_1"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_silvara.c2",
+          "do": [
+            "house:buy:silvara_2"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_silvara.c3",
+          "do": [
+            "house:buy:silvara_3"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_silvara.c4",
+          "next": "cities"
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_silvara.c5"
+        }
+      ]
+    },
+    "city_calmard": {
+      "text": "dialogue.mmmo.clara.city_calmard",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.clara.city_calmard.c0",
+          "do": [
+            "house:quote:calmard"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_calmard.c1",
+          "do": [
+            "house:buy:calmard_1"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_calmard.c2",
+          "do": [
+            "house:buy:calmard_2"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_calmard.c3",
+          "do": [
+            "house:buy:calmard_3"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_calmard.c4",
+          "next": "cities"
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_calmard.c5"
+        }
+      ]
+    },
+    "city_glacion": {
+      "text": "dialogue.mmmo.clara.city_glacion",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.clara.city_glacion.c0",
+          "do": [
+            "house:quote:glacion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_glacion.c1",
+          "do": [
+            "house:buy:glacion_1"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_glacion.c2",
+          "do": [
+            "house:buy:glacion_2"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_glacion.c3",
+          "do": [
+            "house:buy:glacion_3"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_glacion.c4",
+          "next": "cities"
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_glacion.c5"
+        }
+      ]
+    },
+    "city_frosvale": {
+      "text": "dialogue.mmmo.clara.city_frosvale",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.clara.city_frosvale.c0",
+          "do": [
+            "house:quote:frosvale"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_frosvale.c1",
+          "do": [
+            "house:buy:frosvale_1"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_frosvale.c2",
+          "do": [
+            "house:buy:frosvale_2"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_frosvale.c3",
+          "do": [
+            "house:buy:frosvale_3"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_frosvale.c4",
+          "next": "cities"
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_frosvale.c5"
+        }
+      ]
+    },
+    "city_noctia": {
+      "text": "dialogue.mmmo.clara.city_noctia",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.clara.city_noctia.c0",
+          "do": [
+            "house:quote:noctia"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_noctia.c1",
+          "do": [
+            "house:buy:noctia_1"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_noctia.c2",
+          "do": [
+            "house:buy:noctia_2"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_noctia.c3",
+          "do": [
+            "house:buy:noctia_3"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_noctia.c4",
+          "next": "cities"
+        },
+        {
+          "text": "dialogue.mmmo.clara.city_noctia.c5"
+        }
+      ]
+    },
+    "decor": {
+      "text": "dialogue.mmmo.clara.decor",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.clara.decor.c0",
+          "do": [
+            "shop:house_wood_oak"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.decor.c1",
+          "do": [
+            "shop:house_wood_spruce"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.decor.c2",
+          "do": [
+            "shop:house_wood_dark_oak"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.decor.c3",
+          "do": [
+            "shop:house_wood_cherry"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.decor.c4",
+          "do": [
+            "shop:house_goods"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.decor.c5",
+          "do": [
+            "shop:house_build"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.decor.c6"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.clara.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.clara.idle.c0",
+          "next": "town_houses"
+        },
+        {
+          "text": "dialogue.mmmo.clara.idle.c1",
+          "next": "cities"
+        },
+        {
+          "text": "dialogue.mmmo.clara.idle.c2",
+          "next": "decor"
+        },
+        {
+          "text": "dialogue.mmmo.clara.idle.c3",
+          "do": [
+            "house:key"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.idle.c4",
+          "do": [
+            "house:sell"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.clara.idle.c5"
+        }
+      ]
+    }
+  }
+}

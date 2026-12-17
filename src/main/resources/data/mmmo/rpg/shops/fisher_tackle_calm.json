@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "item": "handson_fishing:iron_reel",
+      "level": 25
+    },
+    {
+      "item": "tide:iron_line",
+      "level": 25
+    },
+    {
+      "item": "handson_fishing:glow_line",
+      "level": 25
+    },
+    {
+      "item": "tide:iron_bobber",
+      "level": 25
+    },
+    {
+      "item": "handson_fishing:glow_float",
+      "level": 25
+    },
+    {
+      "item": "handson_fishing:iron_spoon",
+      "level": 25
+    },
+    {
+      "item": "tide:magnetic_bait",
+      "level": 25
+    },
+    {
+      "item": "mmmo:gold_dust_float",
+      "level": 25
+    },
+    {
+      "item": "mmmo:lord_bait_calm",
+      "level": 25
+    }
+  ]
+}

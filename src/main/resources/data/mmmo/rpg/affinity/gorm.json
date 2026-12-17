@@ -1,0 +1,32 @@
+{
+  "loved": [
+    "mmmo:iron_ore"
+  ],
+  "liked": [
+    "mmmo:sylvan_ore",
+    "mmmo:oak_timber",
+    "mmmo:elder_timber"
+  ],
+  "disliked": [
+    "mmmo:herb_tea",
+    "mmmo:mushroom_cookie"
+  ],
+  "returns": [
+    {
+      "item": "mmmo:enhance_stone",
+      "count": 1
+    },
+    {
+      "item": "mmmo:enhance_stone",
+      "count": 2
+    },
+    {
+      "item": "mmmo:enhance_stone",
+      "count": 3
+    },
+    {
+      "item": "mmmo:card_pack",
+      "count": 1
+    }
+  ]
+}

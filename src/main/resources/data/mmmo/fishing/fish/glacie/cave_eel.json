@@ -1,0 +1,40 @@
+{
+  "display_data": {
+    "entity": "tide:cave_eel",
+    "shape": "2x1",
+    "x": -0.05
+  },
+  "fish": "tide:cave_eel",
+  "journal_profile": {
+    "description": "journal.description.tide.cave_eel",
+    "group": "underground",
+    "location": "journal.info.location.underground"
+  },
+  "size": {
+    "record_high_cm": 150.0,
+    "typical_high_cm": 115.0,
+    "typical_low_cm": 90.0
+  },
+  "strength": 0.65,
+  "parent": "tide:cave_eel",
+  "show_in_journal": false,
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "mmmo:world"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "water"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "mmmo:glacie_mountains"
+      ]
+    }
+  ],
+  "selection_weight": 30.0
+}

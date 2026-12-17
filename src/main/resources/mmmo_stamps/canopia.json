@@ -1,0 +1,273 @@
+{
+ "version": 1,
+ "ground": "canopia_ground",
+ "buildings": [
+  {
+   "id": "shop",
+   "stamp": "canopia_shop",
+   "kind": "facility",
+   "box": [
+    -5,
+    -21,
+    5,
+    -9
+   ],
+   "top": 10,
+   "base": 0,
+   "facing": "south",
+   "doors": [
+    [
+     0,
+     -12,
+     0,
+     -11
+    ]
+   ],
+   "spots": {
+    "timo": [
+     2,
+     1,
+     -17,
+     0.0
+    ]
+   },
+   "rooms": [
+    [
+     "shop",
+     -3,
+     -19,
+     3,
+     -13,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "house_0",
+   "stamp": "canopia_house_0",
+   "kind": "house",
+   "box": [
+    9,
+    -12,
+    18,
+    -4
+   ],
+   "top": 9,
+   "base": 0,
+   "facing": "west",
+   "doors": [
+    [
+     11,
+     -8,
+     10,
+     -8
+    ]
+   ],
+   "spots": {
+    "willow": [
+     13,
+     1,
+     -7,
+     90.0
+    ]
+   },
+   "rooms": [
+    [
+     "kitchen",
+     12,
+     -10,
+     16,
+     -6,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "inn",
+   "stamp": "canopia_inn",
+   "kind": "facility",
+   "box": [
+    7,
+    3,
+    19,
+    13
+   ],
+   "top": 14,
+   "base": 0,
+   "facing": "west",
+   "doors": [
+    [
+     10,
+     8,
+     9,
+     8
+    ]
+   ],
+   "spots": {
+    "hazel": [
+     15,
+     1,
+     10,
+     90.0
+    ]
+   },
+   "rooms": [
+    [
+     "bedroom",
+     11,
+     5,
+     17,
+     11,
+     5
+    ],
+    [
+     "tavern",
+     11,
+     5,
+     17,
+     11,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "house_1",
+   "stamp": "canopia_house_1",
+   "kind": "house",
+   "box": [
+    -18,
+    4,
+    -9,
+    12
+   ],
+   "top": 9,
+   "base": 0,
+   "facing": "east",
+   "doors": [
+    [
+     -11,
+     8,
+     -10,
+     8
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -16,
+     6,
+     -12,
+     10,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "house_2",
+   "stamp": "canopia_house_2",
+   "kind": "house",
+   "box": [
+    -18,
+    -12,
+    -9,
+    -4
+   ],
+   "top": 9,
+   "base": 0,
+   "facing": "east",
+   "doors": [
+    [
+     -11,
+     -8,
+     -10,
+     -8
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -16,
+     -10,
+     -12,
+     -6,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "house_3",
+   "stamp": "canopia_house_3",
+   "kind": "house",
+   "box": [
+    25,
+    13,
+    34,
+    21
+   ],
+   "top": 9,
+   "base": 0,
+   "facing": "west",
+   "doors": [
+    [
+     27,
+     17,
+     26,
+     17
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     28,
+     15,
+     32,
+     19,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "house_4",
+   "stamp": "canopia_house_4",
+   "kind": "house",
+   "box": [
+    -34,
+    14,
+    -25,
+    22
+   ],
+   "top": 9,
+   "base": 0,
+   "facing": "east",
+   "doors": [
+    [
+     -27,
+     18,
+     -26,
+     18
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -32,
+     16,
+     -28,
+     20,
+     1
+    ]
+   ],
+   "sale": false
+  }
+ ]
+}

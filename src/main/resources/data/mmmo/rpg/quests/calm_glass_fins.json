@@ -1,0 +1,19 @@
+{
+  "level": 23,
+  "requires": [
+    "calm_hufra_pans"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:glass_fin",
+      "count": 4,
+      "x": -850,
+      "z": -3325,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.035,
+  "turn_in": "moussa",
+  "chapter": -1
+}

@@ -1,0 +1,47 @@
+{
+  "wing": {
+    "windup": 29,
+    "active": 5,
+    "recover": 29
+  },
+  "swoop": {
+    "windup": 40,
+    "active": 10,
+    "recover": 40
+  },
+  "pages": {
+    "windup": 36,
+    "active": 6,
+    "recover": 29
+  },
+  "firerain": {
+    "windup": 40,
+    "active": 24,
+    "recover": 29
+  },
+  "tornado": {
+    "windup": 36,
+    "active": 40,
+    "recover": 33
+  },
+  "script": {
+    "windup": 44,
+    "active": 30,
+    "recover": 29
+  },
+  "nova": {
+    "windup": 80,
+    "active": 6,
+    "recover": 65
+  },
+  "flap": {
+    "windup": 29,
+    "active": 4,
+    "recover": 25
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 18
+  }
+}

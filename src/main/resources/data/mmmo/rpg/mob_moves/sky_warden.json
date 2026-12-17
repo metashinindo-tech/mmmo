@@ -1,0 +1,57 @@
+{
+  "claw": {
+    "windup": 15,
+    "active": 4,
+    "recover": 17
+  },
+  "tail": {
+    "windup": 20,
+    "active": 4,
+    "recover": 22
+  },
+  "gust": {
+    "windup": 22,
+    "active": 6,
+    "recover": 24
+  },
+  "breath": {
+    "windup": 27,
+    "active": 20,
+    "recover": 24
+  },
+  "shards": {
+    "windup": 24,
+    "active": 30,
+    "recover": 22
+  },
+  "tornado": {
+    "windup": 27,
+    "active": 6,
+    "recover": 27
+  },
+  "dive": {
+    "windup": 32,
+    "active": 16,
+    "recover": 49
+  },
+  "stomp": {
+    "windup": 22,
+    "active": 4,
+    "recover": 24
+  },
+  "lift": {
+    "windup": 29,
+    "active": 12,
+    "recover": 29
+  },
+  "skyfall": {
+    "windup": 29,
+    "active": 30,
+    "recover": 24
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 12
+  }
+}

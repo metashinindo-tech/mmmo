@@ -1,0 +1,19 @@
+{
+  "level": 44,
+  "requires": [
+    "ferry_lanterns"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:eye_toad",
+      "count": 4,
+      "x": 1150,
+      "z": -1250,
+      "radius": 60
+    }
+  ],
+  "exp_ratio": 0.024,
+  "turn_in": "ashio",
+  "chapter": -1
+}

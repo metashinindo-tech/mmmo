@@ -1,0 +1,2128 @@
+{
+  "motions": [
+    {
+      "name": "biped/combat/sword_charge",
+      "kind": "action",
+      "grade": "heavy",
+      "transition": 0.15,
+      "total": 1.0
+    },
+    {
+      "name": "biped/combat/dagger_charge",
+      "kind": "action",
+      "grade": "heavy",
+      "transition": 0.15,
+      "total": 1.0
+    },
+    {
+      "name": "biped/combat/spear_charge",
+      "kind": "action",
+      "grade": "heavy",
+      "transition": 0.15,
+      "total": 1.0
+    },
+    {
+      "name": "biped/combat/staff_meditate",
+      "kind": "action",
+      "grade": "heavy",
+      "transition": 0.25,
+      "total": 2.0
+    },
+    {
+      "name": "biped/combat/staff_meditate_end",
+      "kind": "action",
+      "grade": "heavy",
+      "transition": 0.05,
+      "total": 0.7
+    },
+    {
+      "name": "biped/living/downed",
+      "kind": "action",
+      "grade": "heavy",
+      "transition": 0.3,
+      "total": 32.0
+    },
+    {
+      "name": "biped/living/downed_end",
+      "kind": "action",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 0.8
+    },
+    {
+      "name": "biped/skill/revive",
+      "kind": "skill",
+      "grade": "light",
+      "transition": 0.15,
+      "total": 3.8,
+      "antic": 0.4,
+      "pre_delay": 3.0,
+      "contact": 3.1,
+      "recovery": 3.4
+    },
+    {
+      "name": "biped/combat/bow_shot1",
+      "kind": "shot",
+      "grade": "light",
+      "transition": 0.05,
+      "total": 0.45,
+      "antic": 0.05,
+      "pre_delay": 0.25,
+      "contact": 0.3,
+      "recovery": 0.4,
+      "draw": [
+        [
+          0.0,
+          0.1
+        ],
+        [
+          0.05,
+          0.1474
+        ],
+        [
+          0.1,
+          0.6211
+        ],
+        [
+          0.15,
+          0.9526
+        ],
+        [
+          0.2,
+          1.0
+        ],
+        [
+          0.25,
+          0.05
+        ],
+        [
+          0.3,
+          0.0
+        ],
+        [
+          0.4,
+          0.1
+        ]
+      ]
+    },
+    {
+      "name": "biped/combat/bow_shot2",
+      "kind": "shot",
+      "grade": "light",
+      "transition": 0.05,
+      "total": 0.45,
+      "antic": 0.05,
+      "pre_delay": 0.25,
+      "contact": 0.3,
+      "recovery": 0.4,
+      "draw": [
+        [
+          0.0,
+          0.1
+        ],
+        [
+          0.05,
+          0.2895
+        ],
+        [
+          0.1,
+          0.8105
+        ],
+        [
+          0.15,
+          1.0
+        ],
+        [
+          0.25,
+          0.05
+        ],
+        [
+          0.3,
+          0.0
+        ],
+        [
+          0.4,
+          0.1
+        ]
+      ]
+    },
+    {
+      "name": "biped/combat/bow_shot3",
+      "kind": "shot",
+      "grade": "light",
+      "transition": 0.05,
+      "total": 0.6,
+      "antic": 0.05,
+      "pre_delay": 0.35,
+      "contact": 0.4,
+      "recovery": 0.55,
+      "draw": [
+        [
+          0.0,
+          0.1
+        ],
+        [
+          0.05,
+          0.1
+        ],
+        [
+          0.1,
+          0.5263
+        ],
+        [
+          0.15,
+          0.8579
+        ],
+        [
+          0.2,
+          1.0
+        ],
+        [
+          0.35,
+          0.05
+        ],
+        [
+          0.4,
+          0.0
+        ],
+        [
+          0.55,
+          0.1
+        ]
+      ]
+    },
+    {
+      "name": "biped/combat/bow_dash",
+      "kind": "shot",
+      "grade": "light",
+      "transition": 0.05,
+      "total": 0.45,
+      "antic": 0.05,
+      "pre_delay": 0.25,
+      "contact": 0.3,
+      "recovery": 0.4,
+      "draw": [
+        [
+          0.0,
+          0.1
+        ],
+        [
+          0.05,
+          0.2421
+        ],
+        [
+          0.1,
+          0.7158
+        ],
+        [
+          0.15,
+          1.0
+        ],
+        [
+          0.25,
+          0.05
+        ],
+        [
+          0.3,
+          0.0
+        ],
+        [
+          0.4,
+          0.1
+        ]
+      ]
+    },
+    {
+      "name": "biped/combat/bow_air",
+      "kind": "shot",
+      "grade": "light",
+      "transition": 0.05,
+      "total": 0.45,
+      "antic": 0.05,
+      "pre_delay": 0.25,
+      "contact": 0.3,
+      "recovery": 0.4,
+      "draw": [
+        [
+          0.0,
+          0.1
+        ],
+        [
+          0.05,
+          0.1947
+        ],
+        [
+          0.1,
+          0.6684
+        ],
+        [
+          0.15,
+          1.0
+        ],
+        [
+          0.25,
+          0.05
+        ],
+        [
+          0.3,
+          0.0
+        ],
+        [
+          0.4,
+          0.1
+        ]
+      ]
+    },
+    {
+      "name": "biped/combat/bow_draw",
+      "kind": "action",
+      "grade": "light",
+      "transition": 0.05,
+      "total": 1.2,
+      "draw": [
+        [
+          0.0,
+          0.1
+        ],
+        [
+          0.05,
+          0.1
+        ],
+        [
+          0.45,
+          0.3368
+        ],
+        [
+          0.85,
+          0.7632
+        ],
+        [
+          1.2,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "biped/combat/bow_draw_hold",
+      "kind": "action",
+      "grade": "light",
+      "transition": 0.05,
+      "total": 0.6,
+      "draw": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.6,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "biped/combat/bow_loose",
+      "kind": "shot",
+      "grade": "heavy",
+      "transition": 0.05,
+      "total": 0.35,
+      "antic": 0.0,
+      "pre_delay": 0.05,
+      "contact": 0.1,
+      "recovery": 0.15,
+      "draw": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.05,
+          0.05
+        ],
+        [
+          0.1,
+          0.0
+        ],
+        [
+          0.25,
+          0.1
+        ]
+      ]
+    },
+    {
+      "name": "biped/skill/triple_shot",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 0.55,
+      "antic": 0.05,
+      "pre_delay": 0.3,
+      "contact": 0.35,
+      "recovery": 0.55,
+      "draw": [
+        [
+          0.0,
+          0.1
+        ],
+        [
+          0.05,
+          0.1
+        ],
+        [
+          0.1,
+          0.3368
+        ],
+        [
+          0.15,
+          0.7632
+        ],
+        [
+          0.2,
+          1.0
+        ],
+        [
+          0.3,
+          0.05
+        ],
+        [
+          0.35,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "biped/skill/arrow_rain",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 0.7,
+      "antic": 0.1,
+      "pre_delay": 0.4,
+      "contact": 0.45,
+      "recovery": 0.7,
+      "draw": [
+        [
+          0.0,
+          0.1
+        ],
+        [
+          0.1,
+          0.1
+        ],
+        [
+          0.2,
+          0.4316
+        ],
+        [
+          0.3,
+          1.0
+        ],
+        [
+          0.4,
+          0.05
+        ],
+        [
+          0.45,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "biped/skill/archer_ultimate",
+      "kind": "skill",
+      "grade": "ultimate",
+      "transition": 0.15,
+      "total": 0.95,
+      "antic": 0.1,
+      "pre_delay": 0.6,
+      "contact": 0.65,
+      "recovery": 0.95,
+      "draw": [
+        [
+          0.0,
+          0.1
+        ],
+        [
+          0.1,
+          0.1
+        ],
+        [
+          0.2,
+          0.2895
+        ],
+        [
+          0.3,
+          0.7632
+        ],
+        [
+          0.4,
+          1.0
+        ],
+        [
+          0.6,
+          0.05
+        ],
+        [
+          0.65,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "biped/skill/bow_fan",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 0.6,
+      "antic": 0.05,
+      "pre_delay": 0.25,
+      "contact": 0.3,
+      "recovery": 0.45,
+      "draw": [
+        [
+          0.0,
+          0.1
+        ],
+        [
+          0.05,
+          0.1
+        ],
+        [
+          0.1,
+          0.5263
+        ],
+        [
+          0.2,
+          1.0
+        ],
+        [
+          0.25,
+          0.05
+        ],
+        [
+          0.3,
+          0.0
+        ],
+        [
+          0.5,
+          0.1
+        ]
+      ]
+    },
+    {
+      "name": "biped/skill/bow_step",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 0.95,
+      "antic": 0.05,
+      "pre_delay": 0.55,
+      "contact": 0.6,
+      "recovery": 0.75,
+      "draw": [
+        [
+          0.0,
+          0.1
+        ],
+        [
+          0.05,
+          0.1
+        ],
+        [
+          0.15,
+          0.2895
+        ],
+        [
+          0.3,
+          0.8816
+        ],
+        [
+          0.45,
+          1.0
+        ],
+        [
+          0.55,
+          0.05
+        ],
+        [
+          0.6,
+          0.0
+        ],
+        [
+          0.8,
+          0.1
+        ]
+      ]
+    },
+    {
+      "name": "biped/skill/bow_flip",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 0.95,
+      "antic": 0.05,
+      "pre_delay": 0.55,
+      "contact": 0.6,
+      "recovery": 0.75,
+      "draw": [
+        [
+          0.0,
+          0.1
+        ],
+        [
+          0.15,
+          0.1
+        ],
+        [
+          0.35,
+          0.2895
+        ],
+        [
+          0.45,
+          1.0
+        ],
+        [
+          0.55,
+          0.05
+        ],
+        [
+          0.6,
+          0.0
+        ],
+        [
+          0.8,
+          0.1
+        ]
+      ]
+    },
+    {
+      "name": "biped/skill/bow_power",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.15,
+      "total": 1.4,
+      "antic": 0.1,
+      "pre_delay": 0.9,
+      "contact": 0.95,
+      "recovery": 1.15,
+      "draw": [
+        [
+          0.0,
+          0.1
+        ],
+        [
+          0.1,
+          0.1
+        ],
+        [
+          0.3,
+          0.2895
+        ],
+        [
+          0.5,
+          1.0
+        ],
+        [
+          0.9,
+          0.05
+        ],
+        [
+          0.95,
+          0.0
+        ],
+        [
+          1.2,
+          0.1
+        ]
+      ]
+    },
+    {
+      "name": "biped/skill/bow_rapid",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 0.9,
+      "hits": [
+        0.2,
+        0.35,
+        0.55
+      ],
+      "antic": 0.05,
+      "pre_delay": 0.2,
+      "contact": 0.6,
+      "recovery": 0.75,
+      "draw": [
+        [
+          0.0,
+          0.1
+        ],
+        [
+          0.05,
+          0.1
+        ],
+        [
+          0.1,
+          0.4079
+        ],
+        [
+          0.15,
+          0.7632
+        ],
+        [
+          0.2,
+          0.05
+        ],
+        [
+          0.25,
+          0.2895
+        ],
+        [
+          0.3,
+          0.7632
+        ],
+        [
+          0.35,
+          0.05
+        ],
+        [
+          0.4,
+          0.2895
+        ],
+        [
+          0.5,
+          1.0
+        ],
+        [
+          0.55,
+          0.05
+        ],
+        [
+          0.6,
+          0.0
+        ],
+        [
+          0.8,
+          0.1
+        ]
+      ]
+    },
+    {
+      "name": "biped/skill/bow_leap",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 1.05,
+      "antic": 0.05,
+      "pre_delay": 0.45,
+      "contact": 0.5,
+      "recovery": 0.9,
+      "draw": [
+        [
+          0.0,
+          0.1
+        ],
+        [
+          0.05,
+          0.1
+        ],
+        [
+          0.15,
+          0.1711
+        ],
+        [
+          0.3,
+          0.7632
+        ],
+        [
+          0.4,
+          1.0
+        ],
+        [
+          0.45,
+          0.05
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          0.95,
+          0.1
+        ]
+      ]
+    },
+    {
+      "name": "biped/combat/dual_combo1",
+      "kind": "attack",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 0.55,
+      "hand": "right",
+      "antic": 0.05,
+      "pre_delay": 0.1,
+      "contact": 0.25,
+      "recovery": 0.45
+    },
+    {
+      "name": "biped/combat/dual_combo2",
+      "kind": "attack",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 0.55,
+      "hand": "left",
+      "antic": 0.05,
+      "pre_delay": 0.1,
+      "contact": 0.25,
+      "recovery": 0.45
+    },
+    {
+      "name": "biped/combat/dual_combo3",
+      "kind": "attack",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 0.75,
+      "hand": "both",
+      "antic": 0.15,
+      "pre_delay": 0.3,
+      "contact": 0.4,
+      "recovery": 0.6
+    },
+    {
+      "name": "biped/combat/dual_combo4",
+      "kind": "attack",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 0.9,
+      "hand": "both",
+      "antic": 0.15,
+      "pre_delay": 0.3,
+      "contact": 0.5,
+      "recovery": 0.7
+    },
+    {
+      "name": "biped/skill/dual_cross",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 1.05,
+      "hits": [
+        0.4,
+        0.55
+      ],
+      "antic": 0.3,
+      "pre_delay": 0.4,
+      "contact": 0.65,
+      "recovery": 0.8
+    },
+    {
+      "name": "biped/skill/dual_flurry",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 1.3,
+      "hits": [
+        0.25,
+        0.35,
+        0.45,
+        0.55,
+        0.75
+      ],
+      "antic": 0.15,
+      "pre_delay": 0.25,
+      "contact": 0.85,
+      "recovery": 1.0
+    },
+    {
+      "name": "biped/skill/dual_circular",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 1.0,
+      "antic": 0.1,
+      "pre_delay": 0.25,
+      "contact": 0.65,
+      "recovery": 0.85
+    },
+    {
+      "name": "biped/skill/dual_ultimate",
+      "kind": "skill",
+      "grade": "ultimate",
+      "transition": 0.15,
+      "total": 2.75,
+      "hits": [
+        0.65,
+        0.75,
+        0.85,
+        0.95,
+        1.05,
+        1.15,
+        1.2,
+        1.25,
+        1.3,
+        1.35,
+        1.4,
+        1.45,
+        1.5,
+        1.55,
+        1.6,
+        1.65,
+        1.95
+      ],
+      "antic": 0.35,
+      "pre_delay": 0.65,
+      "contact": 2.05,
+      "recovery": 2.4
+    },
+    {
+      "name": "biped/skill/sword_lunge",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 0.8,
+      "antic": 0.2,
+      "pre_delay": 0.3,
+      "contact": 0.4,
+      "recovery": 0.55
+    },
+    {
+      "name": "biped/skill/sword_whirl",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 0.95,
+      "antic": 0.2,
+      "pre_delay": 0.4,
+      "contact": 0.5,
+      "recovery": 0.7
+    },
+    {
+      "name": "biped/skill/sword_rising",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 0.95,
+      "antic": 0.2,
+      "pre_delay": 0.3,
+      "contact": 0.4,
+      "recovery": 0.65
+    },
+    {
+      "name": "biped/skill/sword_wave",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 0.9,
+      "antic": 0.25,
+      "pre_delay": 0.35,
+      "contact": 0.45,
+      "recovery": 0.6
+    },
+    {
+      "name": "biped/skill/sword_ultimate",
+      "kind": "skill",
+      "grade": "ultimate",
+      "transition": 0.15,
+      "total": 1.8,
+      "antic": 0.75,
+      "pre_delay": 1.05,
+      "contact": 1.15,
+      "recovery": 1.45
+    },
+    {
+      "name": "biped/skill/shield_bash",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 0.7,
+      "antic": 0.15,
+      "pre_delay": 0.25,
+      "contact": 0.35,
+      "recovery": 0.45
+    },
+    {
+      "name": "biped/skill/knight_taunt",
+      "kind": "skill",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 1.0,
+      "antic": 0.15,
+      "pre_delay": 0.25,
+      "contact": 0.3,
+      "recovery": 0.6
+    },
+    {
+      "name": "biped/skill/dual_parry",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 1.05,
+      "hits": [
+        0.25,
+        0.4,
+        0.55
+      ],
+      "antic": 0.15,
+      "pre_delay": 0.25,
+      "contact": 0.65,
+      "recovery": 0.8
+    },
+    {
+      "name": "biped/skill/dual_rise",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 1.25,
+      "hits": [
+        0.25,
+        0.35,
+        0.45,
+        0.6
+      ],
+      "antic": 0.15,
+      "pre_delay": 0.25,
+      "contact": 0.7,
+      "recovery": 0.85
+    },
+    {
+      "name": "biped/skill/spear_thrust",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 0.8,
+      "antic": 0.15,
+      "pre_delay": 0.25,
+      "contact": 0.35,
+      "recovery": 0.55
+    },
+    {
+      "name": "biped/skill/spear_sweep",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 1.0,
+      "hits": [
+        0.3,
+        0.5
+      ],
+      "antic": 0.2,
+      "pre_delay": 0.3,
+      "contact": 0.6,
+      "recovery": 0.75
+    },
+    {
+      "name": "biped/skill/spear_ultimate",
+      "kind": "skill",
+      "grade": "ultimate",
+      "transition": 0.15,
+      "total": 1.8,
+      "antic": 0.85,
+      "pre_delay": 1.0,
+      "contact": 1.1,
+      "recovery": 1.45
+    },
+    {
+      "name": "biped/skill/dragoon_leap",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 1.6,
+      "antic": 0.15,
+      "pre_delay": 0.2,
+      "contact": 0.25,
+      "recovery": 1.35
+    },
+    {
+      "name": "biped/skill/lancer_brace",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 1.1,
+      "antic": 0.45,
+      "pre_delay": 0.55,
+      "contact": 0.65,
+      "recovery": 0.8
+    },
+    {
+      "name": "biped/skill/dagger_pass",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 0.8,
+      "antic": 0.15,
+      "pre_delay": 0.25,
+      "contact": 0.35,
+      "recovery": 0.5
+    },
+    {
+      "name": "biped/skill/dagger_reverse",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 0.95,
+      "hits": [
+        0.3,
+        0.45
+      ],
+      "antic": 0.2,
+      "pre_delay": 0.3,
+      "contact": 0.55,
+      "recovery": 0.7
+    },
+    {
+      "name": "biped/skill/dagger_stabs",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 1.1,
+      "hits": [
+        0.15,
+        0.25,
+        0.35,
+        0.6
+      ],
+      "antic": 0.1,
+      "pre_delay": 0.15,
+      "contact": 0.7,
+      "recovery": 0.85
+    },
+    {
+      "name": "biped/combat/dual_slash1",
+      "kind": "attack",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 0.65,
+      "hand": "right",
+      "antic": 0.05,
+      "pre_delay": 0.15,
+      "contact": 0.3,
+      "recovery": 0.4
+    },
+    {
+      "name": "biped/combat/dual_slash2",
+      "kind": "attack",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 0.55,
+      "hand": "left",
+      "antic": 0.0,
+      "pre_delay": 0.05,
+      "contact": 0.2,
+      "recovery": 0.3
+    },
+    {
+      "name": "biped/combat/dual_slash3",
+      "kind": "attack",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 0.75,
+      "hand": "both",
+      "antic": 0.15,
+      "pre_delay": 0.2,
+      "contact": 0.35,
+      "recovery": 0.45
+    },
+    {
+      "name": "biped/combat/dual_slash4",
+      "kind": "attack",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 1.55,
+      "hand": "both",
+      "knock": 1.2,
+      "antic": 0.25,
+      "pre_delay": 0.4,
+      "contact": 0.75,
+      "recovery": 1.1
+    },
+    {
+      "name": "biped/skill/berserk_roar",
+      "kind": "skill",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 1.15,
+      "antic": 0.2,
+      "pre_delay": 0.35,
+      "contact": 0.45,
+      "recovery": 0.85
+    },
+    {
+      "name": "biped/skill/berserk_frenzy",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 1.3,
+      "hits": [
+        0.25,
+        0.4,
+        0.55,
+        0.7
+      ],
+      "antic": 0.15,
+      "pre_delay": 0.25,
+      "contact": 0.8,
+      "recovery": 0.95
+    },
+    {
+      "name": "biped/skill/berserk_rage",
+      "kind": "skill",
+      "grade": "ultimate",
+      "transition": 0.15,
+      "total": 1.85,
+      "antic": 0.6,
+      "pre_delay": 1.0,
+      "contact": 1.1,
+      "recovery": 1.45
+    },
+    {
+      "name": "biped/skill/bone_roar",
+      "kind": "skill",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 1.05,
+      "antic": 0.2,
+      "pre_delay": 0.35,
+      "contact": 0.45,
+      "recovery": 0.8
+    },
+    {
+      "name": "biped/skill/dragoon_ultimate",
+      "kind": "skill",
+      "grade": "ultimate",
+      "transition": 0.15,
+      "total": 2.6,
+      "hits": [
+        0.6,
+        1.45,
+        1.8
+      ],
+      "antic": 0.5,
+      "pre_delay": 0.6,
+      "contact": 1.9,
+      "recovery": 2.2
+    },
+    {
+      "name": "biped/combat/knife_throw1",
+      "kind": "shot",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 0.55,
+      "antic": 0.1,
+      "pre_delay": 0.2,
+      "contact": 0.25,
+      "recovery": 0.4
+    },
+    {
+      "name": "biped/combat/knife_throw2",
+      "kind": "shot",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 0.55,
+      "antic": 0.1,
+      "pre_delay": 0.2,
+      "contact": 0.25,
+      "recovery": 0.4
+    },
+    {
+      "name": "biped/combat/knife_throw3",
+      "kind": "shot",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 0.7,
+      "antic": 0.15,
+      "pre_delay": 0.3,
+      "contact": 0.35,
+      "recovery": 0.5
+    },
+    {
+      "name": "biped/combat/knife_throw_dash",
+      "kind": "shot",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 0.55,
+      "antic": 0.1,
+      "pre_delay": 0.2,
+      "contact": 0.25,
+      "recovery": 0.4
+    },
+    {
+      "name": "biped/combat/knife_throw_air",
+      "kind": "shot",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 0.4,
+      "antic": 0.1,
+      "pre_delay": 0.2,
+      "contact": 0.25,
+      "recovery": 0.35
+    },
+    {
+      "name": "biped/skill/blade_swap",
+      "kind": "skill",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 0.4,
+      "antic": 0.1,
+      "pre_delay": 0.2,
+      "contact": 0.25,
+      "recovery": 0.35
+    },
+    {
+      "name": "biped/skill/knife_rain",
+      "kind": "skill",
+      "grade": "ultimate",
+      "transition": 0.15,
+      "total": 2.3,
+      "hits": [
+        0.5,
+        0.65,
+        0.8,
+        0.95,
+        1.1,
+        1.25,
+        1.4,
+        1.55,
+        1.75
+      ],
+      "antic": 0.4,
+      "pre_delay": 0.5,
+      "contact": 1.8,
+      "recovery": 1.95
+    },
+    {
+      "name": "biped/skill/bard_valor",
+      "kind": "skill",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 1.25,
+      "antic": 0.2,
+      "pre_delay": 0.3,
+      "contact": 0.4,
+      "recovery": 0.9
+    },
+    {
+      "name": "biped/skill/dragon_song",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 1.3,
+      "antic": 0.25,
+      "pre_delay": 0.5,
+      "contact": 0.6,
+      "recovery": 0.8
+    },
+    {
+      "name": "biped/skill/sniper_quick",
+      "kind": "skill",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 0.85,
+      "antic": 0.15,
+      "pre_delay": 0.3,
+      "contact": 0.4,
+      "recovery": 0.6
+    },
+    {
+      "name": "biped/skill/bard_calm",
+      "kind": "skill",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 1.4,
+      "antic": 0.3,
+      "pre_delay": 0.45,
+      "contact": 0.55,
+      "recovery": 1.05
+    },
+    {
+      "name": "biped/skill/bard_finale",
+      "kind": "skill",
+      "grade": "ultimate",
+      "transition": 0.15,
+      "total": 1.75,
+      "antic": 0.65,
+      "pre_delay": 0.8,
+      "contact": 0.9,
+      "recovery": 1.35
+    },
+    {
+      "name": "biped/skill/blade_element",
+      "kind": "skill",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 0.65,
+      "antic": 0.15,
+      "pre_delay": 0.25,
+      "contact": 0.3,
+      "recovery": 0.45
+    },
+    {
+      "name": "biped/skill/blade_wave",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 0.85,
+      "antic": 0.2,
+      "pre_delay": 0.3,
+      "contact": 0.4,
+      "recovery": 0.55
+    },
+    {
+      "name": "biped/skill/magi_arm",
+      "kind": "skill",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 0.75,
+      "antic": 0.15,
+      "pre_delay": 0.3,
+      "contact": 0.35,
+      "recovery": 0.55
+    },
+    {
+      "name": "biped/skill/magi_release",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 0.95,
+      "antic": 0.25,
+      "pre_delay": 0.35,
+      "contact": 0.45,
+      "recovery": 0.65
+    },
+    {
+      "name": "biped/skill/magi_guard",
+      "kind": "skill",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 0.75,
+      "antic": 0.15,
+      "pre_delay": 0.3,
+      "contact": 0.35,
+      "recovery": 0.55
+    },
+    {
+      "name": "biped/skill/blade_release",
+      "kind": "skill",
+      "grade": "ultimate",
+      "transition": 0.15,
+      "total": 1.75,
+      "antic": 0.6,
+      "pre_delay": 0.9,
+      "contact": 1.0,
+      "recovery": 1.35
+    },
+    {
+      "name": "biped/skill/hunter_trap",
+      "kind": "skill",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 0.95,
+      "antic": 0.2,
+      "pre_delay": 0.35,
+      "contact": 0.45,
+      "recovery": 0.65
+    },
+    {
+      "name": "biped/skill/hunter_blast",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 0.85,
+      "antic": 0.15,
+      "pre_delay": 0.3,
+      "contact": 0.4,
+      "recovery": 0.55
+    },
+    {
+      "name": "biped/skill/hunter_ultimate",
+      "kind": "skill",
+      "grade": "ultimate",
+      "transition": 0.15,
+      "total": 1.65,
+      "antic": 0.4,
+      "pre_delay": 0.65,
+      "contact": 0.75,
+      "recovery": 1.25
+    },
+    {
+      "name": "biped/skill/hunter_hound",
+      "kind": "skill",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 1.05,
+      "antic": 0.2,
+      "pre_delay": 0.35,
+      "contact": 0.45,
+      "recovery": 0.75
+    },
+    {
+      "name": "biped/skill/paladin_consecrate",
+      "kind": "skill",
+      "grade": "ultimate",
+      "transition": 0.1,
+      "total": 1.4,
+      "antic": 0.3,
+      "pre_delay": 0.5,
+      "contact": 0.6,
+      "recovery": 1.0
+    },
+    {
+      "name": "biped/skill/venom_fog",
+      "kind": "skill",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 0.8,
+      "antic": 0.15,
+      "pre_delay": 0.3,
+      "contact": 0.4,
+      "recovery": 0.55
+    },
+    {
+      "name": "biped/skill/time_prayer",
+      "kind": "skill",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 1.25,
+      "antic": 0.25,
+      "pre_delay": 0.45,
+      "contact": 0.55,
+      "recovery": 0.9
+    },
+    {
+      "name": "biped/skill/spirit_shield",
+      "kind": "skill",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 0.95,
+      "antic": 0.2,
+      "pre_delay": 0.35,
+      "contact": 0.45,
+      "recovery": 0.6
+    },
+    {
+      "name": "biped/skill/puppet_repair",
+      "kind": "skill",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 1.05,
+      "antic": 0.2,
+      "pre_delay": 0.35,
+      "contact": 0.45,
+      "recovery": 0.75
+    },
+    {
+      "name": "biped/skill/mana_release",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.15,
+      "total": 7.9,
+      "antic": 0.4,
+      "pre_delay": 7.0,
+      "contact": 7.1,
+      "recovery": 7.4
+    },
+    {
+      "name": "biped/skill/bastion_cover",
+      "kind": "skill",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 0.85,
+      "antic": 0.15,
+      "pre_delay": 0.3,
+      "contact": 0.4,
+      "recovery": 0.5
+    },
+    {
+      "name": "biped/skill/blade_burst",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 0.7,
+      "antic": 0.1,
+      "pre_delay": 0.25,
+      "contact": 0.35,
+      "recovery": 0.45
+    },
+    {
+      "name": "biped/skill/dragoon_wing",
+      "kind": "skill",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 0.9,
+      "antic": 0.2,
+      "pre_delay": 0.35,
+      "contact": 0.45,
+      "recovery": 0.6
+    },
+    {
+      "name": "biped/combat/spear_air_slam",
+      "kind": "action",
+      "grade": "heavy",
+      "transition": 0.05,
+      "total": 0.6
+    },
+    {
+      "name": "biped/skill/lancer_stake",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 1.2,
+      "antic": 0.25,
+      "pre_delay": 0.4,
+      "contact": 0.5,
+      "recovery": 0.9
+    },
+    {
+      "name": "biped/skill/shadow_veil",
+      "kind": "skill",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 0.9,
+      "antic": 0.2,
+      "pre_delay": 0.35,
+      "contact": 0.45,
+      "recovery": 0.65
+    },
+    {
+      "name": "biped/skill/spell_pact",
+      "kind": "skill",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 0.85,
+      "antic": 0.2,
+      "pre_delay": 0.35,
+      "contact": 0.45,
+      "recovery": 0.6
+    },
+    {
+      "name": "biped/skill/blade_walk",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 0.75,
+      "antic": 0.1,
+      "pre_delay": 0.25,
+      "contact": 0.35,
+      "recovery": 0.5
+    },
+    {
+      "name": "biped/skill/step_forward",
+      "kind": "dodge",
+      "grade": "light",
+      "transition": 0.05,
+      "total": 0.35,
+      "recovery": 0.35
+    },
+    {
+      "name": "biped/skill/step_backward",
+      "kind": "dodge",
+      "grade": "light",
+      "transition": 0.05,
+      "total": 0.35,
+      "recovery": 0.35
+    },
+    {
+      "name": "biped/skill/guard_sword",
+      "kind": "loop",
+      "grade": "light",
+      "transition": 0.15,
+      "total": 2.0
+    },
+    {
+      "name": "biped/skill/guard_sword_hit",
+      "kind": "guard",
+      "grade": "light",
+      "transition": 0.05,
+      "total": 0.5,
+      "recovery": 0.5
+    },
+    {
+      "name": "biped/skill/parry_sword1",
+      "kind": "guard",
+      "grade": "light",
+      "transition": 0.05,
+      "total": 0.6,
+      "recovery": 0.2
+    },
+    {
+      "name": "biped/skill/parry_sword2",
+      "kind": "guard",
+      "grade": "light",
+      "transition": 0.05,
+      "total": 0.6,
+      "recovery": 0.2
+    },
+    {
+      "name": "biped/skill/guard_staff",
+      "kind": "loop",
+      "grade": "light",
+      "transition": 0.15,
+      "total": 2.0
+    },
+    {
+      "name": "biped/skill/guard_staff_hit",
+      "kind": "guard",
+      "grade": "light",
+      "transition": 0.05,
+      "total": 0.5,
+      "recovery": 0.5
+    },
+    {
+      "name": "biped/skill/parry_staff1",
+      "kind": "guard",
+      "grade": "light",
+      "transition": 0.05,
+      "total": 0.6,
+      "recovery": 0.2
+    },
+    {
+      "name": "biped/skill/parry_staff2",
+      "kind": "guard",
+      "grade": "light",
+      "transition": 0.05,
+      "total": 0.6,
+      "recovery": 0.2
+    },
+    {
+      "name": "biped/skill/guard_spear",
+      "kind": "loop",
+      "grade": "light",
+      "transition": 0.15,
+      "total": 2.0
+    },
+    {
+      "name": "biped/skill/guard_spear_hit",
+      "kind": "guard",
+      "grade": "light",
+      "transition": 0.05,
+      "total": 0.5,
+      "recovery": 0.5
+    },
+    {
+      "name": "biped/skill/parry_spear1",
+      "kind": "guard",
+      "grade": "light",
+      "transition": 0.05,
+      "total": 0.5,
+      "recovery": 0.2
+    },
+    {
+      "name": "biped/skill/parry_spear2",
+      "kind": "guard",
+      "grade": "light",
+      "transition": 0.05,
+      "total": 0.5,
+      "recovery": 0.2
+    },
+    {
+      "name": "biped/skill/staff_cast",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 0.7,
+      "antic": 0.15,
+      "pre_delay": 0.15,
+      "contact": 0.25,
+      "recovery": 0.45
+    },
+    {
+      "name": "biped/skill/staff_raise",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 0.55,
+      "antic": 0.1,
+      "pre_delay": 0.25,
+      "contact": 0.35,
+      "recovery": 0.55
+    },
+    {
+      "name": "biped/skill/desaria_cast",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 0.55,
+      "antic": 0.1,
+      "pre_delay": 0.25,
+      "contact": 0.35,
+      "recovery": 0.55
+    },
+    {
+      "name": "biped/skill/puppet_burst",
+      "kind": "skill",
+      "grade": "ultimate",
+      "transition": 0.1,
+      "total": 0.55,
+      "antic": 0.1,
+      "pre_delay": 0.25,
+      "contact": 0.35,
+      "recovery": 0.55
+    },
+    {
+      "name": "biped/skill/staff_ultimate",
+      "kind": "skill",
+      "grade": "ultimate",
+      "transition": 0.15,
+      "total": 1.25,
+      "antic": 0.0,
+      "pre_delay": 0.4,
+      "contact": 0.45,
+      "recovery": 0.95
+    },
+    {
+      "name": "biped/skill/shadow_step",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 0.9,
+      "antic": 0.1,
+      "pre_delay": 0.2,
+      "contact": 0.25,
+      "recovery": 0.6
+    },
+    {
+      "name": "biped/skill/venom_edge",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 0.95,
+      "antic": 0.25,
+      "pre_delay": 0.25,
+      "contact": 0.3,
+      "recovery": 0.65
+    },
+    {
+      "name": "biped/skill/assassin_ultimate",
+      "kind": "skill",
+      "grade": "ultimate",
+      "transition": 0.15,
+      "total": 1.4,
+      "antic": 0.45,
+      "pre_delay": 0.7,
+      "contact": 0.8,
+      "recovery": 1.3
+    },
+    {
+      "name": "biped/skill/spear_pierce",
+      "kind": "skill",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 1.05,
+      "antic": 0.25,
+      "pre_delay": 0.3,
+      "contact": 0.4,
+      "recovery": 0.75
+    },
+    {
+      "name": "biped/combat/bow_charge",
+      "kind": "action",
+      "grade": "heavy",
+      "transition": 0.15,
+      "total": 1.5
+    },
+    {
+      "name": "biped/combat/bow_heavy",
+      "kind": "shot",
+      "grade": "heavy",
+      "transition": 0.05,
+      "total": 0.35,
+      "antic": 0.0,
+      "pre_delay": 0.05,
+      "contact": 0.1,
+      "recovery": 0.35
+    },
+    {
+      "name": "biped/combat/sword_combo1",
+      "source": "epicfight:biped/combat/sword_auto1",
+      "kind": "attack",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 0.6,
+      "antic": 0.0,
+      "pre_delay": 0.0,
+      "contact": 0.1,
+      "recovery": 0.4,
+      "windup_speed": 1.35
+    },
+    {
+      "name": "biped/combat/sword_combo2",
+      "source": "epicfight:biped/combat/sword_auto2",
+      "kind": "attack",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 0.6,
+      "antic": 0.05,
+      "pre_delay": 0.05,
+      "contact": 0.15,
+      "recovery": 0.4,
+      "windup_speed": 1.35
+    },
+    {
+      "name": "biped/combat/sword_combo3",
+      "source": "epicfight:biped/combat/sword_auto3",
+      "kind": "attack",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 0.6,
+      "antic": 0.05,
+      "pre_delay": 0.05,
+      "contact": 0.15,
+      "recovery": 0.6,
+      "windup_speed": 1.35
+    },
+    {
+      "name": "biped/combat/sword_dash",
+      "source": "epicfight:biped/combat/sword_dash",
+      "kind": "attack",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 0.6,
+      "antic": 0.1,
+      "pre_delay": 0.15,
+      "contact": 0.25,
+      "recovery": 0.6,
+      "windup_speed": 1.35
+    },
+    {
+      "name": "biped/combat/sword_air",
+      "source": "epicfight:biped/combat/sword_airslash",
+      "kind": "attack",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 0.6167,
+      "antic": 0.15,
+      "pre_delay": 0.15,
+      "contact": 0.26,
+      "recovery": 0.5,
+      "windup_speed": 1.35
+    },
+    {
+      "name": "biped/combat/sword_heavy",
+      "source": "epicfight:biped/skill/sweeping_edge",
+      "kind": "attack",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 1.0,
+      "antic": 0.0,
+      "pre_delay": 0.15,
+      "contact": 0.3,
+      "recovery": 0.8
+    },
+    {
+      "name": "biped/combat/spear_combo1",
+      "source": "epicfight:biped/combat/spear_twohand_auto1",
+      "kind": "attack",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 1.0667,
+      "antic": 0.2,
+      "pre_delay": 0.2,
+      "contact": 0.3,
+      "recovery": 0.45,
+      "windup_speed": 1.08
+    },
+    {
+      "name": "biped/combat/spear_combo2",
+      "source": "epicfight:biped/combat/spear_twohand_auto2",
+      "kind": "attack",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 1.05,
+      "antic": 0.2,
+      "pre_delay": 0.2,
+      "contact": 0.3,
+      "recovery": 0.7,
+      "windup_speed": 1.08
+    },
+    {
+      "name": "biped/combat/spear_combo3",
+      "source": "epicfight:biped/combat/spear_onehand_auto",
+      "kind": "attack",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 1.1667,
+      "antic": 0.35,
+      "pre_delay": 0.35,
+      "contact": 0.45,
+      "recovery": 0.75,
+      "windup_speed": 2.0
+    },
+    {
+      "name": "biped/combat/spear_dash",
+      "source": "epicfight:biped/combat/spear_dash",
+      "kind": "attack",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 1.25,
+      "antic": 0.25,
+      "pre_delay": 0.3,
+      "contact": 0.4,
+      "recovery": 0.8,
+      "windup_speed": 1.08
+    },
+    {
+      "name": "biped/combat/spear_air",
+      "source": "epicfight:biped/combat/spear_twohand_airslash",
+      "kind": "attack",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 0.7,
+      "antic": 0.25,
+      "pre_delay": 0.25,
+      "contact": 0.36,
+      "recovery": 0.6,
+      "windup_speed": 1.08
+    },
+    {
+      "name": "biped/combat/spear_heavy",
+      "source": "epicfight:biped/skill/grasping_spire_second",
+      "kind": "attack",
+      "grade": "heavy",
+      "transition": 0.1,
+      "total": 1.35,
+      "antic": 0.0,
+      "pre_delay": 0.5,
+      "contact": 0.6,
+      "recovery": 0.95
+    },
+    {
+      "name": "biped/combat/dagger_combo1",
+      "source": "epicfight:biped/combat/dagger_auto1",
+      "kind": "attack",
+      "grade": "light",
+      "transition": 0.05,
+      "total": 0.65,
+      "antic": 0.05,
+      "pre_delay": 0.05,
+      "contact": 0.15,
+      "recovery": 0.25,
+      "windup_speed": 1.35
+    },
+    {
+      "name": "biped/combat/dagger_combo2",
+      "source": "epicfight:biped/combat/dagger_auto2",
+      "kind": "attack",
+      "grade": "light",
+      "transition": 0.05,
+      "total": 0.65,
+      "antic": 0.0,
+      "pre_delay": 0.0,
+      "contact": 0.1,
+      "recovery": 0.25,
+      "windup_speed": 1.35
+    },
+    {
+      "name": "biped/combat/dagger_combo3",
+      "source": "epicfight:biped/combat/dagger_auto3",
+      "kind": "attack",
+      "grade": "light",
+      "transition": 0.05,
+      "total": 1.1,
+      "antic": 0.2,
+      "pre_delay": 0.2,
+      "contact": 0.25,
+      "recovery": 0.4,
+      "windup_speed": 1.35
+    },
+    {
+      "name": "biped/combat/dagger_dash",
+      "source": "epicfight:biped/combat/dagger_dash",
+      "kind": "attack",
+      "grade": "light",
+      "transition": 0.05,
+      "total": 1.1,
+      "antic": 0.1,
+      "pre_delay": 0.2,
+      "contact": 0.25,
+      "recovery": 0.6,
+      "windup_speed": 1.35
+    },
+    {
+      "name": "biped/combat/dagger_air",
+      "source": "epicfight:biped/combat/dagger_airslash",
+      "kind": "attack",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 0.5667,
+      "antic": 0.15,
+      "pre_delay": 0.15,
+      "contact": 0.26,
+      "recovery": 0.45,
+      "windup_speed": 1.35
+    },
+    {
+      "name": "biped/combat/dagger_heavy",
+      "source": "epicfight:biped/skill/eviscerate_first",
+      "kind": "attack",
+      "grade": "heavy",
+      "transition": 0.08,
+      "total": 0.45,
+      "antic": 0.0,
+      "pre_delay": 0.05,
+      "contact": 0.15,
+      "recovery": 0.45
+    },
+    {
+      "name": "biped/combat/staff_combo1",
+      "source": "epicfight:biped/combat/trident_auto1",
+      "kind": "attack",
+      "grade": "light",
+      "transition": 0.3,
+      "total": 0.9,
+      "antic": 0.05,
+      "pre_delay": 0.05,
+      "contact": 0.16,
+      "recovery": 0.45,
+      "windup_speed": 1.35
+    },
+    {
+      "name": "biped/combat/staff_combo2",
+      "source": "epicfight:biped/combat/trident_auto2",
+      "kind": "attack",
+      "grade": "light",
+      "transition": 0.05,
+      "total": 0.9,
+      "antic": 0.25,
+      "pre_delay": 0.25,
+      "contact": 0.36,
+      "recovery": 0.55,
+      "windup_speed": 1.35
+    },
+    {
+      "name": "biped/combat/staff_combo3",
+      "source": "epicfight:biped/combat/trident_auto3",
+      "kind": "attack",
+      "grade": "light",
+      "transition": 0.2,
+      "total": 0.9,
+      "antic": 0.3,
+      "pre_delay": 0.3,
+      "contact": 0.46,
+      "recovery": 0.9,
+      "windup_speed": 1.35
+    },
+    {
+      "name": "biped/combat/staff_dash",
+      "source": "epicfight:biped/combat/longsword_dash",
+      "kind": "attack",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 1.35,
+      "antic": 0.1,
+      "pre_delay": 0.25,
+      "contact": 0.4,
+      "recovery": 0.75,
+      "windup_speed": 1.35
+    },
+    {
+      "name": "biped/combat/staff_air",
+      "source": "epicfight:biped/combat/longsword_airslash",
+      "kind": "attack",
+      "grade": "light",
+      "transition": 0.1,
+      "total": 0.7,
+      "antic": 0.3,
+      "pre_delay": 0.3,
+      "contact": 0.41,
+      "recovery": 0.5,
+      "windup_speed": 1.35
+    }
+  ]
+}

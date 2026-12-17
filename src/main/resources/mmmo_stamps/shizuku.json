@@ -1,0 +1,88 @@
+{
+ "version": 1,
+ "ground": "shizuku_ground",
+ "buildings": [
+  {
+   "id": "tent_0",
+   "stamp": "shizuku_tent_0",
+   "kind": "facility",
+   "box": [
+    -14,
+    29,
+    -8,
+    35
+   ],
+   "top": 4,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -11,
+     30,
+     -11,
+     29
+    ]
+   ],
+   "spots": {
+    "tove": [
+     -10,
+     1,
+     33,
+     180.0
+    ]
+   },
+   "rooms": [
+    [
+     "shop",
+     -13,
+     30,
+     -9,
+     34,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "tent_1",
+   "stamp": "shizuku_tent_1",
+   "kind": "house",
+   "box": [
+    6,
+    29,
+    12,
+    35
+   ],
+   "top": 4,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     9,
+     30,
+     9,
+     29
+    ]
+   ],
+   "spots": {
+    "alden": [
+     10,
+     1,
+     32,
+     180.0
+    ]
+   },
+   "rooms": [
+    [
+     "study",
+     7,
+     30,
+     11,
+     34,
+     1
+    ]
+   ],
+   "sale": false
+  }
+ ]
+}

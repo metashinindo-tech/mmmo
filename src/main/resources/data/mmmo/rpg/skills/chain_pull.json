@@ -1,0 +1,16 @@
+{
+  "motion": "biped/skill/desaria_cast",
+  "effect": "trick",
+  "mana": 15,
+  "cooldown": 300,
+  "scale": 1.0,
+  "radius": 12,
+  "angle": 360,
+  "knockback": 0.4,
+  "color": 10526896,
+  "status": {
+    "effect": "mmmo:stun",
+    "ticks": 20
+  },
+  "spell": "chain_pull"
+}

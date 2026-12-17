@@ -1,0 +1,47 @@
+{
+  "slam": {
+    "windup": 17,
+    "active": 4,
+    "recover": 20
+  },
+  "sweep": {
+    "windup": 20,
+    "active": 6,
+    "recover": 20
+  },
+  "stomp": {
+    "windup": 22,
+    "active": 4,
+    "recover": 22
+  },
+  "gale_shot": {
+    "windup": 15,
+    "active": 16,
+    "recover": 12
+  },
+  "charge": {
+    "windup": 24,
+    "active": 24,
+    "recover": 37
+  },
+  "tornado": {
+    "windup": 20,
+    "active": 30,
+    "recover": 15
+  },
+  "guard": {
+    "windup": 7,
+    "active": 60,
+    "recover": 7
+  },
+  "storm": {
+    "windup": 49,
+    "active": 6,
+    "recover": 37
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 12
+  }
+}

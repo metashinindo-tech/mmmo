@@ -1,0 +1,27 @@
+{
+  "level": 16,
+  "requires": [
+    "river_silk"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:horned_deer",
+      "count": 4,
+      "x": -950,
+      "z": -2050,
+      "radius": 60
+    },
+    {
+      "type": "kill",
+      "target": "mmmo:moss_wolf",
+      "count": 4,
+      "x": -950,
+      "z": -2050,
+      "radius": 60
+    }
+  ],
+  "exp_ratio": 0.04,
+  "turn_in": "kael",
+  "chapter": -1
+}

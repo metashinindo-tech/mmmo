@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "mmmo:ring",
+    "mmmo:riefe_ring",
+    "mmmo:elda_ring",
+    "mmmo:calm_ring",
+    "mmmo:glacie_ring",
+    "mmmo:nocte_ring",
+    "mmmo:training_ring"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/staff_cast",
+  "effect": "rare",
+  "mana": 20,
+  "cooldown": 400,
+  "scale": 0.8,
+  "radius": 0,
+  "angle": 360,
+  "knockback": 0.4,
+  "color": 15220816,
+  "spell": "chip_scatter"
+}

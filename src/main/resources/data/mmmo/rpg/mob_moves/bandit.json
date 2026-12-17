@@ -1,0 +1,12 @@
+{
+  "slash": {
+    "windup": 10,
+    "active": 4,
+    "recover": 10
+  },
+  "sand": {
+    "windup": 12,
+    "active": 2,
+    "recover": 12
+  }
+}

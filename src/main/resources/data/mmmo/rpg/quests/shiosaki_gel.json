@@ -1,0 +1,19 @@
+{
+  "level": 3,
+  "requires": [
+    "shiosaki_slimes"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:slime_gel",
+      "count": 4,
+      "x": -420,
+      "z": 380,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.03,
+  "turn_in": "kai",
+  "chapter": -1
+}

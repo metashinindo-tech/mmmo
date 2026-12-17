@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 8,
+  "effects": [
+    {
+      "type": "special",
+      "key": "gather_sense",
+      "value": 32
+    }
+  ]
+}

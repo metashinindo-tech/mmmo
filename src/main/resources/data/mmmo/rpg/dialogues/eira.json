@@ -1,0 +1,127 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_ready:three_keys"
+      ],
+      "node": "three_keys_done"
+    },
+    {
+      "when": [
+        "quest_active:climb_route"
+      ],
+      "node": "climb_route_wait"
+    },
+    {
+      "when": [
+        "quest_active:keeper_shards"
+      ],
+      "node": "keeper_shards_wait"
+    },
+    {
+      "when": [
+        "quest_active:cols_keepers"
+      ],
+      "node": "cols_keepers_wait"
+    },
+    {
+      "when": [
+        "quest_can:climb_route"
+      ],
+      "node": "climb_route_brief"
+    },
+    {
+      "when": [
+        "quest_can:keeper_shards"
+      ],
+      "node": "keeper_shards_brief"
+    },
+    {
+      "when": [
+        "quest_can:cols_keepers"
+      ],
+      "node": "cols_keepers_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "three_keys_done": {
+      "text": "dialogue.mmmo.eira.three_keys_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.eira.three_keys_done.c0",
+          "do": [
+            "complete:three_keys"
+          ],
+          "next": "three_keys_thanks"
+        }
+      ]
+    },
+    "three_keys_thanks": {
+      "text": "dialogue.mmmo.eira.three_keys_thanks",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.eira.three_keys_thanks.c0",
+          "next": "climb_route_brief"
+        }
+      ]
+    },
+    "climb_route_wait": {
+      "text": "dialogue.mmmo.eira.climb_route_wait"
+    },
+    "keeper_shards_wait": {
+      "text": "dialogue.mmmo.eira.keeper_shards_wait"
+    },
+    "cols_keepers_wait": {
+      "text": "dialogue.mmmo.eira.cols_keepers_wait"
+    },
+    "climb_route_brief": {
+      "text": "dialogue.mmmo.eira.climb_route_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.eira.climb_route_brief.c0",
+          "do": [
+            "accept:climb_route"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.eira.climb_route_brief.c1"
+        }
+      ]
+    },
+    "keeper_shards_brief": {
+      "text": "dialogue.mmmo.eira.keeper_shards_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.eira.keeper_shards_brief.c0",
+          "do": [
+            "accept:keeper_shards"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.eira.keeper_shards_brief.c1"
+        }
+      ]
+    },
+    "cols_keepers_brief": {
+      "text": "dialogue.mmmo.eira.cols_keepers_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.eira.cols_keepers_brief.c0",
+          "do": [
+            "accept:cols_keepers"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.eira.cols_keepers_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.eira.idle"
+    }
+  }
+}

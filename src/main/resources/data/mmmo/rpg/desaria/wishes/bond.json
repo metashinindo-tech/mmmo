@@ -1,0 +1,34 @@
+{
+  "growth": {
+    "heal": 0.003,
+    "mana": 0.003
+  },
+  "records": {
+    "revive": 40
+  },
+  "stats": {
+    "int": 0.8,
+    "def": 0.5
+  },
+  "titles": [
+    "bond_0",
+    "bond_1",
+    "bond_2",
+    "bond_3",
+    "bond_4",
+    "bond_5"
+  ],
+  "motifs": [
+    "bond_0",
+    "bond_1",
+    "bond_2",
+    "bond_3",
+    "bond_4",
+    "bond_5"
+  ],
+  "ultimate": "summon",
+  "hidden": [
+    "revive:10",
+    "skill:300"
+  ]
+}

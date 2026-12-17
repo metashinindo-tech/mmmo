@@ -1,0 +1,367 @@
+{
+ "version": 1,
+ "ground": "sumika_ground",
+ "buildings": [
+  {
+   "id": "shop",
+   "stamp": "sumika_shop",
+   "kind": "facility",
+   "box": [
+    -18,
+    19,
+    -9,
+    27
+   ],
+   "top": 9,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -10,
+     23,
+     -9,
+     23
+    ]
+   ],
+   "spots": {
+    "suzu": [
+     -13,
+     1,
+     23,
+     -90.0
+    ]
+   },
+   "rooms": [
+    [
+     "shop",
+     -16,
+     21,
+     -11,
+     25,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "inn",
+   "stamp": "sumika_inn",
+   "kind": "facility",
+   "box": [
+    9,
+    18,
+    19,
+    27
+   ],
+   "top": 9,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     10,
+     22,
+     9,
+     22
+    ]
+   ],
+   "spots": {
+    "hotaru": [
+     14,
+     1,
+     21,
+     90.0
+    ]
+   },
+   "rooms": [
+    [
+     "inn",
+     11,
+     20,
+     17,
+     25,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "hut_0",
+   "stamp": "sumika_hut_0",
+   "kind": "house",
+   "box": [
+    -17,
+    -27,
+    -9,
+    -19
+   ],
+   "top": 7,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -10,
+     -23,
+     -9,
+     -23
+    ]
+   ],
+   "spots": {
+    "kuro": [
+     -13,
+     1,
+     -22,
+     -90.0
+    ]
+   },
+   "rooms": [
+    [
+     "hut",
+     -15,
+     -25,
+     -11,
+     -21,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "hut_1",
+   "stamp": "sumika_hut_1",
+   "kind": "house",
+   "box": [
+    9,
+    -27,
+    17,
+    -19
+   ],
+   "top": 7,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     10,
+     -23,
+     9,
+     -23
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "hut",
+     11,
+     -25,
+     15,
+     -21,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "hut_2",
+   "stamp": "sumika_hut_2",
+   "kind": "house",
+   "box": [
+    -31,
+    -14,
+    -23,
+    -6
+   ],
+   "top": 7,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -27,
+     -7,
+     -27,
+     -6
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "hut",
+     -29,
+     -12,
+     -25,
+     -8,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "hut_3",
+   "stamp": "sumika_hut_3",
+   "kind": "house",
+   "box": [
+    23,
+    -14,
+    31,
+    -6
+   ],
+   "top": 7,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     27,
+     -7,
+     27,
+     -6
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "hut",
+     25,
+     -12,
+     29,
+     -8,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "hut_4",
+   "stamp": "sumika_hut_4",
+   "kind": "house",
+   "box": [
+    -31,
+    11,
+    -23,
+    19
+   ],
+   "top": 7,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -27,
+     12,
+     -27,
+     11
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "hut",
+     -29,
+     13,
+     -25,
+     17,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "hut_5",
+   "stamp": "sumika_hut_5",
+   "kind": "house",
+   "box": [
+    23,
+    11,
+    31,
+    19
+   ],
+   "top": 7,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     27,
+     12,
+     27,
+     11
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "hut",
+     25,
+     13,
+     29,
+     17,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "hut_6",
+   "stamp": "sumika_hut_6",
+   "kind": "house",
+   "box": [
+    -28,
+    -24,
+    -20,
+    -16
+   ],
+   "top": 7,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -24,
+     -17,
+     -24,
+     -16
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "hut",
+     -26,
+     -22,
+     -22,
+     -18,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "hut_7",
+   "stamp": "sumika_hut_7",
+   "kind": "house",
+   "box": [
+    20,
+    -24,
+    28,
+    -16
+   ],
+   "top": 7,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     24,
+     -17,
+     24,
+     -16
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "hut",
+     22,
+     -22,
+     26,
+     -18,
+     1
+    ]
+   ],
+   "sale": false
+  }
+ ]
+}

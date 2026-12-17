@@ -1,0 +1,13 @@
+{
+  "tier": "hidden",
+  "level": 1,
+  "effects": [
+    {
+      "type": "hit",
+      "key": "low_mana",
+      "value": 0.15
+    }
+  ],
+  "counter": "skill_lowmana",
+  "need": 200
+}

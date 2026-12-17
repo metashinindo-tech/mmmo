@@ -1,0 +1,11 @@
+{
+  "line": "cooking",
+  "result": "mmmo:selka_tonic",
+  "kind": "meal",
+  "group": "herb",
+  "count": 2,
+  "exp": 12,
+  "buff": "spell",
+  "unlock": "recipe_selka",
+  "nutrition": "treat"
+}

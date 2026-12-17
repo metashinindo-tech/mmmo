@@ -1,0 +1,17 @@
+{
+  "motion": "biped/skill/shadow_step",
+  "effect": "trick",
+  "spell": "dash_line",
+  "mana": 15,
+  "cooldown": 180,
+  "scale": 2.25,
+  "radius": 5.0,
+  "angle": 360,
+  "forward": 1.0,
+  "knockback": 0.2,
+  "color": 9071304,
+  "status": {
+    "effect": "mmmo:bleed",
+    "ticks": 100
+  }
+}

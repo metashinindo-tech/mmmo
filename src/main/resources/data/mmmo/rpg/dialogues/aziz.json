@@ -1,0 +1,100 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:recipe_azal"
+      ],
+      "node": "recipe_azal_wait"
+    },
+    {
+      "when": [
+        "quest_active:calm_nomad_jackals"
+      ],
+      "node": "calm_nomad_jackals_wait"
+    },
+    {
+      "when": [
+        "quest_active:calm_mirage_fur"
+      ],
+      "node": "calm_mirage_fur_wait"
+    },
+    {
+      "when": [
+        "quest_can:recipe_azal"
+      ],
+      "node": "recipe_azal_brief"
+    },
+    {
+      "when": [
+        "quest_can:calm_nomad_jackals"
+      ],
+      "node": "calm_nomad_jackals_brief"
+    },
+    {
+      "when": [
+        "quest_can:calm_mirage_fur"
+      ],
+      "node": "calm_mirage_fur_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "recipe_azal_wait": {
+      "text": "dialogue.mmmo.aziz.recipe_azal_wait"
+    },
+    "calm_nomad_jackals_wait": {
+      "text": "dialogue.mmmo.aziz.calm_nomad_jackals_wait"
+    },
+    "calm_mirage_fur_wait": {
+      "text": "dialogue.mmmo.aziz.calm_mirage_fur_wait"
+    },
+    "recipe_azal_brief": {
+      "text": "dialogue.mmmo.aziz.recipe_azal_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.aziz.recipe_azal_brief.c0",
+          "do": [
+            "accept:recipe_azal"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.aziz.recipe_azal_brief.c1"
+        }
+      ]
+    },
+    "calm_nomad_jackals_brief": {
+      "text": "dialogue.mmmo.aziz.calm_nomad_jackals_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.aziz.calm_nomad_jackals_brief.c0",
+          "do": [
+            "accept:calm_nomad_jackals"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.aziz.calm_nomad_jackals_brief.c1"
+        }
+      ]
+    },
+    "calm_mirage_fur_brief": {
+      "text": "dialogue.mmmo.aziz.calm_mirage_fur_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.aziz.calm_mirage_fur_brief.c0",
+          "do": [
+            "accept:calm_mirage_fur"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.aziz.calm_mirage_fur_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.aziz.idle"
+    }
+  }
+}

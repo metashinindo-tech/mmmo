@@ -1,0 +1,52 @@
+{
+  "slash": {
+    "windup": 22,
+    "active": 4,
+    "recover": 22
+  },
+  "lunge": {
+    "windup": 22,
+    "active": 5,
+    "recover": 25
+  },
+  "hook": {
+    "windup": 28,
+    "active": 8,
+    "recover": 31
+  },
+  "coins": {
+    "windup": 22,
+    "active": 6,
+    "recover": 22
+  },
+  "weights": {
+    "windup": 28,
+    "active": 24,
+    "recover": 25
+  },
+  "tilt": {
+    "windup": 25,
+    "active": 6,
+    "recover": 28
+  },
+  "collect": {
+    "windup": 46,
+    "active": 6,
+    "recover": 46
+  },
+  "verdict": {
+    "windup": 34,
+    "active": 8,
+    "recover": 31
+  },
+  "storm": {
+    "windup": 34,
+    "active": 30,
+    "recover": 25
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 15
+  }
+}

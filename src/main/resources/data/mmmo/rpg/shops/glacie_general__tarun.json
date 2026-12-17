@@ -1,0 +1,76 @@
+{
+  "items": [
+    {
+      "item": "mmmo:skill_book",
+      "level": 32,
+      "skill": "time_slow"
+    },
+    {
+      "item": "mmmo:passive_book",
+      "level": 31,
+      "skill": "normal_38"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 33,
+      "skill": "song_war"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 34,
+      "skill": "dual_rise"
+    },
+    {
+      "item": "mmmo:card_pack",
+      "level": 35
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 30,
+      "target": "glacion"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 34,
+      "target": "frosvale"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 30,
+      "target": "bergholm"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 32,
+      "target": "seelinde"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 34,
+      "target": "valme"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 32,
+      "target": "findel"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 34,
+      "target": "serak"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 36,
+      "target": "isholt"
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 38,
+      "target": "kaldra"
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

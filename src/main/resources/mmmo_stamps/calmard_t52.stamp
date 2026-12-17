@@ -1,0 +1,68 @@
+6 27 6 -25 0 26
+53
+minecraft:smooth_sandstone
+minecraft:acacia_planks
+handcrafted:jungle_shelf[facing=east,shape=single,type=1]
+minecraft:air
+minecraft:ladder[facing=south,waterlogged=false]
+handcrafted:jungle_shelf[facing=north,shape=single,type=1]
+handcrafted:jungle_cupboard[facing=north,type=1]
+minecraft:end_stone_bricks
+minecraft:jungle_door[facing=south,half=lower,hinge=left,open=false,powered=false]
+minecraft:brown_stained_glass
+minecraft:cut_sandstone
+minecraft:jungle_door[facing=south,half=upper,hinge=left,open=false,powered=false]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:chiseled_sandstone
+minecraft:spruce_stairs[facing=north,half=top,shape=straight,waterlogged=false]
+minecraft:polished_granite
+minecraft:spruce_planks
+handcrafted:jungle_couch[color=red,facing=east,shape=single,waterlogged=false]
+handcrafted:jungle_chair[color=none,facing=south,waterlogged=false]
+handcrafted:jungle_side_table[color=none,facing=east,waterlogged=false]
+handcrafted:jungle_table[color=none,shape=single,waterlogged=false]
+handcrafted:jungle_chair[color=red,facing=west,waterlogged=false]
+handcrafted:jungle_chair[color=red,facing=north,waterlogged=false]
+minecraft:bookshelf
+minecraft:spruce_fence[east=false,north=false,south=false,waterlogged=false,west=false]
+minecraft:potted_allium
+minecraft:spruce_slab[type=bottom,waterlogged=false]
+minecraft:lectern[facing=south,has_book=false,powered=false]
+minecraft:red_carpet
+handcrafted:jungle_desk[color=none,facing=east,waterlogged=false]
+handcrafted:jungle_chair[color=none,facing=west,waterlogged=false]
+handcrafted:jungle_cupboard[facing=south,type=1]
+handcrafted:jungle_drawer[facing=south,shape=single,type=1]
+handcrafted:jungle_fancy_bed[color=green,facing=south,occupied=false,part=foot,shape=single]
+minecraft:light_gray_carpet
+handcrafted:jungle_fancy_bed[color=green,facing=south,occupied=false,part=head,shape=single]
+handcrafted:jungle_nightstand[color=none,facing=north,waterlogged=false]
+minecraft:yellow_candle[candles=1,lit=true,waterlogged=false]
+minecraft:barrel[facing=up,open=false]
+handcrafted:jungle_chair[color=red,facing=south,waterlogged=false]
+minecraft:composter[level=0]
+handcrafted:oven[facing=north,lit=false]
+handcrafted:jungle_counter[counter=smooth_stone,facing=north,type=1]
+handcrafted:white_plate[facing=north,pieces=1,waterlogged=false]
+handcrafted:kitchen_hood[facing=north]
+handcrafted:white_plate[facing=north,pieces=2,waterlogged=false]
+handcrafted:wood_crockery_combo[facing=north,waterlogged=false]
+handcrafted:jungle_fancy_bed[color=yellow,facing=south,occupied=false,part=foot,shape=single]
+minecraft:light_blue_carpet
+handcrafted:jungle_fancy_bed[color=yellow,facing=south,occupied=false,part=head,shape=single]
+minecraft:white_candle[candles=1,lit=true,waterlogged=false]
+minecraft:light_blue_glazed_terracotta[facing=north]
+minecraft:blue_glazed_terracotta[facing=north]
+1x7 2x4 1x2 2x4 1x2 2x4 1x7 0x6 1x7 3 4x2 5 1x2 3 4x3 1x2 6 4 6 7 1x2 8 9 1x3 0x6 1 10 8 11 10 1 10 4x3 5 10 1 4x4 8 1 4x4
+8 1 10 12 8 10 1 0x6 1x3 8 1x3 4x3 5 8 1 4x2 13 4 8 1 4x4 1x2 8 14 1x3 0 15 4x2 15 0 16x7 17x3 5 16x2 17x4 16x2 17x4 16x7 0 17x4
+0 1x3 8 1x3 18 19 4 5 8x2 20 21 22 4 1 11 4 23 4 24 1x5 11 1 0 17 25x2 17 0 1 10 8x2 10 1 10 4x3 5 10 1 4 26 4x2
+8 1 4x4 1x2 10 11 1 10 1 0 17 25x2 17 0 1 11 8 1 11 1 11 4x3 5 11 8 4x2 13 4 8 1 4x4 1x2 11 1 8 11 1 0 17x4 0
+16x7 17x3 5 16x2 17x4 16x2 17x4 16x7 0 27x4 0 1x3 11 1x3 24 4x2 5 1x2 24 28 29 4 1 8 30 31 4 24 8 1 8x4 1 0x6 1 10 1x2 10 1 10 4x3
+5 10 11 4x4 8 1 4x4 1x2 10 11 1 10 1 0x6 1 11 1 8 11 1 11 4x3 5 11 1 4x2 13 4 1 8 4x4 1x2 11 1x2 11 1 0x6 16x7 17x3 5
+16x2 17x4 16x2 17x4 16x7 0x6 1x2 11 1 8 1 8 32 33 4 5 8 1 34 35x2 4 8 1 36 37 4x2 1x7 0x6 1 10 1 8 10 1 10 4x3 5 10 11 4x4
+1 11 4 38 4x2 8 1 10 1x2 10 1 0x6 1 11 1x2 11 1 11 4x3 5 11 1 4x2 13 4 8 1 4x4 1x2 11 8x2 11 1 0x6 16x7 17x3 5 16x2 17x4 16x2
+17x4 16x7 0x6 1x3 8x2 1x2 39 40 4 5 8 1 41 21 31 4 8x2 42 43x2 39 1x3 8 11 8 1 0x6 1 10 1x2 10 1 10 4x3 5 10 1 4 44 4x2 1x2
+45 46 47 4 1x2 10 8 1 10 1 0x6 1 11 1 8 11 1 11 4x3 5 11 1 4x2 13 4 1x2 4x4 11 1 11 1 8 11 1 0x6 16x7 17x3 5 16x2 17x4
+16x2 17x4 16x7 0x6 1 8x2 1x3 8 32 33 4 5 1 8 48 49x2 4 11 1 50 37 4x2 8 1x3 8 1x2 0x6 1 10 1x2 10 1 10 4x3 5 10 11 4x4 1x2 4
+51 4x2 1x2 10 8x2 10 1 0x6 52 53 52 53 52 53x2 4x3 5 52x2 4x2 13 4 53x2 4x4 52x2 53 52 53 52 53 0x6 16x7 1x3 5 16x2 1x4 16x2 1x4 16x7 0x6 11x7 0x3
+4 11x2 0x4 11x2 0x4 11x7 0x6 1 0 1 0 1x2 0x6 1 0x4 1 0x6 1 0 1 0 1x2 0x6

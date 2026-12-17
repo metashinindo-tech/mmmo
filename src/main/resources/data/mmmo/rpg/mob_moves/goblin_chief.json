@@ -1,0 +1,47 @@
+{
+  "cleave": {
+    "windup": 25,
+    "active": 4,
+    "recover": 25
+  },
+  "spin": {
+    "windup": 28,
+    "active": 6,
+    "recover": 28
+  },
+  "leap": {
+    "windup": 28,
+    "active": 6,
+    "recover": 34
+  },
+  "scrap": {
+    "windup": 22,
+    "active": 24,
+    "recover": 19
+  },
+  "call": {
+    "windup": 25,
+    "active": 24,
+    "recover": 12
+  },
+  "rush": {
+    "windup": 28,
+    "active": 22,
+    "recover": 40
+  },
+  "quake": {
+    "windup": 25,
+    "active": 26,
+    "recover": 34
+  },
+  "burst": {
+    "windup": 56,
+    "active": 6,
+    "recover": 46
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 15
+  }
+}

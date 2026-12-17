@@ -1,0 +1,17 @@
+{
+  "level": 13,
+  "requires": [],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:spore_fungus",
+      "count": 6,
+      "x": -2000,
+      "z": -1430,
+      "radius": 60
+    }
+  ],
+  "exp_ratio": 0.035,
+  "turn_in": "moro",
+  "chapter": -1
+}

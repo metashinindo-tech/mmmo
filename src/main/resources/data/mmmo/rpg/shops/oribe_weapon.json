@@ -1,0 +1,47 @@
+{
+  "items": [
+    {
+      "item": "mmmo:sword",
+      "level": 44
+    },
+    {
+      "item": "mmmo:spear",
+      "level": 44
+    },
+    {
+      "item": "mmmo:dagger",
+      "level": 44
+    },
+    {
+      "item": "mmmo:bow",
+      "level": 44
+    },
+    {
+      "item": "mmmo:staff",
+      "level": 44
+    },
+    {
+      "item": "mmmo:sword",
+      "level": 46
+    },
+    {
+      "item": "mmmo:spear",
+      "level": 46
+    },
+    {
+      "item": "mmmo:dagger",
+      "level": 46
+    },
+    {
+      "item": "mmmo:bow",
+      "level": 46
+    },
+    {
+      "item": "mmmo:staff",
+      "level": 46
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

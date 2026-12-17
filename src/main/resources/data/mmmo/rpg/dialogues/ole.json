@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.ole.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.ole.idle.c0",
+          "do": [
+            "shop:glacie_general__glacion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.ole.idle.c1"
+        }
+      ]
+    }
+  }
+}

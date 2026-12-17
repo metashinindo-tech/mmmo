@@ -1,0 +1,12 @@
+{
+  "motion": "biped/skill/desaria_cast",
+  "effect": "necro",
+  "spell": "raise",
+  "mana": 35,
+  "cooldown": 240,
+  "scale": 1.0,
+  "radius": 12.0,
+  "angle": 360,
+  "knockback": 0,
+  "color": 9232584
+}

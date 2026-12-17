@@ -1,0 +1,101 @@
+{
+  "cooldown_ticks": 12000,
+  "reward_level": 26,
+  "stages": [
+    {
+      "room": "alleys",
+      "enter": "to_alleys",
+      "exit": "to_yard",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:bandit",
+            "count": 4,
+            "level": 24
+          },
+          {
+            "mob": "mmmo:coin_jackal",
+            "count": 2,
+            "level": 24
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:bandit",
+            "count": 3,
+            "level": 25
+          },
+          {
+            "mob": "mmmo:fire_vulture",
+            "count": 1,
+            "level": 25
+          }
+        ]
+      ]
+    },
+    {
+      "room": "yard",
+      "enter": "to_yard",
+      "exit": "to_boss",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:bandit",
+            "count": 3,
+            "level": 25
+          },
+          {
+            "mob": "mmmo:coin_scarab",
+            "count": 1,
+            "level": 25
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:bandit_chief",
+            "count": 1,
+            "level": 25
+          },
+          {
+            "mob": "mmmo:bandit",
+            "count": 2,
+            "level": 25
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:bandit",
+            "count": 4,
+            "level": 26
+          },
+          {
+            "mob": "mmmo:mirage_fox",
+            "count": 2,
+            "level": 26
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:tile_pangolin",
+            "count": 1,
+            "level": 26
+          }
+        ]
+      ]
+    },
+    {
+      "room": "boss",
+      "enter": "to_boss",
+      "exit": "to_reward",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:bandit_lord",
+            "count": 1,
+            "level": 26
+          }
+        ]
+      ]
+    }
+  ]
+}

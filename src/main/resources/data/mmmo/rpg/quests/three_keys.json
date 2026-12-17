@@ -1,0 +1,27 @@
+{
+  "level": 35,
+  "requires": [
+    "monastery_watch"
+  ],
+  "objectives": [
+    {
+      "type": "talk",
+      "target": "eira",
+      "count": 1,
+      "x": 1250,
+      "z": -3616,
+      "radius": 3
+    },
+    {
+      "type": "reach",
+      "target": "frosvale_altar",
+      "count": 1,
+      "x": 1250,
+      "z": -3616,
+      "radius": 4
+    }
+  ],
+  "exp_ratio": 0.312,
+  "turn_in": "eira",
+  "chapter": 3
+}

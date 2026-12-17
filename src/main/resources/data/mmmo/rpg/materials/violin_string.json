@@ -1,0 +1,15 @@
+{
+  "item": "mmmo:violin_string",
+  "role": "catalyst",
+  "mult": 1.7,
+  "quality": 0.1,
+  "pos": "right",
+  "affixes": {
+    "attack_speed": 0.3
+  },
+  "level": 46,
+  "stars": 2,
+  "crafts": [
+    "weapon"
+  ]
+}

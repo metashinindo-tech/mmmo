@@ -1,0 +1,115 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:lost_wishes"
+      ],
+      "node": "clue_lost_wishes"
+    },
+    {
+      "when": [
+        "quest_ready:lost_wishes"
+      ],
+      "node": "clue_lost_wishes"
+    },
+    {
+      "when": [
+        "quest_active:noll_pelts"
+      ],
+      "node": "noll_pelts_wait"
+    },
+    {
+      "when": [
+        "quest_active:noll_letter"
+      ],
+      "node": "noll_letter_wait"
+    },
+    {
+      "when": [
+        "quest_active:recipe_noll"
+      ],
+      "node": "recipe_noll_wait"
+    },
+    {
+      "when": [
+        "quest_can:noll_pelts"
+      ],
+      "node": "noll_pelts_brief"
+    },
+    {
+      "when": [
+        "quest_can:noll_letter"
+      ],
+      "node": "noll_letter_brief"
+    },
+    {
+      "when": [
+        "quest_can:recipe_noll"
+      ],
+      "node": "recipe_noll_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "clue_lost_wishes": {
+      "text": "dialogue.mmmo.hob.clue_lost_wishes"
+    },
+    "noll_pelts_wait": {
+      "text": "dialogue.mmmo.hob.noll_pelts_wait"
+    },
+    "noll_letter_wait": {
+      "text": "dialogue.mmmo.hob.noll_letter_wait"
+    },
+    "recipe_noll_wait": {
+      "text": "dialogue.mmmo.hob.recipe_noll_wait"
+    },
+    "noll_pelts_brief": {
+      "text": "dialogue.mmmo.hob.noll_pelts_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.hob.noll_pelts_brief.c0",
+          "do": [
+            "accept:noll_pelts"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.hob.noll_pelts_brief.c1"
+        }
+      ]
+    },
+    "noll_letter_brief": {
+      "text": "dialogue.mmmo.hob.noll_letter_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.hob.noll_letter_brief.c0",
+          "do": [
+            "accept:noll_letter"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.hob.noll_letter_brief.c1"
+        }
+      ]
+    },
+    "recipe_noll_brief": {
+      "text": "dialogue.mmmo.hob.recipe_noll_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.hob.recipe_noll_brief.c0",
+          "do": [
+            "accept:recipe_noll"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.hob.recipe_noll_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.hob.idle"
+    }
+  }
+}

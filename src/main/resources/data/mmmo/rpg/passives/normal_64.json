@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 7,
+  "effects": [
+    {
+      "type": "special",
+      "key": "revive_guard",
+      "value": 4
+    }
+  ]
+}

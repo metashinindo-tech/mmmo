@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.kagari.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kagari.idle.c0",
+          "do": [
+            "exchange:beast_bones:open"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.kagari.idle.c1"
+        }
+      ]
+    }
+  }
+}

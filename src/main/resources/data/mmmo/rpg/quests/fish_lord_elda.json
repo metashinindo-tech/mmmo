@@ -1,0 +1,22 @@
+{
+  "level": 16,
+  "requires": [
+    "fish_lord_riefe"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:lord_moss_ancient",
+      "count": 1,
+      "x": 0,
+      "z": 0,
+      "radius": 1
+    }
+  ],
+  "exp_ratio": 0.04,
+  "turn_in": "kai",
+  "chapter": -1,
+  "items": [
+    "mmmo:moss_float"
+  ]
+}

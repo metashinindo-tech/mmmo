@@ -1,0 +1,164 @@
+{
+ "version": 1,
+ "ground": "selka_ground",
+ "buildings": [
+  {
+   "id": "t0",
+   "stamp": "selka_t0",
+   "kind": "house",
+   "box": [
+    -20,
+    18,
+    -12,
+    22
+   ],
+   "top": 5,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -16,
+     18,
+     -16,
+     17
+    ]
+   ],
+   "spots": {
+    "orhan": [
+     -15,
+     1,
+     20,
+     180.0
+    ]
+   },
+   "rooms": [
+    [
+     "tent",
+     -18,
+     19,
+     -14,
+     21,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 0,
+   "style": "tent"
+  },
+  {
+   "id": "t1",
+   "stamp": "selka_t1",
+   "kind": "facility",
+   "box": [
+    12,
+    18,
+    20,
+    22
+   ],
+   "top": 5,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     16,
+     18,
+     16,
+     17
+    ]
+   ],
+   "spots": {
+    "tamar": [
+     15,
+     1,
+     21,
+     180.0
+    ]
+   },
+   "rooms": [
+    [
+     "tent",
+     14,
+     19,
+     18,
+     21,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 0,
+   "style": "tent"
+  },
+  {
+   "id": "t2",
+   "stamp": "selka_t2",
+   "kind": "house",
+   "box": [
+    -24,
+    2,
+    -20,
+    10
+   ],
+   "top": 5,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -20,
+     6,
+     -19,
+     6
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "tent",
+     -23,
+     4,
+     -21,
+     8,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 0,
+   "style": "tent"
+  },
+  {
+   "id": "t3",
+   "stamp": "selka_t3",
+   "kind": "house",
+   "box": [
+    20,
+    2,
+    24,
+    10
+   ],
+   "top": 5,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     20,
+     6,
+     19,
+     6
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "tent",
+     21,
+     4,
+     23,
+     8,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 0,
+   "style": "tent"
+  }
+ ]
+}

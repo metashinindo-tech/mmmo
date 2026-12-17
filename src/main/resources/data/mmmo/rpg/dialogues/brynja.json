@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.brynja.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.brynja.idle.c0",
+          "do": [
+            "shop:bergholm_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.brynja.idle.c1",
+          "do": [
+            "shop:bergholm_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.brynja.idle.c2",
+          "do": [
+            "shop:bergholm_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.brynja.idle.c4",
+          "do": [
+            "shop:glacie_general__bergholm"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.brynja.idle.c5"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "motion": "biped/skill/berserk_roar",
+  "effect": "job",
+  "spell": "berserk_roar",
+  "mana": 0,
+  "cooldown": 400,
+  "scale": 1.0,
+  "radius": 0,
+  "angle": 360,
+  "knockback": 0,
+  "color": 13120042,
+  "duration": 300,
+  "hp_cost": 0.15
+}

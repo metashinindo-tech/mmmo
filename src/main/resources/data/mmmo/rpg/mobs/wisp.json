@@ -1,0 +1,13 @@
+{
+  "role": "minion",
+  "level": 15,
+  "tier": "soldier",
+  "hp_scale": 0.7,
+  "atk_scale": 1.1,
+  "speed": 0.3,
+  "resist": {
+    "burn": 1.0,
+    "poison": 1.0,
+    "bleed": 1.0
+  }
+}

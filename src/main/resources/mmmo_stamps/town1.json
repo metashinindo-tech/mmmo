@@ -1,0 +1,1730 @@
+{
+ "version": 1,
+ "ground": "town1_ground",
+ "buildings": [
+  {
+   "id": "guild",
+   "stamp": "town1_guild",
+   "kind": "facility",
+   "box": [
+    -16,
+    -39,
+    16,
+    -18
+   ],
+   "top": 27,
+   "facing": "south",
+   "doors": [
+    [
+     10,
+     -18,
+     10,
+     -17
+    ],
+    [
+     9,
+     -18,
+     9,
+     -17
+    ],
+    [
+     -9,
+     -18,
+     -9,
+     -17
+    ],
+    [
+     -10,
+     -18,
+     -10,
+     -17
+    ]
+   ],
+   "spots": {
+    "rina": [
+     9,
+     1,
+     -32,
+     0.0
+    ],
+    "garou": [
+     -11,
+     1,
+     -34,
+     0.0
+    ]
+   },
+   "rooms": [
+    [
+     "guild_hall",
+     4,
+     -38,
+     15,
+     -19,
+     1
+    ],
+    [
+     "guild_east",
+     -15,
+     -38,
+     -4,
+     -19,
+     1
+    ],
+    [
+     "study",
+     4,
+     -38,
+     15,
+     -19,
+     5
+    ],
+    [
+     "bedroom",
+     -15,
+     -38,
+     -4,
+     -19,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 27
+  },
+  {
+   "id": "inn",
+   "stamp": "town1_inn",
+   "kind": "facility",
+   "box": [
+    24,
+    -18,
+    38,
+    -4
+   ],
+   "top": 22,
+   "facing": "west",
+   "doors": [
+    [
+     24,
+     -11,
+     23,
+     -11
+    ]
+   ],
+   "spots": {
+    "hanna": [
+     35,
+     1,
+     -15,
+     90.0
+    ],
+    "ord": [
+     30,
+     1,
+     -16,
+     0.0
+    ]
+   },
+   "rooms": [
+    [
+     "tavern",
+     25,
+     -17,
+     37,
+     -5,
+     1
+    ],
+    [
+     "bedroom",
+     24,
+     -8,
+     29,
+     -6,
+     5
+    ],
+    [
+     "bedroom",
+     33,
+     -8,
+     37,
+     -6,
+     5
+    ],
+    [
+     "bedroom",
+     24,
+     -12,
+     29,
+     -10,
+     5
+    ],
+    [
+     "bedroom",
+     33,
+     -12,
+     37,
+     -10,
+     5
+    ],
+    [
+     "bedroom",
+     24,
+     -16,
+     29,
+     -14,
+     5
+    ],
+    [
+     "bedroom",
+     33,
+     -16,
+     37,
+     -14,
+     5
+    ],
+    [
+     "bedroom",
+     24,
+     -8,
+     29,
+     -6,
+     9
+    ],
+    [
+     "bedroom",
+     33,
+     -8,
+     37,
+     -6,
+     9
+    ],
+    [
+     "bedroom",
+     24,
+     -12,
+     29,
+     -10,
+     9
+    ],
+    [
+     "bedroom",
+     33,
+     -12,
+     37,
+     -10,
+     9
+    ],
+    [
+     "bedroom",
+     24,
+     -16,
+     29,
+     -14,
+     9
+    ],
+    [
+     "bedroom",
+     33,
+     -16,
+     37,
+     -14,
+     9
+    ]
+   ],
+   "sale": false,
+   "card": [
+    33,
+    -9
+   ],
+   "card_facing": "east",
+   "wall_top": 12
+  },
+  {
+   "id": "bank",
+   "stamp": "town1_bank",
+   "kind": "facility",
+   "box": [
+    27,
+    4,
+    40,
+    18
+   ],
+   "top": 16,
+   "facing": "west",
+   "doors": [
+    [
+     27,
+     11,
+     26,
+     11
+    ]
+   ],
+   "spots": {
+    "selma": [
+     34,
+     1,
+     11,
+     90.0
+    ]
+   },
+   "rooms": [
+    [
+     "vault",
+     36,
+     8,
+     38,
+     14,
+     -4
+    ],
+    [
+     "bedroom",
+     28,
+     12,
+     39,
+     17,
+     5
+    ],
+    [
+     "living",
+     28,
+     5,
+     39,
+     10,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8,
+   "vault_y": -5
+  },
+  {
+   "id": "general",
+   "stamp": "town1_general",
+   "kind": "facility",
+   "box": [
+    -35,
+    -17,
+    -24,
+    -4
+   ],
+   "top": 17,
+   "facing": "east",
+   "doors": [
+    [
+     -24,
+     -10,
+     -23,
+     -10
+    ]
+   ],
+   "spots": {
+    "mira": [
+     -30,
+     1,
+     -10,
+     -90.0
+    ]
+   },
+   "rooms": [
+    [
+     "bedroom",
+     -34,
+     -16,
+     -24,
+     -11,
+     5
+    ],
+    [
+     "living",
+     -34,
+     -9,
+     -24,
+     -5,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "weapon",
+   "stamp": "town1_weapon",
+   "kind": "facility",
+   "box": [
+    -34,
+    5,
+    -24,
+    16
+   ],
+   "top": 16,
+   "facing": "east",
+   "doors": [
+    [
+     -24,
+     11,
+     -23,
+     11
+    ]
+   ],
+   "spots": {
+    "harlan": [
+     -29,
+     1,
+     11,
+     -90.0
+    ]
+   },
+   "rooms": [
+    [
+     "bedroom",
+     -33,
+     6,
+     -24,
+     10,
+     5
+    ],
+    [
+     "living",
+     -33,
+     12,
+     -24,
+     15,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "armor",
+   "stamp": "town1_armor",
+   "kind": "facility",
+   "box": [
+    -17,
+    21,
+    -6,
+    31
+   ],
+   "top": 16,
+   "facing": "north",
+   "doors": [
+    [
+     -11,
+     21,
+     -11,
+     20
+    ]
+   ],
+   "spots": {
+    "greta": [
+     -11,
+     1,
+     26,
+     180.0
+    ]
+   },
+   "rooms": [
+    [
+     "bedroom",
+     -16,
+     21,
+     -12,
+     30,
+     5
+    ],
+    [
+     "living",
+     -10,
+     21,
+     -7,
+     30,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "appraiser",
+   "stamp": "town1_appraiser",
+   "kind": "facility",
+   "box": [
+    6,
+    21,
+    18,
+    33
+   ],
+   "top": 24,
+   "facing": "north",
+   "doors": [
+    [
+     12,
+     22,
+     12,
+     21
+    ]
+   ],
+   "spots": {
+    "eldwin": [
+     12,
+     1,
+     28,
+     180.0
+    ]
+   },
+   "rooms": [
+    [
+     "study",
+     9,
+     24,
+     15,
+     30,
+     5
+    ],
+    [
+     "bedroom",
+     9,
+     24,
+     15,
+     30,
+     9
+    ],
+    [
+     "appraiser",
+     7,
+     22,
+     17,
+     32,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 24
+  },
+  {
+   "id": "smith",
+   "stamp": "town1_smith",
+   "kind": "facility",
+   "box": [
+    21,
+    21,
+    31,
+    31
+   ],
+   "top": 14,
+   "facing": "north",
+   "doors": [
+    [
+     26,
+     21,
+     26,
+     20
+    ]
+   ],
+   "spots": {
+    "dolg": [
+     36,
+     1,
+     26,
+     180.0
+    ]
+   },
+   "rooms": [
+    [
+     "smith",
+     32,
+     21,
+     39,
+     31,
+     1
+    ],
+    [
+     "bedroom",
+     22,
+     22,
+     25,
+     30,
+     5
+    ],
+    [
+     "living",
+     27,
+     22,
+     30,
+     30,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "estate",
+   "stamp": "town1_estate",
+   "kind": "facility",
+   "box": [
+    -32,
+    21,
+    -22,
+    30
+   ],
+   "top": 15,
+   "facing": "north",
+   "doors": [
+    [
+     -27,
+     21,
+     -27,
+     20
+    ]
+   ],
+   "spots": {
+    "clara": [
+     -27,
+     1,
+     27,
+     180.0
+    ]
+   },
+   "rooms": [
+    [
+     "living",
+     -31,
+     28,
+     -23,
+     29,
+     1
+    ],
+    [
+     "bedroom",
+     -31,
+     22,
+     -28,
+     29,
+     5
+    ],
+    [
+     "living",
+     -26,
+     22,
+     -23,
+     29,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "market",
+   "stamp": "town1_market",
+   "kind": "facility",
+   "box": [
+    -37,
+    -37,
+    -17,
+    -23
+   ],
+   "top": 15,
+   "facing": "south",
+   "doors": [],
+   "spots": {
+    "bertram": [
+     -27,
+     1,
+     -30,
+     0.0
+    ]
+   },
+   "rooms": [
+    [
+     "market",
+     -36,
+     -36,
+     -18,
+     -24,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 15
+  },
+  {
+   "id": "church",
+   "stamp": "town1_church",
+   "kind": "facility",
+   "box": [
+    19,
+    -41,
+    31,
+    -21
+   ],
+   "top": 29,
+   "facing": "south",
+   "doors": [
+    [
+     25,
+     -21,
+     25,
+     -20
+    ]
+   ],
+   "spots": {
+    "elsie": [
+     25,
+     1,
+     -38,
+     0.0
+    ]
+   },
+   "rooms": [
+    [
+     "church",
+     20,
+     -40,
+     30,
+     -27,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 29
+  },
+  {
+   "id": "cemetery",
+   "stamp": "town1_cemetery",
+   "kind": "facility",
+   "box": [
+    33,
+    -37,
+    45,
+    -29
+   ],
+   "top": 7,
+   "facing": "west",
+   "doors": [
+    [
+     33,
+     -33,
+     32,
+     -33
+    ]
+   ],
+   "spots": {},
+   "rooms": [],
+   "sale": false,
+   "wall_top": 7
+  },
+  {
+   "id": "stable",
+   "stamp": "town1_stable",
+   "kind": "facility",
+   "box": [
+    6,
+    47,
+    20,
+    56
+   ],
+   "top": 9,
+   "facing": "north",
+   "doors": [
+    [
+     13,
+     47,
+     13,
+     46
+    ]
+   ],
+   "spots": {
+    "tobin": [
+     13,
+     1,
+     49,
+     180.0
+    ]
+   },
+   "rooms": [
+    [
+     "stable",
+     7,
+     48,
+     19,
+     55,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4
+  },
+  {
+   "id": "house_manor",
+   "stamp": "town1_house_manor",
+   "kind": "house",
+   "box": [
+    -21,
+    -56,
+    -12,
+    -47
+   ],
+   "top": 20,
+   "facing": "south",
+   "doors": [
+    [
+     -17,
+     -47,
+     -17,
+     -46
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -16,
+     -55,
+     -13,
+     -48,
+     1
+    ],
+    [
+     "living",
+     -20,
+     -55,
+     -18,
+     -48,
+     1
+    ],
+    [
+     "bedroom",
+     -16,
+     -55,
+     -13,
+     -47,
+     5
+    ],
+    [
+     "study",
+     -20,
+     -55,
+     -18,
+     -47,
+     5
+    ],
+    [
+     "bedroom",
+     -16,
+     -55,
+     -13,
+     -47,
+     9
+    ],
+    [
+     "bedroom",
+     -20,
+     -55,
+     -18,
+     -47,
+     9
+    ]
+   ],
+   "sale": true,
+   "wall_top": 12
+  },
+  {
+   "id": "house_merchant",
+   "stamp": "town1_house_merchant",
+   "kind": "house",
+   "box": [
+    -57,
+    4,
+    -47,
+    12
+   ],
+   "top": 19,
+   "facing": "east",
+   "doors": [
+    [
+     -47,
+     8,
+     -46,
+     8
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -56,
+     5,
+     -48,
+     7,
+     1
+    ],
+    [
+     "living",
+     -56,
+     9,
+     -48,
+     11,
+     1
+    ],
+    [
+     "bedroom",
+     -56,
+     5,
+     -47,
+     7,
+     5
+    ],
+    [
+     "study",
+     -56,
+     9,
+     -47,
+     11,
+     5
+    ],
+    [
+     "bedroom",
+     -56,
+     5,
+     -47,
+     7,
+     9
+    ],
+    [
+     "bedroom",
+     -56,
+     9,
+     -47,
+     11,
+     9
+    ]
+   ],
+   "sale": true,
+   "wall_top": 12
+  },
+  {
+   "id": "house_villa",
+   "stamp": "town1_house_villa",
+   "kind": "house",
+   "box": [
+    47,
+    8,
+    56,
+    22
+   ],
+   "top": 15,
+   "facing": "west",
+   "doors": [
+    [
+     47,
+     15,
+     46,
+     15
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     48,
+     16,
+     55,
+     21,
+     1
+    ],
+    [
+     "living",
+     48,
+     9,
+     55,
+     14,
+     1
+    ],
+    [
+     "bedroom",
+     48,
+     16,
+     55,
+     21,
+     5
+    ],
+    [
+     "study",
+     48,
+     9,
+     55,
+     14,
+     5
+    ]
+   ],
+   "sale": true,
+   "wall_top": 8
+  },
+  {
+   "id": "house_brick",
+   "stamp": "town1_house_brick",
+   "kind": "house",
+   "box": [
+    -14,
+    47,
+    -4,
+    57
+   ],
+   "top": 16,
+   "facing": "north",
+   "doors": [
+    [
+     -9,
+     47,
+     -9,
+     46
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -13,
+     48,
+     -10,
+     56,
+     1
+    ],
+    [
+     "living",
+     -8,
+     48,
+     -5,
+     56,
+     1
+    ],
+    [
+     "bedroom",
+     -13,
+     48,
+     -10,
+     56,
+     5
+    ],
+    [
+     "study",
+     -8,
+     48,
+     -5,
+     56,
+     5
+    ]
+   ],
+   "sale": true,
+   "wall_top": 8
+  },
+  {
+   "id": "house_rectory",
+   "stamp": "town1_house_rectory",
+   "kind": "house",
+   "box": [
+    17,
+    -55,
+    26,
+    -47
+   ],
+   "top": 15,
+   "facing": "south",
+   "doors": [
+    [
+     21,
+     -47,
+     21,
+     -46
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     22,
+     -54,
+     25,
+     -48,
+     1
+    ],
+    [
+     "living",
+     18,
+     -54,
+     20,
+     -48,
+     1
+    ],
+    [
+     "bedroom",
+     22,
+     -54,
+     25,
+     -48,
+     5
+    ],
+    [
+     "study",
+     18,
+     -54,
+     20,
+     -48,
+     5
+    ]
+   ],
+   "sale": true,
+   "wall_top": 8
+  },
+  {
+   "id": "row_00",
+   "stamp": "town1_row_00",
+   "kind": "house",
+   "box": [
+    6,
+    -57,
+    15,
+    -48
+   ],
+   "top": 16,
+   "facing": "south",
+   "doors": [
+    [
+     10,
+     -48,
+     10,
+     -47
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     11,
+     -56,
+     14,
+     -49,
+     1
+    ],
+    [
+     "living",
+     7,
+     -56,
+     9,
+     -49,
+     1
+    ],
+    [
+     "bedroom",
+     11,
+     -56,
+     14,
+     -48,
+     5
+    ],
+    [
+     "study",
+     7,
+     -56,
+     9,
+     -48,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "row_01",
+   "stamp": "town1_row_01",
+   "kind": "house",
+   "box": [
+    -30,
+    -54,
+    -24,
+    -48
+   ],
+   "top": 14,
+   "facing": "south",
+   "doors": [
+    [
+     -27,
+     -48,
+     -27,
+     -47
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -29,
+     -53,
+     -25,
+     -49,
+     1
+    ],
+    [
+     "bedroom",
+     -29,
+     -53,
+     -25,
+     -48,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "row_02",
+   "stamp": "town1_row_02",
+   "kind": "house",
+   "box": [
+    48,
+    24,
+    54,
+    30
+   ],
+   "top": 14,
+   "facing": "west",
+   "doors": [
+    [
+     48,
+     27,
+     47,
+     27
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     49,
+     25,
+     53,
+     29,
+     1
+    ],
+    [
+     "bedroom",
+     49,
+     25,
+     53,
+     29,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "row_03",
+   "stamp": "town1_row_03",
+   "kind": "house",
+   "box": [
+    48,
+    -15,
+    57,
+    -6
+   ],
+   "top": 15,
+   "facing": "west",
+   "doors": [
+    [
+     48,
+     -11,
+     47,
+     -11
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     49,
+     -10,
+     56,
+     -7,
+     1
+    ],
+    [
+     "living",
+     49,
+     -14,
+     56,
+     -12,
+     1
+    ],
+    [
+     "bedroom",
+     48,
+     -10,
+     56,
+     -7,
+     5
+    ],
+    [
+     "study",
+     48,
+     -14,
+     56,
+     -12,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "row_04",
+   "stamp": "town1_row_04",
+   "kind": "house",
+   "box": [
+    48,
+    -27,
+    55,
+    -18
+   ],
+   "top": 15,
+   "facing": "west",
+   "doors": [
+    [
+     48,
+     -23,
+     47,
+     -23
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     49,
+     -22,
+     54,
+     -19,
+     1
+    ],
+    [
+     "living",
+     49,
+     -26,
+     54,
+     -24,
+     1
+    ],
+    [
+     "bedroom",
+     48,
+     -22,
+     54,
+     -19,
+     5
+    ],
+    [
+     "study",
+     48,
+     -26,
+     54,
+     -24,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "row_05",
+   "stamp": "town1_row_05",
+   "kind": "house",
+   "box": [
+    22,
+    48,
+    30,
+    54
+   ],
+   "top": 14,
+   "facing": "north",
+   "doors": [
+    [
+     26,
+     48,
+     26,
+     47
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     23,
+     49,
+     25,
+     53,
+     1
+    ],
+    [
+     "living",
+     27,
+     49,
+     29,
+     53,
+     1
+    ],
+    [
+     "bedroom",
+     23,
+     49,
+     25,
+     53,
+     5
+    ],
+    [
+     "study",
+     27,
+     49,
+     29,
+     53,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "row_06",
+   "stamp": "town1_row_06",
+   "kind": "house",
+   "box": [
+    -25,
+    48,
+    -16,
+    56
+   ],
+   "top": 15,
+   "facing": "north",
+   "doors": [
+    [
+     -20,
+     48,
+     -20,
+     47
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -24,
+     49,
+     -21,
+     55,
+     1
+    ],
+    [
+     "living",
+     -19,
+     49,
+     -17,
+     55,
+     1
+    ],
+    [
+     "bedroom",
+     -24,
+     48,
+     -21,
+     55,
+     5
+    ],
+    [
+     "study",
+     -19,
+     48,
+     -17,
+     55,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "row_07",
+   "stamp": "town1_row_07",
+   "kind": "house",
+   "box": [
+    -57,
+    14,
+    -48,
+    23
+   ],
+   "top": 11,
+   "facing": "east",
+   "doors": [
+    [
+     -48,
+     19,
+     -47,
+     19
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -56,
+     15,
+     -49,
+     18,
+     1
+    ],
+    [
+     "living",
+     -56,
+     20,
+     -49,
+     22,
+     1
+    ]
+   ],
+   "sale": false,
+   "wall_top": 4
+  },
+  {
+   "id": "row_08",
+   "stamp": "town1_row_08",
+   "kind": "house",
+   "box": [
+    -57,
+    -15,
+    -48,
+    -6
+   ],
+   "top": 15,
+   "facing": "east",
+   "doors": [
+    [
+     -48,
+     -10,
+     -47,
+     -10
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -56,
+     -14,
+     -49,
+     -11,
+     1
+    ],
+    [
+     "living",
+     -56,
+     -9,
+     -49,
+     -7,
+     1
+    ],
+    [
+     "bedroom",
+     -56,
+     -14,
+     -49,
+     -11,
+     5
+    ],
+    [
+     "study",
+     -56,
+     -9,
+     -49,
+     -7,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "row_09",
+   "stamp": "town1_row_09",
+   "kind": "house",
+   "box": [
+    -55,
+    -27,
+    -48,
+    -18
+   ],
+   "top": 15,
+   "facing": "east",
+   "doors": [
+    [
+     -48,
+     -22,
+     -47,
+     -22
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -54,
+     -26,
+     -49,
+     -23,
+     1
+    ],
+    [
+     "living",
+     -54,
+     -21,
+     -49,
+     -19,
+     1
+    ],
+    [
+     "bedroom",
+     -54,
+     -26,
+     -49,
+     -23,
+     5
+    ],
+    [
+     "study",
+     -54,
+     -21,
+     -49,
+     -19,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "row_10",
+   "stamp": "town1_row_10",
+   "kind": "house",
+   "box": [
+    -27,
+    33,
+    -19,
+    40
+   ],
+   "top": 15,
+   "facing": "south",
+   "doors": [
+    [
+     -23,
+     40,
+     -23,
+     41
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -22,
+     34,
+     -20,
+     39,
+     1
+    ],
+    [
+     "living",
+     -26,
+     34,
+     -24,
+     39,
+     1
+    ],
+    [
+     "bedroom",
+     -22,
+     34,
+     -20,
+     40,
+     5
+    ],
+    [
+     "study",
+     -26,
+     34,
+     -24,
+     40,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  },
+  {
+   "id": "row_11",
+   "stamp": "town1_row_11",
+   "kind": "house",
+   "box": [
+    -16,
+    34,
+    -8,
+    40
+   ],
+   "top": 14,
+   "facing": "south",
+   "doors": [
+    [
+     -12,
+     40,
+     -12,
+     41
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -11,
+     35,
+     -9,
+     39,
+     1
+    ],
+    [
+     "living",
+     -15,
+     35,
+     -13,
+     39,
+     1
+    ],
+    [
+     "bedroom",
+     -11,
+     35,
+     -9,
+     40,
+     5
+    ],
+    [
+     "study",
+     -15,
+     35,
+     -13,
+     40,
+     5
+    ]
+   ],
+   "sale": false,
+   "wall_top": 8
+  }
+ ]
+}

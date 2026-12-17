@@ -1,0 +1,47 @@
+{
+  "gore": {
+    "windup": 22,
+    "active": 4,
+    "recover": 22
+  },
+  "charge": {
+    "windup": 36,
+    "active": 24,
+    "recover": 54
+  },
+  "bristle": {
+    "windup": 11,
+    "active": 60,
+    "recover": 15
+  },
+  "sweep": {
+    "windup": 29,
+    "active": 5,
+    "recover": 29
+  },
+  "stomp": {
+    "windup": 33,
+    "active": 4,
+    "recover": 33
+  },
+  "uproot": {
+    "windup": 29,
+    "active": 22,
+    "recover": 33
+  },
+  "rampage": {
+    "windup": 29,
+    "active": 40,
+    "recover": 54
+  },
+  "boulders": {
+    "windup": 36,
+    "active": 24,
+    "recover": 29
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 18
+  }
+}

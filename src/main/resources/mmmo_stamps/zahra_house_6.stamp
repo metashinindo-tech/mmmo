@@ -1,0 +1,54 @@
+12 15 10 -48 0 -2
+41
+minecraft:smooth_sandstone
+minecraft:acacia_planks
+minecraft:cut_sandstone
+minecraft:water
+minecraft:calcite
+handcrafted:spruce_couch[color=yellow,facing=east,shape=single,waterlogged=false]
+minecraft:air
+minecraft:ladder[facing=south,waterlogged=false]
+handcrafted:spruce_side_table[color=none,facing=east,waterlogged=false]
+minecraft:brown_carpet
+handcrafted:spruce_chair[color=none,facing=south,waterlogged=false]
+handcrafted:spruce_chair[color=red,facing=east,waterlogged=false]
+handcrafted:spruce_table[color=none,shape=single,waterlogged=false]
+handcrafted:spruce_chair[color=red,facing=west,waterlogged=false]
+minecraft:bookshelf
+handcrafted:spruce_shelf[facing=west,shape=single,type=1]
+minecraft:jungle_door[facing=south,half=lower,hinge=left,open=false,powered=false]
+minecraft:flowering_azalea_leaves[distance=1,persistent=true,waterlogged=false]
+minecraft:smooth_sandstone_slab[type=bottom,waterlogged=false]
+minecraft:brown_stained_glass
+minecraft:potted_allium
+minecraft:jungle_door[facing=south,half=upper,hinge=left,open=false,powered=false]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:chiseled_sandstone
+minecraft:spruce_slab[type=bottom,waterlogged=false]
+minecraft:lantern[hanging=false,waterlogged=false]
+minecraft:polished_granite
+minecraft:spruce_planks
+handcrafted:spruce_cupboard[facing=south,type=1]
+handcrafted:spruce_drawer[facing=south,shape=single,type=1]
+handcrafted:spruce_desk[color=none,facing=south,waterlogged=false]
+minecraft:light_gray_carpet
+handcrafted:spruce_chair[color=none,facing=north,waterlogged=false]
+handcrafted:spruce_fancy_bed[color=orange,facing=south,occupied=false,part=foot,shape=single]
+handcrafted:spruce_fancy_bed[color=orange,facing=south,occupied=false,part=head,shape=single]
+handcrafted:spruce_nightstand[color=none,facing=north,waterlogged=false]
+handcrafted:stackable_book[books=2,facing=south,seed=46]
+minecraft:yellow_candle[candles=1,lit=true,waterlogged=false]
+minecraft:white_candle[candles=1,lit=true,waterlogged=false]
+minecraft:blue_glazed_terracotta[facing=north]
+minecraft:light_blue_glazed_terracotta[facing=north]
+1x13 2x10 1x2 2x10 1x2 2x10 1x2 2x10 1x2 2x10 1x13 3 1x6 4x3 1 3x2 1x10 3x13 1 5x3 3 1 5 1 5 1 5 1 5 6 7x8 8 5x2 9 10x3 11 10x4 7 3 1
+7 10x2 12 13 14 10x3 15 5x2 7 10x3 7 10x4 15 3 5 7x9 16 5 1 5 3 5x2 17 1x2 3 1 5 1 5 0 18 0x8 1 5 0 19 0x8 5x4 1 0x3
+5 3 5x3 1 20 5x2 20 1 5 20 5 3 20 1 20 7x9 8 20 1 7x10 1 5 7x4 21 7x5 5 20 7x10 20 1 7x10 5 1 20 1 5 20 22 5 20
+5x2 20 1 3 0x10 3x2 0x10 3x5 0x3 3x5 1 3 5x4 3x2 1 5x2 1x2 7x9 8 5x2 7x10 5x2 7x2 23 7x4 23 7x2 1 3 7x10 1x2 7x10 5 1x2 5x3 24 5x3 1 5 1
+0x5 25 0x6 1 0x10 1 26 0 1 0x5 1 0 1 0 27x13 28x9 8 27x2 28x10 27x2 28x10 27x2 28x10 27x2 28x10 27x13 0x36 1 5x9 1x3 29 30 7 31 7x5 8 5x2 7 32x2 33
+32x5 7 5x2 7 32x8 7 5 3 34 32x2 34 32x5 7 5 1 35 36 7 35 36 7x5 5 1 3x3 5x3 1x2 5 1x2 0x36 1 20 5x2 20 5 3 20 1x2 20 1 20
+7x3 37 7x5 8 20 1 7x10 3 1 7x10 5 20 7x10 20 5 7 38 7x2 39 7x5 1x2 20 1 5 20 1 5 20 3 1 20 1 0x36 40 41 40 41 40 41 40
+41 40 41 40 41x2 7x9 8 40x2 7x10 41x2 7x2 23 7x4 23 7x2 40x2 7x10 41x2 7x10 40x2 41 40 41 40 41 40 41 40 41 40 41 0x36 27x13 1x9 8 27x2 1x10 27x2 1x10 27x2
+1x10 27x2 1x10 27x13 0x36 5x13 0x9 7 5x2 0x10 5x4 3 0x7 5x2 1 0 5 0x7 5x5 0x7 5x13 0x36 1 0 1 0 1 0 1 0 1 0 1x2 0x12 1 0x10 1 0 1 0
+5 0x8 1 0x10 1 0 1 0 3 0x8 1 0 1 0 1 0 1 0 1 0 1x2 0x73 1 0 5 0x21 5 0 5 0x93 27x3 0x9 27 23 27 0x9 27x3 0x93 5x3 0x9
+5x3 0x9 5x3 0x93 1 0 1 0x21 1 0 1 0x56

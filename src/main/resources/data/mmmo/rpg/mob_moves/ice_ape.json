@@ -1,0 +1,22 @@
+{
+  "slash": {
+    "windup": 26,
+    "active": 12,
+    "recover": 23
+  },
+  "throw": {
+    "windup": 29,
+    "active": 3,
+    "recover": 19
+  },
+  "pound": {
+    "windup": 39,
+    "active": 4,
+    "recover": 42
+  },
+  "roar": {
+    "windup": 23,
+    "active": 20,
+    "recover": 16
+  }
+}

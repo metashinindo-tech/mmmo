@@ -1,0 +1,15 @@
+{
+  "items": [
+    {
+      "item": "mmmo:wyvern_stamina_feed",
+      "level": 40
+    },
+    {
+      "item": "mmmo:wyvern_speed_charm",
+      "level": 40
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

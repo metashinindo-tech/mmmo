@@ -1,0 +1,17 @@
+{
+  "bite": {
+    "windup": 8,
+    "active": 3,
+    "recover": 6
+  },
+  "lunge": {
+    "windup": 14,
+    "active": 6,
+    "recover": 14
+  },
+  "howl": {
+    "windup": 14,
+    "active": 20,
+    "recover": 8
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 16,
+  "effects": [
+    {
+      "type": "hit",
+      "key": "weapon_staff",
+      "value": 0.06
+    }
+  ]
+}

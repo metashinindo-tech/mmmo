@@ -1,0 +1,19 @@
+{
+  "level": 23,
+  "requires": [
+    "calm_mirage_foxes"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:salt_crystal",
+      "count": 4,
+      "x": -850,
+      "z": -3325,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.04,
+  "turn_in": "rahim",
+  "chapter": -1
+}

@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 23,
+  "effects": [
+    {
+      "type": "special",
+      "key": "heal_mana",
+      "value": 0.05
+    }
+  ]
+}

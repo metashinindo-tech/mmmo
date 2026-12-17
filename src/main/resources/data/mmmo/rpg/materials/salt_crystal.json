@@ -1,0 +1,20 @@
+{
+  "item": "mmmo:salt_crystal",
+  "role": "supplement",
+  "affix": "def",
+  "buff": "reduction",
+  "affixes": {
+    "def": 0.336,
+    "max_mana": 0.21
+  },
+  "level": 23,
+  "stars": 0,
+  "crafts": [
+    "accessory",
+    "food"
+  ],
+  "req": {
+    "def": 6
+  },
+  "wear": 0.052
+}

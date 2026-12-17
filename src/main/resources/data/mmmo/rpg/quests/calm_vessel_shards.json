@@ -1,0 +1,19 @@
+{
+  "level": 29,
+  "requires": [
+    "coin_crest"
+  ],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:vessel_shard",
+      "count": 4,
+      "x": -925,
+      "z": -3850,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.05,
+  "turn_in": "orhan",
+  "chapter": -1
+}

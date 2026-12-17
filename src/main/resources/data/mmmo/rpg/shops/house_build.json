@@ -1,0 +1,131 @@
+{
+  "items": [
+    {
+      "item": "minecraft:oak_planks",
+      "level": 1
+    },
+    {
+      "item": "minecraft:spruce_planks",
+      "level": 1
+    },
+    {
+      "item": "minecraft:birch_planks",
+      "level": 1
+    },
+    {
+      "item": "minecraft:dark_oak_planks",
+      "level": 1
+    },
+    {
+      "item": "minecraft:cherry_planks",
+      "level": 1
+    },
+    {
+      "item": "minecraft:mangrove_planks",
+      "level": 1
+    },
+    {
+      "item": "minecraft:oak_slab",
+      "level": 1
+    },
+    {
+      "item": "minecraft:spruce_slab",
+      "level": 1
+    },
+    {
+      "item": "minecraft:oak_stairs",
+      "level": 1
+    },
+    {
+      "item": "minecraft:spruce_stairs",
+      "level": 1
+    },
+    {
+      "item": "minecraft:stone_bricks",
+      "level": 1
+    },
+    {
+      "item": "minecraft:bricks",
+      "level": 2
+    },
+    {
+      "item": "minecraft:polished_andesite",
+      "level": 1
+    },
+    {
+      "item": "minecraft:smooth_stone",
+      "level": 1
+    },
+    {
+      "item": "minecraft:quartz_block",
+      "level": 2
+    },
+    {
+      "item": "minecraft:polished_deepslate",
+      "level": 2
+    },
+    {
+      "item": "minecraft:mud_bricks",
+      "level": 1
+    },
+    {
+      "item": "minecraft:white_wool",
+      "level": 1
+    },
+    {
+      "item": "minecraft:red_wool",
+      "level": 1
+    },
+    {
+      "item": "minecraft:blue_wool",
+      "level": 1
+    },
+    {
+      "item": "minecraft:green_wool",
+      "level": 1
+    },
+    {
+      "item": "minecraft:white_carpet",
+      "level": 1
+    },
+    {
+      "item": "minecraft:red_carpet",
+      "level": 1
+    },
+    {
+      "item": "minecraft:blue_carpet",
+      "level": 1
+    },
+    {
+      "item": "minecraft:green_carpet",
+      "level": 1
+    },
+    {
+      "item": "minecraft:brown_carpet",
+      "level": 1
+    },
+    {
+      "item": "minecraft:black_carpet",
+      "level": 1
+    },
+    {
+      "item": "minecraft:white_terracotta",
+      "level": 1
+    },
+    {
+      "item": "minecraft:light_gray_terracotta",
+      "level": 1
+    },
+    {
+      "item": "minecraft:glass",
+      "level": 1
+    },
+    {
+      "item": "minecraft:glass_pane",
+      "level": 1
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

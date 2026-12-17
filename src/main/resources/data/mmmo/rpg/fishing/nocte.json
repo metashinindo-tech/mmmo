@@ -1,0 +1,27 @@
+{
+  "biome": "mmmo:nocte_marsh",
+  "level": 45,
+  "tier": 4,
+  "fish": [
+    "tide:cave_crawler",
+    "tide:shadow_snapper",
+    "tide:abyss_angler",
+    "tide:anglerfish",
+    "tide:bedrock_tetra",
+    "tide:slimy_salmon",
+    "tide:luminescent_jellyfish",
+    "tide:chasm_eel"
+  ],
+  "rare": [
+    "tide:slimy_salmon",
+    "tide:luminescent_jellyfish",
+    "tide:chasm_eel"
+  ],
+  "lord": "mmmo:lord_silt_ancient",
+  "materials": [
+    "mmmo:marsh_herb",
+    "mmmo:cypress_timber",
+    "mmmo:bog_iron_ore",
+    "mmmo:mourning_jet"
+  ]
+}

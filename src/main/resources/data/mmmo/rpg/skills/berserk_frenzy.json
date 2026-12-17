@@ -1,0 +1,13 @@
+{
+  "motion": "biped/skill/berserk_frenzy",
+  "effect": "job",
+  "spell": "berserk_frenzy",
+  "mana": 20,
+  "cooldown": 200,
+  "scale": 5.2,
+  "radius": 3.5,
+  "angle": 90,
+  "lunge": 0.4,
+  "knockback": 0.3,
+  "color": 13120042
+}

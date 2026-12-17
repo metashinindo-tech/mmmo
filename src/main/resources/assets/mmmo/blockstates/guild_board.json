@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "facing=north,sheet=0": {
+      "model": "mmmo:block/guild_board_0"
+    },
+    "facing=east,sheet=0": {
+      "model": "mmmo:block/guild_board_0",
+      "y": 90
+    },
+    "facing=south,sheet=0": {
+      "model": "mmmo:block/guild_board_0",
+      "y": 180
+    },
+    "facing=west,sheet=0": {
+      "model": "mmmo:block/guild_board_0",
+      "y": 270
+    },
+    "facing=north,sheet=1": {
+      "model": "mmmo:block/guild_board_1"
+    },
+    "facing=east,sheet=1": {
+      "model": "mmmo:block/guild_board_1",
+      "y": 90
+    },
+    "facing=south,sheet=1": {
+      "model": "mmmo:block/guild_board_1",
+      "y": 180
+    },
+    "facing=west,sheet=1": {
+      "model": "mmmo:block/guild_board_1",
+      "y": 270
+    },
+    "facing=north,sheet=2": {
+      "model": "mmmo:block/guild_board_2"
+    },
+    "facing=east,sheet=2": {
+      "model": "mmmo:block/guild_board_2",
+      "y": 90
+    },
+    "facing=south,sheet=2": {
+      "model": "mmmo:block/guild_board_2",
+      "y": 180
+    },
+    "facing=west,sheet=2": {
+      "model": "mmmo:block/guild_board_2",
+      "y": 270
+    },
+    "facing=north,sheet=3": {
+      "model": "mmmo:block/guild_board_3"
+    },
+    "facing=east,sheet=3": {
+      "model": "mmmo:block/guild_board_3",
+      "y": 90
+    },
+    "facing=south,sheet=3": {
+      "model": "mmmo:block/guild_board_3",
+      "y": 180
+    },
+    "facing=west,sheet=3": {
+      "model": "mmmo:block/guild_board_3",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "items": [
+    {
+      "item": "mmmo:skill_book",
+      "level": 6,
+      "skill": "chain_pull"
+    },
+    {
+      "item": "mmmo:passive_book",
+      "level": 3,
+      "skill": "normal_02"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 8,
+      "skill": "song_rest"
+    },
+    {
+      "item": "mmmo:card_pack",
+      "level": 5
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 4
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.stig.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.stig.idle.c0",
+          "do": [
+            "shop:glacie_smith"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.stig.idle.c1"
+        }
+      ]
+    }
+  }
+}

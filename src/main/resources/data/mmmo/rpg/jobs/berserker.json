@@ -1,0 +1,17 @@
+{
+  "base": "warrior",
+  "advance_level": 30,
+  "trial": "trial_berserker",
+  "skills": [
+    "berserk_roar",
+    "berserk_frenzy",
+    "bone_roar"
+  ],
+  "ultimate": "berserk_rage",
+  "stats": {
+    "attack": 0.06,
+    "hp": 0.1,
+    "reduction": -0.1
+  },
+  "trait": "berserker"
+}

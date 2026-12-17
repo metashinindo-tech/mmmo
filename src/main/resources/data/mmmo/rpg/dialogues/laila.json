@@ -1,0 +1,246 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:calm_dune_patrol"
+      ],
+      "node": "calm_dune_patrol_wait"
+    },
+    {
+      "when": [
+        "quest_active:calm_swimmer_hunt"
+      ],
+      "node": "calm_swimmer_hunt_wait"
+    },
+    {
+      "when": [
+        "quest_active:calm_vulture_watch"
+      ],
+      "node": "calm_vulture_watch_wait"
+    },
+    {
+      "when": [
+        "quest_can:calm_dune_patrol"
+      ],
+      "node": "calm_dune_patrol_brief"
+    },
+    {
+      "when": [
+        "quest_can:calm_swimmer_hunt"
+      ],
+      "node": "calm_swimmer_hunt_brief"
+    },
+    {
+      "when": [
+        "quest_can:calm_vulture_watch"
+      ],
+      "node": "calm_vulture_watch_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "calm_dune_patrol_wait": {
+      "text": "dialogue.mmmo.laila.calm_dune_patrol_wait"
+    },
+    "calm_swimmer_hunt_wait": {
+      "text": "dialogue.mmmo.laila.calm_swimmer_hunt_wait"
+    },
+    "calm_vulture_watch_wait": {
+      "text": "dialogue.mmmo.laila.calm_vulture_watch_wait"
+    },
+    "calm_dune_patrol_brief": {
+      "text": "dialogue.mmmo.laila.calm_dune_patrol_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.laila.calm_dune_patrol_brief.c0",
+          "do": [
+            "accept:calm_dune_patrol"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.laila.calm_dune_patrol_brief.c1"
+        }
+      ]
+    },
+    "calm_swimmer_hunt_brief": {
+      "text": "dialogue.mmmo.laila.calm_swimmer_hunt_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.laila.calm_swimmer_hunt_brief.c0",
+          "do": [
+            "accept:calm_swimmer_hunt"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.laila.calm_swimmer_hunt_brief.c1"
+        }
+      ]
+    },
+    "calm_vulture_watch_brief": {
+      "text": "dialogue.mmmo.laila.calm_vulture_watch_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.laila.calm_vulture_watch_brief.c0",
+          "do": [
+            "accept:calm_vulture_watch"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.laila.calm_vulture_watch_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.laila.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.laila.idle.board",
+          "do": [
+            "board:calm"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.laila.idle.boss",
+          "next": "boss_list"
+        },
+        {
+          "text": "dialogue.mmmo.laila.idle.c0",
+          "when": [
+            "has_class"
+          ],
+          "do": [
+            "respec_quote"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.laila.idle.c1",
+          "when": [
+            "has_class"
+          ],
+          "do": [
+            "respec"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.laila.idle.c2"
+        }
+      ]
+    },
+    "boss_sand_serpent_brief": {
+      "text": "dialogue.mmmo.laila.boss_sand_serpent_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.laila.boss_sand_serpent_brief.c0",
+          "do": [
+            "accept:boss_sand_serpent"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.laila.boss_sand_serpent_brief.c1"
+        }
+      ]
+    },
+    "boss_gold_lion_brief": {
+      "text": "dialogue.mmmo.laila.boss_gold_lion_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.laila.boss_gold_lion_brief.c0",
+          "do": [
+            "accept:boss_gold_lion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.laila.boss_gold_lion_brief.c1"
+        }
+      ]
+    },
+    "boss_moth_swarm_brief": {
+      "text": "dialogue.mmmo.laila.boss_moth_swarm_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.laila.boss_moth_swarm_brief.c0",
+          "do": [
+            "accept:boss_moth_swarm"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.laila.boss_moth_swarm_brief.c1"
+        }
+      ]
+    },
+    "boss_mirage_queen_brief": {
+      "text": "dialogue.mmmo.laila.boss_mirage_queen_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.laila.boss_mirage_queen_brief.c0",
+          "do": [
+            "accept:boss_mirage_queen"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.laila.boss_mirage_queen_brief.c1"
+        }
+      ]
+    },
+    "boss_tax_collector_brief": {
+      "text": "dialogue.mmmo.laila.boss_tax_collector_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.laila.boss_tax_collector_brief.c0",
+          "do": [
+            "accept:boss_tax_collector"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.laila.boss_tax_collector_brief.c1"
+        }
+      ]
+    },
+    "boss_list": {
+      "text": "dialogue.mmmo.laila.boss_list",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.laila.boss_list.c0",
+          "when": [
+            "quest_can:boss_sand_serpent"
+          ],
+          "next": "boss_sand_serpent_brief"
+        },
+        {
+          "text": "dialogue.mmmo.laila.boss_list.c1",
+          "when": [
+            "quest_can:boss_gold_lion"
+          ],
+          "next": "boss_gold_lion_brief"
+        },
+        {
+          "text": "dialogue.mmmo.laila.boss_list.c2",
+          "when": [
+            "quest_can:boss_moth_swarm"
+          ],
+          "next": "boss_moth_swarm_brief"
+        },
+        {
+          "text": "dialogue.mmmo.laila.boss_list.c3",
+          "when": [
+            "quest_can:boss_mirage_queen"
+          ],
+          "next": "boss_mirage_queen_brief"
+        },
+        {
+          "text": "dialogue.mmmo.laila.boss_list.c4",
+          "when": [
+            "quest_can:boss_tax_collector"
+          ],
+          "next": "boss_tax_collector_brief"
+        },
+        {
+          "text": "dialogue.mmmo.laila.boss_list.c5"
+        }
+      ]
+    }
+  }
+}

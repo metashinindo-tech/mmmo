@@ -1,0 +1,17 @@
+{
+  "base": "knight",
+  "advance_level": 30,
+  "trial": "trial_paladin",
+  "skills": [
+    "paladin_smite",
+    "paladin_mend",
+    "paladin_judge"
+  ],
+  "ultimate": "paladin_consecrate",
+  "stats": {
+    "hp": 0.1,
+    "spell": 0.15,
+    "attack": -0.05
+  },
+  "trait": "paladin"
+}

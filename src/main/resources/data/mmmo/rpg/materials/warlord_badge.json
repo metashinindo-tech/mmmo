@@ -1,0 +1,18 @@
+{
+  "item": "mmmo:warlord_badge",
+  "role": "supplement",
+  "affix": "max_hp",
+  "buff": "heal",
+  "affixes": {
+    "str": 0.48,
+    "max_hp": 0.3,
+    "spell_pct": -0.3
+  },
+  "level": 9,
+  "stars": 2,
+  "crafts": [
+    "armor",
+    "accessory"
+  ],
+  "wear": 0.084
+}

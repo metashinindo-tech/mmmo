@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.yoshi.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yoshi.idle.c0",
+          "do": [
+            "shop:ashibe_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yoshi.idle.c1",
+          "do": [
+            "shop:ashibe_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yoshi.idle.c2",
+          "do": [
+            "shop:ashibe_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yoshi.idle.c4",
+          "do": [
+            "shop:elda_general__ashibe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.yoshi.idle.c5"
+        }
+      ]
+    }
+  }
+}

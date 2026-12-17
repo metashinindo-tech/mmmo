@@ -1,0 +1,250 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_ready:guild_register"
+      ],
+      "node": "awaken"
+    },
+    {
+      "when": [
+        "quest_ready:gale_warden"
+      ],
+      "node": "gale_done"
+    },
+    {
+      "when": [
+        "quest_active:gale_warden"
+      ],
+      "node": "gale_wait"
+    },
+    {
+      "when": [
+        "quest_ready:woods_and_goblins"
+      ],
+      "node": "woods_done"
+    },
+    {
+      "when": [
+        "quest_active:elda_call"
+      ],
+      "node": "elda_wait"
+    },
+    {
+      "when": [
+        "quest_can:elda_call"
+      ],
+      "node": "elda_brief"
+    },
+    {
+      "when": [
+        "quest_ready:goblin_fort"
+      ],
+      "node": "fort_done"
+    },
+    {
+      "when": [
+        "quest_active:goblin_fort"
+      ],
+      "node": "fort_wait"
+    },
+    {
+      "when": [
+        "quest_done:goblin_fort",
+        "quest_can:gale_warden"
+      ],
+      "node": "gale_brief"
+    },
+    {
+      "when": [
+        "quest_done:woods_and_goblins",
+        "quest_can:goblin_fort"
+      ],
+      "node": "fort_brief"
+    },
+    {
+      "when": [
+        "quest_done:ranch_trouble",
+        "quest_can:woods_and_goblins"
+      ],
+      "node": "woods_brief"
+    },
+    {
+      "when": [
+        "quest_active:ranch_trouble"
+      ],
+      "node": "ranch_wait"
+    },
+    {
+      "when": [
+        "quest_done:wolf_fangs",
+        "quest_can:ranch_trouble"
+      ],
+      "node": "ranch_brief"
+    },
+    {
+      "when": [
+        "quest_done:slime_trouble",
+        "quest_none:wolf_fangs"
+      ],
+      "node": "see_hunter"
+    },
+    {
+      "when": [
+        "no_class"
+      ],
+      "node": "need_register"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "awaken": {
+      "text": "dialogue.mmmo.garou.awaken",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.garou.awaken.c0",
+          "do": [
+            "complete:guild_register",
+            "accept:slime_trouble"
+          ],
+          "next": "slime_brief"
+        }
+      ]
+    },
+    "slime_brief": {
+      "text": "dialogue.mmmo.garou.slime_brief"
+    },
+    "see_hunter": {
+      "text": "dialogue.mmmo.garou.see_hunter"
+    },
+    "woods_brief": {
+      "text": "dialogue.mmmo.garou.woods_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.garou.woods_brief.c0",
+          "do": [
+            "accept:woods_and_goblins"
+          ]
+        }
+      ]
+    },
+    "woods_done": {
+      "text": "dialogue.mmmo.garou.woods_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.garou.woods_done.c0",
+          "do": [
+            "complete:woods_and_goblins"
+          ]
+        }
+      ]
+    },
+    "gale_brief": {
+      "text": "dialogue.mmmo.garou.gale_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.garou.gale_brief.c0",
+          "do": [
+            "accept:gale_warden"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.garou.gale_brief.c1"
+        }
+      ]
+    },
+    "gale_wait": {
+      "text": "dialogue.mmmo.garou.gale_wait"
+    },
+    "gale_done": {
+      "text": "dialogue.mmmo.garou.gale_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.garou.gale_done.c0",
+          "do": [
+            "complete:gale_warden"
+          ],
+          "next": "gale_thanks"
+        }
+      ]
+    },
+    "gale_thanks": {
+      "text": "dialogue.mmmo.garou.gale_thanks"
+    },
+    "need_register": {
+      "text": "dialogue.mmmo.garou.need_register"
+    },
+    "idle": {
+      "text": "dialogue.mmmo.garou.idle"
+    },
+    "elda_brief": {
+      "text": "dialogue.mmmo.garou.elda_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.garou.elda_brief.c0",
+          "do": [
+            "accept:elda_call"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.garou.elda_brief.c1"
+        }
+      ]
+    },
+    "elda_wait": {
+      "text": "dialogue.mmmo.garou.elda_wait"
+    },
+    "ranch_brief": {
+      "text": "dialogue.mmmo.garou.ranch_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.garou.ranch_brief.c0",
+          "do": [
+            "accept:ranch_trouble"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.garou.ranch_brief.c1"
+        }
+      ]
+    },
+    "ranch_wait": {
+      "text": "dialogue.mmmo.garou.ranch_wait"
+    },
+    "fort_brief": {
+      "text": "dialogue.mmmo.garou.fort_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.garou.fort_brief.c0",
+          "do": [
+            "accept:goblin_fort"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.garou.fort_brief.c1"
+        }
+      ]
+    },
+    "fort_wait": {
+      "text": "dialogue.mmmo.garou.fort_wait"
+    },
+    "fort_done": {
+      "text": "dialogue.mmmo.garou.fort_done",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.garou.fort_done.c0",
+          "do": [
+            "complete:goblin_fort"
+          ],
+          "next": "fort_thanks"
+        }
+      ]
+    },
+    "fort_thanks": {
+      "text": "dialogue.mmmo.garou.fort_thanks"
+    }
+  }
+}

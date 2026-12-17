@@ -1,0 +1,41 @@
+{
+  "style": "狩人",
+  "weights": {
+    "combo": 1.5,
+    "knives": 1.4,
+    "lunge": 1.4,
+    "spin": 1.2,
+    "call": 0.6,
+    "parry": 0.8
+  },
+  "combos": [
+    {
+      "from": "knives",
+      "to": "lunge",
+      "chance": 0.5,
+      "at": 2
+    },
+    {
+      "from": "spin",
+      "to": "combo",
+      "chance": 0.4,
+      "at": 3
+    },
+    {
+      "from": "lunge",
+      "to": "spin",
+      "chance": 0.35,
+      "at": 4
+    }
+  ],
+  "holds": {
+    "slam": {
+      "chance": 0.35,
+      "min": 8,
+      "max": 14
+    }
+  },
+  "windup": 0.85,
+  "recover": 0.85,
+  "area": 1.0
+}

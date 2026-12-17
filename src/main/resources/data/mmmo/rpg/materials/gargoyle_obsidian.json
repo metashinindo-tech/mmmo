@@ -1,0 +1,21 @@
+{
+  "item": "mmmo:gargoyle_obsidian",
+  "role": "supplement",
+  "affix": "def",
+  "buff": "reduction",
+  "affixes": {
+    "def": 0.408,
+    "crit_damage": 0.255,
+    "agi": -0.255
+  },
+  "level": 34,
+  "stars": 1,
+  "crafts": [
+    "armor",
+    "weapon"
+  ],
+  "req": {
+    "def": 8
+  },
+  "wear": 0.063
+}

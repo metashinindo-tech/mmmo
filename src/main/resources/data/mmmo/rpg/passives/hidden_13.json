@@ -1,0 +1,13 @@
+{
+  "tier": "hidden",
+  "level": 1,
+  "effects": [
+    {
+      "type": "hit",
+      "key": "weapon_sword",
+      "value": 0.12
+    }
+  ],
+  "counter": "kill_weapon_sword",
+  "need": 2000
+}

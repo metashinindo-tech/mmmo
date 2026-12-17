@@ -1,0 +1,12 @@
+{
+  "curse": {
+    "windup": 14,
+    "active": 2,
+    "recover": 12
+  },
+  "grave": {
+    "windup": 24,
+    "active": 4,
+    "recover": 26
+  }
+}

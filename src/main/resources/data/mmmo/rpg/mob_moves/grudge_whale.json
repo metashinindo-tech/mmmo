@@ -1,0 +1,57 @@
+{
+  "gulp": {
+    "windup": 17,
+    "active": 6,
+    "recover": 20
+  },
+  "tail": {
+    "windup": 20,
+    "active": 5,
+    "recover": 22
+  },
+  "fin": {
+    "windup": 17,
+    "active": 6,
+    "recover": 20
+  },
+  "harpoons": {
+    "windup": 24,
+    "active": 12,
+    "recover": 22
+  },
+  "breach": {
+    "windup": 37,
+    "active": 14,
+    "recover": 42
+  },
+  "song": {
+    "windup": 29,
+    "active": 16,
+    "recover": 24
+  },
+  "fog": {
+    "windup": 22,
+    "active": 30,
+    "recover": 22
+  },
+  "deluge": {
+    "windup": 42,
+    "active": 40,
+    "recover": 42
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 12
+  },
+  "raid_vortex": {
+    "windup": 36,
+    "active": 110,
+    "recover": 30
+  },
+  "raid_rope": {
+    "windup": 30,
+    "active": 8,
+    "recover": 26
+  }
+}

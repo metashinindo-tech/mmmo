@@ -1,0 +1,288 @@
+{
+ "$comment": "tools/gen_diegesis_alch.py が書く。手で直さない",
+ "camera": {
+  "position": [
+   7.4,
+   27,
+   -12
+  ],
+  "target": [
+   7.4,
+   12,
+   8
+  ],
+  "fov": 44
+ },
+ "idle_visible": false,
+ "work_plane": 8.0,
+ "interface": {
+  "inventory_panel": false,
+  "hover_outline": true
+ },
+ "nodes": [
+  {
+   "id": "table",
+   "pos": [
+    8,
+    0,
+    8
+   ],
+   "visual": {
+    "model": "mmmo:diegesis/alch/table"
+   },
+   "pickable": false
+  },
+  {
+   "id": "mine_layers",
+   "pos": [
+    7.0,
+    8.6,
+    10.0
+   ],
+   "pickable": false
+  },
+  {
+   "id": "sample_layers",
+   "pos": [
+    11.8,
+    8.6,
+    10.0
+   ],
+   "pickable": false
+  },
+  {
+   "id": "marks",
+   "pos": [
+    7.0,
+    8.6,
+    10.0
+   ],
+   "pickable": false
+  },
+  {
+   "id": "mine",
+   "pos": [
+    7.0,
+    8.0,
+    10.0
+   ],
+   "visual": {
+    "model": "mmmo:diegesis/alch/tube",
+    "glass": 0.6,
+    "double_sided": true
+   },
+   "pickable": false
+  },
+  {
+   "id": "sample",
+   "pos": [
+    11.8,
+    8.0,
+    10.0
+   ],
+   "visual": {
+    "model": "mmmo:diegesis/alch/tube",
+    "glass": 0.6,
+    "double_sided": true
+   },
+   "pickable": false
+  },
+  {
+   "id": "waste",
+   "pos": [
+    2.4,
+    8.0,
+    10.0
+   ],
+   "visual": {
+    "model": "mmmo:diegesis/alch/waste"
+   },
+   "tank": {
+    "tank": "brew",
+    "inner": {
+     "from": [
+      -1.6,
+      0.4,
+      -1.6
+     ],
+     "to": [
+      1.6,
+      2.8,
+      1.6
+     ]
+    }
+   },
+   "collider": {
+    "from": [
+     -2.4,
+     0,
+     -2.4
+    ],
+    "to": [
+     2.4,
+     3.6,
+     2.4
+    ]
+   },
+   "tooltip": "mmmo.alch3d.waste"
+  },
+  {
+   "id": "glow",
+   "pos": [
+    7.0,
+    15.0,
+    8.0
+   ],
+   "pickable": false,
+   "light": {
+    "level": 0,
+    "radius": 16,
+    "color": "#80FFFFFF",
+    "flicker": 0.05
+   }
+  },
+  {
+   "id": "burner",
+   "pos": [
+    7.0,
+    8.2,
+    7.8
+   ],
+   "pickable": false,
+   "emitter": {
+    "particle": "diegesis:flame",
+    "rate": 0,
+    "spread": 0.8,
+    "velocity": [
+     0,
+     1.2,
+     0
+    ],
+    "scale": 0.8
+   }
+  },
+  {
+   "id": "flask_0",
+   "pos": [
+    12.0,
+    8.0,
+    3.5
+   ],
+   "visual": {
+    "model": "mmmo:diegesis/alch/flask",
+    "glass": 0.8,
+    "double_sided": true
+   },
+   "tank": {
+    "tank": "red",
+    "inner": {
+     "from": [
+      -0.9,
+      0.4,
+      -0.9
+     ],
+     "to": [
+      0.9,
+      3.2,
+      0.9
+     ]
+    }
+   },
+   "collider": {
+    "from": [
+     -1.6,
+     0,
+     -1.6
+    ],
+    "to": [
+     1.6,
+     5.6,
+     1.6
+    ]
+   },
+   "tooltip": "mmmo.alch3d.flask_0"
+  },
+  {
+   "id": "flask_1",
+   "pos": [
+    7.5,
+    8.0,
+    3.5
+   ],
+   "visual": {
+    "model": "mmmo:diegesis/alch/flask",
+    "glass": 0.8,
+    "double_sided": true
+   },
+   "tank": {
+    "tank": "blue",
+    "inner": {
+     "from": [
+      -0.9,
+      0.4,
+      -0.9
+     ],
+     "to": [
+      0.9,
+      3.2,
+      0.9
+     ]
+    }
+   },
+   "collider": {
+    "from": [
+     -1.6,
+     0,
+     -1.6
+    ],
+    "to": [
+     1.6,
+     5.6,
+     1.6
+    ]
+   },
+   "tooltip": "mmmo.alch3d.flask_1"
+  },
+  {
+   "id": "flask_2",
+   "pos": [
+    3.0,
+    8.0,
+    3.5
+   ],
+   "visual": {
+    "model": "mmmo:diegesis/alch/flask",
+    "glass": 0.8,
+    "double_sided": true
+   },
+   "tank": {
+    "tank": "yellow",
+    "inner": {
+     "from": [
+      -0.9,
+      0.4,
+      -0.9
+     ],
+     "to": [
+      0.9,
+      3.2,
+      0.9
+     ]
+    }
+   },
+   "collider": {
+    "from": [
+     -1.6,
+     0,
+     -1.6
+    ],
+    "to": [
+     1.6,
+     5.6,
+     1.6
+    ]
+   },
+   "tooltip": "mmmo.alch3d.flask_2"
+  }
+ ]
+}

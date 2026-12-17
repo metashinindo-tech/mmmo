@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 46,
+  "effects": [
+    {
+      "type": "special",
+      "key": "skill_refund",
+      "value": 0.1
+    }
+  ]
+}

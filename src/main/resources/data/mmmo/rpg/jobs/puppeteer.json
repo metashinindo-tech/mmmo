@@ -1,0 +1,17 @@
+{
+  "base": "summoner",
+  "advance_level": 30,
+  "trial": "wish_shards",
+  "skills": [
+    "puppet_call",
+    "puppet_mode",
+    "puppet_repair"
+  ],
+  "ultimate": "puppet_burst",
+  "stats": {
+    "mana": 0.25,
+    "mana_regen": 0.15,
+    "hp": -0.15
+  },
+  "trait": "puppeteer"
+}

@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 48,
+  "effects": [
+    {
+      "type": "special",
+      "key": "elite_crit_damage",
+      "value": 0.2
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.basim.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.basim.idle.c0",
+          "do": [
+            "shop:calm_smith"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.basim.idle.c1"
+        }
+      ]
+    }
+  }
+}

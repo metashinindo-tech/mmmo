@@ -1,0 +1,11 @@
+{
+  "tier": "normal",
+  "level": 5,
+  "effects": [
+    {
+      "type": "special",
+      "key": "pickup",
+      "value": 3
+    }
+  ]
+}

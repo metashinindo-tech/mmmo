@@ -1,0 +1,17 @@
+{
+  "base": "summoner",
+  "advance_level": 30,
+  "trial": "trial_necromancer",
+  "skills": [
+    "necro_raise",
+    "necro_burst",
+    "necro_eternal"
+  ],
+  "ultimate": "necro_march",
+  "stats": {
+    "mana": 0.15,
+    "spell": 0.05,
+    "hp": -0.15
+  },
+  "trait": "necromancer"
+}

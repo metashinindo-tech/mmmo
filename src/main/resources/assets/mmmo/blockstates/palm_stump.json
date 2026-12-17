@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "depleted=false": {
+      "model": "mmmo:block/palm_stump"
+    },
+    "depleted=true": {
+      "model": "mmmo:block/palm_stump_depleted"
+    }
+  }
+}

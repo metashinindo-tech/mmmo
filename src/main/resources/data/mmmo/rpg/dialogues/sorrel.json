@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.sorrel.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.sorrel.idle.c0",
+          "do": [
+            "exchange:elder_hollow:open"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.sorrel.idle.c1"
+        }
+      ]
+    }
+  }
+}

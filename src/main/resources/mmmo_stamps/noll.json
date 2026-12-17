@@ -1,0 +1,394 @@
+{
+ "version": 1,
+ "ground": "noll_ground",
+ "buildings": [
+  {
+   "id": "inn",
+   "stamp": "noll_inn",
+   "kind": "facility",
+   "box": [
+    -6,
+    15,
+    6,
+    32
+   ],
+   "top": 13,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     0,
+     18,
+     0,
+     17
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "inn",
+     -5,
+     21,
+     5,
+     31,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "house_0",
+   "stamp": "noll_house_0",
+   "kind": "house",
+   "box": [
+    -18,
+    18,
+    -8,
+    32
+   ],
+   "top": 11,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -13,
+     21,
+     -13,
+     20
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     -16,
+     24,
+     -10,
+     30,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "house_1",
+   "stamp": "noll_house_1",
+   "kind": "house",
+   "box": [
+    8,
+    18,
+    18,
+    32
+   ],
+   "top": 11,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     13,
+     21,
+     13,
+     20
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "bedroom",
+     10,
+     24,
+     16,
+     30,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "shop",
+   "stamp": "noll_shop",
+   "kind": "facility",
+   "box": [
+    -23,
+    -22,
+    -7,
+    -10
+   ],
+   "top": 13,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -10,
+     -16,
+     -9,
+     -16
+    ]
+   ],
+   "spots": {
+    "pip": [
+     -19,
+     1,
+     -16,
+     -90.0
+    ]
+   },
+   "rooms": [
+    [
+     "shop",
+     -22,
+     -21,
+     -12,
+     -11,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "house_2",
+   "stamp": "noll_house_2",
+   "kind": "house",
+   "box": [
+    -22,
+    -10,
+    -9,
+    -2
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -12,
+     -6,
+     -11,
+     -6
+    ]
+   ],
+   "spots": {
+    "hob": [
+     -17,
+     1,
+     -6,
+     -90.0
+    ]
+   },
+   "rooms": [
+    [
+     "kitchen",
+     -20,
+     -8,
+     -16,
+     -4,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "house_3",
+   "stamp": "noll_house_3",
+   "kind": "house",
+   "box": [
+    7,
+    -21,
+    22,
+    -11
+   ],
+   "top": 13,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     10,
+     -16,
+     9,
+     -16
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     14,
+     -19,
+     20,
+     -13,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "house_4",
+   "stamp": "noll_house_4",
+   "kind": "house",
+   "box": [
+    9,
+    -10,
+    22,
+    -2
+   ],
+   "top": 12,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     12,
+     -6,
+     11,
+     -6
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "bedroom",
+     16,
+     -8,
+     20,
+     -4,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "house_5",
+   "stamp": "noll_house_5",
+   "kind": "house",
+   "box": [
+    -11,
+    -38,
+    -3,
+    -25
+   ],
+   "top": 9,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -7,
+     -28,
+     -7,
+     -27
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -9,
+     -36,
+     -5,
+     -32,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "house_6",
+   "stamp": "noll_house_6",
+   "kind": "house",
+   "box": [
+    3,
+    -38,
+    11,
+    -25
+   ],
+   "top": 9,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     7,
+     -28,
+     7,
+     -27
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     5,
+     -36,
+     9,
+     -32,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "house_7",
+   "stamp": "noll_house_7",
+   "kind": "house",
+   "box": [
+    -36,
+    14,
+    -26,
+    24
+   ],
+   "top": 8,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     -27,
+     19,
+     -26,
+     19
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "living",
+     -33,
+     17,
+     -29,
+     21,
+     1
+    ]
+   ],
+   "sale": false
+  },
+  {
+   "id": "house_8",
+   "stamp": "noll_house_8",
+   "kind": "house",
+   "box": [
+    26,
+    14,
+    36,
+    24
+   ],
+   "top": 8,
+   "base": 0,
+   "facing": "north",
+   "doors": [
+    [
+     27,
+     19,
+     26,
+     19
+    ]
+   ],
+   "spots": {},
+   "rooms": [
+    [
+     "kitchen",
+     29,
+     17,
+     33,
+     21,
+     1
+    ]
+   ],
+   "sale": false
+  }
+ ]
+}

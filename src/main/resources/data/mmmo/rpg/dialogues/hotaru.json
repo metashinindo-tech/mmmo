@@ -1,0 +1,33 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.hotaru.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.hotaru.idle.c0",
+          "do": [
+            "inn:hotaru"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.hotaru.idle.c2",
+          "when": [
+            "quest_done:secret_inn_regular"
+          ],
+          "do": [
+            "shop:secret_inn"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.hotaru.idle.c1"
+        }
+      ]
+    }
+  }
+}

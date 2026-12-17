@@ -1,0 +1,17 @@
+7 6 5 -19 0 18
+13
+minecraft:spruce_planks
+minecraft:spruce_fence[east=false,north=false,south=false,waterlogged=false,west=false]
+minecraft:air
+minecraft:light_gray_wool
+minecraft:barrel[facing=up,open=false]
+handcrafted:spruce_chair[color=blue,facing=south,waterlogged=false]
+handcrafted:spruce_desk[color=none,facing=north,waterlogged=false]
+minecraft:bookshelf
+minecraft:cartography_table
+minecraft:lectern[facing=north,has_book=true,powered=false]
+minecraft:white_wool
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:chain[axis=y,waterlogged=false]
+1x35 2x2 3x3 2x2 4 3x4 5 4x2 6 3x4 4x2 7 8 3 9 10 4 2 11x5 2x3 3x3 2x2 11 3x5 11x2 3x5 11x2 3x5 11 2 11x5 2 11x8 3x5 11x2 3x3 12 3 11x2 3x5
+11x8 0x7 11x8 3x2 12 13 3 11x8 0x21 11x7 0x14

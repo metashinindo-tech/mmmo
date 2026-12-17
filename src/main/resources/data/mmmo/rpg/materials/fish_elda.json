@@ -1,0 +1,8 @@
+{
+  "item": "#mmmo:fish_elda",
+  "role": "main",
+  "group": "fish",
+  "level_min": 10,
+  "level_max": 20,
+  "icon": "tide:brook_trout"
+}

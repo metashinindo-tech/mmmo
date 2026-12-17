@@ -1,0 +1,107 @@
+{
+  "cleave": {
+    "windup": 20,
+    "active": 5,
+    "recover": 17
+  },
+  "thrust": {
+    "windup": 17,
+    "active": 6,
+    "recover": 17
+  },
+  "whirl": {
+    "windup": 22,
+    "active": 20,
+    "recover": 20
+  },
+  "triple": {
+    "windup": 17,
+    "active": 22,
+    "recover": 20
+  },
+  "crescents": {
+    "windup": 22,
+    "active": 8,
+    "recover": 20
+  },
+  "skyfall": {
+    "windup": 42,
+    "active": 8,
+    "recover": 29
+  },
+  "pounce": {
+    "windup": 15,
+    "active": 6,
+    "recover": 17
+  },
+  "claws": {
+    "windup": 12,
+    "active": 8,
+    "recover": 15
+  },
+  "rush": {
+    "windup": 17,
+    "active": 10,
+    "recover": 17
+  },
+  "devour": {
+    "windup": 17,
+    "active": 14,
+    "recover": 20
+  },
+  "breath": {
+    "windup": 22,
+    "active": 24,
+    "recover": 17
+  },
+  "volley": {
+    "windup": 17,
+    "active": 18,
+    "recover": 15
+  },
+  "rain": {
+    "windup": 24,
+    "active": 30,
+    "recover": 20
+  },
+  "fan": {
+    "windup": 20,
+    "active": 6,
+    "recover": 17
+  },
+  "comet": {
+    "windup": 37,
+    "active": 6,
+    "recover": 22
+  },
+  "snipe": {
+    "windup": 20,
+    "active": 24,
+    "recover": 15
+  },
+  "barrage": {
+    "windup": 15,
+    "active": 24,
+    "recover": 15
+  },
+  "blades": {
+    "windup": 20,
+    "active": 16,
+    "recover": 17
+  },
+  "storm": {
+    "windup": 22,
+    "active": 22,
+    "recover": 17
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 12
+  },
+  "night": {
+    "windup": 29,
+    "active": 70,
+    "recover": 37
+  }
+}

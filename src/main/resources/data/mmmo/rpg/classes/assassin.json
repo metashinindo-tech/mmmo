@@ -1,0 +1,18 @@
+{
+  "weapon": "mmmo:dagger",
+  "hp_scale": 0.85,
+  "mana": 100,
+  "mana_per_level": 2,
+  "crit_chance": 0.1,
+  "crit_damage": 1.6,
+  "skills": [
+    "shadow_step",
+    "venom_edge"
+  ],
+  "ultimate": "assassin_ultimate",
+  "exclusive": [
+    "smoke_bomb",
+    "execute",
+    "rift_strike"
+  ]
+}

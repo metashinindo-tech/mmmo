@@ -1,0 +1,22 @@
+{
+  "bite": {
+    "windup": 10,
+    "active": 3,
+    "recover": 10
+  },
+  "net": {
+    "windup": 16,
+    "active": 2,
+    "recover": 14
+  },
+  "rain": {
+    "windup": 20,
+    "active": 10,
+    "recover": 16
+  },
+  "summon": {
+    "windup": 14,
+    "active": 20,
+    "recover": 10
+  }
+}

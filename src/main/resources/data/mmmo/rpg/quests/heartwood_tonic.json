@@ -1,0 +1,17 @@
+{
+  "level": 15,
+  "requires": [],
+  "objectives": [
+    {
+      "type": "deliver",
+      "target": "mmmo:heartwood",
+      "count": 1,
+      "x": -2100,
+      "z": -1280,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.04,
+  "turn_in": "pell",
+  "chapter": -1
+}

@@ -1,0 +1,13 @@
+{
+  "motion": "biped/skill/spear_pierce",
+  "effect": "trick",
+  "spell": "dash_line",
+  "mana": 20,
+  "cooldown": 200,
+  "scale": 4.78,
+  "radius": 6.0,
+  "angle": 360,
+  "forward": 2.0,
+  "knockback": 2.0,
+  "color": 13146714
+}

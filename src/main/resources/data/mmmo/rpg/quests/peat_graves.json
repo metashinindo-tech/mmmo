@@ -1,0 +1,19 @@
+{
+  "level": 48,
+  "requires": [
+    "peat_dead"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:peat_walker",
+      "count": 4,
+      "x": 1600,
+      "z": -2400,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.03,
+  "turn_in": "houji",
+  "chapter": -1
+}

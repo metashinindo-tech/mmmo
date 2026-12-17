@@ -1,0 +1,17 @@
+{
+  "tier": "rare",
+  "level": 9,
+  "effects": [
+    {
+      "type": "special",
+      "key": "skill_mana",
+      "value": 0.35
+    },
+    {
+      "type": "hit_free",
+      "key": "skill",
+      "value": -0.2
+    }
+  ],
+  "quest": "ashihara_badge"
+}

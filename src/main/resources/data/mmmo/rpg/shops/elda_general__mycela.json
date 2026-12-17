@@ -1,0 +1,35 @@
+{
+  "items": [
+    {
+      "item": "mmmo:passive_book",
+      "level": 13,
+      "skill": "normal_69"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 14,
+      "skill": "paralyze_roar"
+    },
+    {
+      "item": "mmmo:passive_book",
+      "level": 13,
+      "skill": "normal_81"
+    },
+    {
+      "item": "mmmo:skill_book",
+      "level": 14,
+      "skill": "vampiric_blade"
+    },
+    {
+      "item": "mmmo:card_pack",
+      "level": 15
+    },
+    {
+      "item": "mmmo:travel_scroll",
+      "level": 12
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

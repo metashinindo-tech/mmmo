@@ -1,0 +1,50 @@
+{
+  "items": [
+    {
+      "item": "handson_fishing:rod",
+      "level": 15,
+      "target": "iron"
+    },
+    {
+      "item": "handson_fishing:rod",
+      "level": 15,
+      "target": "gold"
+    },
+    {
+      "item": "handson_fishing:copper_reel",
+      "level": 15
+    },
+    {
+      "item": "handson_fishing:braided_line",
+      "level": 15
+    },
+    {
+      "item": "tide:copper_line",
+      "level": 15
+    },
+    {
+      "item": "handson_fishing:gold_hook",
+      "level": 15
+    },
+    {
+      "item": "handson_fishing:toadstool_float",
+      "level": 15
+    },
+    {
+      "item": "handson_fishing:copper_spoon",
+      "level": 15
+    },
+    {
+      "item": "tide:lucky_bait",
+      "level": 15
+    },
+    {
+      "item": "mmmo:moss_float",
+      "level": 15
+    },
+    {
+      "item": "mmmo:lord_bait_elda",
+      "level": 15
+    }
+  ]
+}

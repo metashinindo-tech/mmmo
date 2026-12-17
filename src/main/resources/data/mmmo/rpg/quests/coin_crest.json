@@ -1,0 +1,27 @@
+{
+  "level": 26,
+  "requires": [
+    "stolen_molds"
+  ],
+  "objectives": [
+    {
+      "type": "talk",
+      "target": "murad",
+      "count": 1,
+      "x": -1301,
+      "z": -3328,
+      "radius": 3
+    },
+    {
+      "type": "talk",
+      "target": "nasra",
+      "count": 1,
+      "x": -1664,
+      "z": -3770,
+      "radius": 3
+    }
+  ],
+  "exp_ratio": 0.3,
+  "turn_in": "zayd",
+  "chapter": 2
+}

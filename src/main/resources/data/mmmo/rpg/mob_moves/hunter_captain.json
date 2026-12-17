@@ -1,0 +1,27 @@
+{
+  "slash": {
+    "windup": 11,
+    "active": 4,
+    "recover": 13
+  },
+  "lunge": {
+    "windup": 15,
+    "active": 5,
+    "recover": 17
+  },
+  "hook": {
+    "windup": 19,
+    "active": 8,
+    "recover": 21
+  },
+  "cleave": {
+    "windup": 24,
+    "active": 4,
+    "recover": 26
+  },
+  "call": {
+    "windup": 13,
+    "active": 16,
+    "recover": 9
+  }
+}

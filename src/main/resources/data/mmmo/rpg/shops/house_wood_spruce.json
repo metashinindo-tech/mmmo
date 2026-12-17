@@ -1,0 +1,67 @@
+{
+  "items": [
+    {
+      "item": "handcrafted:spruce_chair",
+      "level": 2
+    },
+    {
+      "item": "handcrafted:spruce_table",
+      "level": 2
+    },
+    {
+      "item": "handcrafted:spruce_side_table",
+      "level": 2
+    },
+    {
+      "item": "handcrafted:spruce_bench",
+      "level": 2
+    },
+    {
+      "item": "handcrafted:spruce_dining_bench",
+      "level": 2
+    },
+    {
+      "item": "handcrafted:spruce_couch",
+      "level": 4
+    },
+    {
+      "item": "handcrafted:spruce_desk",
+      "level": 3
+    },
+    {
+      "item": "handcrafted:spruce_drawer",
+      "level": 3
+    },
+    {
+      "item": "handcrafted:spruce_nightstand",
+      "level": 2
+    },
+    {
+      "item": "handcrafted:spruce_cupboard",
+      "level": 3
+    },
+    {
+      "item": "handcrafted:spruce_shelf",
+      "level": 2
+    },
+    {
+      "item": "handcrafted:spruce_counter",
+      "level": 3
+    },
+    {
+      "item": "handcrafted:spruce_fancy_bed",
+      "level": 5
+    },
+    {
+      "item": "handcrafted:spruce_pillar_trim",
+      "level": 1
+    },
+    {
+      "item": "handcrafted:spruce_corner_trim",
+      "level": 1
+    }
+  ],
+  "sell": false,
+  "repair": false,
+  "enhance": false
+}

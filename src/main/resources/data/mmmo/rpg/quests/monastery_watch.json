@@ -1,0 +1,27 @@
+{
+  "level": 34,
+  "requires": [
+    "burned_village"
+  ],
+  "objectives": [
+    {
+      "type": "talk",
+      "target": "dolma",
+      "count": 1,
+      "x": 610,
+      "z": -3598,
+      "radius": 3
+    },
+    {
+      "type": "reach",
+      "target": "serak_tower",
+      "count": 1,
+      "x": 692,
+      "z": -3638,
+      "radius": 6
+    }
+  ],
+  "exp_ratio": 0.312,
+  "turn_in": "dolma",
+  "chapter": 3
+}

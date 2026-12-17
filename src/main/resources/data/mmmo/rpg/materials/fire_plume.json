@@ -1,0 +1,20 @@
+{
+  "item": "mmmo:fire_plume",
+  "role": "supplement",
+  "affix": "str",
+  "buff": "attack",
+  "affixes": {
+    "melee_pct": 0.408,
+    "exploding": 0.255,
+    "def": -0.255
+  },
+  "level": 25,
+  "stars": 1,
+  "crafts": [
+    "weapon"
+  ],
+  "req": {
+    "str": 7
+  },
+  "wear": 0.063
+}

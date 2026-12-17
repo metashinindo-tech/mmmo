@@ -1,0 +1,19 @@
+{
+  "level": 35,
+  "requires": [
+    "monastery_watch"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "mmmo:snow_leopard",
+      "count": 4,
+      "x": 1000,
+      "z": -3250,
+      "radius": 55
+    }
+  ],
+  "exp_ratio": 0.04,
+  "turn_in": "dolma",
+  "chapter": -1
+}

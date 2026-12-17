@@ -1,0 +1,4 @@
+# tools/gen_desaria_bows.py が書く
+newmtl bow
+Kd 1.0 1.0 1.0
+map_Kd #bow

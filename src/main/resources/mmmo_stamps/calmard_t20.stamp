@@ -1,0 +1,54 @@
+7 23 6 37 0 -48
+41
+minecraft:smooth_sandstone
+minecraft:acacia_planks
+handcrafted:acacia_couch[color=yellow,facing=east,shape=single,waterlogged=false]
+minecraft:air
+minecraft:ladder[facing=south,waterlogged=false]
+handcrafted:acacia_side_table[color=none,facing=east,waterlogged=false]
+minecraft:green_carpet
+minecraft:calcite
+minecraft:bookshelf
+minecraft:acacia_door[facing=south,half=lower,hinge=left,open=false,powered=false]
+minecraft:brown_stained_glass
+minecraft:sandstone
+minecraft:acacia_door[facing=south,half=upper,hinge=left,open=false,powered=false]
+minecraft:lantern[hanging=true,waterlogged=false]
+minecraft:chiseled_sandstone
+minecraft:spruce_slab[type=bottom,waterlogged=false]
+minecraft:polished_granite
+minecraft:spruce_planks
+handcrafted:acacia_cupboard[facing=south,type=1]
+handcrafted:acacia_drawer[facing=south,shape=single,type=1]
+handcrafted:acacia_desk[color=none,facing=south,waterlogged=false]
+handcrafted:acacia_fancy_bed[color=blue,facing=south,occupied=false,part=foot,shape=single]
+minecraft:white_carpet
+handcrafted:acacia_chair[color=none,facing=north,waterlogged=false]
+handcrafted:acacia_fancy_bed[color=blue,facing=south,occupied=false,part=head,shape=single]
+handcrafted:acacia_nightstand[color=none,facing=north,waterlogged=false]
+handcrafted:stackable_book[books=2,facing=south,seed=41]
+minecraft:yellow_candle[candles=1,lit=true,waterlogged=false]
+handcrafted:acacia_couch[color=red,facing=east,shape=single,waterlogged=false]
+handcrafted:acacia_chair[color=green,facing=south,waterlogged=false]
+handcrafted:acacia_chair[color=none,facing=east,waterlogged=false]
+handcrafted:acacia_table[color=none,shape=single,waterlogged=false]
+handcrafted:acacia_chair[color=red,facing=west,waterlogged=false]
+handcrafted:acacia_chair[color=red,facing=north,waterlogged=false]
+handcrafted:wood_crockery_combo[facing=north,waterlogged=false]
+minecraft:barrel[facing=up,open=false]
+minecraft:hay_block[axis=y]
+minecraft:pink_carpet
+handcrafted:stackable_book[books=2,facing=south,seed=36]
+minecraft:light_blue_glazed_terracotta[facing=north]
+minecraft:blue_glazed_terracotta[facing=north]
+1x8 2x5 1x2 2x5 1x2 2x5 1x8 0x7 1x8 3 4x3 5 1x2 6 7 4 7 4 8 1 4x4 9 8 1x2 8 10 8 1x2 0x7 1 11 12 8 11 1x2 11 4x4 5 11 8
+4x5 1x2 4x5 1x2 11 12 13 11 8 1 0x7 1x2 12 1x2 8 1x2 4x4 5 8 1 4x2 14 4x2 1x2 4x5 1x2 8 1 15 1 12 1 0x3 16 0x3 17x8 18x4 5 17x2 18x5
+17x2 18x5 17x8 0x7 1x2 8 1 8x2 1x2 19 20 4 21 5 12 8 22 23x2 24 4 1 8 25 26 4x3 1x6 8 1 0x7 1 11 8 1 11 1x2 11 4x3 27 5 11
+1 4x5 8 12 4 28 4x3 1x2 11 8 1 11 12 1 0x7 1 8 12 1 8 1x2 8 4x4 5 8 1 4x2 14 4x2 8 1 4x5 12 1 8 1x2 8 1x2 0x7 17x8
+18x4 5 17x2 18x5 17x2 18x5 17x8 0x7 1x2 12 1x2 8 1x2 29 4 30 4 5 1x2 6 31 32 33 4 1x2 4x2 34 4 9 1x2 12 8x2 1 8 1 0x7 1 11 8x2 11
+12 1 11 4x4 5 11 1 4x2 35 4x2 1 12 4x5 1x2 11 1x2 11 1x2 0x7 1 8 1x2 8 1x2 8 4x4 5 8 1 4x2 14 4x2 1 8 4x5 1x2 8 1 8x2 1x2
+0x7 17x8 18x4 5 17x2 18x5 17x2 18x5 17x8 0x7 1x3 12 8 1x3 36 4 36x2 5 1x2 37 4x4 1 8 4 37 36x3 1x3 12 1x2 8 1 0x7 1 11 1 8 11 8 1 11
+4x2 36x2 5 11 8 4x5 1x2 4x4 36 1x2 11 1 8 11 1x2 0x7 1 8x2 1 8 1x2 8 4x4 5 8 1 4x2 14 4x2 1 12 4x5 1x2 8 1x2 8 1x2 0x7 17x8 18x4
+5 17x2 18x5 17x2 18x5 17x8 0x7 1x2 8 1 8x2 1x2 19 20 4 21 5 12 1 22 38x2 24 4 8 1 25 26 4x3 12 1x7 0x7 1 11 1x2 11 1x2 11 4x3 39 5
+11 1 4x5 1 8 4 28 4x3 1x2 11 8x2 11 1x2 0x7 40 41 40 41 40 41 40 41 4x4 5 41 40 4x2 14 4x2 40 41 4x5 41 40 41 40 41 40 41 40
+0x7 17x8 1x4 5 17x2 1x5 17x2 1x5 17x8 0x7 8x8 0x4 4 8x2 0x5 8x2 0x5 8x8 0x7 1 0 1 0 1 0 1 0x7 1 0x5 1 0x7 1 0 1 0 1 0 1 0x7

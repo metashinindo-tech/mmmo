@@ -1,0 +1,28 @@
+{
+  "biome": "mmmo:calm_wastes",
+  "level": 25,
+  "tier": 2,
+  "fish": [
+    "tide:catfish",
+    "tide:gilded_minnow",
+    "tide:iron_tetra",
+    "tide:dripstone_darter",
+    "tide:deep_grouper",
+    "tide:mirage_catfish",
+    "tide:sand_tiger_shark"
+  ],
+  "rare": [
+    "tide:mirage_catfish",
+    "tide:sand_tiger_shark"
+  ],
+  "lord": "mmmo:lord_glass_spring",
+  "materials": [
+    "mmmo:desert_herb",
+    "mmmo:palm_timber",
+    "mmmo:sunsteel_ore",
+    "mmmo:desert_glass",
+    "mmmo:old_coin",
+    "mmmo:salt_crystal",
+    "mmmo:glass_fin"
+  ]
+}

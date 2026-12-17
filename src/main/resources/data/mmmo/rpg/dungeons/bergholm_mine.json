@@ -1,0 +1,101 @@
+{
+  "cooldown_ticks": 12000,
+  "reward_level": 35,
+  "stages": [
+    {
+      "room": "hall1",
+      "enter": "to_hall1",
+      "exit": "to_hall2",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:key_hunter",
+            "count": 3,
+            "level": 33
+          },
+          {
+            "mob": "mmmo:frost_wolf",
+            "count": 2,
+            "level": 33
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:key_hunter",
+            "count": 2,
+            "level": 34
+          },
+          {
+            "mob": "mmmo:snow_leopard",
+            "count": 1,
+            "level": 34
+          }
+        ]
+      ]
+    },
+    {
+      "room": "hall2",
+      "enter": "to_hall2",
+      "exit": "to_boss",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:frost_sprite",
+            "count": 3,
+            "level": 34
+          },
+          {
+            "mob": "mmmo:key_hunter",
+            "count": 2,
+            "level": 34
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:hunter_captain",
+            "count": 1,
+            "level": 35
+          },
+          {
+            "mob": "mmmo:key_hunter",
+            "count": 2,
+            "level": 35
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:ice_ape",
+            "count": 1,
+            "level": 35
+          },
+          {
+            "mob": "mmmo:frost_sprite",
+            "count": 2,
+            "level": 35
+          }
+        ],
+        [
+          {
+            "mob": "mmmo:glacier_mammoth",
+            "count": 1,
+            "level": 35
+          }
+        ]
+      ]
+    },
+    {
+      "room": "boss",
+      "enter": "to_boss",
+      "exit": "to_reward",
+      "waves": [
+        [
+          {
+            "mob": "mmmo:glacier_worm",
+            "count": 1,
+            "level": 36
+          }
+        ]
+      ]
+    }
+  ]
+}

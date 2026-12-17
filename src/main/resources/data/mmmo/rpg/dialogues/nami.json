@@ -1,0 +1,115 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:lost_wishes"
+      ],
+      "node": "clue_lost_wishes"
+    },
+    {
+      "when": [
+        "quest_ready:lost_wishes"
+      ],
+      "node": "clue_lost_wishes"
+    },
+    {
+      "when": [
+        "quest_active:fen_lights"
+      ],
+      "node": "fen_lights_wait"
+    },
+    {
+      "when": [
+        "quest_active:fen_spores"
+      ],
+      "node": "fen_spores_wait"
+    },
+    {
+      "when": [
+        "quest_active:recipe_ashibe"
+      ],
+      "node": "recipe_ashibe_wait"
+    },
+    {
+      "when": [
+        "quest_can:fen_lights"
+      ],
+      "node": "fen_lights_brief"
+    },
+    {
+      "when": [
+        "quest_can:fen_spores"
+      ],
+      "node": "fen_spores_brief"
+    },
+    {
+      "when": [
+        "quest_can:recipe_ashibe"
+      ],
+      "node": "recipe_ashibe_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "clue_lost_wishes": {
+      "text": "dialogue.mmmo.nami.clue_lost_wishes"
+    },
+    "fen_lights_wait": {
+      "text": "dialogue.mmmo.nami.fen_lights_wait"
+    },
+    "fen_spores_wait": {
+      "text": "dialogue.mmmo.nami.fen_spores_wait"
+    },
+    "recipe_ashibe_wait": {
+      "text": "dialogue.mmmo.nami.recipe_ashibe_wait"
+    },
+    "fen_lights_brief": {
+      "text": "dialogue.mmmo.nami.fen_lights_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.nami.fen_lights_brief.c0",
+          "do": [
+            "accept:fen_lights"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.nami.fen_lights_brief.c1"
+        }
+      ]
+    },
+    "fen_spores_brief": {
+      "text": "dialogue.mmmo.nami.fen_spores_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.nami.fen_spores_brief.c0",
+          "do": [
+            "accept:fen_spores"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.nami.fen_spores_brief.c1"
+        }
+      ]
+    },
+    "recipe_ashibe_brief": {
+      "text": "dialogue.mmmo.nami.recipe_ashibe_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.nami.recipe_ashibe_brief.c0",
+          "do": [
+            "accept:recipe_ashibe"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.nami.recipe_ashibe_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.nami.idle"
+    }
+  }
+}

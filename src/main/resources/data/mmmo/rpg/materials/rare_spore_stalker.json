@@ -1,0 +1,18 @@
+{
+  "item": "tide:spore_stalker",
+  "role": "supplement",
+  "affix": "poison",
+  "buff": "spell",
+  "affixes": {
+    "poison": 0.48,
+    "int": 0.3,
+    "max_hp": -0.3
+  },
+  "level": 15,
+  "stars": 2,
+  "crafts": [
+    "weapon",
+    "food"
+  ],
+  "wear": 0.084
+}

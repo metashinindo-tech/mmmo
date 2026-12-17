@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.dolg.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.dolg.idle.c0",
+          "do": [
+            "shop:smith"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.dolg.idle.c1"
+        }
+      ]
+    }
+  }
+}

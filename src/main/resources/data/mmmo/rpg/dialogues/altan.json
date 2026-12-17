@@ -1,0 +1,129 @@
+{
+  "entries": [
+    {
+      "when": [
+        "quest_active:tarun_wolves"
+      ],
+      "node": "tarun_wolves_wait"
+    },
+    {
+      "when": [
+        "quest_active:tarun_captain"
+      ],
+      "node": "tarun_captain_wait"
+    },
+    {
+      "when": [
+        "quest_active:recipe_tarun"
+      ],
+      "node": "recipe_tarun_wait"
+    },
+    {
+      "when": [
+        "quest_can:tarun_wolves"
+      ],
+      "node": "tarun_wolves_brief"
+    },
+    {
+      "when": [
+        "quest_can:tarun_captain"
+      ],
+      "node": "tarun_captain_brief"
+    },
+    {
+      "when": [
+        "quest_can:recipe_tarun"
+      ],
+      "node": "recipe_tarun_brief"
+    },
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "tarun_wolves_wait": {
+      "text": "dialogue.mmmo.altan.tarun_wolves_wait"
+    },
+    "tarun_captain_wait": {
+      "text": "dialogue.mmmo.altan.tarun_captain_wait"
+    },
+    "recipe_tarun_wait": {
+      "text": "dialogue.mmmo.altan.recipe_tarun_wait"
+    },
+    "tarun_wolves_brief": {
+      "text": "dialogue.mmmo.altan.tarun_wolves_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.altan.tarun_wolves_brief.c0",
+          "do": [
+            "accept:tarun_wolves"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.altan.tarun_wolves_brief.c1"
+        }
+      ]
+    },
+    "tarun_captain_brief": {
+      "text": "dialogue.mmmo.altan.tarun_captain_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.altan.tarun_captain_brief.c0",
+          "do": [
+            "accept:tarun_captain"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.altan.tarun_captain_brief.c1"
+        }
+      ]
+    },
+    "recipe_tarun_brief": {
+      "text": "dialogue.mmmo.altan.recipe_tarun_brief",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.altan.recipe_tarun_brief.c0",
+          "do": [
+            "accept:recipe_tarun"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.altan.recipe_tarun_brief.c1"
+        }
+      ]
+    },
+    "idle": {
+      "text": "dialogue.mmmo.altan.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.altan.idle.c0",
+          "do": [
+            "shop:tarun_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.altan.idle.c1",
+          "do": [
+            "shop:tarun_armor"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.altan.idle.c2",
+          "do": [
+            "shop:tarun_potion"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.altan.idle.c4",
+          "do": [
+            "shop:glacie_general__tarun"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.altan.idle.c5"
+        }
+      ]
+    }
+  }
+}

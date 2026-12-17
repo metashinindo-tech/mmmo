@@ -1,0 +1,10 @@
+{
+  "line": "cooking",
+  "result": "mmmo:grilled_fish",
+  "kind": "meal",
+  "group": "fish",
+  "count": 1,
+  "exp": 8,
+  "buff": "crit_chance",
+  "nutrition": "protein"
+}

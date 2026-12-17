@@ -1,0 +1,576 @@
+{
+  "level_cap": 60,
+  "player_hp_base": 100,
+  "player_hp_per_level": 18,
+  "player_dps_base": 14,
+  "player_dps_per_level": 5.5,
+  "roles": {
+    "minion": {
+      "ttk": 4.05,
+      "hit": 0.115,
+      "exp": 1
+    },
+    "elite": {
+      "ttk": 11.5,
+      "hit": 0.2,
+      "exp": 4
+    },
+    "boss": {
+      "ttk": 66,
+      "hit": 0.275,
+      "exp": 40,
+      "real_dps": 1.37
+    }
+  },
+  "mob_exp_base": 10,
+  "mob_exp_per_level": 2,
+  "kills_per_level_base": 12,
+  "kills_per_level_per_level": 2,
+  "underlevel_grace": 5,
+  "underlevel_decay": 0.2,
+  "underlevel_floor": 0.1,
+  "death_exp_loss": 0.0,
+  "growth": {
+    "stats": {
+      "points_per_level": 2,
+      "full_until": 30,
+      "half_until": 60,
+      "main_share": 0.5,
+      "str_attack": 0.005,
+      "int_spell": 0.005,
+      "int_mana": 0.01,
+      "dex_crit": 0.0028,
+      "def_reduce": 0.005,
+      "agi_evade": 0.0035,
+      "evade_cut": 0.9
+    },
+    "body_hp": 60,
+    "hp_share": {
+      "head": 0.18,
+      "chest": 0.28,
+      "legs": 0.2,
+      "feet": 0.14,
+      "ring": 0.05,
+      "necklace": 0.05,
+      "bracelet": 0.05
+    },
+    "gear_mana_per_level": 2,
+    "mana_share": {
+      "ring": 0.25,
+      "necklace": 0.25,
+      "bracelet": 0.25
+    },
+    "rarity_step": 0.2,
+    "roll_range": 0.05,
+    "affix": {
+      "lines": {
+        "normal": 0,
+        "uncommon": 3,
+        "rare": 4,
+        "epic": 4,
+        "legend": 5,
+        "mythic": 7
+      },
+      "stat_base": 1.0,
+      "stat_per_level": 0.1,
+      "hp": 0.03,
+      "mana": 0.03,
+      "crit_damage": 0.05,
+      "ids": {
+        "str": {
+          "weapon": 15,
+          "armor": 18,
+          "accessory": 15,
+          "negative": true
+        },
+        "int": {
+          "weapon": 15,
+          "armor": 18,
+          "accessory": 15,
+          "negative": true
+        },
+        "dex": {
+          "weapon": 15,
+          "armor": 18,
+          "accessory": 15,
+          "negative": true
+        },
+        "def": {
+          "weapon": 15,
+          "armor": 18,
+          "accessory": 15,
+          "negative": true
+        },
+        "agi": {
+          "weapon": 15,
+          "armor": 18,
+          "accessory": 15,
+          "negative": true
+        },
+        "max_hp": {
+          "weapon": 23,
+          "armor": 35,
+          "accessory": 15,
+          "negative": true
+        },
+        "max_mana": {
+          "weapon": 10,
+          "armor": 8,
+          "accessory": 20,
+          "negative": true
+        },
+        "crit_damage": {
+          "weapon": 8,
+          "armor": 4,
+          "accessory": 8
+        },
+        "melee_pct": {
+          "base": 0.08,
+          "weapon": 13,
+          "armor": 8,
+          "accessory": 8,
+          "negative": true
+        },
+        "melee_raw": {
+          "base": 0.08,
+          "weapon": 12,
+          "armor": 4,
+          "accessory": 5
+        },
+        "spell_pct": {
+          "base": 0.08,
+          "weapon": 14,
+          "armor": 8,
+          "accessory": 10,
+          "negative": true
+        },
+        "spell_raw": {
+          "base": 0.2,
+          "weapon": 7,
+          "armor": 4,
+          "accessory": 5
+        },
+        "spell_cost_1": {
+          "base": 0.08,
+          "weapon": 6,
+          "armor": 8,
+          "accessory": 12,
+          "negative": true
+        },
+        "spell_cost_2": {
+          "base": 0.08,
+          "weapon": 0,
+          "armor": 0,
+          "accessory": 0,
+          "negative": true
+        },
+        "spell_cost_3": {
+          "base": 0.08,
+          "weapon": 0,
+          "armor": 0,
+          "accessory": 0,
+          "negative": true
+        },
+        "spell_cost_4": {
+          "base": 0.08,
+          "weapon": 0,
+          "armor": 0,
+          "accessory": 0,
+          "negative": true
+        },
+        "hp_regen": {
+          "base": 0.01,
+          "weapon": 18,
+          "armor": 25,
+          "accessory": 15,
+          "negative": true
+        },
+        "life_steal": {
+          "base": 0.003,
+          "weapon": 17,
+          "armor": 6,
+          "accessory": 8
+        },
+        "mana_regen": {
+          "base": 0.02,
+          "weapon": 18,
+          "armor": 10,
+          "accessory": 25,
+          "negative": true
+        },
+        "mana_steal": {
+          "base": 0.005,
+          "weapon": 19,
+          "armor": 4,
+          "accessory": 8
+        },
+        "walk_speed": {
+          "base": 0.06,
+          "weapon": 38,
+          "armor": 25,
+          "accessory": 15,
+          "negative": true
+        },
+        "poison": {
+          "base": 0.25,
+          "weapon": 6,
+          "armor": 3,
+          "accessory": 5
+        },
+        "exploding": {
+          "base": 0.08,
+          "weapon": 7,
+          "armor": 3,
+          "accessory": 5
+        },
+        "thorns": {
+          "base": 0.08,
+          "weapon": 2,
+          "armor": 12,
+          "accessory": 5
+        },
+        "reflection": {
+          "base": 0.08,
+          "weapon": 0,
+          "armor": 0,
+          "accessory": 0
+        },
+        "loot_bonus": {
+          "base": 0.1,
+          "weapon": 10,
+          "armor": 6,
+          "accessory": 15
+        },
+        "stealing": {
+          "base": 0.04,
+          "weapon": 0,
+          "armor": 0,
+          "accessory": 0
+        },
+        "xp_bonus": {
+          "base": 0.08,
+          "weapon": 17,
+          "armor": 6,
+          "accessory": 15
+        },
+        "attack_speed": {
+          "base": 1,
+          "weapon": 5,
+          "armor": 2,
+          "accessory": 3,
+          "negative": true
+        },
+        "earth_damage": {
+          "base": 0.1,
+          "weapon": 6,
+          "armor": 2,
+          "accessory": 5,
+          "negative": true
+        },
+        "earth_defense": {
+          "base": 0.15,
+          "weapon": 1,
+          "armor": 7,
+          "accessory": 3,
+          "negative": true
+        },
+        "thunder_damage": {
+          "base": 0.1,
+          "weapon": 6,
+          "armor": 2,
+          "accessory": 5,
+          "negative": true
+        },
+        "thunder_defense": {
+          "base": 0.15,
+          "weapon": 1,
+          "armor": 7,
+          "accessory": 3,
+          "negative": true
+        },
+        "water_damage": {
+          "base": 0.1,
+          "weapon": 6,
+          "armor": 2,
+          "accessory": 5,
+          "negative": true
+        },
+        "water_defense": {
+          "base": 0.15,
+          "weapon": 1,
+          "armor": 7,
+          "accessory": 3,
+          "negative": true
+        },
+        "fire_damage": {
+          "base": 0.1,
+          "weapon": 6,
+          "armor": 2,
+          "accessory": 5,
+          "negative": true
+        },
+        "fire_defense": {
+          "base": 0.15,
+          "weapon": 1,
+          "armor": 7,
+          "accessory": 3,
+          "negative": true
+        },
+        "air_damage": {
+          "base": 0.1,
+          "weapon": 6,
+          "armor": 2,
+          "accessory": 5,
+          "negative": true
+        },
+        "air_defense": {
+          "base": 0.15,
+          "weapon": 1,
+          "armor": 7,
+          "accessory": 3,
+          "negative": true
+        },
+        "elemental_damage": {
+          "base": 0.06,
+          "weapon": 3,
+          "armor": 1,
+          "accessory": 3,
+          "negative": true
+        },
+        "elemental_defense": {
+          "base": 0.1,
+          "weapon": 0,
+          "armor": 4,
+          "accessory": 3,
+          "negative": true
+        }
+      },
+      "extra_line": 0.5,
+      "negative_chance": 0.5,
+      "negative_max": 2,
+      "rarity_mult": {
+        "normal": 1.0,
+        "uncommon": 1.0,
+        "rare": 1.4,
+        "epic": 1.8,
+        "legend": 2.5,
+        "mythic": 3.5
+      }
+    },
+    "drops": {
+      "chance": {
+        "minion": 0.08,
+        "elite": 0.32,
+        "boss": 1.0
+      },
+      "rarity_weight": {
+        "normal": 57,
+        "uncommon": 28,
+        "rare": 9,
+        "epic": 4.8,
+        "legend": 1.2
+      }
+    },
+    "rarity_main": {
+      "normal": 0.0,
+      "uncommon": 0.25,
+      "rare": 0.3775,
+      "epic": 0.625,
+      "legend": 0.875,
+      "mythic": 1.125
+    }
+  },
+  "economy": {
+    "vel_base": 4,
+    "vel_per_level": 1,
+    "set_price": 1.5,
+    "price_share": {
+      "weapon": 0.3,
+      "head": 0.1,
+      "chest": 0.1,
+      "legs": 0.1,
+      "feet": 0.1,
+      "ring": 0.075,
+      "necklace": 0.075,
+      "bracelet": 0.075
+    },
+    "sell_ratio": 0.15,
+    "sell_rarity": {
+      "normal": 1.0,
+      "uncommon": 1.5,
+      "rare": 2.5,
+      "epic": 5.0,
+      "legend": 10.0,
+      "mythic": 30.0
+    },
+    "repair_per_point": 0.005,
+    "respec": 0.5,
+    "durability_loss": 10,
+    "broken_factor": 0.5,
+    "skill_book": 0.5,
+    "identify": 2.0,
+    "potion": 0.03,
+    "scroll": 0.5,
+    "material": 0.05,
+    "mount": 1.0
+  },
+  "party": {
+    "hp_scale": [
+      0.5,
+      0.75,
+      1.0,
+      1.3,
+      1.6,
+      1.9
+    ],
+    "share_range": 48,
+    "reward_share": [
+      1.0,
+      0.9,
+      0.8,
+      0.75,
+      0.72,
+      0.7
+    ]
+  },
+  "enhance": {
+    "rates": [
+      1.0,
+      0.92,
+      0.84,
+      0.77,
+      0.69,
+      0.61,
+      0.53,
+      0.46,
+      0.38,
+      0.3
+    ],
+    "fail_bonus": 0.05,
+    "slot_at": 5,
+    "stones": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "cost": 0.15,
+    "stone_drop": {
+      "minion": 0.0,
+      "elite": 0.0,
+      "boss": 0.0
+    },
+    "stone_price": 0.05
+  },
+  "cards": {
+    "lines": 2,
+    "rank_min": 0.25,
+    "joker_min": 1.2,
+    "joker_max": 1.6,
+    "joker_chance": 0.05,
+    "suit_bias": 0.7,
+    "values": {
+      "attack": 0.02,
+      "spell": 0.02,
+      "crit_chance": 0.01,
+      "crit_damage": 0.04,
+      "hp": 0.02,
+      "reduction": 0.01,
+      "heal": 0.04,
+      "mana": 0.02,
+      "mana_regen": 0.04,
+      "cooldown": 0.02,
+      "evasion": 0.01,
+      "speed": 0.015
+    },
+    "rank_weights": [
+      14,
+      13,
+      12,
+      11,
+      10,
+      9,
+      8,
+      7,
+      6,
+      5,
+      4,
+      3,
+      2
+    ],
+    "pack_size": 1,
+    "pack_price": 0.3,
+    "remove_fee": 0.1,
+    "hands": {
+      "pair": 0.05,
+      "two_pair": 0.1,
+      "gauge_three": 0.2,
+      "straight_step": 0.03,
+      "straight_max": 0.15,
+      "straight_ticks": 100,
+      "flush": {
+        "spade": 0.08,
+        "club": 0.08,
+        "heart": 0.15,
+        "diamond": 0.08
+      },
+      "full_house_chance": 0.1,
+      "four_ultimate": 0.4,
+      "sf_flush_scale": 2.0,
+      "sf_gauge": 0.2,
+      "royal_ticks": 60
+    }
+  },
+  "desaria": {
+    "budget": [
+      10,
+      14,
+      18,
+      28,
+      33,
+      38,
+      52
+    ],
+    "exp_from": [
+      1,
+      3,
+      10,
+      20,
+      30,
+      45,
+      60
+    ],
+    "jitter": 0.25,
+    "rank_cost": [
+      1,
+      2,
+      3,
+      5,
+      7,
+      9,
+      12,
+      16
+    ],
+    "rank_mult": [
+      0.1,
+      0.3,
+      0.5,
+      0.75,
+      1.0,
+      1.5,
+      2.0,
+      3.0
+    ],
+    "power_step": 0.05,
+    "regen_seconds": 30,
+    "low_hp": 0.3,
+    "full_hp": 0.9,
+    "name_max": 12
+  }
+}

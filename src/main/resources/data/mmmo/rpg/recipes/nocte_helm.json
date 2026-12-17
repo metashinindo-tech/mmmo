@@ -1,0 +1,10 @@
+{
+  "line": "smith",
+  "result": "mmmo:nocte_helm",
+  "kind": "gear",
+  "group": "metal",
+  "count": 2,
+  "exp": 14,
+  "material": "mmmo:bog_iron_ore",
+  "book": true
+}

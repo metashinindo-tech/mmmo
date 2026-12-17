@@ -1,0 +1,62 @@
+{
+  "toss": {
+    "windup": 33,
+    "active": 4,
+    "recover": 25
+  },
+  "charge": {
+    "windup": 47,
+    "active": 24,
+    "recover": 62
+  },
+  "guard": {
+    "windup": 7,
+    "active": 40,
+    "recover": 11
+  },
+  "butt": {
+    "windup": 36,
+    "active": 4,
+    "recover": 29
+  },
+  "kick": {
+    "windup": 29,
+    "active": 4,
+    "recover": 29
+  },
+  "stamp": {
+    "windup": 40,
+    "active": 22,
+    "recover": 29
+  },
+  "leap": {
+    "windup": 44,
+    "active": 8,
+    "recover": 44
+  },
+  "lines": {
+    "windup": 44,
+    "active": 24,
+    "recover": 33
+  },
+  "meteor": {
+    "windup": 47,
+    "active": 40,
+    "recover": 33
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 18
+  },
+  "raid_shower": {
+    "windup": 40,
+    "active": 216,
+    "recover": 30
+  },
+  "raid_chain": {
+    "windup": 30,
+    "active": 28,
+    "recover": 22
+  }
+}

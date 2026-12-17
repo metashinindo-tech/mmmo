@@ -1,0 +1,24 @@
+{
+  "entries": [
+    {
+      "when": [],
+      "node": "idle"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.galen.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.galen.idle.c0",
+          "do": [
+            "shop:silvara_weapon"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.galen.idle.c1"
+        }
+      ]
+    }
+  }
+}

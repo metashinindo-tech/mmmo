@@ -1,0 +1,47 @@
+{
+  "gore": {
+    "windup": 14,
+    "active": 4,
+    "recover": 16
+  },
+  "charge": {
+    "windup": 22,
+    "active": 28,
+    "recover": 41
+  },
+  "bristle": {
+    "windup": 8,
+    "active": 50,
+    "recover": 11
+  },
+  "rear": {
+    "windup": 30,
+    "active": 4,
+    "recover": 30
+  },
+  "tail": {
+    "windup": 19,
+    "active": 4,
+    "recover": 19
+  },
+  "scales": {
+    "windup": 22,
+    "active": 20,
+    "recover": 16
+  },
+  "dig": {
+    "windup": 19,
+    "active": 6,
+    "recover": 19
+  },
+  "rampage": {
+    "windup": 27,
+    "active": 70,
+    "recover": 47
+  },
+  "roar": {
+    "windup": 0,
+    "active": 30,
+    "recover": 14
+  }
+}

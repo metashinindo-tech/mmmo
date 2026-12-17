@@ -1,0 +1,23 @@
+{
+  "cap": 4,
+  "entries": [
+    {
+      "mob": "mmmo:peat_walker",
+      "weight": 1,
+      "level_min": 47,
+      "level_max": 49,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
+      "mob": "mmmo:weed_embracer",
+      "weight": 1,
+      "level_min": 47,
+      "level_max": 49,
+      "group_min": 1,
+      "group_max": 2
+    }
+  ],
+  "elite": "mmmo:puppet_spider",
+  "elite_level": 49
+}
