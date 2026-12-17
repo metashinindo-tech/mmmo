@@ -361,11 +361,10 @@ public class JewelScreen extends MmmoScreen {
 
     /** 一番上へ向けるとよい面(残りが一番多い面)と、その残り・ずれ(度)。 */
     private double[] bestFacet() {
-        double rf = JewelGame.TARGET_R * Math.cos(Math.PI / game.facets);
         int best = -1;
         double bestLeft = game.band() * 0.5, delta = 0;
         for (int k = 0; k < game.facets; k++) {
-            double left = game.extentAt(game.facetDeg(k)) - rf;
+            double left = game.extentAt(game.facetDeg(k)) - game.apothem(k);
             if (left > bestLeft) {
                 double d = ((game.facetDeg(k) - game.upDeg()) % 360 + 540) % 360 - 180;
                 if (best < 0 || Math.abs(d) < Math.abs(delta)) {
@@ -380,13 +379,12 @@ public class JewelScreen extends MmmoScreen {
 
     /** 今の向きのずれ(上に一番近い面との度)と、その面の残り。 */
     private double[] upFacet() {
-        double rf = JewelGame.TARGET_R * Math.cos(Math.PI / game.facets);
         double bestD = 999, left = 0;
         for (int k = 0; k < game.facets; k++) {
             double d = ((game.facetDeg(k) - game.upDeg()) % 360 + 540) % 360 - 180;
             if (Math.abs(d) < Math.abs(bestD)) {
                 bestD = d;
-                left = game.extentAt(game.facetDeg(k)) - rf;
+                left = game.extentAt(game.facetDeg(k)) - game.apothem(k);
             }
         }
         return new double[] {bestD, left};
@@ -439,9 +437,8 @@ public class JewelScreen extends MmmoScreen {
         g.fill(gx + gw + 1, warn, gx + gw + 3, gy + gh, 0xFF40A040);
         int my = gy + (int) Math.round((gh - 1) * (1 - Mth.clamp(game.heat / JewelGame.HEAT_CRACK, 0, 1)));
         g.fill(gx + gw + 4, my - 1, gx + gw + 9, my + 2, 0xFF1A1008);
-        double rf = JewelGame.TARGET_R * Math.cos(Math.PI / game.facets);
         int doneFacets = 0;
-        for (int k = 0; k < game.facets; k++) if (game.extentAt(game.facetDeg(k)) - rf <= game.band() * 0.5) doneFacets++;
+        for (int k = 0; k < game.facets; k++) if (game.extentAt(game.facetDeg(k)) - game.apothem(k) <= game.band() * 0.5) doneFacets++;
         UiDraw.text(g, font, Component.translatable("mmmo.jewel.facets", doneFacets, game.facets), x + 22, y + 22, UiTheme.TEXT);
         if (game.cracks > 0) UiDraw.text(g, font, Component.translatable("mmmo.jewel.cracks", game.cracks), x + 22, y + 34, 0xFFB0300C);
         UiDraw.text(g, font, Component.literal("A D / ←→"), x + 22, y + 52, UiTheme.TEXT_DIM);
@@ -502,8 +499,7 @@ public class JewelScreen extends MmmoScreen {
             double[] up = upFacet();
             for (int k = 0; k < game.facets; k++) {
                 double a = screenRad(game.facetDeg(k), pt);
-                double rf = JewelGame.TARGET_R * Math.cos(Math.PI / game.facets);
-                boolean done = game.extentAt(game.facetDeg(k)) - rf <= game.band() * 0.5;
+                boolean done = game.extentAt(game.facetDeg(k)) - game.apothem(k) <= game.band() * 0.5;
                 int x = (int) Math.round(cx + Math.cos(a) * 49), y = (int) Math.round(cy + Math.sin(a) * 49);
                 g.fill(x - 1, y - 1, x + 2, y + 2, done ? 0xFF60E060 : 0xFFFFD050);
             }

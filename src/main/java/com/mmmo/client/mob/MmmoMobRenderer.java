@@ -93,10 +93,14 @@ public class MmmoMobRenderer<T extends MmmoMob> extends GeoEntityRenderer<T> {
         pose.popPose();
     }
 
+    /** 札を出さない(PV の撮影の道具 client/film が撮っている間だけ立てる。その道具は配布 jar に入らないので、こちらからは呼ばない)。 */
+    public static volatile boolean hidePlates;
+
     /** 札を出すか: 生きていて、近く、見えていて、ボスでない。 */
     private boolean showPlate(T e) {
         net.minecraft.client.player.LocalPlayer p = net.minecraft.client.Minecraft.getInstance().player;
         if (p == null || e.isDeadOrDying() || e.isInvisible() || e.miniature()) return false;
+        if (hidePlates) return false;
         com.mmmo.mob.PoiseTier t = e.def().tier();
         if (t == com.mmmo.mob.PoiseTier.BOSS || t == com.mmmo.mob.PoiseTier.KING) return false;
         return e.distanceToSqr(p) <= PLATE_RANGE * PLATE_RANGE && p.hasLineOfSight(e);

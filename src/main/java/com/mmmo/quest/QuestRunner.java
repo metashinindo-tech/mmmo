@@ -245,7 +245,7 @@ public final class QuestRunner {
 
     /** 報酬の経験値(基準表から。依頼のレベルが上限以上の時は上限の手前のレベルの量: 上限では次のレベルが無く 0 になるため。2026-12-01)。 */
     public static long rewardExp(QuestDef d) {
-        return Math.round(Baseline.expToNext(Math.min(d.level(), Baseline.data().levelCap() - 1)) * d.expRatio());
+        return Math.round(Baseline.expBase(Math.min(d.level(), Baseline.data().levelCap() - 1)) * d.expRatio());   // 後半の重さを掛けない(2026-12-18)
     }
 
     // ---- 数える

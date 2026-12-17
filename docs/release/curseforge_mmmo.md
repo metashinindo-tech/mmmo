@@ -14,7 +14,7 @@
 | Game version | 1.21.1 |
 | Mod loader | NeoForge |
 | License | Custom License(下の「ライセンスの欄」をそのまま貼る) |
-| Source | 【公開した repo の URL】(GPL-3.0 のため、jar を配る時はソースを手に入れられるようにする) |
+| Source | https://github.com/metashinindo-tech/mmmo (GPL-3.0 のため公開。2026-12-17) |
 | Environment | Client and Server |
 
 ### 関係する MOD(Relations)
@@ -61,9 +61,9 @@
 
 ### AI の利用 / Use of AI
 
-この MOD のコード・絵・モデル・動き・効果音・一部の曲は、作者の指示のもとで AI(Anthropic の Claude、Stable Audio、【効果音を作った AI サービスの名前】ほか)を使って作っています。
+この MOD のコード・絵・モデル・動き・効果音・一部の曲は、作者の指示のもとで AI(Anthropic の Claude、Stable Audio、ほか)を使って作っています。
 
-The code, textures, models, animations, sound effects and part of the music of this mod were made with AI tools (Anthropic's Claude, Stable Audio, 【SFX service】 and others) under the author's direction.
+The code, textures, models, animations, sound effects and part of the music of this mod were made with AI tools (Anthropic's Claude, Stable Audio and others) under the author's direction.
 
 ### 権利表記 / Credits
 
@@ -94,6 +94,5 @@ Including this mod in modpacks is permitted.
 
 ## 載せる前に
 
-- 【ソースを公開する】GPL-3.0 のため。今の repo(非公開)の履歴には作者のメールアドレスが 75 件ある。履歴ごと公開するなら先に消すか、履歴なしの新しい repo で公開する。`tools/shaderpack/patch_ray.py` は Ray のコードの一部を含むので公開するソースから除く。
-- 【効果音を作った AI サービスの名前】を上の AI の段に書く。
+- 【ソースを公開する】GPL-3.0 のため。履歴なしの新しい公開 repo に `python tools/export_public.py <出力>` の書き出しを入れる(依頼者の決定 2026-12-17 案 1。patch_ray.py・作業の決まりと記録・自作シェーダーは除く)。
 - 「モッドパックへの組み込みは自由」は作者の判断(この下書きでの提案)。

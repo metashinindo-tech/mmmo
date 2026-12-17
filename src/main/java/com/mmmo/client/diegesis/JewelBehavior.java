@@ -372,7 +372,7 @@ final class JewelBehavior implements StationBehavior, CookStage.Sink {
     }
 
     private boolean facetDone(int k) {
-        return game.extentAt(game.facetDeg(k)) - rf() <= game.band() * 0.5;
+        return game.extentAt(game.facetDeg(k)) - game.apothem(k) <= game.band() * 0.5;
     }
 
     /** 研磨盤に一番近い面のずれ(度)と、その面の残り。 */
@@ -382,7 +382,7 @@ final class JewelBehavior implements StationBehavior, CookStage.Sink {
             double d = ((game.facetDeg(k) - game.upDeg()) % 360 + 540) % 360 - 180;
             if (Math.abs(d) < Math.abs(bestD)) {
                 bestD = d;
-                left = game.extentAt(game.facetDeg(k)) - rf();
+                left = game.extentAt(game.facetDeg(k)) - game.apothem(k);
             }
         }
         return new double[] {bestD, left};

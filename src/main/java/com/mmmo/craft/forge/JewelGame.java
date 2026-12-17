@@ -30,6 +30,14 @@ public final class JewelGame {
     public static final double HEAT_UP = 1.0, HEAT_DOWN = 1.0, HEAT_CRACK = 60;
     /** 形の帯(★1・2・3。外の線からの許し)と熟練 1 ごとの広がり。欠け = 帯の倍より深く削った所。 */
     public static final double[] BAND = {1.8, 1.4, 1.1};
+    /**
+     * お題の形(依頼者の指示 2026-12-18「製作の難易度とパターンの追加」。易しい順): 0 正多角形・1 長い形(楕円に沿う)・2 面の幅が交互・3 不揃い(面の向きも距離もずれる)。
+     * どれも面ごとの平らな切り口の交わり(凸)で、面の数は物で決まる。
+     */
+    public static final int PATTERNS = 4;
+    public static final double LONG = 0.1, ALTERNATE = 0.06, SKEW_DEG = 0.2, SKEW_R = 0.04;
+    /** 難しさ 1 ごとに削る間の熱の上がりが増える割合。 */
+    public static final double DIFF_HEAT = 0.1;
     public static final double BAND_PER_SKILL = 0.012;
     // 磨き
     public static final double POLISH_START = 0.6, POLISH_ACCEL = 0.06, POLISH_IDEAL = 70, POLISH_MAX = 100;
@@ -43,6 +51,9 @@ public final class JewelGame {
     public final int facets;
     public final double[] r = new double[SAMPLES];
     public final double targetPhase;
+    /** 選ばれたお題の形・面ごとの外向きの向き(石の中の度)と中心からの距離。 */
+    public final int pattern;
+    private final double[] faceDeg, faceR;
     public int stage, time;
     public double angle, heat;
     public boolean left, right, grinding;
@@ -68,22 +79,49 @@ public final class JewelGame {
         }
         targetPhase = rng.next() * 360.0 / facets;
         angle = rng.next() * 360;
+        pattern = setup.pattern(PATTERNS, ForgeGame.PATTERN_SALT);
+        faceDeg = new double[facets];
+        faceR = new double[facets];
+        Rng shape = new Rng(setup.seed() ^ 0x2F6B1D3A9C5E7F11L);
+        double seg = 360.0 / facets, apo = TARGET_R * StrictMath.cos(StrictMath.PI / facets), axis = shape.next() * 180;
+        for (int k = 0; k < facets; k++) {
+            double deg = targetPhase + seg * (k + 0.5), rr = apo;
+            switch (pattern) {
+                case 1 -> rr = apo * (1 + LONG * StrictMath.cos(StrictMath.toRadians(2 * (deg - axis))));
+                case 2 -> rr = apo * (k % 2 == 0 ? 1 + ALTERNATE : 1 - ALTERNATE);
+                case 3 -> {
+                    deg += (shape.next() * 2 - 1) * seg * SKEW_DEG;
+                    rr = apo * (1 + (shape.next() * 2 - 1) * SKEW_R);
+                }
+                default -> { }
+            }
+            faceDeg[k] = deg;
+            faceR[k] = rr;
+        }
     }
 
     public double band() {
-        return BAND[Math.max(1, Math.min(3, setup.star())) - 1] + BAND_PER_SKILL * Math.max(0, setup.skill());
+        return (BAND[Math.max(1, Math.min(3, setup.star())) - 1] + BAND_PER_SKILL * Math.max(0, setup.skill())) * setup.tight();
     }
 
-    /** 狙いの形(正多角形)の、石の中の向き deg(度)での中心からの距離。 */
+    /** 狙いの形(面ごとの平らな切り口の交わり)の、石の中の向き deg(度)での中心からの距離。 */
     public double targetR(double deg) {
-        double seg = 360.0 / facets;
-        double rel = ((deg - targetPhase) % seg + seg) % seg - seg / 2;
-        return TARGET_R * StrictMath.cos(StrictMath.PI / facets) / StrictMath.cos(StrictMath.toRadians(rel));
+        double best = Double.MAX_VALUE;
+        for (int k = 0; k < facets; k++) {
+            double c = StrictMath.cos(StrictMath.toRadians(deg - faceDeg[k]));
+            if (c > 1e-6) best = Math.min(best, faceR[k] / c);
+        }
+        return best;
     }
 
     /** 面 k の外向きの向き(石の中の度)。 */
     public double facetDeg(int k) {
-        return targetPhase + 360.0 / facets * (k + 0.5);
+        return faceDeg[k];
+    }
+
+    /** 面 k の中心からの距離(この距離まで削ると揃う)。 */
+    public double apothem(int k) {
+        return faceR[k];
     }
 
     /** 研磨盤の向き(真上)に向いている、石の中の度。 */
@@ -157,7 +195,7 @@ public final class JewelGame {
                     if (c > 1e-6) r[i] = Math.min(r[i], d / c);
                 }
                 grindTicks++;
-                heat += HEAT_UP;
+                heat += HEAT_UP * setup.harder(DIFF_HEAT);
                 if (heat > HEAT_CRACK) {   // ひび: 熱が半分に下がる
                     if (cracks < crackDeg.length) crackDeg[cracks] = up;
                     cracks++;

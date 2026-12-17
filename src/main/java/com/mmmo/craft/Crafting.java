@@ -358,6 +358,14 @@ public final class Crafting {
         return plan.ok() ? Math.max(1, plan.tier()) : 1;
     }
 
+    /** 主の素材のレベルの下(製作のミニゲームの難しさ。2026-12-18)。盤が揃っていなければ 1。 */
+    public static int mainLevel(ResourceLocation recipeId, Board board) {
+        RecipeDef r = RECIPES.get(recipeId);
+        if (r == null) return 1;
+        CraftPlan.Plan plan = CraftPlan.grid(r, board.slots(), board.tiers(), MATERIALS::get);
+        return plan.ok() ? Math.max(1, plan.levelMin()) : 1;
+    }
+
     /** 鍛冶のミニゲームの終わり: 素材は begin で減らしてある。出来(grade)とひびを掛けて渡し、熟練の経験を足す。 */
     public static Outcome finishForged(ServerPlayer p, ResourceLocation recipeId, Board board, int level, int grade, int cracks) {
         Outcome o = evaluate(p, recipeId, board, level, p.getRandom(), false);

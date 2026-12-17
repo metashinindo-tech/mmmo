@@ -412,7 +412,7 @@ final class CookBehavior implements StationBehavior, CookStage.Sink {
                 pop(view.toWorld(PAN_X, SOUP_Y + 3, PAN_Z), Component.translatable("mmmo.cook.pop.spill"), 0xE03020, 30);
                 lastSpills = game.spills;
             }
-            for (int at : CookGame.ADD_AT) {
+            for (int at : game.addAt) {
                 if (lastPotTicks < at && game.potTicks >= at) {
                     view.spawnParticles(DiegesisParticles.SPLASH, "pot", 12, 0);
                     view.node("pot").ifPresent(n -> n.ripple(0F, 0F, 1F));

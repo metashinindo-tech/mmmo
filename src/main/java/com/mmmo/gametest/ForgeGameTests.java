@@ -420,12 +420,99 @@ public class ForgeGameTests {
         helper.succeed();
     }
 
+    // ---- 難しさとお題の形(依頼者の指示 2026-12-18「製作の難易度とパターンの追加」→「4 つ全部」「作る物で自動」「お題の形」)
+
+    /** 種を探して、難しさ diff でお題の形 want になる設定を作る(無ければ null)。 */
+    private static ForgeGame.Setup withPattern(int kind, int cells, int diff, int count, int want) {
+        for (long seed = 1; seed < 4000; seed++) {
+            ForgeGame.Setup s = new ForgeGame.Setup(seed * 6151L, kind, cells, 2, 10, diff);
+            if (s.pattern(count, ForgeGame.PATTERN_SALT) == want) return s;
+        }
+        return null;
+    }
+
+    /**
+     * 難しさ: 主の素材のレベル 1・10・20・30・40 → 0〜4、許しが狭まる。お題の形: 易しい難しさでは易しい形、難しいほど難しい形が出て、全部の形がどこかで出る。
+     * どの遊びでも、どの難しさとお題の形でも、上手な遊びで終わり、やり直しが同じで、良(40)以上に届く(作れないお題が無い)。
+     */
+    @GameTest(template = "empty", timeoutTicks = 2400)
+    public static void craftDifficultyPatterns(GameTestHelper helper) {
+        T.check(Forging.difficulty(1) == 0 && Forging.difficulty(10) == 1 && Forging.difficulty(20) == 2 && Forging.difficulty(40) == 4 && Forging.difficulty(90) == 4, "難しさの段");
+        ForgeGame.Setup easy = new ForgeGame.Setup(1, ForgeGame.METAL, 5, 2, 10, 0), hard = new ForgeGame.Setup(1, ForgeGame.METAL, 5, 2, 10, 4);
+        T.check(hard.band() < easy.band() && Math.abs(hard.tight() - (1 - 4 * ForgeGame.DIFF_TIGHT)) < 1e-9, "難しいほど許しが狭い");
+        for (int count : new int[] {3, 4, 6}) {
+            java.util.Set<Integer> all = new java.util.HashSet<>();
+            for (int diff = 0; diff <= ForgeGame.MAX_DIFF; diff++) {
+                java.util.Set<Integer> seen = new java.util.HashSet<>();
+                for (long seed = 1; seed <= 300; seed++) seen.add(new ForgeGame.Setup(seed * 31L, 0, 5, 1, 0, diff).pattern(count, ForgeGame.PATTERN_SALT));
+                all.addAll(seen);
+                if (diff == 0) T.check(seen.stream().allMatch(p -> p <= 1), "易しいのに難しい形: " + count + " " + seen);
+                if (diff == ForgeGame.MAX_DIFF) T.check(seen.stream().allMatch(p -> p >= count - 2), "難しいのに易しい形: " + count + " " + seen);
+            }
+            T.check(all.size() == count, "出ない形がある: " + count + " " + all);
+        }
+        List<String> low = new ArrayList<>();
+        // 鍛冶(金属 6 形・木 4 形)
+        for (int kind : new int[] {ForgeGame.METAL, ForgeGame.WOOD}) {
+            int count = kind == ForgeGame.WOOD ? ForgeGame.WOOD_PATTERNS : ForgeGame.METAL_PATTERNS;
+            for (int pat = 0; pat < count; pat++) {
+                int diff = Math.min(ForgeGame.MAX_DIFF, (int) Math.round(pat * ForgeGame.MAX_DIFF / (double) (count - 1)));
+                ForgeGame.Setup s = withPattern(kind, kind == ForgeGame.WOOD ? 7 : 6, diff, count, pat);
+                T.check(s != null, "形が出ない: " + kind + " " + pat);
+                List<Integer> log = new ArrayList<>();
+                ForgeGame g = play(s, log);
+                T.check(g.pattern == pat && g.stage == ForgeGame.DONE && ForgeGame.replay(s, arr(log), g.time).score() == g.score(), "鍛冶が終わらないか、やり直しが違う: " + kind + " " + pat);
+                if (g.score() < 40) low.add("鍛冶 " + kind + "/" + pat + "/難" + diff + "=" + g.score());
+            }
+        }
+        // 料理(焼く 4 形・煮る 4 形)
+        for (int kind : new int[] {com.mmmo.craft.forge.CookGame.PAN, com.mmmo.craft.forge.CookGame.POT}) {
+            for (int pat = 0; pat < 4; pat++) {
+                int diff = (int) Math.round(pat * 4 / 3.0);
+                ForgeGame.Setup s = withPattern(kind, 5, diff, 4, pat);
+                List<Integer> log = new ArrayList<>();
+                com.mmmo.craft.forge.CookGame g = cook(s, log);
+                T.check(g.pattern == pat && g.stage == com.mmmo.craft.forge.CookGame.DONE && com.mmmo.craft.forge.CookGame.replay(s, arr(log), g.time).score() == g.score(), "料理が終わらないか、やり直しが違う: " + kind + " " + pat);
+                if (kind == com.mmmo.craft.forge.CookGame.POT) T.check(java.util.Arrays.equals(g.addAt, com.mmmo.craft.forge.CookGame.POT_ADD[pat]), "具を入れる時刻");
+                if (g.score() < 40) low.add("料理 " + kind + "/" + pat + "/難" + diff + "=" + g.score());
+            }
+        }
+        // 調合(薬 4 つ × 3 形。見本はフラスコに入り切る)
+        for (int potion = 0; potion < 4; potion++) {
+            for (int pat = 0; pat < 3; pat++) {
+                int diff = pat * 2;
+                ForgeGame.Setup s = withPattern(com.mmmo.craft.forge.AlchGame.ALCH, potion, diff, 3, pat);
+                List<Integer> log = new ArrayList<>();
+                com.mmmo.craft.forge.AlchGame g = alch(s, log);
+                double sum = 0;
+                for (double a : g.stepAmount) sum += a;
+                T.check(sum <= com.mmmo.craft.forge.AlchGame.CAPACITY, "見本が入り切らない: " + potion + " " + pat + " " + sum);
+                T.check(g.pattern == pat && g.stage == com.mmmo.craft.forge.AlchGame.DONE && com.mmmo.craft.forge.AlchGame.replay(s, arr(log), g.time).score() == g.score(), "調合が終わらないか、やり直しが違う: " + potion + " " + pat);
+                if (g.score() < 40) low.add("調合 " + potion + "/" + pat + "/難" + diff + "=" + g.score());
+            }
+        }
+        // 細工(4 形。どの面も形に触れている = 面の数が物どおり)
+        for (int facets : new int[] {6, 8, 10}) {
+            for (int pat = 0; pat < com.mmmo.craft.forge.JewelGame.PATTERNS; pat++) {
+                int diff = (int) Math.round(pat * 4 / 3.0);
+                ForgeGame.Setup s = withPattern(com.mmmo.craft.forge.JewelGame.JEWEL, facets, diff, com.mmmo.craft.forge.JewelGame.PATTERNS, pat);
+                com.mmmo.craft.forge.JewelGame probe = new com.mmmo.craft.forge.JewelGame(s);
+                for (int k = 0; k < probe.facets; k++) T.near(probe.targetR(probe.facetDeg(k)), probe.apothem(k), 1e-6, "面が形に触れない: " + facets + " " + pat + " " + k);
+                List<Integer> log = new ArrayList<>();
+                com.mmmo.craft.forge.JewelGame g = jewel(s, log);
+                T.check(g.pattern == pat && g.stage == com.mmmo.craft.forge.JewelGame.DONE && com.mmmo.craft.forge.JewelGame.replay(s, arr(log), g.time).score() == g.score(), "細工が終わらないか、やり直しが違う: " + facets + " " + pat);
+                if (g.score() < 40) low.add("細工 " + facets + "/" + pat + "/難" + diff + "=" + g.score());
+            }
+        }
+        T.check(low.isEmpty(), "上手な遊びで良に届かない: " + low);
+        helper.succeed();
+    }
+
     // ---- 細工(2026-12-12)
 
     /** 上手な細工師(テスト用): 面ごとに外向きを研磨盤へ合わせ(長押し → 1° ずつ)、面の線まで削る。熱くなったら冷ます。磨きは帯の真ん中で離す。 */
     static com.mmmo.craft.forge.JewelGame jewel(ForgeGame.Setup s, List<Integer> log) {
         com.mmmo.craft.forge.JewelGame g = new com.mmmo.craft.forge.JewelGame(s);
-        double rf = com.mmmo.craft.forge.JewelGame.TARGET_R * Math.cos(Math.PI / g.facets);
         for (int k = 0; k < g.facets && g.time < 8000; k++) {
             double want = com.mmmo.craft.forge.JewelGame.norm(com.mmmo.craft.forge.JewelGame.WHEEL_DEG - g.facetDeg(k));
             while (true) {
@@ -441,10 +528,10 @@ public class ForgeGameTests {
                     g.tick();
                 }
             }
-            while (g.extent() - com.mmmo.craft.forge.JewelGame.GRIND > rf) {
+            while (g.extent() - com.mmmo.craft.forge.JewelGame.GRIND > g.apothem(k)) {
                 if (g.heat > 48) while (g.heat > 4) g.tick();
                 jin(g, log, com.mmmo.craft.forge.JewelGame.IN_GRIND, 0);
-                while (g.extent() - com.mmmo.craft.forge.JewelGame.GRIND > rf && g.heat <= 48) g.tick();
+                while (g.extent() - com.mmmo.craft.forge.JewelGame.GRIND > g.apothem(k) && g.heat <= 48) g.tick();
                 jin(g, log, com.mmmo.craft.forge.JewelGame.IN_GRIND_STOP, 0);
                 g.tick();
             }

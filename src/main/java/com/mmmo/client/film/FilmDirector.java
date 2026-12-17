@@ -72,6 +72,18 @@ public final class FilmDirector {
     private static float camYaw, camPitch, camRoll;
     private static double camFov = 70;
     private static boolean hidePlayer;
+
+    /** Epic Fight の試験版の注意(画面の右上の 2 行。HUD の層の外で描く)を消す。Epic Fight の RenderEngine.versionNotifier.visible。 */
+    private static void hideTestingNote() {
+        try {
+            Object n = yesman.epicfight.client.events.engine.RenderEngine.getInstance().versionNotifier;
+            java.lang.reflect.Field f = n.getClass().getDeclaredField("visible");
+            f.setAccessible(true);
+            f.setBoolean(n, false);
+        } catch (ReflectiveOperationException | RuntimeException ex) {
+            Mmmo.LOGGER.warn("FILM 試験版の注意を消せない", ex);
+        }
+    }
     private static net.minecraft.client.CameraType savedCamera;
     private static final ThreadPoolExecutor WRITER = new ThreadPoolExecutor(4, 4, 30, TimeUnit.SECONDS, new ArrayBlockingQueue<>(12),
             new ThreadPoolExecutor.CallerRunsPolicy());
@@ -205,6 +217,8 @@ public final class FilmDirector {
         mc.options.setCameraType(net.minecraft.client.CameraType.FIRST_PERSON);
         if (cam != null) mc.setCameraEntity(cam);
         phase = Phase.RECORD;
+        hideTestingNote();
+        com.mmmo.client.mob.MmmoMobRenderer.hidePlates = !ui();
         Mmmo.LOGGER.info("FILM 撮影 {}", id);
     }
 
@@ -236,6 +250,7 @@ public final class FilmDirector {
         mc.gameRenderer.setRenderHand(true);
         hidePlayer = false;
         run("tick rate 20");
+        com.mmmo.client.mob.MmmoMobRenderer.hidePlates = false;
         for (JsonElement c : arr(cur, "after")) run(c.getAsString());
         next(mc);
     }
@@ -261,6 +276,8 @@ public final class FilmDirector {
             }
             if (d.has("face")) face(mc, pl, d.get("face"));
             if (d.has("srv")) srv(d.get("srv").getAsString());
+            // 竜翼の叩きつけ: 本物は攻撃のマウスの押し込みを DragoonSlamInput が拾って送る(キーの押し下げでは届かない)ので、同じ合図を送る
+            if (d.has("slam")) net.neoforged.neoforge.network.PacketDistributor.sendToServer(new com.mmmo.skill.DragoonSlamPayload());
             if (d.has("log")) Mmmo.LOGGER.info("FILM_MARK {} {} {}", str(cur, "id", ""), String.format("%.3f", t), d.get("log").getAsString());
         }
         if (cur.has("aim")) face(mc, pl, cur.get("aim"));
@@ -314,7 +331,11 @@ public final class FilmDirector {
         if (cur.has("world") && cur.get("world").getAsBoolean()) return v;
         double r = Math.toRadians(anchorYaw);
         Vec3 fwd = new Vec3(-Math.sin(r), 0, Math.cos(r)), right = new Vec3(-fwd.z, 0, fwd.x);
-        return anchor.add(right.scale(v.x)).add(0, v.y, 0).add(fwd.scale(v.z));
+        // follow: 今のプレイヤーの位置から測る(騎獣で動く人を追って撮る。向きは場面の初めのまま)
+        Minecraft mc = Minecraft.getInstance();
+        Vec3 base = cur.has("follow") && cur.get("follow").getAsBoolean() && mc.player != null
+                ? mc.player.getPosition(mc.getTimer().getGameTimeDeltaPartialTick(true)) : anchor;
+        return base.add(right.scale(v.x)).add(0, v.y, 0).add(fwd.scale(v.z));
     }
 
     private static void place(Minecraft mc, double t) {

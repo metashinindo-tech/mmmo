@@ -3,7 +3,7 @@
 依頼者の決定 2026-12-17: CurseForge で出す。必須と推奨の MOD、軽量化の MOD、シェーダー(MMMO Shader)、リソースパック(Excalibur)をまとめる。
 シェーダーは同梱して最初は無効(iris.properties の enableShaders=false)。
 
-使い方: python tools/gen_modpack.py [--shader <MMMO-Shader.zip>] [--with-mmmo-jar]
+使い方: python tools/gen_modpack.py [--shader <MMMO-Shader.zip>] [--with-mmmo-jar] [--pack-version <版>]
   --with-mmmo-jar: MMMO 本体を overrides/mods に入れる(MMMO を CurseForge に載せるまでの試し用。CurseForge には出せない:
                    載っていない MOD は承認済みの一覧の物しか入れられない)。載せた後は MMMO_PROJECT に projectID と fileID を書く。
 出力: build/modpack/MMMO-<版>.zip(manifest.json・modlist.html・overrides/)
@@ -51,14 +51,19 @@ FILES = [
 ]
 EXCALIBUR_FILE = "Excalibur_V1.21.1.zip"
 # MMMO を CurseForge に載せたら (projectID, fileID) を書く
-MMMO_PROJECT = None
+MMMO_PROJECT = (1881924, 10383237)  # CurseForge の MMMO 0.1.0(2026-12-17 に上げた)
+# MMMO Shader を CurseForge に載せた番号 (projectID, fileID, ファイル名)。CurseForge のパックは CurseForge に無い物を入れられないので overrides でなくこちら
+MMMO_SHADER = (1882129, 10385216, "MMMO-Shader.zip")  # 2026-12-18 に上げた
+# MMMO Lite(perf ブランチの perf/)を CurseForge に載せた番号 (projectID, fileID)。依頼者 2026-12-18「パックに入れる」
+MMMO_LITE = (1882178, 10385744)  # 0.1.0(origin/perf 11ef2bbc から build)
 
 
 def main():
     args = sys.argv[1:]
     shader = Path(args[args.index("--shader") + 1]) if "--shader" in args else None
     with_jar = "--with-mmmo-jar" in args
-    version = next((l.split("=", 1)[1].strip() for l in (ROOT / "gradle.properties").read_text(encoding="utf-8").splitlines() if l.startswith("mod_version=")), "0")
+    # パックの版(既定は MMMO の mod_version)。--pack-version 0.1.1 で上書き
+    version = args[args.index("--pack-version") + 1] if "--pack-version" in args else next((l.split("=", 1)[1].strip() for l in (ROOT / "gradle.properties").read_text(encoding="utf-8").splitlines() if l.startswith("mod_version=")), "0")
     out_dir = ROOT / "build/modpack"
     work = out_dir / "work"
     if work.exists():
@@ -69,9 +74,14 @@ def main():
     files = [{"projectID": p, "fileID": f, "required": True} for _, _, p, f, _, _ in FILES]
     if MMMO_PROJECT:
         files.append({"projectID": MMMO_PROJECT[0], "fileID": MMMO_PROJECT[1], "required": True})
-    elif with_jar:
+    if MMMO_LITE:
+        files.append({"projectID": MMMO_LITE[0], "fileID": MMMO_LITE[1], "required": True})
+    if MMMO_SHADER:
+        files.append({"projectID": MMMO_SHADER[0], "fileID": MMMO_SHADER[1], "required": True})
+    if not MMMO_PROJECT and with_jar:
         (ov / "mods").mkdir()
-        shutil.copy2(ROOT / "build/libs/mmmo-0.1.0.jar", ov / "mods" / ("mmmo-" + version + ".jar"))
+        mod_version = next(l.split("=", 1)[1].strip() for l in (ROOT / "gradle.properties").read_text(encoding="utf-8").splitlines() if l.startswith("mod_version="))
+        shutil.copy2(ROOT / ("build/libs/mmmo-%s.jar" % mod_version), ov / "mods" / ("mmmo-" + version + ".jar"))
     manifest = {
         "minecraft": {"version": MC, "modLoaders": [{"id": NEOFORGE, "primary": True}]},
         "manifestType": "minecraftModpack",
@@ -88,7 +98,9 @@ def main():
     (work / "modlist.html").write_text("<ul>\n" + rows + "</ul>\n", encoding="utf-8")
 
     # シェーダーは入れて最初は無効(依頼者 2026-12-17)
-    if shader:
+    if MMMO_SHADER:
+        (ov / "config/iris.properties").write_text("shaderPack=%s\nenableShaders=false\n" % MMMO_SHADER[2], encoding="utf-8")
+    elif shader:
         (ov / "shaderpacks").mkdir()
         shutil.copy2(shader, ov / "shaderpacks" / shader.name)
         (ov / "config/iris.properties").write_text("shaderPack=%s\nenableShaders=false\n" % shader.name, encoding="utf-8")

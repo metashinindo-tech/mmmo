@@ -187,7 +187,7 @@ public final class WorldEvents {
         if (EventDef.RAID.equals(r.def.type())) {
             if (success) {
                 int lv = maxLevel(r);
-                long exp = Math.round(Baseline.expToNext(Baseline.data(), lv) * RAID_EXP_RATIO);
+                long exp = Math.round(Baseline.expBase(Baseline.data(), lv) * RAID_EXP_RATIO);   // 後半の重さを掛けない(2026-12-18)
                 long vel = Math.round(Baseline.mobVel(Baseline.data(), com.mmmo.core.balance.MobRole.ELITE, lv) * 5);
                 for (UUID u : r.joined) {
                     ServerPlayer p = level.getServer().getPlayerList().getPlayer(u);

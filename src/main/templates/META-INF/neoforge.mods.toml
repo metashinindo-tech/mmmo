@@ -70,6 +70,14 @@ config="mmmo.mixins.json"
     ordering="AFTER"
     side="BOTH"
 
+# E20 Simply Tooltips(必須。クライアントだけ。2026-12-18 承認): 装備のツールチップの枠。前提は Architectury・Fzzy Config・Kotlin for Forge(Simply Tooltips 側が求める)
+[[dependencies.${mod_id}]]
+    modId="simplytooltips"
+    type="required"
+    versionRange="[0.1.5,)"
+    ordering="NONE"
+    side="CLIENT"
+
 # E14 Fantasy Armor (Medieval Series)(任意。2026-12-08 に必須から外した): デザリアの鎧装型の見た目(デザリアは止めている)
 [[dependencies.${mod_id}]]
     modId="fantasy_armor"

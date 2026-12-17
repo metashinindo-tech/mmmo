@@ -140,16 +140,24 @@ public final class Forging {
         boolean jewel = r != null && r.line() == CraftLine.JEWEL;
         int kind = jewel ? JewelGame.JEWEL : alch ? AlchGame.ALCH : cook ? (pot(result) ? CookGame.POT : CookGame.PAN) : wood(result) ? ForgeGame.WOOD : ForgeGame.METAL;
         ForgeGame.Setup setup = new ForgeGame.Setup(p.getRandom().nextLong(), kind, jewel ? facets(result) : alch ? potion(r) : cook ? pieces(result) : cells(result),
-                Crafting.mainTier(recipe, board), Crafting.levelOf(p, r == null ? CraftLine.SMITH : r.line()));
+                Crafting.mainTier(recipe, board), Crafting.levelOf(p, r == null ? CraftLine.SMITH : r.line()), difficulty(Crafting.mainLevel(recipe, board)));
         Session s = new Session(nextId++, recipe, board, level, line, pos.immutable(), setup, System.currentTimeMillis());
         SESSIONS.put(p.getUUID(), s);
         LAST.put(p.getUUID(), new Station(line, pos.immutable()));
-        PacketDistributor.sendToPlayer(p, new ForgeStartPayload(s.id(), setup.seed(), setup.kind(), setup.cells(), setup.star(), setup.skill(), o.result()));
+        PacketDistributor.sendToPlayer(p, new ForgeStartPayload(s.id(), setup.seed(), setup.kind(), setup.cells(), setup.star(), setup.skill(), setup.diff(), o.result()));
         p.level().playSound(null, pos, jewel ? SoundEvents.GRINDSTONE_USE : alch ? SoundEvents.BREWING_STAND_BREW : cook ? SoundEvents.CAMPFIRE_CRACKLE : SoundEvents.FIRECHARGE_USE, SoundSource.PLAYERS, 0.5F, 0.7F);
         return CraftPlan.Problem.OK;
     }
 
     /** 今の回があるか(テスト用)。 */
+    /** 難しさ(0〜4): 作る物の主の素材のレベル(1・10・20・30・40)を 10 ごとに 1 段(依頼者の指示 2026-12-18「作る物で自動」)。 */
+    public static int difficulty(int mainLevel) {
+        return Math.max(0, Math.min(ForgeGame.MAX_DIFF, mainLevel / DIFF_LEVELS));
+    }
+
+    /** 難しさが 1 段上がる主の素材のレベルの幅。 */
+    public static final int DIFF_LEVELS = 10;
+
     public static boolean active(ServerPlayer p) {
         return SESSIONS.containsKey(p.getUUID());
     }

@@ -361,7 +361,7 @@ final class AlchBehavior implements StationBehavior, CookStage.Sink {
         int s = game.suggest();
         if (s < 0) return null;
         int k = game.openLayer();
-        boolean wrongColor = game.layers > k && AlchGame.colorDist(game.amt[k], game.target[k]) > AlchGame.COLOR_TOL;
+        boolean wrongColor = game.layers > k && AlchGame.colorDist(game.amt[k], game.target[k]) > game.colorTol();
         return at("flask_" + s, FLASK_X[s], TABLE_TOP + 6.6F, FLASK_Z, wrongColor ? "mmmo.alch3d.do.color" : "mmmo.alch3d.do.pour", false);
     }
 
@@ -781,7 +781,7 @@ final class AlchBehavior implements StationBehavior, CookStage.Sink {
         if (game.pour >= 0) return new Hint(Component.translatable("mmmo.alch.hint.pouring"), false, false);
         if (hovered >= 0) return new Hint(Component.translatable(game.wouldStack(hovered) ? "mmmo.alch.preview.stack" : "mmmo.alch.preview.mix"), false, false);
         int k = game.openLayer();
-        if (game.layers > k && AlchGame.colorDist(game.amt[k], game.target[k]) > AlchGame.COLOR_TOL) return new Hint(Component.translatable("mmmo.alch.hint.color"), false, false);
+        if (game.layers > k && AlchGame.colorDist(game.amt[k], game.target[k]) > game.colorTol()) return new Hint(Component.translatable("mmmo.alch.hint.color"), false, false);
         return new Hint(Component.translatable(game.layers == 0 ? "mmmo.alch.hint.start" : "mmmo.alch.hint.next"), false, false);
     }
 

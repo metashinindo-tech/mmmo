@@ -92,8 +92,25 @@ public final class Baseline {
         return (d.mobExpBase() + d.mobExpPerLevel() * clampLevel(d, level)) * d.role(role).exp();
     }
 
+    /** Lv HEAVY_FROM から、必要経験値が 1 レベルごとに HEAVY_GROWTH 倍ずつ積み重なる(依頼者の指示 2026-12-18「30 レベルからかなり重くして」→「毎レベル +8%」)。 */
+    public static final int HEAVY_FROM = 30;
+    public static final double HEAVY_GROWTH = 1.08;
+
+    /** 後半の重さの倍率(Lv29 まで 1、Lv30 で HEAVY_GROWTH、Lv59 で HEAVY_GROWTH^30)。 */
+    public static double heavyExp(int level) {
+        return Math.pow(HEAVY_GROWTH, Math.max(0, level - HEAVY_FROM + 1));
+    }
+
     /** level から次のレベルまでに必要な経験値。上限に達していたら 0。 */
     public static long expToNext(BaselineData d, int level) {
+        if (level >= d.levelCap()) return 0;
+        return Math.round(expBase(d, level) * heavyExp(clampLevel(d, level)));
+    }
+
+    /**
+     * 後半の重さを掛ける前の必要経験値(クエスト・発見・襲撃・灰都の主の経験値の物差し。これらまで重さに合わせて増えると上がりにくくならないため。2026-12-18)。
+     */
+    public static double expBase(BaselineData d, int level) {
         if (level >= d.levelCap()) return 0;
         int lv = clampLevel(d, level);
         return Math.round(mobExp(d, MobRole.MINION, lv) * (d.killsPerLevelBase() + d.killsPerLevelPerLevel() * lv) * outsideExp(lv));
@@ -427,6 +444,10 @@ public final class Baseline {
 
     public static long expToNext(int level) {
         return expToNext(data(), level);
+    }
+
+    public static double expBase(int level) {
+        return expBase(data(), level);
     }
 
     public static double rewardFactor(int playerLevel, int mobLevel) {

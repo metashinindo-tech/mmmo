@@ -39,6 +39,19 @@ public final class AlchGame {
             {YELLOW, BLUE, YELLOW},
             {BLUE, RED, BLUE, YELLOW},
     };
+    /**
+     * お題の形(依頼者の指示 2026-12-18「製作の難易度とパターンの追加」): 薬ごとに 3 つ(易しい順。注ぐ数と層が増える)。初めの型(RECIPE)は易しい形。
+     * 回復: 紫・黄 → 赤寄りの紫・黄 → 赤・紫・黄。魔力: 赤・緑 → 赤・黄寄りの緑 → 赤・青・緑。治療: 緑・黄 → 青・緑・黄 → 赤・青・緑・黄。霊薬: 紫・黄 → 赤・紫・黄 → 紫・緑・黄。
+     */
+    public static final int[][][] PATTERNS = {
+            {RECIPE[0], {BLUE, RED, RED, YELLOW}, {RED, BLUE, RED, YELLOW}},
+            {RECIPE[1], {RED, YELLOW, BLUE, YELLOW}, {RED, BLUE, YELLOW, BLUE}},
+            {RECIPE[2], {BLUE, YELLOW, BLUE, YELLOW}, {RED, BLUE, YELLOW, BLUE, YELLOW}},
+            {RECIPE[3], {RED, BLUE, RED, BLUE, YELLOW}, {BLUE, RED, BLUE, YELLOW, BLUE, YELLOW}},
+    };
+    /** 見本の注ぐ量の合計の上限(フラスコに入り切る量)。 */
+    public static final double SAMPLE_FILL = 95;
+
     /** 1 回に注ぐ量の幅(見本)。 */
     public static final int AMOUNT_MIN = 14, AMOUNT_MAX = 28;
 
@@ -59,6 +72,8 @@ public final class AlchGame {
 
     public final ForgeGame.Setup setup;
     public final int potion;
+    /** 選ばれたお題の形(PATTERNS[potion] の番号)。 */
+    public final int pattern;
     public int stage, time;
     /** 今注いでいる色(-1 = 注いでいない)と、押し続けた tick。 */
     public int pour = -1, pourTicks;
@@ -79,13 +94,16 @@ public final class AlchGame {
         this.setup = setup;
         this.potion = Math.max(0, Math.min(3, setup.cells()));
         Rng r = new Rng(setup.seed() ^ 0x7F4A7C15DEECE66DL);
-        int[] rec = RECIPE[potion];
+        pattern = setup.pattern(PATTERNS[potion].length, ForgeGame.PATTERN_SALT);
+        int[] rec = PATTERNS[potion][pattern];
         stepColor = rec.clone();
         stepAmount = new double[rec.length];
         double[][] tmp = new double[MAX_LAYERS][COLORS];
         int[] n = {0};
+        // 注ぐ数が多い時は 1 回の量を減らして、フラスコに入り切るようにする
+        int hiAmt = Math.min(AMOUNT_MAX, (int) Math.floor(SAMPLE_FILL / rec.length)), loAmt = Math.min(AMOUNT_MIN, hiAmt - 6);
         for (int k = 0; k < rec.length; k++) {
-            stepAmount[k] = AMOUNT_MIN + Math.floor(r.next() * (AMOUNT_MAX - AMOUNT_MIN + 1));
+            stepAmount[k] = loAmt + Math.floor(r.next() * (hiAmt - loAmt + 1));
             add(tmp, n, rec[k], stepAmount[k]);
         }
         for (int k = 0; k < n[0]; k++) System.arraycopy(tmp[k], 0, target[k], 0, COLORS);
@@ -132,7 +150,12 @@ public final class AlchGame {
     }
 
     public double thickTol() {
-        return THICK_TOL[Math.max(1, Math.min(3, setup.star())) - 1] + THICK_PER_SKILL * Math.max(0, setup.skill());
+        return (THICK_TOL[Math.max(1, Math.min(3, setup.star())) - 1] + THICK_PER_SKILL * Math.max(0, setup.skill())) * setup.tight();
+    }
+
+    /** 色の許し(難しさで狭まる)。 */
+    public double colorTol() {
+        return COLOR_TOL * setup.tight();
     }
 
     public int okWindow() {
@@ -156,7 +179,7 @@ public final class AlchGame {
     /** 層 k が見本の層 k と揃っているか(色と厚みが許しの中)。 */
     public boolean layerOk(int k) {
         if (k >= layers || k >= targetLayers) return false;
-        return colorDist(amt[k], target[k]) <= COLOR_TOL && Math.abs(thickness(amt[k]) - thickness(target[k])) <= thickTol();
+        return colorDist(amt[k], target[k]) <= colorTol() && Math.abs(thickness(amt[k]) - thickness(target[k])) <= thickTol();
     }
 
     // ---- 案内(画面の見せ方だけに使う。点には関わらない)
@@ -224,18 +247,18 @@ public final class AlchGame {
     private boolean stuck(double[][] st, int n) {
         if (n > targetLayers) return true;
         for (int k = 0; k + 1 < n; k++) {
-            if (colorDist(st[k], target[k]) > COLOR_TOL || Math.abs(thickness(st[k]) - thickness(target[k])) > thickTol()) return true;
+            if (colorDist(st[k], target[k]) > colorTol() || Math.abs(thickness(st[k]) - thickness(target[k])) > thickTol()) return true;
         }
         if (n == 0) return false;
         int t = n - 1;
         double[] top = st[t], want = target[t];
         if (thickness(top) > thickness(want) + thickTol()) return true;
-        if (colorDist(top, want) <= COLOR_TOL) return false;
+        if (colorDist(top, want) <= colorTol()) return false;
         for (int c = 0; c < COLORS; c++) {   // 混ざる色(同じか重い)を足して見本の色に届くか
             if (WEIGHT[c] < weight(top)) continue;
             double[] l = top.clone();
             for (int x = 0; x <= 60; x++) {
-                if (colorDist(l, want) <= COLOR_TOL && thickness(l) <= thickness(want) + thickTol()) return false;
+                if (colorDist(l, want) <= colorTol() && thickness(l) <= thickness(want) + thickTol()) return false;
                 l[c] += 0.5;
             }
         }
@@ -336,7 +359,7 @@ public final class AlchGame {
         double d = Math.abs(thickness(amt[k]) - thickness(target[k]));
         double thick = d <= tol ? 1 - 0.3 * d / tol : Math.max(0, 0.7 * (1 - (d - tol) / (2 * tol)));
         double cd = colorDist(amt[k], target[k]);
-        double color = cd <= COLOR_TOL ? 1 - 0.3 * cd / COLOR_TOL : Math.max(0, 0.7 * (1 - (cd - COLOR_TOL) / 0.4));
+        double color = cd <= colorTol() ? 1 - 0.3 * cd / colorTol() : Math.max(0, 0.7 * (1 - (cd - colorTol()) / 0.4));
         return 0.5 * thick + 0.5 * color;
     }
 

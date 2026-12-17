@@ -46,6 +46,15 @@ public final class CookGame {
     public static final double DRIFT = 9, DRIFT_FOLLOW = 0.05, ADD_COOL = 14;
     public static final int DRIFT_EVERY = 20;
     public static final int[] ADD_AT = {90, 170, 250};
+    /**
+     * お題の形(依頼者の指示 2026-12-18「製作の難易度とパターンの追加」。易しい順)。
+     * 焼く: 揃い・ばらばら(初めの形)・一つだけ早い・大小交互。煮る: 具を入れる時刻と冷める量(3 回・4 回・2 回で大きく冷める・早くに続けて)。
+     */
+    public static final int PAN_PATTERNS = 4, POT_PATTERNS = 4;
+    public static final int[][] POT_ADD = {{90, 170, 250}, {70, 140, 210, 280}, {110, 230}, {60, 100, 140, 260}};
+    public static final double[] POT_COOL = {14, 12, 22, 14};
+    /** 難しさ 1 ごとに火の機嫌の揺れが増える割合。 */
+    public static final double DIFF_DRIFT = 0.15;
     public static final double SCUM_TEMP = 80;
     /** 吹きこぼれ 1 回の減点(上限)。 */
     public static final double SPILL_COST = 0.15, SPILL_MAX = 0.45;
@@ -69,6 +78,10 @@ public final class CookGame {
     public final int[] down, air;          // 下の面・宙にいる残り
     public final boolean[] lifted;         // 皿へ上げた(もう焼けない)
     public final double[] speed;
+    /** 選ばれたお題の形・具を入れる時刻(煮る)・入れた時に冷める量。 */
+    public final int pattern;
+    public final int[] addAt;
+    public final double addCool;
     public double panHeat = PAN_PREHEAT;
     public int flips, tosses;
     // 煮る
@@ -96,7 +109,17 @@ public final class CookGame {
         air = new int[n];
         lifted = new boolean[n];
         speed = new double[n];
-        for (int i = 0; i < n; i++) speed[i] = 1 + (r.next() * 2 - 1) * SPEED_SPREAD;
+        pattern = setup.pattern(pan() ? PAN_PATTERNS : POT_PATTERNS, ForgeGame.PATTERN_SALT);
+        int odd = (int) Math.floorMod(setup.seed() >>> 9, (long) n);
+        for (int i = 0; i < n; i++) {
+            double v = r.next() * 2 - 1;
+            speed[i] = !pan() || pattern == 1 ? 1 + v * SPEED_SPREAD
+                    : pattern == 0 ? 1 + v * 0.06
+                    : pattern == 2 ? (i == odd ? 1.5 : 1 + v * 0.1)
+                    : (i % 2 == 0 ? 0.75 : 1.25) + v * 0.05;
+        }
+        addAt = pan() ? ADD_AT.clone() : POT_ADD[pattern].clone();
+        addCool = pan() ? ADD_COOL : POT_COOL[pattern];
         scumAt = new int[SCUM];
         scumX = new double[SCUM];
         scumY = new double[SCUM];
@@ -122,7 +145,7 @@ public final class CookGame {
     }
 
     public double band() {
-        return BAND[Math.max(1, Math.min(3, setup.star())) - 1] + BAND_PER_SKILL * Math.max(0, setup.skill());
+        return (BAND[Math.max(1, Math.min(3, setup.star())) - 1] + BAND_PER_SKILL * Math.max(0, setup.skill())) * setup.tight();
     }
 
     /** 鍋の真ん中ほど熱い(具の並びの位置で)。 */
@@ -239,11 +262,11 @@ public final class CookGame {
     }
 
     private void tickPot() {
-        if (potTicks % DRIFT_EVERY == 0) driftTo = (rng.next() * 2 - 1) * DRIFT;
+        if (potTicks % DRIFT_EVERY == 0) driftTo = (rng.next() * 2 - 1) * DRIFT * setup.harder(DIFF_DRIFT);
         drift += (driftTo - drift) * DRIFT_FOLLOW;
         temp += (POT_TEMP[flame] + (flame == 0 ? 0 : drift) - temp) * POT_FOLLOW;
         potTicks++;
-        for (int a : ADD_AT) if (potTicks == a) temp -= ADD_COOL;   // 具を入れた
+        for (int a : addAt) if (potTicks == a) temp -= addCool;   // 具を入れた
         if (temp >= SIMMER_LO && temp <= SIMMER_HI) simmerTicks++;
         if (temp >= BOIL) {
             spill += 1;

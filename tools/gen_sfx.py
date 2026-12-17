@@ -190,7 +190,8 @@ THROW = {
 
 
 # 依頼者が選んだ投擲の音(2026-12-10「投擲は5番当たった時の音は2番」): --throw --install で sounds/<置き場所>.ogg へ(音の名前は ModSounds.BLADE_THROW・BLADE_HIT と sounds.json)
-THROW_INSTALL = {'throw_e': 'blade/throw', 'throw_b': 'blade/hit'}
+# 2026-12-18 にバニラの音へ替えた(依頼者の決定: 投げる = item.trident.throw、刺さる = item.trident.hit。sounds.json の blade.*)。--install では書かない
+THROW_INSTALL = {}
 
 
 def siege(names, table=None, folder='siege', install=None):

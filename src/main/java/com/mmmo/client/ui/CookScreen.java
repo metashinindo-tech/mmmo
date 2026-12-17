@@ -382,7 +382,7 @@ public class CookScreen extends MmmoScreen {
             if (game.time % (boil ? 3 : game.temp >= CookGame.SIMMER_LO ? 6 : 14) == 0) puff(potCx() + fx.nextInt(90) - 45, potTop() + 8, 4);
             if (game.time % 10 == 0 && game.temp >= CookGame.SIMMER_LO) sound(boil ? SoundEvents.LAVA_POP : SoundEvents.BUBBLE_COLUMN_UPWARDS_AMBIENT, boil ? 1.0F : 1.6F, boil ? 0.3F : 0.15F);
             if (game.time % 4 == 0 && game.temp >= 70) puff(potCx() + fx.nextInt(70) - 35, potTop() - 2, 0);
-            for (int a : CookGame.ADD_AT) {
+            for (int a : game.addAt) {
                 if (game.potTicks == a) {
                     sound(SoundEvents.PLAYER_SPLASH, 1.3F, 0.35F);
                     pops.add(new Pop(potCx(), new int[] {potTop() - 6}, Component.translatable("mmmo.cook.pop.add"), 0xF2E6CC, new int[] {30}));

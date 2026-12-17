@@ -98,21 +98,24 @@
   "ui.open": {
     "sounds": [
       {
-        "name": "mmmo:ui/open"
+        "name": "minecraft:item.book.page_turn",
+        "type": "event"
       }
     ]
   },
   "ui.close": {
     "sounds": [
       {
-        "name": "mmmo:ui/close"
+        "name": "minecraft:item.book.page_turn",
+        "type": "event"
       }
     ]
   },
   "ui.click": {
     "sounds": [
       {
-        "name": "mmmo:ui/click"
+        "name": "minecraft:block.wooden_button.click_on",
+        "type": "event"
       }
     ]
   },
@@ -514,19 +517,28 @@
   },
   "ui.board_stat": {
     "sounds": [
-      "mmmo:ui/board_stat"
+      {
+        "name": "minecraft:entity.experience_orb.pickup",
+        "type": "event"
+      }
     ],
     "subtitle": "subtitles.mmmo.ui_board_stat"
   },
   "ui.board_passive": {
     "sounds": [
-      "mmmo:ui/board_passive"
+      {
+        "name": "minecraft:block.end_portal_frame.fill",
+        "type": "event"
+      }
     ],
     "subtitle": "subtitles.mmmo.ui_board_passive"
   },
   "ui.board_keystone": {
     "sounds": [
-      "mmmo:ui/board_keystone"
+      {
+        "name": "minecraft:block.respawn_anchor.charge",
+        "type": "event"
+      }
     ],
     "subtitle": "subtitles.mmmo.ui_board_keystone"
   },
@@ -799,7 +811,8 @@
   "blade.throw": {
     "sounds": [
       {
-        "name": "mmmo:blade/throw"
+        "name": "minecraft:item.trident.throw",
+        "type": "event"
       }
     ],
     "subtitle": "subtitles.mmmo.blade_throw"
@@ -807,7 +820,8 @@
   "blade.hit": {
     "sounds": [
       {
-        "name": "mmmo:blade/hit"
+        "name": "minecraft:item.trident.hit",
+        "type": "event"
       }
     ],
     "subtitle": "subtitles.mmmo.blade_hit"

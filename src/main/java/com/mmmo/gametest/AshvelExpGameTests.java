@@ -25,7 +25,8 @@ public final class AshvelExpGameTests {
     public static void ashvelExpBudget(GameTestHelper helper) {
         int cap = Baseline.data().levelCap();
         long need = 0;
-        for (int lv = 50; lv < 60; lv++) need += Baseline.expToNext(lv);
+        // 後半の重さ(Lv30 から毎レベル +8%。2026-12-18)は依頼と主の経験値に掛けない(依頼者の決定「全部増やさない」)。ここは重さを掛ける前の必要経験値で見る
+        for (int lv = 50; lv < 60; lv++) need += Math.round(Baseline.expBase(lv));
         long quests = 0;
         for (var e : QuestDefs.LOADER.all().entrySet()) {
             QuestDef d = e.getValue();

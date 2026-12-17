@@ -36,13 +36,9 @@ def S(prompt, seed, cap, peak=-1.0, init=None, noise=1.0):
 
 # 入れた音(依頼者が選んだ物: 2026-12-06)。名前 → (書き出す先, 作り方)
 SFX = {
-    'ui-click': ('ui/click.ogg', S('soft wooden button click, ui', 11, 0.5, -9.5)),
-    'ui-open': ('ui/open.ogg', S('paper book page open, soft ui menu open', 11, 0.5, -7.7)),
+    # ボタン・画面を開く音は 2026-12-18 にバニラの音へ替えた(依頼者の決定。sounds.json の ui.click・ui.open)。ここでは作らない
     'heal': ('skill/heal.ogg', S('healing magic, soft warm chime sparkle', 11, 2.0, -6.0)),
-    # スキルボードのマスを開く音(依頼者が選んだ物: 2026-12-07「11、23、11」= board_stat_11・board_passive_23・board_keystone_11)
-    'board-stat': ('ui/board_stat.ogg', S('small magical node unlock, soft crystal tick with tiny sparkle, ui', 11, 0.8)),
-    'board-passive': ('ui/board_passive.ogg', S('magical rune activation, warm resonant chime with shimmer', 23, 1.4)),
-    'board-keystone': ('ui/board_keystone.ogg', S('powerful ancient seal unlocking, deep magical boom with rising shimmer', 11, 2.5)),
+    # スキルボードのマスを開く音は 2026-12-18 にバニラの音へ替えた(依頼者の決定。sounds.json の ui.board_* が minecraft の音を指す)。ここでは作らない
 }
 
 # 試し(依頼者に聞いてもらう物)。名前 → 作り方

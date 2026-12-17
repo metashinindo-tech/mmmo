@@ -17,6 +17,7 @@
   後脚: 腰の高さ 2.0(32)。太く、指 3 本 + 後ろ 1 本に桃白の爪。尾は細く短め(2.5 ブロック)
   頭: 長さ 1.1(18)。口は大きく開く(上顎の両脇に長い牙、下顎の縁に歯、紫の舌)。頭の後ろに鮭色の鰭が 2 対(上へ立つ板と、顎の後ろから横後ろへ張る板)
 色: 鱗は暗い緑灰、脚と腹は黒に近い茶、膜と鰭は鮭色、爪は根元が桃色で先が白、口の中は鮭色、舌は紫、目は赤く光る。
+2026-12-18 作り直し(依頼者の選択「案 1(鋼と紅)」): 骨組みと動きはそのまま、見た目を大きく変えた(下の「形」の頭書き)。
 使い方: python3 tools/dragon/gen_mount_wyvern.py  → assets/mmmo/geo・textures・animations、tools/preview/mob_mount_wyvern*.png
 """
 import json, math, os, sys
@@ -41,11 +42,11 @@ D = math.radians
 GROUND = 24.0
 BODY_Y = GROUND - 36.0                       # 立ち姿の体の骨(胸と腰の境)の高さ 36
 SHOULDER = (6.5, -7.0, -11.0)                # 左の肩(体の空間)
-HUM, FORE = 26.0, 42.0                       # 上腕・前腕
+HUM, FORE = 21.0, 34.0                       # v3: 腕を短く(翼は指で大きく)
 WRIST_H = 3.0                                # 地に突いた手首の高さ
-WRIST0 = (33.0, -13.0)                       # 立ち姿の手首の位置(世界の x, z)
-ELBOW_POLE = (0.25, -1.0, 0.1)               # 地に突いた時、肘は上へ(背より高く。絵 1 の Π の形)
-FINGER = (68.0, 62.0, 54.0, 44.0)            # 指 4 本の長さ(外から内へ)
+WRIST0 = (22.0, -17.0)                       # v3: 手首を体の近くへ(机の形をやめる)
+ELBOW_POLE = (0.85, 0.15, 0.45)               # v3: 肘は横後ろへ張る(背より低く)
+FINGER = (88.0, 78.0, 66.0, 52.0)   # v3: 腕が短い分、指で大きな翼
 NF = len(FINGER)
 FAN_SPREAD = (8.0, 34.0, 62.0, 90.0)         # 広げた指の開き(前腕の向きからの角度)。一番内の指は腕に直角(膜の後ろの縁の骨)
 FOLD = (128.0, 134.0, 140.0, 146.0)          # 畳んだ指(手首から後ろ上へ束ねて立てる。絵 1)
@@ -54,10 +55,10 @@ TAIL_Z = 15.0                                # 尾の付け根(体の空間の z
 THIGH, SHIN, META, PAW_H = 16.0, 15.0, 11.0, 2.0    # 腰の高さより長くして、立つ時も膝を前・かかとを後ろへ折る(絵 1。依頼者の指摘 2026-11-21「伸びっぱなし」)
 FOOT0 = 8.0                                  # 立ち姿の足(指の付け根)の位置(世界の z)
 META_A = -38.0                               # かかとから先の骨の向き(度。負 = 下前へ)
-NECK = [(9.0, 5.5), (8.2, 5.5), (7.6, 5.0)]  # (太さ, 長さ)。首は短く太い
-NECK_REST = [-18, -6, 6]
+NECK = [(8.6, 8.0), (7.6, 8.0), (6.8, 7.0)]   # v3: 長くしなやかな首  # (太さ, 長さ)。首は短く太い
+NECK_REST = [-30, -4, 12]
 HEAD_REST = 14
-TAIL = [(7.0, 7.0), (6.0, 7.0), (5.0, 7.0), (4.0, 7.0), (3.0, 6.5)]
+TAIL = [(7.2, 9.0), (6.2, 9.0), (5.2, 9.0), (4.2, 9.0), (3.2, 8.5)]   # v3: 長い尾
 TAIL_REST = [-16, -8, -4, 0, 2]
 NECKS = ['neck%d' % i for i in range(len(NECK))]
 TAILS = ['tail%d' % i for i in range(len(TAIL))] + ['tail_tip']
@@ -187,7 +188,7 @@ WING_REST = {nm: wing_local(grounded(s, Body())) for s, nm in SIDES}
 
 
 # ------------------------------------------------------------------ 材質
-SCALE_C, DARK_C = (54, 64, 58), (36, 31, 31)
+SCALE_C, DARK_C = (62, 82, 86), (40, 38, 44)   # v3: 青みの暗い鋼色
 MATS = {}
 
 
@@ -243,62 +244,104 @@ def frill(parent, x, y, z, rot, spikes, t=0.7, mt=None):
     return q
 
 
-# ------------------------------------------------------------------ 形
+# ------------------------------------------------------------------ 形(v3: 今の骨組みと翼で歩く体を残し、見た目を大きく変える)
+# 変えた所: 鮭色の鰭 → 後ろへ流れる 2 対の角と頬の棘 / 短く太い首 → 長くしなやかな首と背の棘の列 / 尾は長く先に骨の刃 /
+# 胸と腹に骨色の板(腹甲)/ 翼は大きく、膜は深い紅に暗い筋 / 鱗は青みの暗い鋼色 / 目は赤い光のまま
+HORN_B = mat('horn', (186, 170, 140))         # 角の根元(骨色)
+HORN_T = mat('horn', (58, 50, 48))            # 角の先(黒)
+PLATE = mat('bone', (168, 156, 132))          # 腹甲(骨色)
+SPINE = mat('horn', (70, 56, 54))             # 背の棘(黒茶)
+FRILL = mat('hide', (132, 46, 42))            # 尾の刃の膜・頬の皮(深い紅)
+FRILL_DK = mat('hide', (98, 34, 34))
+
+
+def horn(parent, x, y, z, rot, segs):
+    """角: 根元が太く先へ細る節の連なり。segs = [(長さ, 太さ, 曲げ度)]。-z へ伸び、節ごとに曲がる。"""
+    q = pv(parent, x, y, z, D(rot[0]), D(rot[1]), D(rot[2]))
+    for i, (L, t, bend) in enumerate(segs):
+        b(q, HORN_B if i < len(segs) - 1 else HORN_T, -t / 2, -t / 2, -L, t, t, L + 0.3)
+        q = pv(q, 0, 0, -L, D(bend), 0, 0)
+    return q
+
+
+def spikes(parent, z0, z1, n, y, h0, h1, lean=-35):
+    """背の棘の列(z0 → z1 に n 本、高さ h0 → h1)。後ろへ寝かせる。"""
+    for i in range(n):
+        k = i / max(1, n - 1)
+        h = h0 + (h1 - h0) * k
+        q = pv(parent, 0, y, z0 + (z1 - z0) * k, D(lean), 0, 0)
+        b(q, SPINE, -0.5, -h, -1.0, 1.0, h, 2.0)
+        b(q, SPINE, -0.3, -h - 1.0, -0.6, 0.6, 1.2, 1.2)
+
+
 root = m.root
 body = part(root, 'body', (0, BODY_Y, 0), (0, 0, 0))
 b(body, fade(1.0, 7.0), -7.0, -9.0, -16.0, 14.0, 17.0, 17.0)     # 胸(厚い)
-b(body, GREEN_DK, -5.5, -10.2, -15.0, 11.0, 2.0, 13.0)          # 背の盛り上がり(鞍を置く所)
-for s in (-1, 1):                                                # 肩の鱗の段
-    b(body, GREEN, s * 5.5 - 2.0, -9.6, -14.0, 4.0, 5.0, 7.0)
+b(body, GREEN_DK, -5.5, -10.2, -15.0, 11.0, 2.0, 13.0)          # 背の盛り上がり(乗り手の座る所。高さは今のまま)
+for s in (-1, 1):                                                # 肩の鎧の鱗(大きく張り出す)
+    b(body, GREEN_DK, s * 6.2 - 2.5, -10.0, -15.0, 5.0, 6.0, 9.0)
+    b(body, GREEN, s * 6.8 - 1.5, -8.0, -13.5, 3.0, 5.0, 6.0)
+for i in range(4):                                               # 胸の腹甲(骨色の板。前ほど大きい)
+    b(body, PLATE, -5.5 + i * 0.4, 7.4 - i * 0.2, -15.0 + i * 4.0, 11.0 - i * 0.8, 1.4, 3.4)
 lower = part(body, 'body_lower', (0, 0, 0), (0, 0, 0))
 b(lower, fade(0.5, 5.5), -5.5, -7.0, 0.0, 11.0, 13.0, TAIL_Z + 1.0)   # 腹と腰
 b(lower, GREEN_DK, -4.0, -7.8, 1.0, 8.0, 1.6, TAIL_Z - 1.0)
+for i in range(4):
+    b(lower, PLATE, -4.6 + i * 0.3, 5.6, 1.0 + i * 3.6, 9.2 - i * 0.6, 1.2, 3.0)
+spikes(lower, 4.0, TAIL_Z - 1.0, 4, -7.6, 3.0, 4.0)               # 腰の棘(座る所より後ろだけ)
 
-# 首(3 節。短く太い)と頭
+# 首(3 節。長くしなやか。背の棘)と頭
 seg, z0 = body, -16.0
 for i, (w, L) in enumerate(NECK):
     seg = part(seg, NECKS[i], (0, -4.0 if i == 0 else 0, z0), (NECK_REST[i], 0, 0))
     b(seg, fade(-w * 0.1, w * 0.45), -w / 2, -w / 2, -L, w, w, L + 1.0)
+    b(seg, PLATE, -w * 0.32, w / 2 - 0.4, -L + 0.5, w * 0.64, 0.9, L - 0.5)   # 喉の板
+    spikes(seg, -L + 1.0, -1.0, 2, -w / 2 + 0.2, 2.6, 3.2)
     z0 = -L
 head = part(seg, 'head', (0, 0, z0), (HEAD_REST, 0, 0))
-b(head, GREEN, -4.2, -4.4, -8.0, 8.4, 7.0, 8.6)                 # 頭蓋
-b(head, GREEN, -3.2, -3.4, -17.5, 6.4, 4.6, 10.0)               # 上顎(長い鼻面)
-b(head, GREEN_DK, -3.4, -3.8, -16.5, 6.8, 1.0, 8.5)             # 鼻筋
-b(head, GREEN_DK, -4.6, -5.2, -8.6, 9.2, 1.4, 5.0)              # 眉の張り出し(目の上を覆う)
-b(head, GUM, -2.9, 1.0, -17.2, 5.8, 0.6, 14.0)                  # 上顎の内(鮭色)
+b(head, GREEN, -4.4, -4.6, -8.5, 8.8, 7.2, 9.0)                 # 頭蓋(幅広く角張る)
+b(head, GREEN, -3.0, -3.6, -19.0, 6.0, 4.6, 11.0)               # 上顎(長い楔の鼻面)
+b(head, GREEN_DK, -2.2, -4.4, -19.0, 4.4, 1.2, 9.5)             # 鼻筋の稜
+b(head, GREEN_DK, -2.0, -3.2, -20.6, 4.0, 3.8, 2.0)             # 鼻先(鉤のように下がる)
+b(head, GREEN_DK, -5.0, -5.6, -9.4, 10.0, 1.6, 5.4)             # 眉の張り出し
+horn(head, 0, -4.6, -17.0, (-60, 0, 0), [(2.4, 1.6, 20), (1.6, 1.0, 0)])   # 鼻の小さな角
+b(head, GUM, -2.7, 1.0, -18.6, 5.4, 0.6, 15.4)
 for s in (-1, 1):
-    b(head, EYE, (3.9 if s > 0 else -5.1), -3.4, -7.4, 1.2, 1.4, 1.6)    # 目(赤く光る)
-    b(head, GUM, s * 2.85 - 0.45, 0.6, -17.2, 0.9, 1.0, 13.0)            # 上の歯茎(両脇)
-    for i in range(8):                                                   # 上の牙(長い。白)
-        L_ = 2.8 if i in (1, 4) else 2.0
-        b(head, TOOTH, s * 2.6 - 0.35, 1.4, -16.6 + i * 1.6, 0.7, L_, 0.7)
-    # 鰭 1: 頭の後ろの上から立つ板(目の後ろ。上へ高く、少し後ろへ反る)
-    frill(head, s * 3.2, -4.4, -1.5, (-12, 0, s * 10), [(9.0, 3.4, 0), (11.5, 3.0, -7), (8.5, 3.0, -15), (6.5, 2.6, 8), (5.0, 2.4, -24)])
-    # 鰭 2: 顎の後ろから横後ろへ張る板
-    frill(head, s * 4.0, 0.5, -0.5, (-70, s * 35, s * 70), [(8.0, 3.6, 0), (10.0, 3.2, -10), (7.0, 3.0, 11), (6.0, 2.8, -21), (4.5, 2.4, 22)])
+    b(head, EYE, (4.1 if s > 0 else -5.3), -3.6, -7.8, 1.2, 1.2, 2.0)    # 目(赤く光る。細く鋭い)
+    b(head, GUM, s * 2.65 - 0.45, 0.6, -18.6, 0.9, 1.0, 14.4)
+    for i in range(9):
+        L_ = 2.8 if i in (1, 5) else 1.9
+        b(head, TOOTH, s * 2.4 - 0.35, 1.4, -18.0 + i * 1.6, 0.7, L_, 0.7)
+    # 主の角: 頭の後ろから後ろ上へ長く流れ、先で少し上へ反る
+    horn(head, s * 3.0, -4.2, -1.0, (-160, s * 14, 0), [(6.0, 2.6, -6), (6.0, 2.0, -8), (5.0, 1.4, -10), (3.5, 0.9, 0)])
+    # 副の角: 顎の付け根から後ろ下へ
+    horn(head, s * 4.2, 0.2, -1.5, (-175, s * 26, 0), [(4.0, 1.8, 8), (3.5, 1.2, 10), (2.4, 0.8, 0)])
+    # 頬の棘(3 本)
+    for k in range(3):
+        horn(head, s * 4.6, -1.6 + k * 1.4, -4.0 - k * 1.6, (-150 + k * 8, s * (40 + k * 6), 0), [(2.2 - k * 0.3, 1.0, 0), (1.2, 0.6, 0)])
 jaw = part(head, 'jaw', (0, 1.6, -3.5), (24, 0, 0))
-b(jaw, GREEN, -3.0, 0, -14.0, 6.0, 2.4, 14.6)                   # 下顎
-b(jaw, DARK, -2.6, 2.2, -12.0, 5.2, 0.8, 11.0)
-b(jaw, GUM, -2.6, -0.4, -13.6, 5.2, 0.6, 13.4)                  # 下顎の内(鮭色)
+b(jaw, GREEN, -2.8, 0, -15.5, 5.6, 2.4, 16.0)
+b(jaw, PLATE, -2.2, 2.2, -13.0, 4.4, 0.8, 12.0)                 # 顎の下の板
+b(jaw, GUM, -2.4, -0.4, -15.0, 4.8, 0.6, 14.6)
+b(jaw, GREEN_DK, -1.0, 1.6, -16.6, 2.0, 2.4, 2.0)               # 顎先の小さな突起
 tongue = pv(jaw, 0, -0.6, -3.0, D(-6), 0, 0)
-b(tongue, TONGUE, -1.1, -0.5, -8.0, 2.2, 0.9, 8.4)              # 舌(紫)
+b(tongue, TONGUE, -1.1, -0.5, -8.0, 2.2, 0.9, 8.4)
 b(tongue, TONGUE, -0.7, -0.4, -11.0, 1.4, 0.7, 3.4)
 for s in (-1, 1):
-    for i in range(6):                                          # 下の歯(縁に沿って)
-        b(jaw, TOOTH, s * 2.35 - 0.35, -1.5, -13.0 + i * 1.8, 0.7, 1.6, 0.7)
+    for i in range(7):
+        b(jaw, TOOTH, s * 2.15 - 0.35, -1.5, -14.4 + i * 1.8, 0.7, 1.6, 0.7)
 
-# 翼(前脚を兼ねる): 上腕 → 前腕 → 手首(親指の鉤爪)→ 指 4 本(先に爪)
+# 翼(前脚を兼ねる)
 SECTOR_G0 = tuple(FAN_SPREAD[k + 1] - FAN_SPREAD[k] for k in range(NF - 1))
-SECTOR_SAG = 0.10
-INNER = FINGER[-1]                       # 一番内の指の長さ = 前腕の後ろの膜の、手首での奥行き
-FORE_PANEL = (INNER * 0.92, INNER)       # 前腕の後ろの膜(肘・手首での奥行き)
-HUM_PANEL = (TAIL_Z + 10.0, INNER * 0.92)    # 上腕の後ろの膜(肩・肘での奥行き)。肩では脇腹から腰まで張る
-MEMB_RGB = ((160, 92, 78), (138, 78, 66))    # 膜の色(上・下)
+SECTOR_SAG = 0.14                         # v3: 膜の後ろの縁を深くたるませる(切れ込みの強い影絵)
+INNER = FINGER[-1]
+FORE_PANEL = (INNER * 0.92, INNER)
+HUM_PANEL = (TAIL_Z - 1.0, INNER * 0.6)
+MEMB_RGB = ((122, 40, 40), (92, 30, 34))     # v3: 膜は深い紅
 MEMB_SIDE = {'l': 1, 'r': -1}
 
 
 def sheet(parent, nm, kind, y0, y1, depth):
-    """膜の面 1 枚(上・下の 2 層)。kind = 切り抜きの形。"""
     t = MEMB_SIDE[nm]
     top, bot = mat(kind, MEMB_RGB[0]), mat(kind, MEMB_RGB[1])
     b(parent, top, -0.35 if t < 0 else 0.0, y0, 0.0, 0.35, y1 - y0, depth)
@@ -308,57 +351,66 @@ def sheet(parent, nm, kind, y0, y1, depth):
 for s, nm in SIDES:
     eh, ef, fans0 = WING_REST[nm]
     hum = part(body, 'wing_' + nm, (s * SHOULDER[0], SHOULDER[1], SHOULDER[2]), eh)
-    b(hum, GREEN, -1.9, -1.0, -1.9, 3.8, HUM + 1.5, 3.8)
-    b(hum, GREEN_DK, -2.6, -1.8, -2.6, 5.2, 4.6, 5.2)          # 肩
+    b(hum, GREEN, -2.2, -1.0, -2.2, 4.4, HUM + 1.5, 4.4)
+    b(hum, GREEN_DK, -3.0, -2.0, -3.0, 6.0, 5.0, 6.0)
+    horn(hum, 0, 1.0, 2.4, (200, 0, 0), [(2.4, 1.4, 0), (1.4, 0.8, 0)])    # 肩の棘
     fore = part(hum, 'wing_fore_' + nm, (0, HUM, 0), ef)
-    b(fore, GREEN, -1.6, -1.2, -1.6, 3.2, FORE + 1.0, 3.2)
-    b(fore, GREEN_DK, -2.1, -2.0, -2.1, 4.2, 4.0, 4.2)         # 肘(角ばった節)
-    mh = part(hum, 'memb_hum_' + nm, (0, 0, 0), (0, 0, 0))     # 上腕の後ろ(脇腹まで)の膜
-    sheet(mh, nm, 'wingq:%.1f:%.2f:%.2f:0.10' % (HUM, HUM_PANEL[0], HUM_PANEL[1]), 0.0, HUM, HUM_PANEL[0] + 0.5)
-    mf = part(fore, 'memb_fore_' + nm, (0, 0, 0), (0, 0, 0))   # 前腕の後ろ(一番内の指まで)の膜
-    sheet(mf, nm, 'wingq:%.1f:%.2f:%.2f:0.06' % (FORE, FORE_PANEL[0], FORE_PANEL[1]), 0.0, FORE, max(FORE_PANEL) + 0.5)
-    wr = part(fore, 'wing_hand_' + nm, (0, FORE, 0), (0, 0, 0))   # 手首(地を突く節と親指の鉤爪)
-    b(wr, GREEN_DK, -2.0, -1.5, -2.0, 4.0, 3.6, 4.0)
+    b(fore, GREEN, -1.8, -1.2, -1.8, 3.6, FORE + 1.0, 3.6)
+    b(fore, GREEN_DK, -2.4, -2.4, -2.4, 4.8, 4.4, 4.8)
+    horn(fore, 0, -1.0, 2.2, (210, 0, 0), [(3.4, 1.6, 0), (1.8, 0.9, 0)])  # 肘の棘(後ろへ)
+    mh = part(hum, 'memb_hum_' + nm, (0, 0, 0), (0, 0, 0))
+    sheet(mh, nm, 'wingq:%.1f:%.2f:%.2f:0.14' % (HUM, HUM_PANEL[0], HUM_PANEL[1]), 0.0, HUM, HUM_PANEL[0] + 0.5)
+    mf = part(fore, 'memb_fore_' + nm, (0, 0, 0), (0, 0, 0))
+    sheet(mf, nm, 'wingq:%.1f:%.2f:%.2f:0.10' % (FORE, FORE_PANEL[0], FORE_PANEL[1]), 0.0, FORE, max(FORE_PANEL) + 0.5)
+    wr = part(fore, 'wing_hand_' + nm, (0, FORE, 0), (0, 0, 0))
+    b(wr, GREEN_DK, -2.2, -1.5, -2.2, 4.4, 3.8, 4.4)
     th = pv(wr, 0, 1.0, -1.8, D(40), 0, 0)
-    b(th, GREEN, -0.7, -0.6, -2.6, 1.4, 1.2, 2.8)
-    claw(th, 0, 0, -2.5, 6.5, 1.8, (20, 0, 0))                 # 手首の親指の鉤爪(大きい。絵 1・4。依頼者の指摘 2026-11-22)
+    b(th, GREEN, -0.8, -0.6, -2.8, 1.6, 1.4, 3.0)
+    claw(th, 0, 0, -2.7, 7.5, 2.0, (20, 0, 0))
     for k, L in enumerate(FINGER):
         f = part(wr, 'finger%d_%s' % (k + 1, nm), (0, 0, 0), (fans0[k], 0, 0))
-        b(f, GREEN, -0.8, 0, -0.8, 1.6, L * 0.5, 1.6)           # 指の骨(先ほど細い)
+        b(f, GREEN, -0.9, 0, -0.9, 1.8, L * 0.5, 1.8)
         b(f, GREEN_DK, -0.6, L * 0.5, -0.6, 1.2, L * 0.5, 1.2)
-        cl = pv(f, 0, L - 0.2, 0, D(-90), 0, 0)                # 指先の爪(桃白)
-        claw(cl, 0, 0, -0.2, 6.0, 1.6, (-24, 0, 0))            # 指先の爪(大きい。絵 4)
+        cl = pv(f, 0, L - 0.2, 0, D(-90), 0, 0)
+        claw(cl, 0, 0, -0.2, 4.0, 1.2, (-24, 0, 0))
         if k == NF - 1: continue
-        mem = part(f, 'memb%d_%s' % (k + 1, nm), (0, 0, 0), (0, 0, 0))   # 隣の指までの膜
+        mem = part(f, 'memb%d_%s' % (k + 1, nm), (0, 0, 0), (0, 0, 0))
         g0, Lb = SECTOR_G0[k], FINGER[k + 1]
         sheet(mem, nm, 'wing:%.1f:%.1f:%.1f:%.2f' % (g0, L, Lb, SECTOR_SAG), 0.0, L + 0.3, max(L, Lb) * math.sin(D(g0)) + 0.6)
 
-# 後脚(太い逆関節): 腿 → 脛 → かかとから先 → 足(指 3 本 + 後ろ 1 本、桃白の爪)
+# 後脚(太い逆関節。腿に鎧の鱗)
 for nm, s in HIND:
     lg = part(lower, 'leg_' + nm, (s * HIP[0], HIP[1], HIP[2]), (LEG_REST[0], 0, 0))
-    b(lg, DARK, -3.2, -3.0, -3.8, 6.4, THIGH + 3.0, 7.6)
+    b(lg, DARK, -3.6, -3.4, -4.2, 7.2, THIGH + 3.0, 8.4)
+    b(lg, GREEN_DK, -3.9 if s > 0 else -0.3, -3.6, -3.0, 4.2, 9.0, 6.4)     # 腿の外の鎧
     sh = part(lg, 'shin_' + nm, (0, THIGH, 0), (LEG_REST[1], 0, 0))
-    b(sh, DARK, -2.3, -0.8, -2.3, 4.6, SHIN + 1.2, 4.6)
+    b(sh, DARK, -2.4, -0.8, -2.4, 4.8, SHIN + 1.2, 4.8)
+    horn(sh, 0, 2.0, 2.2, (200, 0, 0), [(2.0, 1.2, 0), (1.2, 0.7, 0)])     # 脛の後ろの蹴爪
     hk = part(sh, 'hock_' + nm, (0, SHIN, 0), (LEG_REST[2], 0, 0))
-    b(hk, DARK, -1.8, -0.6, -1.8, 3.6, META + 0.6, 3.6)
+    b(hk, DARK, -1.9, -0.6, -1.9, 3.8, META + 0.6, 3.8)
     pw = part(hk, 'paw_' + nm, (0, META, 0), (LEG_REST[3], 0, 0))
-    b(pw, DARK, -2.6, 0, -3.6, 5.2, PAW_H, 5.0)
-    for x in (-1.9, 0.0, 1.9):
-        t = pv(pw, x, 0.8, -3.4, 0, D(-x * 8), 0)
-        b(t, DARK, -0.7, -0.6, -2.6, 1.4, 1.2, 2.8)
-        claw(t, 0, -0.2, -2.5, 5.5, 1.5, (8, 0, 0))             # 足の爪(大きい。絵 1)
-    claw(pw, 0, 0.8, 1.2, 4.2, 1.3, (8, 180, 0))                # 後ろの指
+    b(pw, DARK, -2.8, 0, -3.8, 5.6, PAW_H, 5.2)
+    for x in (-2.0, 0.0, 2.0):
+        t = pv(pw, x, 0.8, -3.6, 0, D(-x * 8), 0)
+        b(t, DARK, -0.7, -0.6, -2.8, 1.4, 1.2, 3.0)
+        claw(t, 0, -0.2, -2.7, 5.5, 1.5, (8, 0, 0))
+    claw(pw, 0, 0.8, 1.2, 4.2, 1.3, (8, 180, 0))
 
-# 尾(5 節 + 先。細く短め)
+# 尾(5 節。長く、背の棘が続き、先に骨の刃)
 seg, z0 = lower, TAIL_Z
 for i, (w, L) in enumerate(TAIL):
     seg = part(seg, TAILS[i], (0, -2.0 if i == 0 else 0, z0), (TAIL_REST[i], 0, 0))
     b(seg, fade(-w * 0.05, w * 0.4), -w / 2, -w / 2, -0.6, w, w * 0.9, L + 0.6)
+    b(seg, PLATE, -w * 0.3, w * 0.4 - 0.2, 0.0, w * 0.6, 0.8, L)
+    spikes(seg, 1.0, L - 1.0, 2, -w / 2 + 0.2, max(1.4, w * 0.45), max(1.2, w * 0.4))
     z0 = L
 tip = part(seg, 'tail_tip', (0, 0, z0), (0, 0, 0))
-b(tip, GREEN, -1.0, -1.0, -0.4, 2.0, 1.8, 5.0)
-b(tip, FRILL_DK, -0.35, -2.4, 0.5, 0.7, 4.6, 4.0)                # 尾の先の小さな鰭
-
+b(tip, GREEN, -1.0, -1.0, -0.4, 2.0, 1.8, 6.0)
+for s in (-1, 1):                                                  # 骨の刃(左右へ開く菱形の板)
+    q = pv(tip, 0, 0, 2.0, 0, 0, D(s * 90))
+    for k, (L, w) in enumerate(((5.5, 4.0), (4.0, 3.0), (2.4, 2.0))):
+        b(q, PLATE if k == 0 else HORN_T, -0.3, -L, k * 2.0 - 0.5, 0.6, L, w)
+b(tip, HORN_T, -0.4, -0.4, 5.4, 0.8, 0.8, 4.0)                    # 刃の先
 
 def export_model():
     info = export(m, NAME, MATS, os.path.join(GEO, NAME + '.geo.json'), os.path.join(TEX, NAME + '.png'), os.path.join(TEX, NAME + '_glowmask.png'),
@@ -632,8 +684,7 @@ def build_anims():
 
 
 # 絵と見比べる姿勢(動きの名前, 時刻, 見る向き, 見下ろす角度)。先頭 3 つが依頼者の絵(立つ・飛ぶ・頭の寄り)
-POSES = (('idle', 0.0, 200, 4), ('hover', 0.0, 160, -14), ('idle', 0.0, 215, 4), ('hover', 0.0, 180, -25), ('walk', 0.3, 120, 20), ('fly', 0.3, 90, 2),
-         ('hover', 0.0, 90, 2), ('idle', 0.0, 90, 2))
+POSES = (('idle', 0.0, 200, 8), ('idle', 0.0, 135, 6), ('idle', 0.0, 90, 2), ('fly', 0.3, 150, -12), ('hover', 0.0, 200, -8), ('glide', 0.5, 60, 25), ('walk', 0.3, 120, 20), ('idle', 0.0, 20, 10))
 
 
 def preview():
@@ -645,12 +696,13 @@ def preview():
     for i, (k, t, yaw, pitch) in enumerate(POSES):
         rot, pos, scl = geoshot.anim_pose(an, 'animation.%s.%s' % (NAME, k), t, with_scale=True)
         o = os.path.join(PREVIEW, 'mob_%s_%d_%s.png' % (NAME, i, k))
-        geoshot.shot(g, tx, o, yaw=yaw, pitch=pitch, size=900, pose=rot, pos=pos, scl=scl, glow_path=gl, bg=(120, 10, 10))
+        geoshot.shot(g, tx, o, yaw=yaw, pitch=pitch, size=900, pose=rot, pos=pos, scl=scl, glow_path=gl, bg=(150, 150, 156))
         ims.append(Image.open(o))
     sheet = Image.new('RGB', (1800, 1800))
     for i, im in enumerate(ims[4:8]): sheet.paste(im, ((i % 2) * 900, (i // 2) * 900))
     sheet.save(os.path.join(PREVIEW, 'mob_%s.png' % NAME))
     # 依頼者の絵(tools/dragon/ref/)と並べる: 左 = 絵、右 = 模型
+    return   # 依頼者の絵との見比べは v3 で終わり(形を大きく変えたため)
     refs = ('stand', 'fly', 'head', 'dark')
     cmp_ = Image.new('RGB', (1800, 4 * 600), (20, 8, 10))
     for i, name in enumerate(refs):

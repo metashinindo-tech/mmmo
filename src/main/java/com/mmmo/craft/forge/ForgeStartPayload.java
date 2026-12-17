@@ -15,9 +15,10 @@ import net.minecraft.world.item.ItemStack;
  * @param cells   マスの数
  * @param star    主の素材の★
  * @param skill   鍛冶の熟練
+ * @param diff    難しさ 0〜4(作る物の主の素材のレベル。2026-12-18)
  * @param item    作る物(見込み。絵と名前だけに使う)
  */
-public record ForgeStartPayload(int session, long seed, int kind, int cells, int star, int skill, ItemStack item) implements CustomPacketPayload {
+public record ForgeStartPayload(int session, long seed, int kind, int cells, int star, int skill, int diff, ItemStack item) implements CustomPacketPayload {
 
     public static final Type<ForgeStartPayload> TYPE = new Type<>(Mmmo.id("forge_start"));
     public static final StreamCodec<RegistryFriendlyByteBuf, ForgeStartPayload> CODEC = StreamCodec.of((buf, p) -> {
@@ -27,11 +28,12 @@ public record ForgeStartPayload(int session, long seed, int kind, int cells, int
         buf.writeByte(p.cells);
         buf.writeByte(p.star);
         buf.writeVarInt(p.skill);
+        buf.writeByte(p.diff);
         ItemStack.OPTIONAL_STREAM_CODEC.encode(buf, p.item);
-    }, buf -> new ForgeStartPayload(buf.readVarInt(), buf.readLong(), buf.readByte(), buf.readByte(), buf.readByte(), buf.readVarInt(), ItemStack.OPTIONAL_STREAM_CODEC.decode(buf)));
+    }, buf -> new ForgeStartPayload(buf.readVarInt(), buf.readLong(), buf.readByte(), buf.readByte(), buf.readByte(), buf.readVarInt(), buf.readByte(), ItemStack.OPTIONAL_STREAM_CODEC.decode(buf)));
 
     public ForgeGame.Setup setup() {
-        return new ForgeGame.Setup(seed, kind, cells, star, skill);
+        return new ForgeGame.Setup(seed, kind, cells, star, skill, diff);
     }
 
     @Override

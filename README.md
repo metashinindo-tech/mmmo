@@ -14,6 +14,10 @@
 | Curios API | 9.5.1 |
 | Handcrafted | 4.0 以上(4.0.3) |
 | Resourceful Lib | 3.0.12(Handcrafted の前提) |
+| Simply Tooltips | 0.1.5 以上(クライアントだけ。装備のツールチップの枠) |
+| Architectury API | 13.0.8 以上(Simply Tooltips の前提) |
+| Fzzy Config | 0.6.6 以上(Simply Tooltips の前提) |
+| Kotlin for Forge | 5.x(Fzzy Config の前提) |
 
 ## 任意
 | MOD | 版 | 用途 |

@@ -28,6 +28,6 @@ public final class AshvelBossExp {
 
     /** 灰都の主 1 体の経験値(レベル level)。 */
     public static double exp(int level) {
-        return Baseline.expToNext(Math.min(level, Baseline.data().levelCap() - 1)) * SHARE;
+        return Baseline.expBase(Math.min(level, Baseline.data().levelCap() - 1)) * SHARE;   // 後半の重さを掛けない(2026-12-18)
     }
 }

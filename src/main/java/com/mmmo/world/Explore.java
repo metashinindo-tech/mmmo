@@ -101,7 +101,7 @@ public final class Explore {
     /** 発見の経験値。 */
     public static long discoverExp(BaselineData d, int level, RegionDef region) {
         int lv = region == null ? level : Math.max(region.levelMin(), Math.min(region.levelMax(), level));
-        return Math.round(Baseline.expToNext(d, lv) * DISCOVER_EXP);
+        return Math.round(Baseline.expBase(d, lv) * DISCOVER_EXP);   // 後半の重さを掛けない(2026-12-18)
     }
 
     /** 地域の全部を見つけたら、報酬を 1 回だけ。渡したら true。 */

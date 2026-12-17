@@ -361,7 +361,7 @@ public class AlchScreen extends MmmoScreen {
         if (k >= game.targetLayers && game.layers == game.targetLayers) return new Hint(Component.translatable("mmmo.alch.hint.bottle"), true, false, bottleButton);
         if (game.pour >= 0) return new Hint(Component.translatable("mmmo.alch.hint.pouring"), false, false, null);
         if (hover >= 0) return new Hint(Component.translatable(game.wouldStack(hover) ? "mmmo.alch.preview.stack" : "mmmo.alch.preview.mix"), false, false, null);
-        if (game.layers > k && AlchGame.colorDist(game.amt[k], game.target[k]) > AlchGame.COLOR_TOL) return new Hint(Component.translatable("mmmo.alch.hint.color"), false, false, null);
+        if (game.layers > k && AlchGame.colorDist(game.amt[k], game.target[k]) > game.colorTol()) return new Hint(Component.translatable("mmmo.alch.hint.color"), false, false, null);
         return new Hint(Component.translatable(game.layers == 0 ? "mmmo.alch.hint.start" : "mmmo.alch.hint.next"), false, false, null);
     }
 

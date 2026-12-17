@@ -58,10 +58,50 @@ public final class ForgeGame {
     /** 時間の上限(10 分。超えた入力は捨てる)。 */
     public static final int MAX_TICKS = 20 * 600;
 
-    /** 作る物の条件(サーバーが種と一緒に送る)。 */
-    public record Setup(long seed, int kind, int cells, int star, int skill) {
+    /** 難しさの段の数(0〜MAX_DIFF)と、難しさ 1 ごとに許しの幅が狭まる割合。 */
+    public static final int MAX_DIFF = 4;
+    public static final double DIFF_TIGHT = 0.08;
+    /** 難しさ 1 ごとに金床で冷める速さ・鉄の機嫌のぶれ・木の節の出やすさが増える割合。 */
+    public static final double DIFF_COOL = 0.12, DIFF_JITTER = 0.2, DIFF_KNOT = 0.06;
+    /** お題の形(鍛え): 平ら・先細り・中太り・ばらばら・段・波(易しい順)。木(削り出し): 弧・先細り・反り・二山。 */
+    public static final int METAL_PATTERNS = 6, WOOD_PATTERNS = 4;
+    public static final long PATTERN_SALT = 0x51ED270B27C4C1F5L;
+
+    /**
+     * 作る物の条件(サーバーが種と一緒に送る)。diff = 難しさ 0〜4(作る物の主の素材のレベル。Forging.difficulty。依頼者の指示 2026-12-18「製作の難易度とパターンの追加」→「作る物で自動」)。
+     */
+    public record Setup(long seed, int kind, int cells, int star, int skill, int diff) {
+        public Setup(long seed, int kind, int cells, int star, int skill) {
+            this(seed, kind, cells, star, skill, 0);
+        }
+
+        /** 難しさ(0〜4)。 */
+        public int level() {
+            return Math.max(0, Math.min(MAX_DIFF, diff));
+        }
+
+        /** 許しの幅に掛ける倍率(難しさ 1 ごとに DIFF_TIGHT 狭まる)。 */
+        public double tight() {
+            return 1 - DIFF_TIGHT * level();
+        }
+
+        /** 難しさで速く・強くなる物に掛ける倍率(難しさ 1 ごとに per 増える)。 */
+        public double harder(double per) {
+            return 1 + per * level();
+        }
+
+        /** お題の形(count 通り。易しい順)から 1 つ: 難しさの真ん中の前後 1 つの中から種で選ぶ。salt は遊びごとに変える。 */
+        public int pattern(int count, long salt) {
+            if (count <= 1) return 0;
+            double c = level() * (count - 1) / (double) MAX_DIFF;
+            int lo = Math.max(0, (int) Math.ceil(c - 1 - 1e-9)), hi = Math.min(count - 1, (int) Math.floor(c + 1 + 1e-9));
+            long x = (seed ^ salt) * 0x9E3779B97F4A7C15L;
+            x ^= x >>> 31;
+            return lo + (int) Math.floorMod(x, (long) (hi - lo + 1));
+        }
+
         public double band() {
-            return BAND[Math.max(1, Math.min(3, star)) - 1] + BAND_PER_SKILL * Math.max(0, skill);
+            return (BAND[Math.max(1, Math.min(3, star)) - 1] + BAND_PER_SKILL * Math.max(0, skill)) * tight();
         }
 
         public double quenchWindow(boolean water) {
@@ -73,6 +113,8 @@ public final class ForgeGame {
     public final double[] target, value, hardness;
     public final boolean[] cracked;
     private final Rng jitter;
+    /** 選ばれたお題の形(METAL_PATTERNS / WOOD_PATTERNS の番号)。 */
+    public final int pattern;
     public int stage, time, reheats, burnTicks, strikes, tests;
     public double fire, heat;
     /** ふいごを最後に押した時刻・溜めを始めた時刻とマス(-1 = 押していない)。 */
@@ -99,16 +141,39 @@ public final class ForgeGame {
         jitter = new Rng(setup.seed() * 31 + 7);
         Arrays.fill(hardness, 1.0);
         if (setup.kind() == WOOD) {
-            // 理想の厚み: 真ん中が厚く両端が薄い弧(弓の腕のしなり)。節はいくつかのマス
+            pattern = setup.pattern(WOOD_PATTERNS, PATTERN_SALT);
+            boolean flip = ((setup.seed() >>> 7) & 1) == 0;
+            // 理想の厚み(お題の形): 0 弧(真ん中が厚く両端が薄い。弓の腕のしなり)・1 先細り・2 反り(両端の手前が厚い)・3 二山。節はいくつかのマス
             for (int i = 0; i < n; i++) {
-                target[i] = 38 + 26 * Math.sin(Math.PI * (i + 0.5) / n) + (r.next() * 2 - 1) * 5;
+                if (pattern == 0) target[i] = 38 + 26 * Math.sin(Math.PI * (i + 0.5) / n) + (r.next() * 2 - 1) * 5;
+                else {
+                    double x = (i + 0.5) / n, xs = flip ? 1 - x : x;
+                    double t = switch (pattern) {
+                        case 1 -> 66 - 28 * xs;
+                        case 2 -> 40 + 24 * StrictMath.abs(StrictMath.sin(StrictMath.PI * 1.6 * (x - 0.5))) + 10 * StrictMath.cos(StrictMath.PI * (x - 0.5));
+                        default -> 44 + 20 * StrictMath.abs(StrictMath.sin(StrictMath.PI * 2 * x));
+                    };
+                    target[i] = t + (r.next() * 2 - 1) * 3;
+                }
                 value[i] = 92 + r.next() * 8;
-                if (r.next() < 0.25) hardness[i] = KNOT;
+                if (r.next() < 0.25 + DIFF_KNOT * setup.level()) hardness[i] = KNOT;
             }
             stage = CARVE;
         } else {
+            pattern = setup.pattern(METAL_PATTERNS, PATTERN_SALT);
+            boolean flip = ((setup.seed() >>> 7) & 1) == 0;
+            double base = 60 + r.next() * 8;
+            // 狙いの伸び(お題の形): 0 平ら・1 先細り・2 中太り・3 ばらばら(初めの形)・4 段・5 波(隣どうしが高い低い。強打の広がりが邪魔になる)
             for (int i = 0; i < n; i++) {
-                target[i] = 48 + r.next() * 34;
+                double x = (i + 0.5) / n, xs = flip ? 1 - x : x;
+                target[i] = switch (pattern) {
+                    case 0 -> base + (r.next() * 2 - 1) * 4;
+                    case 1 -> 80 - 30 * xs + (r.next() * 2 - 1) * 3;
+                    case 2 -> 50 + 30 * StrictMath.sin(StrictMath.PI * x) + (r.next() * 2 - 1) * 3;
+                    case 3 -> 48 + r.next() * 34;
+                    case 4 -> (xs < 0.5 ? 52 : 78) + (r.next() * 2 - 1) * 3;
+                    default -> ((i + (flip ? 1 : 0)) % 2 == 0 ? 78 : 52) + (r.next() * 2 - 1) * 3;
+                };
                 value[i] = r.next() * 10;
             }
             stage = BELLOWS;
@@ -181,7 +246,7 @@ public final class ForgeGame {
                 heat += (fire - heat) * METAL_FOLLOW;
                 if (heat >= HEAT_BURN) burnTicks++;
             }
-            case HAMMER -> heat = Math.max(0, heat - COOL_IDLE);
+            case HAMMER -> heat = Math.max(0, heat - COOL_IDLE * setup.harder(DIFF_COOL));
             case QUENCH -> {
                 if (quenchMedium != 0 && dippedAt < 0) {
                     quenchHeat += QUENCH_RISE;
@@ -226,7 +291,7 @@ public final class ForgeGame {
             heat = Math.max(0, heat - COOL_STRIKE);
             return;
         }
-        double gain = (STRIKE_BASE + STRIKE_CHARGE * charge) * heatFactor(heat) * (1 + (jitter.next() * 2 - 1) * JITTER);
+        double gain = (STRIKE_BASE + STRIKE_CHARGE * charge) * heatFactor(heat) * (1 + (jitter.next() * 2 - 1) * JITTER * setup.harder(DIFF_JITTER));
         lastHitGain = gain;
         grow(cell, gain);
         if (charge >= STRONG) {
