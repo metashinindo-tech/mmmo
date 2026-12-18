@@ -78,6 +78,21 @@ config="mmmo.mixins.json"
     ordering="NONE"
     side="CLIENT"
 
+# E13 Tide 2・E17 Hands-On Fishing(必須。2026-12-19 承認「2 つとも必須」): 釣り。前提の Cloth Config・Diegesis は各 MOD が求める
+[[dependencies.${mod_id}]]
+    modId="tide"
+    type="required"
+    versionRange="[2.1.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="handson_fishing"
+    type="required"
+    versionRange="[1.1.4,)"
+    ordering="NONE"
+    side="BOTH"
+
 # E14 Fantasy Armor (Medieval Series)(任意。2026-12-08 に必須から外した): デザリアの鎧装型の見た目(デザリアは止めている)
 [[dependencies.${mod_id}]]
     modId="fantasy_armor"

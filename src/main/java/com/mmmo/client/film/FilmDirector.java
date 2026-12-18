@@ -85,6 +85,10 @@ public final class FilmDirector {
         }
     }
     private static net.minecraft.client.CameraType savedCamera;
+    /** スキルボードを伸ばす撮影: 取れなかったマスと、枝の向きの乱数(毎回同じ形)。 */
+    private static final java.util.Set<String> BOARD_SKIP = java.util.concurrent.ConcurrentHashMap.newKeySet();
+    private static final java.util.Random BOARD_RAND = new java.util.Random(7);
+
     private static final ThreadPoolExecutor WRITER = new ThreadPoolExecutor(4, 4, 30, TimeUnit.SECONDS, new ArrayBlockingQueue<>(12),
             new ThreadPoolExecutor.CallerRunsPolicy());
 
@@ -276,6 +280,37 @@ public final class FilmDirector {
             }
             if (d.has("face")) face(mc, pl, d.get("face"));
             if (d.has("srv")) srv(d.get("srv").getAsString());
+            if (d.has("screen")) {
+                String sc = d.get("screen").getAsString();
+                if (sc.equals("board")) mc.setScreen(new com.mmmo.client.ui.SkillBoardScreen());
+                else if (sc.equals("map")) mc.setScreen(new com.mmmo.client.ui.menu.MenuScreen(com.mmmo.client.ui.menu.MenuScreen.Tab.MAP));
+                else if (sc.equals("none")) mc.setScreen(null);
+            }
+            // カーソルを画面の端へ(地図の上の説明の札を出さない)
+            if (d.has("mouse")) {
+                JsonArray a = d.get("mouse").getAsJsonArray();
+                org.lwjgl.glfw.GLFW.glfwSetCursorPos(mc.getWindow().getWindow(), a.get(0).getAsDouble(), a.get(1).getAsDouble());
+                try {   // 画面の描画はマウスの持つ位置を使う(GLFW の移動だけでは届かない)
+                    for (String f : new String[] {"xpos", "ypos"}) {
+                        var fld = net.minecraft.client.MouseHandler.class.getDeclaredField(f);
+                        fld.setAccessible(true);
+                        fld.setDouble(mc.mouseHandler, a.get(f.equals("xpos") ? 0 : 1).getAsDouble());
+                    }
+                } catch (ReflectiveOperationException ex) {
+                    Mmmo.LOGGER.warn("FILM カーソルを動かせない", ex);
+                }
+            }
+            // 全体地図を (x, z) へ拡大 zoom で滑らかに寄せる(画面の flyTo を呼ぶ)
+            if (d.has("mapfly") && mc.screen instanceof com.mmmo.client.ui.menu.MenuScreen ms) {
+                JsonArray a = d.get("mapfly").getAsJsonArray();
+                try {
+                    var m = com.mmmo.client.ui.menu.MenuScreen.class.getDeclaredMethod("flyTo", double.class, double.class, double.class, double.class);
+                    m.setAccessible(true);
+                    m.invoke(ms, a.get(0).getAsDouble(), a.get(1).getAsDouble(), com.mmmo.ui.ObliqueMap.BASE, a.get(2).getAsDouble());
+                } catch (ReflectiveOperationException ex) {
+                    Mmmo.LOGGER.warn("FILM 地図を寄せられない", ex);
+                }
+            }
             // 竜翼の叩きつけ: 本物は攻撃のマウスの押し込みを DragoonSlamInput が拾って送る(キーの押し下げでは届かない)ので、同じ合図を送る
             if (d.has("slam")) net.neoforged.neoforge.network.PacketDistributor.sendToServer(new com.mmmo.skill.DragoonSlamPayload());
             if (d.has("log")) Mmmo.LOGGER.info("FILM_MARK {} {} {}", str(cur, "id", ""), String.format("%.3f", t), d.get("log").getAsString());
@@ -475,6 +510,52 @@ public final class FilmDirector {
                     int ground = sp.serverLevel().getHeight(net.minecraft.world.level.levelgen.Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, gx, gz);
                     Mmmo.LOGGER.info("FILM 調べ {} 足 {} 地面 {} 差 {} 足元 {}", e.getType().getDescriptionId(), String.format("%.2f", e.getY()), ground,
                             String.format("%.2f", e.getY() - ground), sp.serverLevel().getBlockState(e.blockPosition()).getBlock().getDescriptionId());
+                }
+                return;
+            }
+            if (what.equals("quests_main")) {
+                // 全体地図の霧を晴らす: メインの依頼を章の順に全部終える
+                var defs = new java.util.ArrayList<>(com.mmmo.quest.QuestDefs.LOADER.all().entrySet());
+                defs.sort(java.util.Comparator.comparingInt(e -> e.getValue().chapter()));
+                for (var e : defs) if (e.getValue().chapter() >= 0) com.mmmo.quest.QuestRunner.complete(sp, e.getKey().getPath(), true);
+                return;
+            }
+            if (what.equals("board_ready")) {
+                // スキルボード: 輪を全部開き、点と石を持たせて、盤を出発点だけに戻す
+                for (String b : com.mmmo.skillboard.SkillBoard.RING2_LORDS) com.mmmo.title.Titles.add(sp, com.mmmo.world.ThroneSeal.counter(b), 1);
+                for (String b : com.mmmo.skillboard.SkillBoard.RING3_LORDS) com.mmmo.title.Titles.add(sp, com.mmmo.world.ThroneSeal.counter(b), 1);
+                com.mmmo.playerclass.Progression.setLevel(sp, 999);
+                com.mmmo.skillboard.SkillBoard.clear(sp);
+                sp.getInventory().add(new net.minecraft.world.item.ItemStack(com.mmmo.core.registry.ModItems.ENHANCE_STONE.get(), 64));
+                sp.getInventory().add(new net.minecraft.world.item.ItemStack(com.mmmo.core.registry.ModItems.ENHANCE_STONE.get(), 64));
+                for (String l : com.mmmo.skillboard.LordStones.LORDS) com.mmmo.skillboard.LordStones.give(sp, l, 64);
+                BOARD_SKIP.clear();
+                return;
+            }
+            if (what.startsWith("board_grow:")) {
+                // 取れるマスを n 個取る(本物の take)。出発点の近くとパッシブ・要石を好む(盤が塊で広がって見える)
+                int n = Integer.parseInt(what.substring(11));
+                var board = com.mmmo.skillboard.SkillBoard.board();
+                var log = com.mmmo.skillboard.SkillBoard.log(sp);
+                com.mmmo.skillboard.BoardDef.Node start = null;
+                for (var node : board.nodes()) if (com.mmmo.skillboard.BoardDef.START.equals(node.kind()) && log.has(node.id())) start = node;
+                if (start == null) return;
+                for (int k = 0; k < n; k++) {
+                    com.mmmo.skillboard.BoardDef.Node best = null;
+                    double bestScore = -1;
+                    for (var node : board.nodes()) {
+                        if (BOARD_SKIP.contains(node.id())) continue;
+                        if (com.mmmo.skillboard.SkillBoard.check(sp, node.id()) != com.mmmo.skillboard.SkillBoard.Result.OK) continue;
+                        int dq = node.q() - start.q(), dr = node.r() - start.r();
+                        double score = -(Math.abs(dq) + Math.abs(dr) + Math.abs(dq + dr)) / 2.0 * 0.7
+                                + (com.mmmo.skillboard.BoardDef.STAT.equals(node.kind()) ? 0 : 2.5) + BOARD_RAND.nextDouble() * 3;
+                        if (score > bestScore) {
+                            bestScore = score;
+                            best = node;
+                        }
+                    }
+                    if (best == null) return;
+                    if (com.mmmo.skillboard.SkillBoard.take(sp, best.id()) != com.mmmo.skillboard.SkillBoard.Result.OK) BOARD_SKIP.add(best.id());
                 }
                 return;
             }

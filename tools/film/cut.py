@@ -7,7 +7,7 @@ py -3 tools/film/cut.py <編集表の JSON> [--preview]   (--preview: 960×540�
   "raw": "C:/tools/mmmo-video/raw", "out": "C:/tools/mmmo-video/mmmo_pv.mp4", "fps": 30, "size": [1920, 1080],
   "music": "<ogg>", "music_from": 0.0, "music_gain": -3, "fade_out": 2.0,
   "clips": [
-    {"shot": "<場面>", "from": 0.5, "len": 2.0, "speed": 1.0, "text": "字幕", "sub": "小さい字幕", "fade_in": 0, "fade_out": 0, "flash": 0, "zoom": [1.0, 1.08], "bright": 1.4},
+    {"shot": "<場面>", "from": 0.5, "len": 2.0, "speed": 1.0, "text": "字幕", "sub": "小さい字幕", "fade_in": 0, "fade_out": 0, "flash": 0, "zoom": [1.0, 1.08], "center": [0.5, 0.5], "bright": 1.4},
     {"card": true, "len": 3.0, "text": "MMMO", "sub": "...", "bg": [0, 0, 0]}
   ],
   "sfx": [{"at": 12.3, "file": "<ogg>", "gain": -6}]
@@ -106,7 +106,7 @@ def frames(spec, size, fps):
             k = int(np.argmin(np.abs(ts - t)))
             im = Image.open(os.path.join(d, '%06d.png' % idx[k])).convert('RGB')
             zz = z0 + (z1 - z0) * (i / max(1, n - 1))
-            im = fit(im, size, zz)
+            im = fit(im, size, zz, clip.get('center'))
             if clip.get('bright'):
                 g = 1.0 / clip['bright']
                 im = im.point([int(255 * (v / 255) ** g) for v in range(256)] * 3)
@@ -121,11 +121,14 @@ def frames(spec, size, fps):
             yield dim(im, a)
 
 
-def fit(im, size, zoom=1.0):
+def fit(im, size, zoom=1.0, center=None):
     w, h = size
     s = max(w / im.width, h / im.height) * zoom
     im = im.resize((max(w, int(im.width * s)), max(h, int(im.height * s))), Image.LANCZOS)
     x, y = (im.width - w) // 2, (im.height - h) // 2
+    if center:   # 寄せる中心(元の絵の割合 [横, 縦])
+        x = min(max(0, int(center[0] * im.width - w / 2)), im.width - w)
+        y = min(max(0, int(center[1] * im.height - h / 2)), im.height - h)
     return im.crop((x, y, x + w, y + h))
 
 

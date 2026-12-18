@@ -18,12 +18,14 @@
 | Architectury API | 13.0.8 以上(Simply Tooltips の前提) |
 | Fzzy Config | 0.6.6 以上(Simply Tooltips の前提) |
 | Kotlin for Forge | 5.x(Fzzy Config の前提) |
+| Tide 2 | 2.1.1 以上(釣り: 地域の魚・図鑑・木箱) |
+| Cloth Config API | 15.0.140(Tide 2 の前提) |
+| Hands-On Fishing | 1.1.4 以上(釣りの手応え) |
+| Diegesis | 1.0.0-beta.23 以上(Hands-On Fishing の前提。料理などの台が 3D の場面になる) |
 
 ## 任意
 | MOD | 版 | 用途 |
 | --- | --- | --- |
-| Tide 2(と前提の Cloth Config) | 2.1.1 | 釣り(地域の魚・図鑑・木箱) |
-| Hands-On Fishing(と前提の Diegesis) | 1.1.4(Diegesis 1.0.0-beta.25) | 釣りの手応え。Diegesis があると料理などの台が 3D の場面になる |
 | Sodium + Iris | 0.6.13 + 1.8.12 | 描画の軽さ・シェーダー |
 | ImmediatelyFast・Entity Culling | 1.6.15・1.12.3 | 描画の軽さ |
 | Epic Fight x Iron's Spells community port(efiscompat) | 2.6.0-neoforge-1.21.1-port | Epic Fight の戦闘中に Iron's Spells の詠唱の動きを出す |

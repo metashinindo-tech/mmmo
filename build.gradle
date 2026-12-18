@@ -90,10 +90,10 @@ dependencies {
     // E14 Fantasy Armor・E15 Simply Swords は任意にした(依頼者の決定 2026-12-08「剣と鎧の MOD を必須から外そう」)。開発時の起動にも入れない(無くても動くかを確かめる)。
     // 形と絵を指すだけで、クラスは読まない(Architectury は Siegeworks の前提として入れていた。Siegeworks を 2026-12-09 に外したので開発時の起動からも外した)
 
-    // E13 Tide 2(任意。釣り): データで繋ぐだけ。開発時の起動に入れて、データが読まれるかを確かめる。jar には含めない
+    // E13 Tide 2(必須。釣り。2026-12-19 に任意から必須へ): データで繋ぐだけ。開発時の起動に入れて、データが読まれるかを確かめる。jar には含めない
     localRuntime "maven.modrinth:tide:${tide_version}"
     localRuntime "maven.modrinth:cloth-config:${cloth_config_version}"
-    // E17 Hands-On Fishing(任意。釣り。前提 Diegesis): クラスは読まない。開発時の起動に入れる。jar には含めない(2026-12-13)
+    // E17 Hands-On Fishing(必須。釣り。前提 Diegesis。2026-12-19 に任意から必須へ): クラスは読まない。開発時の起動に入れる。jar には含めない(2026-12-13)
     localRuntime "curse.maven:hands-on-fishing-1845118:${handson_fishing_file}"
 
     // Diegesis(任意。料理の台の 3D の試作: craft/diegesis。入っている時だけ読む。jar には含めない)
