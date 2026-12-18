@@ -1,5 +1,5 @@
 """修練の装身具(経験値が上がる専用装備。依頼者の指示 2026-12-01。loot/TrainingGear)の絵・模型・レシピ・Curios の札を書く。
-絵は装飾品の元の絵(tools/item_src/acc。基本の装飾品と同じ形)を、翡翠と白銀の色へ塗り直す(修練 = 若葉の色)。
+絵は基本の装飾品と同じ形(tools/acc_shapes)を、翡翠と白銀の色で描く(修練 = 若葉の色)。
 使い方: python3 tools/gen_training_gear.py
 """
 import json
@@ -14,7 +14,7 @@ DATA = os.path.join(ROOT, 'src/main/resources/data')
 KINDS = {'ring': 2, 'necklace': 3, 'bracelet': 2}   # 種類 → 主の素材(宝石)の数(宝飾の装飾品のレシピと同じ)
 
 
-# 絵は装飾品の元の絵(依頼者の絵 tools/item_src/acc。基本の指輪・首飾り・腕輪と同じ形)を、翡翠と白銀へ塗り直す(gen_acc_looks と同じやり方)。
+# 絵は基本の指輪・首飾り・腕輪と同じ形(tools/acc_shapes)を、翡翠と白銀で描く(gen_acc_looks と同じやり方)。
 # 依頼者の指示 2026-12-09「巻物とか修練の装身具とかのテクスチャが適応されてないやつも適応して」: 前は古い絵(textures/item/ring.png など)の塗り直しで、ほかの装飾品と絵の作りが違っていた
 JADE = (52, 178, 128)
 SILVER = (198, 204, 216)
@@ -24,11 +24,11 @@ def draw(kind):
     import gen_acc_looks as AL
     AL.G.MATS['_training_jade'] = (JADE, 'gem')
     AL.G.MATS['_training_silver'] = (SILVER, 'metal')
-    file, classify = AL.SHAPES[kind][AL.BASE_SHAPE[kind]]
-    mats = {'metal': '_training_silver', 'clasp': '_training_silver', 'cord': '_training_silver', 'gem': '_training_jade'}
-    if classify is AL.R.one:      # 部位が 1 つの形(腕輪の鎖の輪)は、全体を翡翠に
+    shape = AL.SHAPES[kind][AL.BASE_SHAPE[kind]]
+    mats = {'metal': '_training_silver', 'clasp': '_training_silver', 'gem': '_training_jade'}
+    if 'gem' not in AL.SH.DEFAULT[shape]:      # 石の無い形(腕輪の太い鎖)は、全体を翡翠に
         mats = {'metal': '_training_jade'}
-    return AL.recolor(file, classify, mats)
+    return AL.render(shape, mats)
 
 
 def main():
