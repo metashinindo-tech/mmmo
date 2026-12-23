@@ -97,14 +97,13 @@ public final class Lancers {
 
     /** each: 走っている間、毎 tick 続ける事(霧の葬送騎士が霧を残す)。 */
     public static Move charge(String id, double k, int color, float mult, double near, double far, @javax.annotation.Nullable Move.Tick each) {
-        double len = CHARGE_SPEED * CHARGE_TICKS + 3 * k;
-        Move charge = Move.of(id).range(near, far).cooldown(150).weight(4).timing(24, CHARGE_TICKS, 20).grade(HitGrade.HEAVY).unparryable().sign(color).noAim();
+        Move charge = Move.of(id).range(near, far).run(CHARGE_SPEED, 0, CHARGE_REACH * k, (CHARGE_HALF + 0.4) * k).cooldown(150).weight(4).timing(24, CHARGE_TICKS, 20).grade(HitGrade.HEAVY).unparryable().sign(color).noAim();
         charge.onStart((m, t) -> {
             rider(m).lanceAreas().clear();
             float yaw = Area.yawOf(Moves.flat(m.position(), t.position()));
             m.setYRot(yaw);
             m.yBodyRot = yaw;
-            show(m, Area.line(m.position(), yaw, len, CHARGE_HALF * k), windup(m, charge));
+            show(m, Area.line(m.position(), yaw, charge.runLen(m), CHARGE_HALF * k), windup(m, charge));
             Moves.sound(m, SoundEvents.HORSE_ANGRY, 1.6F, 0.6F);
         }).onFire((m, t) -> m.setMoveVec(Vec3.directionFromRotation(0F, rider(m).lanceAreas().get(0).yaw())))
                 .active((m, t, i) -> {
@@ -117,7 +116,7 @@ public final class Lancers {
                         Moves.fx(m, MobFx.Kind.DUST, m.position(), 1.2 * k, color);
                         Moves.sound(m, SoundEvents.HORSE_GALLOP, 1.2F, 0.8F);
                     }
-                    for (LivingEntity e : Moves.foes(m, m.position().add(dir.scale(CHARGE_REACH * k)), (CHARGE_HALF + 0.4) * k))
+                    for (LivingEntity e : Moves.lane(m, rider(m).lanceAreas(), m.position().add(dir.scale(CHARGE_REACH * k)), (CHARGE_HALF + 0.4) * k))
                         if (m.markOnce("c" + e.getId())) Moves.hit(m, charge, e, Moves.atk(m, mult), dir.scale(1.2), 0.45);
                     if (m.horizontalCollision && i > 2) {
                         Moves.fx(m, MobFx.Kind.STARS, m.position().add(0, 2.4 * k, 0), 1.2);

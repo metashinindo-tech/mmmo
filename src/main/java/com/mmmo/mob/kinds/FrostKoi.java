@@ -49,6 +49,10 @@ public class FrostKoi extends AltarBoss {
     /** 凍った線: {Area, 消える tick}。 */
     private final List<Object[]> frost = new ArrayList<>();
 
+    /** 跳びの技: 発動から着くまで(tick。発動の長さより短く)と高さ。前は着く前に発動が終わり、誰にも当たらなかった(2026-12-23)。 */
+    public static final int LEAP_TICKS = 14;
+    public static final double LEAP_UP = 6.0;
+
     public FrostKoi(EntityType<? extends FrostKoi> type, Level level) {
         super(type, level);
     }
@@ -199,15 +203,13 @@ public class FrostKoi extends AltarBoss {
             Vec3 to = t == null ? self(m).ahead(6) : t.position();
             self(m).face(self(m).yawTo(t));
             self(m).setMoveVec(to);
-            self(m).show(Area.circle(to, LEAP_R), self(m).windup(leap) + 10);
+            self(m).show(Area.circle(to, LEAP_R), self(m).windup(leap) + LEAP_TICKS + 1);
             Moves.sound(m, SoundEvents.DOLPHIN_JUMP, 2F, 0.5F);
-        }).onFire((m, t) -> {
-            Vec3 d = self(m).moveVec().subtract(m.position());
-            m.setDeltaMovement(d.x * 0.11, 1.1, d.z * 0.11);
-            m.hasImpulse = true;
         }).active((m, t, k) -> {
-            if (k > 3 && m.onGround() && m.markOnce("land")) {
-                for (LivingEntity e : Moves.foes(m, m.position(), LEAP_R))
+            Moves.arc(m, self(m).moveVec(), LEAP_UP, k, LEAP_TICKS);
+            if (k == LEAP_TICKS) {
+                m.setDeltaMovement(Vec3.ZERO);
+                for (LivingEntity e : Moves.foesIn(m, self(m).areas.get(0)))
                     Moves.hit(m, leap, e, Moves.atk(m, 1.6F), Moves.flat(m.position(), e.position()).scale(0.9), 0.4);
                 Moves.fx(m, MobFx.Kind.ICE_SHATTER, m.position(), LEAP_R, COLOR);
                 Moves.sound(m, SoundEvents.GLASS_BREAK, 1.6F, 0.5F);

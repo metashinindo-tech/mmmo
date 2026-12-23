@@ -338,7 +338,7 @@ public final class ThrownBlades {
         for (Blade b : bs) {
             LivingEntity t = stuckIn(level, b);
             Vec3 at = pos(level, b);
-            SkillFx.send(level, SkillFx.Kind.EXPLOSION, at, 0F, (float) BURST_RADIUS, 360, def.color(), true, p);
+            SkillFx.send(level, SkillFx.Kind.EXPLOSION, at, 0F, (float) BURST_RADIUS, com.mmmo.skill.fx.BookFx.angle(def, 360), def.color(), true, p);
             level.playSound(null, at.x, at.y, at.z, SoundEvents.GENERIC_EXPLODE.value(), SoundSource.PLAYERS, 0.7F, 1.4F);
             n += SkillEffects.strikeAll(level, p, def, HitGrade.HEAVY, foes(level, p, at, BURST_RADIUS), atk(p) * def.scale());
             if (t != null && t.isAlive()) n += SkillEffects.strikeAll(level, p, def, HitGrade.HEAVY, List.of(t), atk(p) * def.scale() * BURST_STUCK);
@@ -425,7 +425,7 @@ public final class ThrownBlades {
             if (!caster.isAlive() || caster.level() != level) return;
             place(caster, center);
             for (Vec3 at : spots) line(level, at, center, def, false);
-            SkillFx.send(level, SkillFx.Kind.MIX, center, 0F, (float) r, SkillFx.Kind.MIX_BURST, def.color(), true, caster);
+            SkillFx.send(level, SkillFx.Kind.MIX, center, 0F, (float) r, com.mmmo.skill.fx.BookFx.angle(def, SkillFx.Kind.MIX_BURST), def.color(), true, caster);
             SkillEffects.strikeAll(level, caster, def, HitGrade.HEAVY, foes(level, caster, center, r + 0.5), atk(caster) * def.scale() * (1 - STORM_JUMP_SHARE));
             level.playSound(null, center.x, center.y, center.z, SoundEvents.TRIDENT_RETURN, SoundSource.PLAYERS, 1F, 1.2F);
         });

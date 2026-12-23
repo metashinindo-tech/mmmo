@@ -72,15 +72,15 @@ public class CoinBoneHound extends MmmoMob {
             Moves.cone(m, Moves.facing(m), BITE_R, 50, e -> Moves.hit(m, bite, e, Moves.atk(m, 1.0F), Moves.facing(m).scale(0.3), 0.1));
             Moves.sound(m, SoundEvents.SKELETON_HURT, 0.8F, 0.7F);
         });
-        Move lunge = Move.of("lunge").range(3 * K, 8 * K).cooldown(80).weight(3).timing(12, 6, 12).grade(HitGrade.HEAVY)
+        Move lunge = Move.of("lunge").range(2.6 * K, 5 * K).cooldown(80).weight(3).timing(12, 6, 12).grade(HitGrade.HEAVY)
                 .unparryable().marker(1.3 * K, true).sign(0xF0C060);
         lunge.onStart((m, t) -> Moves.sound(m, SoundEvents.WOLF_GROWL, 1F, 0.6F))
                 .onFire((m, t) -> {
                     // 横へ回り込んでから跳ぶ(相手の向きの横へずらした所を狙う)
-                    var side = Moves.flat(m.position(), t.position()).yRot((float) Math.PI / 2).scale(m.getRandom().nextBoolean() ? 1.2 * K : -1.2 * K);
-                    Moves.leapAt(m, t.position().add(side), Math.min(1.1, m.distanceTo(t) / (5.0 * K)), 0.35);
+                    Moves.aimPounce(m, t, m.getRandom().nextBoolean() ? 1.2 * K : -1.2 * K);
                 })
                 .active((m, t, k) -> {
+                    Moves.pounce(m, k);
                     if (Moves.touch(m, t, 0.5 * K) && m.markOnce("hit")) Moves.hit(m, lunge, t, Moves.atk(m, 1.4F), Moves.facing(m).scale(0.6), 0.2);
                 });
         Move howl = Move.of("howl").range(0, SHARD_R).cooldown(140).weight(2).timing(10, 12, 8).grade(HitGrade.LIGHT).unparryable().sign(0xF0C060).noAim();

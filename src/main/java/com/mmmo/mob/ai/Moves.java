@@ -117,6 +117,23 @@ public final class Moves {
         m.hasImpulse = true;
     }
 
+    /** 飛びかかり(2026-12-23): 発動の長さ(6)の内に相手へ届く跳び。着くまで POUNCE_TICKS、高さ POUNCE_UP。間合いは届く距離に合わせて各モブで決める。 */
+    public static final int POUNCE_TICKS = 5;
+    public static final double POUNCE_UP = 0.9;
+
+    /** 飛びかかりの着く所を決める(発動の時)。体が触れる手前で止まる。side = 横へずらす量。 */
+    public static void aimPounce(MmmoMob m, LivingEntity t, double side) {
+        Vec3 d = flat(m.position(), t.position());
+        double stop = side == 0 ? (m.getBbWidth() + t.getBbWidth()) / 2 : 0;
+        m.setMoveVec(t.position().subtract(d.scale(stop)).add(d.yRot((float) Math.PI / 2).scale(side)));
+    }
+
+    /** 飛びかかりの 1 刻み。 */
+    public static void pounce(MmmoMob m, int k) {
+        arc(m, m.moveVec(), POUNCE_UP, k, POUNCE_TICKS);
+        if (k == POUNCE_TICKS) m.setDeltaMovement(Vec3.ZERO);
+    }
+
     /** その向きへ一気に走る(1 tick 分の押し)。 */
     public static void dash(MmmoMob m, Vec3 dir, double speed) {
         Vec3 v = m.getDeltaMovement();
@@ -163,14 +180,44 @@ public final class Moves {
                 e -> foe(m, e) && area.contains(e.position(), e.getBbWidth() / 2));
     }
 
-    /** 予兆の範囲の印(赤いエリア。Telegraphs と同じ見た目。2026-12-10 に赤い粒の輪から統一)。ticks の間に埋まり切る。 */
+    /**
+     * 突進の当たり(2026-12-23): 体の周り(foes)のうち、見せた帯に掛かっている相手だけ。帯の背中側・横・先の人を打たない。
+     *帯を見せていない技は foes と同じ。
+     */
+    public static List<LivingEntity> lane(MmmoMob m, List<Area> shown, Vec3 c, double r) {
+        List<Area> lanes = new java.util.ArrayList<>();
+        for (Area a : shown) if (a.shape() == Area.Shape.LINE) lanes.add(a.scaled(m.position(), m.sizeScale() * m.areaScale()));
+        List<LivingEntity> out = foes(m, c, r * m.areaScale());
+        if (lanes.isEmpty()) return out;
+        out.removeIf(e -> {
+            double pad = e.getBbWidth() / 2;
+            for (Area a : lanes) if (a.along(e.getX(), e.getZ()) >= -pad && a.along(e.getX(), e.getZ()) <= a.a() + pad && Math.abs(a.across(e.getX(), e.getZ())) <= a.b() + pad) return false;
+            return true;
+        });
+        return out;
+    }
+
+    /**
+     * 跳びの 1 刻み(2026-12-23): 発動の k 刻み目から、n 刻みで to へ着く山なりの跳び(高さ up)。重力や床の摩擦に左右されず、着く時刻が決まる。
+     * 着いた後の処理は k == n で行う(n は発動の長さより短く)。
+     */
+    public static void arc(MmmoMob m, Vec3 to, double up, int k, int n) {
+        if (k >= n) return;
+        double f0 = k / (double) n, f1 = (k + 1) / (double) n, left = n - k;
+        double h0 = 4 * up * f0 * (1 - f0), h1 = 4 * up * f1 * (1 - f1), base = m.getY() - h0;
+        m.setDeltaMovement((to.x - m.getX()) / left, (to.y - base) / left + h1 - h0, (to.z - m.getZ()) / left);
+        m.hasImpulse = true;
+        m.fallDistance = 0F;
+    }
+
+    /** 予兆の範囲の印(赤いエリア。Telegraphs と同じ見た目。2026-12-10 に赤い粒の輪から統一)。ticks の間に埋まり切る。半径は当たり(foes・quake)と同じくモブの大きさの倍率を掛ける(2026-12-23)。 */
     public static void marker(MmmoMob m, Vec3 c, double r, int ticks) {
-        com.mmmo.mob.fx.Telegraphs.mark(m, Area.circle(c, r), ticks, -1, true);
+        com.mmmo.mob.fx.Telegraphs.mark(m, Area.circle(c, r * m.sizeScale()), ticks, -1, true);
     }
 
     /** 動く予兆の印(相手を追う。呼ぶたびに前の印を置き換える)。total tick で埋まり切り、今は elapsed tick 目。 */
     public static void markerTrack(MmmoMob m, Vec3 c, double r, int total, int elapsed) {
-        com.mmmo.mob.fx.Telegraphs.mark(m, Area.circle(c, r), total, Math.max(0, elapsed), true);
+        com.mmmo.mob.fx.Telegraphs.mark(m, Area.circle(c, r * m.sizeScale()), total, Math.max(0, elapsed), true);
     }
 
     /** 地面への衝撃: 周りの相手を打ち、外へ吹き飛ばす。 */

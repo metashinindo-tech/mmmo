@@ -126,7 +126,17 @@ public final class SkillFx {
                 def.radius(), def.angle(), com.mmmo.skill.SkillEffects.skyForward(caster, def), def.lunge(), def.color(), def.ultimate(), lead, hits);
         if (showSpy != null) showSpy.accept(p);
         PacketDistributor.sendToPlayersNear(level, null, at.x, at.y, at.z, RANGE, p);
+        if (com.mmmo.combat.shot.Arrows.SKY_SHOT.contains(id)) {   // 降る矢: 当たりの SKY_LEAD tick 前に、当たりと同じ中心へ(2026-12-23)
+            Runnable rain = () -> {
+                if (caster.isAlive()) send(level, Kind.EXPLOSION, com.mmmo.skill.SkillEffects.skyCenter(level, caster, def), caster.getYRot(), def.radius(), BookFx.angle(id, 0), def.color(), false, caster);
+            };
+            if (lead > SKY_LEAD) com.mmmo.core.Scheduler.later(level, lead - SKY_LEAD, rain);
+            else rain.run();
+        }
     }
+
+    /** 降る矢の絵を、当たりの何 tick 前から見せるか。 */
+    public static final int SKY_LEAD = 2;
 
     /** 前の形(効果の種類と形からエフェクトを選ぶ)。 */
     public static void playGeneric(ServerLevel level, LivingEntity caster, SkillDef def) {

@@ -16,8 +16,8 @@
       "type": "deliver",
       "target": "mmmo:glass_fin",
       "count": 1,
-      "x": -1450,
-      "z": -3775,
+      "x": -775,
+      "z": -3625,
       "radius": 55
     },
     {

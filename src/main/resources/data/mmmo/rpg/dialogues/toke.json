@@ -31,10 +31,28 @@
   ],
   "nodes": {
     "recipe_isholt_wait": {
-      "text": "dialogue.mmmo.toke.recipe_isholt_wait"
+      "text": "dialogue.mmmo.toke.recipe_isholt_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.toke.recipe_isholt_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.toke.recipe_isholt_wait.c1",
+          "next": "idle"
+        }
+      ]
     },
     "isholt_apes_wait": {
-      "text": "dialogue.mmmo.toke.isholt_apes_wait"
+      "text": "dialogue.mmmo.toke.isholt_apes_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.toke.isholt_apes_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.toke.isholt_apes_wait.c1",
+          "next": "idle"
+        }
+      ]
     },
     "recipe_isholt_brief": {
       "text": "dialogue.mmmo.toke.recipe_isholt_brief",
@@ -47,6 +65,10 @@
         },
         {
           "text": "dialogue.mmmo.toke.recipe_isholt_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.toke.recipe_isholt_brief.c2",
+          "next": "idle"
         }
       ]
     },
@@ -61,6 +83,10 @@
         },
         {
           "text": "dialogue.mmmo.toke.isholt_apes_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.toke.isholt_apes_brief.c2",
+          "next": "idle"
         }
       ]
     },

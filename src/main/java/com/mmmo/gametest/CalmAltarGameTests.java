@@ -118,8 +118,9 @@ public class CalmAltarGameTests {
     /** 主 3 体: 技 10 種 + 咆哮、全部の時刻が表にある。体力が半分を切ると第二形態で速くなる。 */
     @GameTest(template = "empty", timeoutTicks = 60, batch = "calm_bosses")
     public static void calmBossesPhaseChange(GameTestHelper helper) {
-        List<AltarBoss> bs = List.of(helper.spawnWithNoFreeWill(ModEntityTypes.SAND_SERPENT.get(), 4.5F, 2F, 4.5F),
-                helper.spawnWithNoFreeWill(ModEntityTypes.GOLD_LION.get(), 14.5F, 2F, 4.5F), helper.spawnWithNoFreeWill(ModEntityTypes.MIRAGE_QUEEN.get(), 4.5F, 2F, 14.5F));
+        // 試験の区画(14×14)の中に置く: 外の区画は読み込みを待たないので、動き出す前に確かめて落ちる時があった
+        List<AltarBoss> bs = List.of(helper.spawnWithNoFreeWill(ModEntityTypes.SAND_SERPENT.get(), 2.5F, 2F, 2.5F),
+                helper.spawnWithNoFreeWill(ModEntityTypes.GOLD_LION.get(), 11.5F, 2F, 2.5F), helper.spawnWithNoFreeWill(ModEntityTypes.MIRAGE_QUEEN.get(), 2.5F, 2F, 11.5F));
         double[] base = new double[3];
         for (int i = 0; i < 3; i++) {
             AltarBoss q = bs.get(i);

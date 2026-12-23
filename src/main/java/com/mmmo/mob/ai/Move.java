@@ -59,6 +59,43 @@ public final class Move {
         return this;
     }
 
+    /** 走る技の、体が 1 刻みに進む距離・走る刻みの数(0 = 発動の長さ)・当たりの円の中心が体より前にある距離・円の半径(大きさの倍率の前)。 */
+    private double runSpeed, runAhead, runRadius;
+    private int runSteps;
+    /** 帯の先: 当たりの円の前の縁は丸いので、角まで当たる所までを帯にする(半径に掛ける)。 */
+    private static final double RUN_EDGE = 0.6;
+    /** 走る技の間合いの下限は、届く距離のこの割合まで(届く距離が短い技が出なくなるのを防ぐ)。 */
+    private static final double RUN_NEAR = 0.6;
+
+    /**
+     * 走る技(突進): 予兆の帯の長さ(runLen)と、使う間合い(reach)を、本当に走る距離に合わせる(2026-12-23)。
+     * 前は帯にだけ体の大きさの倍率が掛かり、走る距離の約 2 倍の帯が出ていた。
+     */
+    public Move run(double speed, int steps, double ahead, double radius) {
+        runSpeed = speed;
+        runSteps = steps;
+        runAhead = ahead;
+        runRadius = radius;
+        return this;
+    }
+
+    /** 予兆の帯の長さ(大きさの倍率を掛ける前。show が倍率を掛けると、本当に当たる先になる)。 */
+    public double runLen(MmmoMob m) {
+        double q = m.sizeScale() * m.areaScale();
+        int n = runSteps > 0 ? runSteps : timing(m).active();
+        return (runSpeed * (n - 1) + runAhead) / q + RUN_EDGE * runRadius;
+    }
+
+    /** 使う間合いの上限(MmmoMob.moveRange と同じ、大きさの倍率の前)。 */
+    public double reach(MmmoMob m) {
+        return runSpeed <= 0 ? max : Math.min(max, runLen(m) * m.areaScale());
+    }
+
+    /** 使う間合いの下限。 */
+    public double near(MmmoMob m) {
+        return runSpeed <= 0 ? min : Math.min(min, reach(m) * RUN_NEAR);
+    }
+
     public Move cooldown(int t) {
         this.cooldown = t;
         return this;
@@ -154,6 +191,13 @@ public final class Move {
     public Move marker(double radius, boolean onTarget) {
         this.marker = radius;
         this.markerOnTarget = onTarget;
+        return this;
+    }
+
+    /** 自分の前 ahead を中心にした予兆の範囲の印。 */
+    public Move markerAhead(double radius, double ahead) {
+        marker(radius, false);
+        this.markerAhead = ahead;
         return this;
     }
 

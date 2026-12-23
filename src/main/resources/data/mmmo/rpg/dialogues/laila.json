@@ -43,13 +43,40 @@
   ],
   "nodes": {
     "calm_dune_patrol_wait": {
-      "text": "dialogue.mmmo.laila.calm_dune_patrol_wait"
+      "text": "dialogue.mmmo.laila.calm_dune_patrol_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.laila.calm_dune_patrol_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.laila.calm_dune_patrol_wait.c1",
+          "next": "idle"
+        }
+      ]
     },
     "calm_swimmer_hunt_wait": {
-      "text": "dialogue.mmmo.laila.calm_swimmer_hunt_wait"
+      "text": "dialogue.mmmo.laila.calm_swimmer_hunt_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.laila.calm_swimmer_hunt_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.laila.calm_swimmer_hunt_wait.c1",
+          "next": "idle"
+        }
+      ]
     },
     "calm_vulture_watch_wait": {
-      "text": "dialogue.mmmo.laila.calm_vulture_watch_wait"
+      "text": "dialogue.mmmo.laila.calm_vulture_watch_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.laila.calm_vulture_watch_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.laila.calm_vulture_watch_wait.c1",
+          "next": "idle"
+        }
+      ]
     },
     "calm_dune_patrol_brief": {
       "text": "dialogue.mmmo.laila.calm_dune_patrol_brief",
@@ -62,6 +89,10 @@
         },
         {
           "text": "dialogue.mmmo.laila.calm_dune_patrol_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.laila.calm_dune_patrol_brief.c2",
+          "next": "idle"
         }
       ]
     },
@@ -76,6 +107,10 @@
         },
         {
           "text": "dialogue.mmmo.laila.calm_swimmer_hunt_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.laila.calm_swimmer_hunt_brief.c2",
+          "next": "idle"
         }
       ]
     },
@@ -90,6 +125,10 @@
         },
         {
           "text": "dialogue.mmmo.laila.calm_vulture_watch_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.laila.calm_vulture_watch_brief.c2",
+          "next": "idle"
         }
       ]
     },

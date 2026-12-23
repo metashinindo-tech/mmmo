@@ -136,7 +136,7 @@ public class BeetleQueen extends AltarBoss {
         Moves.dash(this, moveVec(), speed);
         setYRot(Area.yawOf(moveVec()));
         if (k % 3 == 0) Moves.fx(this, MobFx.Kind.DUST, position(), 1.4, 0x7A6A50);
-        for (LivingEntity e : Moves.foes(this, position().add(moveVec().scale(1.3 * BOSS_GROW)), half + 0.3 * BOSS_GROW))
+        for (LivingEntity e : Moves.lane(this, areas, position().add(moveVec().scale(1.3 * BOSS_GROW)), half + 0.3 * BOSS_GROW))
             if (markOnce("r" + e.getId())) Moves.hit(this, move, e, Moves.atk(this, mult), moveVec().scale(1.0), 0.4);
         if (horizontalCollision && k > 2) {
             setMoveVec(Vec3.ZERO);
@@ -163,8 +163,8 @@ public class BeetleQueen extends AltarBoss {
                     Moves.fx(m, MobFx.Kind.SWEEP, m.position(), SWEEP_R, COLOR);
                     Moves.sound(m, SoundEvents.PLAYER_ATTACK_SWEEP, 1.2F, 0.5F);
                 });
-        Move charge = Move.of("charge").range(5 * BOSS_GROW, CHARGE_LEN).cooldown(150).weight(2).timing(18, 22, 28).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
-        charge.onStart((m, t) -> self(m).show(Area.line(self(m).feet(), m.getYRot(), CHARGE_LEN, CHARGE_HALF), self(m).windup(charge)))
+        Move charge = Move.of("charge").range(5 * BOSS_GROW, CHARGE_LEN).run(CHARGE_SPEED, 0, 1.3 * BOSS_GROW, CHARGE_HALF + 0.3 * BOSS_GROW).cooldown(150).weight(2).timing(18, 22, 28).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
+        charge.onStart((m, t) -> self(m).show(Area.line(self(m).feet(), m.getYRot(), charge.runLen(m), CHARGE_HALF), self(m).windup(charge)))
                 .onFire((m, t) -> m.setMoveVec(Moves.facing(m)))
                 .active((m, t, k) -> self(m).runStep(charge, k, CHARGE_SPEED, CHARGE_HALF, 1.5F, true));
         Move shell = Move.of("shell").range(0, 8 * BOSS_GROW).cooldown(260).weight(1).timing(6, 60, 8).stance(Stance.GUARD)
@@ -196,10 +196,10 @@ public class BeetleQueen extends AltarBoss {
                     Moves.fx(m, MobFx.Kind.SHOCKWAVE, m.position(), SLAM_R, COLOR);
                     Moves.sound(m, SoundEvents.GENERIC_EXPLODE.value(), 1F, 0.6F);
                 });
-        Move glide = Move.of("glide").range(4 * BOSS_GROW, GLIDE_LEN).cooldown(220).weight(2).timing(16, 30, 24).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim()
+        Move glide = Move.of("glide").range(4 * BOSS_GROW, GLIDE_LEN).run(GLIDE_SPEED, 0, 1.3 * BOSS_GROW, GLIDE_HALF + 0.3 * BOSS_GROW).cooldown(220).weight(2).timing(16, 30, 24).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim()
                 .when((m, t) -> phase2(m));
         glide.onStart((m, t) -> {
-            self(m).show(Area.line(self(m).feet(), m.getYRot(), GLIDE_LEN, GLIDE_HALF), self(m).windup(glide));
+            self(m).show(Area.line(self(m).feet(), m.getYRot(), glide.runLen(m), GLIDE_HALF), self(m).windup(glide));
             Moves.sound(m, SoundEvents.BEEHIVE_WORK, 2F, 0.8F);
         }).onFire((m, t) -> m.setMoveVec(Moves.facing(m)))
                 .active((m, t, k) -> {

@@ -84,20 +84,20 @@ public class CrystalBison extends HornedBoar {
             for (LivingEntity e : Moves.foesIn(m, self(m).areas.get(0))) Moves.hit(m, gore, e, Moves.atk(m, 1.3F), Moves.facing(m).scale(0.6), 0.5);
             Moves.sound(m, SoundEvents.HOGLIN_ATTACK, 1F, 0.8F);
         });
-        Move charge = Move.of("charge").range(5, 16).cooldown(150).weight(3).timing(22, 24, 32).grade(HitGrade.HEAVY)
+        Move charge = Move.of("charge").range(5, 16).run(BISON_CHARGE_SPEED, 0, 0, CHARGE_HIT_R).cooldown(150).weight(3).timing(22, 24, 32).grade(HitGrade.HEAVY)
                 .unparryable().sign(CRYSTAL_COLOR).noAim();
         charge.onStart((m, t) -> {
             float yaw = Area.yawOf(Moves.flat(m.position(), t.position()));
             m.setYRot(yaw);
             m.yBodyRot = yaw;
-            self(m).show(Area.line(m.position(), yaw, CHARGE_LEN, CHARGE_HIT_R), charge.timing(m).windup());
+            self(m).show(Area.line(m.position(), yaw, charge.runLen(m), CHARGE_HIT_R), charge.timing(m).windup());
             Moves.sound(m, SoundEvents.RAVAGER_ROAR, 0.8F, 1.2F);
         }).onFire((m, t) -> m.setMoveVec(Vec3.directionFromRotation(0F, self(m).areas.get(0).yaw())))
                 .active((m, t, k) -> {
                     if (m.moveVec() == Vec3.ZERO) return;
                     Moves.dash(m, m.moveVec(), BISON_CHARGE_SPEED);
                     m.setYRot((float) Math.toDegrees(Math.atan2(-m.moveVec().x, m.moveVec().z)));
-                    for (LivingEntity e : Moves.foes(m, m.position(), CHARGE_HIT_R))
+                    for (LivingEntity e : Moves.lane(m, self(m).areas, m.position(), CHARGE_HIT_R))
                         if (m.markOnce("hit" + e.getId())) Moves.hit(m, charge, e, Moves.atk(m, 1.7F), m.moveVec().scale(1.1), 0.35, ModEffects.STUN, 20);
                     boolean wall = m.horizontalCollision && k > 2;
                     if (wall || k == 23) {

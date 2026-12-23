@@ -57,10 +57,11 @@ public class PlainsWolf extends MmmoMob {
             Moves.cone(m, Moves.facing(m), 2.6, 50, e -> Moves.hit(m, bite, e, Moves.atk(m, 1.0F), Moves.facing(m).scale(0.3), 0.1, ModEffects.BLEED, 40));
             Moves.sound(m, SoundEvents.WOLF_GROWL, 0.8F, 1.3F);
         });
-        Move lunge = Move.of("lunge").range(3, 8).cooldown(100).weight(3).timing(14, 6, 14).grade(HitGrade.HEAVY).stance(Stance.ATTACK);
+        Move lunge = Move.of("lunge").range(2.6, 5.5).cooldown(100).weight(3).timing(14, 6, 14).grade(HitGrade.HEAVY).stance(Stance.ATTACK);
         lunge.onStart((m, t) -> Moves.sound(m, SoundEvents.WOLF_GROWL, 1F, 0.8F))
-                .onFire((m, t) -> Moves.leapAt(m, t.position(), Math.min(1.1, m.distanceTo(t) / 5.0), 0.35))
+                .onFire((m, t) -> Moves.aimPounce(m, t, 0))
                 .active((m, t, k) -> {
+                    Moves.pounce(m, k);
                     if (Moves.touch(m, t, 0.4) && m.markOnce("hit")) Moves.hit(m, lunge, t, Moves.atk(m, 1.5F), Moves.facing(m).scale(0.6), 0.2);
                 });
         Move howl = Move.of("howl").range(0, 12).cooldown(400).weight(1).timing(10, 20, 4)

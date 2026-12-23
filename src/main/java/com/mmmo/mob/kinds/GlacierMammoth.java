@@ -129,15 +129,15 @@ public class GlacierMammoth extends AltarBoss {
                     Moves.fx(m, MobFx.Kind.SWEEP, m.position(), GORE_R, COLOR);
                     Moves.sound(m, SoundEvents.PLAYER_ATTACK_SWEEP, 1.2F, 0.5F);
                 });
-        Move charge = Move.of("charge").range(5 * BOSS_GROW, CHARGE_LEN).cooldown(140).weight(3).timing(18, 24, 30).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
+        Move charge = Move.of("charge").range(5 * BOSS_GROW, CHARGE_LEN).run(CHARGE_SPEED, 0, 1.4 * BOSS_GROW, CHARGE_HALF + 0.4 * BOSS_GROW).cooldown(140).weight(3).timing(18, 24, 30).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
         charge.onStart((m, t) -> {
-            self(m).aimLine(t, CHARGE_LEN, CHARGE_HALF, self(m).windup(charge));
+            self(m).aimLine(t, charge.runLen(m), CHARGE_HALF, self(m).windup(charge));
             Moves.sound(m, SoundEvents.RAVAGER_ROAR, 1F, 0.6F);
         }).active((m, t, k) -> {
             if (self(m).moveVec() == Vec3.ZERO) return;
             Moves.dash(m, self(m).moveVec(), CHARGE_SPEED);
             if (k % 3 == 0) Moves.fx(m, MobFx.Kind.DUST, m.position(), 1.4, 0xF0F4F8);
-            for (LivingEntity e : Moves.foes(m, m.position().add(self(m).moveVec().scale(1.4 * BOSS_GROW)), CHARGE_HALF + 0.4 * BOSS_GROW))
+            for (LivingEntity e : Moves.lane(m, self(m).areas, m.position().add(self(m).moveVec().scale(1.4 * BOSS_GROW)), CHARGE_HALF + 0.4 * BOSS_GROW))
                 if (m.markOnce("c" + e.getId())) Moves.hit(m, charge, e, Moves.atk(m, 1.3F), self(m).moveVec().scale(1.2), 0.5);
             if (m.horizontalCollision && k > 2) {
                 self(m).setMoveVec(Vec3.ZERO);

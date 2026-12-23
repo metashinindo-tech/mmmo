@@ -13,5 +13,8 @@
   ],
   "exp_ratio": 0.03,
   "turn_in": "tobin",
-  "chapter": -1
+  "chapter": -1,
+  "items": [
+    "mmmo:mount_whistle"
+  ]
 }

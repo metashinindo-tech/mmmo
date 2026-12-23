@@ -57,7 +57,13 @@ neoForge {
         // 自動テスト: ./gradlew runGameTestServer で全テストを走らせて終わる
         gameTestServer {
             type = "gameTestServer"
-            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+            // -PauditMobs=<先> = 敵の技の点検、-PauditLoad=<先> = 重さの点検だけを走らせる(gametest/*AuditGameTests。普段の試験には入らない)
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.hasProperty('auditMobs') || project.hasProperty('auditLoad') ? 'mmmo_audit' : project.mod_id
+            if (project.hasProperty('auditLoad')) systemProperty 'mmmo.audit.load', project.property('auditLoad')
+            if (project.hasProperty('auditMobs')) {
+                systemProperty 'mmmo.audit.out', project.property('auditMobs')
+                systemProperty 'mmmo.audit.only', project.findProperty('auditOnly') ?: ''
+            }
             // 地形の見取り図などのプレビューの出し先(テストの時だけ。配布 jar では書かない)
             systemProperty 'mmmo.preview', file('tools/preview').absolutePath
             // 全体地図を焼き直す: ./gradlew runGameTestServer -PbakeMap(world/MapBake。地形の版が上がった時)
@@ -166,6 +172,7 @@ tasks.named('jar', Jar) {
     exclude 'com/mmmo/gametest/**'
     exclude 'com/mmmo/client/film/**'
     exclude 'mmmo.gametest.mixins.json'
+    exclude 'data/mmmo_audit/**'
     exclude 'data/mmmo/structure/empty.nbt'
     exclude 'data/mmmo/structure/empty_wide.nbt'
 }

@@ -54,6 +54,7 @@ public final class HitFxClient {
             // 近接の武器のスキルと必殺技の当たりは、前のドット調(素手の攻撃と同じ pixel)。依頼者の指示 2026-11-26「元々のエフェクトも復活させて、
             // スキルと必殺に使って」「それより前の拳の攻撃とかに使われてるエフェクト」。通常攻撃は combo が立つ。杖の弾(ARCANE)は通常とスキルを見分けられないので案3 のまま
             if (armed && p.combo()) MixFx.cycleHit(mc, level, p);
+            else if (com.mmmo.client.fx.book.BookShows.covers(attacker)) MixFx.sparks(mc, level.random, new Vec3(p.x(), p.y(), p.z()), 4, 0.2, PixelParticle.paletteOf(p.color()));   // 見本帳のエフェクトが受け持つ当たり: 火花だけ(2026-12-23)
             else if (armed && weapon == Weapon.ARCANE) MixFx.hit(mc, level, p, attacker);
             else pixel(mc, level, p, attacker, weapon);
         }
@@ -84,10 +85,9 @@ public final class HitFxClient {
         level.playLocalSound(p.x(), p.y(), p.z(), materialSound(target), SoundSource.PLAYERS, def.volume() * LAYER_VOLUME, pitch, false);
         }
 
-        float stopSpeed = p.combo() ? HitStop.COMBO_SPEED : 0F;
-        HitStop.start(attacker, def.stopTicks(), stopSpeed);
-        HitStop.start(target, def.stopTicks(), stopSpeed);
-        HitFlash.start(target, def.stopTicks(), def.shake());
+        HitStop.start(attacker, def.stopTicks());   // 通常攻撃は 0 で届く(止めない)
+        HitStop.start(target, def.stopTicks());
+        HitFlash.start(target, Math.max(1, def.stopTicks()), def.shake());   // 白い光は止めない時も出す
 
         if (mc.player != null && def.shake() > 0F) {
             boolean involved = mc.player == attacker || mc.player == target;

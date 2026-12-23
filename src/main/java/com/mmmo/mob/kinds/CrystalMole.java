@@ -142,11 +142,11 @@ public class CrystalMole extends AltarBoss {
         return from.add(Vec3.directionFromRotation(0F, yaw + line * 90F).scale(SPIKE_STEP * (i + 1)));
     }
 
-    private void aimCharge(LivingEntity t, int ticks) {
+    private void aimCharge(Move move, LivingEntity t, int ticks) {
         float yaw = Area.yawOf(Moves.flat(position(), t.position()));
         setYRot(yaw);
         yBodyRot = yaw;
-        show(Area.line(feet(), yaw, CHARGE_LEN, CHARGE_HALF), ticks);
+        show(Area.line(feet(), yaw, move.runLen(this), CHARGE_HALF), ticks);
     }
 
     @Override
@@ -174,9 +174,9 @@ public class CrystalMole extends AltarBoss {
                     for (int i = 1; i <= 3; i++) Moves.fx(m, MobFx.Kind.DUST, m.position().add(Moves.facing(m).scale(SPRAY_R * i / 3.0)), 1.6, 0x6A5A48);
                     Moves.sound(m, SoundEvents.ROOTED_DIRT_BREAK, 1.4F, 0.6F);
                 });
-        Move charge = Move.of("charge").range(5 * BOSS_GROW, CHARGE_LEN).cooldown(140).weight(2).timing(18, 22, 28).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
+        Move charge = Move.of("charge").range(5 * BOSS_GROW, CHARGE_LEN).run(CHARGE_SPEED, 0, 1.2 * BOSS_GROW, CHARGE_HALF + 0.4 * BOSS_GROW).cooldown(140).weight(2).timing(18, 22, 28).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
         charge.onStart((m, t) -> {
-            self(m).aimCharge(t, self(m).windup(charge));
+            self(m).aimCharge(charge, t, self(m).windup(charge));
             Moves.sound(m, SoundEvents.RAVAGER_ROAR, 0.6F, 1.4F);
         }).onFire((m, t) -> m.setMoveVec(Vec3.directionFromRotation(0F, self(m).areas.get(0).yaw())))
                 .active((m, t, k) -> self(m).dashStep(charge, k));
@@ -262,7 +262,7 @@ public class CrystalMole extends AltarBoss {
         Moves.dash(this, moveVec(), CHARGE_SPEED);
         setYRot(Area.yawOf(moveVec()));
         if (k % 3 == 0) Moves.fx(this, MobFx.Kind.DUST, position(), 1.2, 0x6A5A48);
-        for (LivingEntity e : Moves.foes(this, position().add(moveVec().scale(1.2 * BOSS_GROW)), CHARGE_HALF + 0.4 * BOSS_GROW))
+        for (LivingEntity e : Moves.lane(this, areas, position().add(moveVec().scale(1.2 * BOSS_GROW)), CHARGE_HALF + 0.4 * BOSS_GROW))
             if (markOnce("c" + e.getId())) Moves.hit(this, move, e, Moves.atk(this, 1.4F), moveVec().scale(1.0), 0.4);
         if (horizontalCollision && k > 2) {
             Moves.fx(this, MobFx.Kind.STARS, position().add(0, 1.5 * BOSS_GROW, 0), 1.2);

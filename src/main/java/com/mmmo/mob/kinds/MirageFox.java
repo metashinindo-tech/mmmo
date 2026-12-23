@@ -123,11 +123,12 @@ public class MirageFox extends MmmoMob {
             if (real(m)) Moves.cone(m, Moves.facing(m), 2.6 * G, 50, e -> Moves.hit(m, bite, e, Moves.atk(m, 1.0F), Moves.facing(m).scale(0.3), 0.1));
             Moves.sound(m, SoundEvents.FOX_BITE, 1F, 0.8F);
         });
-        Move lunge = Move.of("lunge").range(3 * G, 8 * G).cooldown(90).weight(3).timing(12, 6, 12).grade(HitGrade.HEAVY)
+        Move lunge = Move.of("lunge").range(2.6 * G, 5 * G).cooldown(90).weight(3).timing(12, 6, 12).grade(HitGrade.HEAVY)
                 .unparryable().marker(1.4 * G, true).sign(HEAT_COLOR);
         lunge.onStart((m, t) -> Moves.sound(m, SoundEvents.FOX_AGGRO, 1F, 1.0F))
-                .onFire((m, t) -> Moves.leapAt(m, t.position(), Math.min(1.1, m.distanceTo(t) / (5.0 * G)), 0.35))
+                .onFire((m, t) -> Moves.aimPounce(m, t, 0))
                 .active((m, t, k) -> {
+                    Moves.pounce(m, k);
                     if (real(m) && Moves.touch(m, t, 0.5 * G) && m.markOnce("hit")) Moves.hit(m, lunge, t, Moves.atk(m, 1.4F), Moves.facing(m).scale(0.6), 0.2);
                 });
         Move mirage = Move.of("mirage").range(0, 10 * G).cooldown(400).weight(3).timing(10, 6, 10)

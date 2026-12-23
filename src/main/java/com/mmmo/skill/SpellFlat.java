@@ -51,6 +51,10 @@ public final class SpellFlat {
     /** 唱えた後に傷の倍率を効かせる長さ(tick。呪文の弾・場が残る間。過ぎた後の同じ呪文(巻物など)には掛けない)。 */
     public static final int SCALE_TICKS = 400;
 
+    /** 重力の裂け目。Iron's の玉は引き寄せるだけで傷が 0 なので、玉の傷(10 刻みごと)を攻撃力の割合で決める(2026-12-23。割合は私の判断)。 */
+    public static final String GRAVITY = "irons_spellbooks:gravity_fissure";
+    public static final double GRAVITY_SCALE = 0.3;
+
     private static final ResourceLocation FLAT_ID = Mmmo.id("spell_flat");
 
     /** 人ごと・呪文ごとの傷の倍率と、効く期限(世界の時刻)。 */
@@ -86,11 +90,19 @@ public final class SpellFlat {
             power.removeModifier(FLAT_ID);
         }
         if (THUNDERSTORM.equals(id)) storm(level, player, spellLevel);
+        if (GRAVITY.equals(id)) crush(level, player);
     }
 
     /** 傷の倍率(純関数): 期限の内だけ。 */
     public static double mult(double mult, long until, long now) {
         return now <= until ? mult : 1.0;
+    }
+
+    /** 今唱えた重力の玉に傷を付ける。 */
+    private static void crush(ServerLevel level, ServerPlayer player) {
+        float damage = (float) (player.getAttributeValue(net.minecraft.world.entity.ai.attributes.Attributes.ATTACK_DAMAGE) * GRAVITY_SCALE);
+        for (var hole : level.getEntitiesOfClass(io.redspace.ironsspellbooks.entity.spells.black_hole.BlackHole.class, player.getBoundingBox().inflate(8), h -> h.getOwner() == player && h.tickCount == 0 && h.getDamage() <= 0))
+            hole.setDamage(damage);
     }
 
     /** 雷雨の 1 撃の段階(P = 1 の時の Iron's の段階)。 */

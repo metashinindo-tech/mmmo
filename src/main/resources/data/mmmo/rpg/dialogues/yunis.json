@@ -43,13 +43,40 @@
   ],
   "nodes": {
     "elda_trail_patrol_wait": {
-      "text": "dialogue.mmmo.yunis.elda_trail_patrol_wait"
+      "text": "dialogue.mmmo.yunis.elda_trail_patrol_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yunis.elda_trail_patrol_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.yunis.elda_trail_patrol_wait.c1",
+          "next": "idle"
+        }
+      ]
     },
     "deer_antlers_wait": {
-      "text": "dialogue.mmmo.yunis.deer_antlers_wait"
+      "text": "dialogue.mmmo.yunis.deer_antlers_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yunis.deer_antlers_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.yunis.deer_antlers_wait.c1",
+          "next": "idle"
+        }
+      ]
     },
     "sentinel_watch_wait": {
-      "text": "dialogue.mmmo.yunis.sentinel_watch_wait"
+      "text": "dialogue.mmmo.yunis.sentinel_watch_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yunis.sentinel_watch_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.yunis.sentinel_watch_wait.c1",
+          "next": "idle"
+        }
+      ]
     },
     "elda_trail_patrol_brief": {
       "text": "dialogue.mmmo.yunis.elda_trail_patrol_brief",
@@ -62,6 +89,10 @@
         },
         {
           "text": "dialogue.mmmo.yunis.elda_trail_patrol_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.yunis.elda_trail_patrol_brief.c2",
+          "next": "idle"
         }
       ]
     },
@@ -76,6 +107,10 @@
         },
         {
           "text": "dialogue.mmmo.yunis.deer_antlers_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.yunis.deer_antlers_brief.c2",
+          "next": "idle"
         }
       ]
     },
@@ -90,6 +125,10 @@
         },
         {
           "text": "dialogue.mmmo.yunis.sentinel_watch_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.yunis.sentinel_watch_brief.c2",
+          "next": "idle"
         }
       ]
     },

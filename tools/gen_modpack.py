@@ -25,12 +25,12 @@ AUTHOR = "metashinindo-tech"
 # (名前, CurseForge の slug, projectID, fileID, 中の版, 役目)
 FILES = [
     # 必須(MMMO の neoforge.mods.toml の required と、その前提)
-    ("GeckoLib", "geckolib", 388172, 8893490, "4.9.3", "必須"),
+    ("GeckoLib", "geckolib", 388172, 9939003, "4.9.6", "必須"),
     ("Epic Fight", "epic-fight-mod", 405076, 8175609, "21.17.3.1", "必須"),
-    ("Iron's Spells 'n Spellbooks", "irons-spells-n-spellbooks", 855414, 8680204, "3.16.3", "必須"),
-    ("Iron's Lib", "irons-lib", 1492763, 9328060, "2.3.0", "必須(Iron's Spells の前提)"),
+    ("Iron's Spells 'n Spellbooks", "irons-spells-n-spellbooks", 855414, 10427295, "3.16.5", "必須"),
+    ("Iron's Lib", "irons-lib", 1492763, 10346678, "2.5.0", "必須(Iron's Spells の前提)"),
     ("Player Animator", "playeranimator", 658587, 7389814, "2.0.4", "必須(Iron's Spells の前提)"),
-    ("Curios API", "curios", 309927, 6529130, "9.5.1", "必須"),
+    ("Curios API", "curios", 309927, 9806453, "9.6.1", "必須"),
     ("Handcrafted", "handcrafted", 538214, 6330030, "4.0.3", "必須"),
     ("Resourceful Lib", "resourceful-lib", 570073, 5973188, "3.0.12", "必須(Handcrafted の前提)"),
     # E20 Simply Tooltips(必須。クライアントだけ。2026-12-18)と前提(Curse Maven で落として modId と版を確かめた)
@@ -56,7 +56,7 @@ FILES = [
 ]
 EXCALIBUR_FILE = "Excalibur_V1.21.1.zip"
 # MMMO を CurseForge に載せたら (projectID, fileID) を書く
-MMMO_PROJECT = (1881924, 10405819)  # CurseForge の MMMO 0.1.2(2026-12-18 に上げた。0.1.1 は 10405291、0.1.0 は 10383237)
+MMMO_PROJECT = (1881924, 10418761)  # CurseForge の MMMO 0.1.3(2026-12-19。0.1.2 は 10405819、0.1.1 は 10405291、0.1.0 は 10383237)
 # MMMO Shader を CurseForge に載せた番号 (projectID, fileID, ファイル名)。CurseForge のパックは CurseForge に無い物を入れられないので overrides でなくこちら
 MMMO_SHADER = (1882129, 10385216, "MMMO-Shader.zip")  # 2026-12-18 に上げた
 # MMMO Lite(perf ブランチの perf/)を CurseForge に載せた番号 (projectID, fileID)。依頼者 2026-12-18「パックに入れる」
@@ -111,8 +111,8 @@ def main():
         (ov / "shaderpacks").mkdir()
         shutil.copy2(shader, ov / "shaderpacks" / shader.name)
         (ov / "config/iris.properties").write_text("shaderPack=%s\nenableShaders=false\n" % shader.name, encoding="utf-8")
-    # リソースパックは最初から有効(options.txt はこの行だけ。ほかの設定は Minecraft の既定)
-    (ov / "options.txt").write_text('resourcePacks:["vanilla","file/%s"]\n' % EXCALIBUR_FILE, encoding="utf-8")
+    # リソースパックは最初から有効、チュートリアルは出さない(options.txt はこの 2 行だけ。ほかの設定は Minecraft の既定)
+    (ov / "options.txt").write_text('resourcePacks:["vanilla","file/%s"]\ntutorialStep:none\n' % EXCALIBUR_FILE, encoding="utf-8")
 
     out_dir.mkdir(parents=True, exist_ok=True)
     out = out_dir / ("%s-%s%s.zip" % (PACK_NAME, version, "-test" if with_jar and not MMMO_PROJECT else ""))

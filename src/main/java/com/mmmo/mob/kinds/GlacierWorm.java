@@ -212,7 +212,7 @@ public class GlacierWorm extends AltarBoss {
         Moves.dash(this, moveVec(), CHARGE_SPEED);
         setYRot(Area.yawOf(moveVec()));
         if (k % 3 == 0) Moves.fx(this, MobFx.Kind.SHOCKWAVE, position(), 1.6, COLOR);
-        for (LivingEntity e : Moves.foes(this, position().add(moveVec().scale(1.3 * BOSS_GROW)), CHARGE_HALF + 0.3 * BOSS_GROW))
+        for (LivingEntity e : Moves.lane(this, areas, position().add(moveVec().scale(1.3 * BOSS_GROW)), CHARGE_HALF + 0.3 * BOSS_GROW))
             if (markOnce("c" + e.getId())) frost(move, e, 1.4F, moveVec().scale(1.0), 0.4, 0);
         if (horizontalCollision && k > 2) setMoveVec(Vec3.ZERO);
     }
@@ -309,9 +309,9 @@ public class GlacierWorm extends AltarBoss {
             }
             if (k == ICICLE_FALL - 1) for (int i = 1; i < w.areas.size(); i++) w.erupt(tremor, w.areas.get(i), 1.0F, 0.2);
         });
-        Move charge = Move.of("charge").range(4 * BOSS_GROW, CHARGE_LEN).cooldown(200).weight(2).timing(18, 24, 22).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
+        Move charge = Move.of("charge").range(4 * BOSS_GROW, CHARGE_LEN).run(CHARGE_SPEED, 0, 1.3 * BOSS_GROW, CHARGE_HALF + 0.3 * BOSS_GROW).cooldown(200).weight(2).timing(18, 24, 22).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
         charge.onStart((m, t) -> {
-            self(m).show(Area.line(self(m).feet(), m.getYRot(), CHARGE_LEN, CHARGE_HALF), self(m).windup(charge));
+            self(m).show(Area.line(self(m).feet(), m.getYRot(), charge.runLen(m), CHARGE_HALF), self(m).windup(charge));
             Moves.sound(m, SoundEvents.RAVAGER_ROAR, 1.2F, 0.6F);
         }).onFire((m, t) -> m.setMoveVec(Moves.facing(m)))
                 .active((m, t, k) -> {

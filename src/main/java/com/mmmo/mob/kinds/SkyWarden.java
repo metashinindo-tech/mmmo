@@ -49,6 +49,10 @@ public class SkyWarden extends AltarBoss {
     /** 残る竜巻: {Area, 消える tick}。 */
     private final List<Object[]> tornadoes = new ArrayList<>();
 
+    /** 跳びの技: 発動から着くまで(tick。発動の長さより短く)と高さ。前は着く前に発動が終わり、誰にも当たらなかった(2026-12-23)。 */
+    public static final int LEAP_TICKS = 13;
+    public static final double LEAP_UP = 7.0;
+
     public SkyWarden(EntityType<? extends SkyWarden> type, Level level) {
         super(type, level);
     }
@@ -200,15 +204,13 @@ public class SkyWarden extends AltarBoss {
             Vec3 to = t == null ? self(m).ahead(6) : t.position();
             self(m).face(self(m).yawTo(t));
             self(m).setMoveVec(to);
-            self(m).show(Area.circle(to, DIVE_R), self(m).windup(dive) + 10);
+            self(m).show(Area.circle(to, DIVE_R), self(m).windup(dive) + LEAP_TICKS + 1);
             Moves.sound(m, SoundEvents.ENDER_DRAGON_FLAP, 2F, 0.5F);
-        }).onFire((m, t) -> {
-            Vec3 d = self(m).moveVec().subtract(m.position());
-            m.setDeltaMovement(d.x * 0.11, 1.25, d.z * 0.11);
-            m.hasImpulse = true;
         }).active((m, t, k) -> {
-            if (k > 3 && m.onGround() && m.markOnce("land")) {
-                for (LivingEntity e : Moves.foes(m, m.position(), DIVE_R))
+            Moves.arc(m, self(m).moveVec(), LEAP_UP, k, LEAP_TICKS);
+            if (k == LEAP_TICKS) {
+                m.setDeltaMovement(Vec3.ZERO);
+                for (LivingEntity e : Moves.foesIn(m, self(m).areas.get(0)))
                     Moves.hit(m, dive, e, Moves.atk(m, 1.6F), Moves.flat(m.position(), e.position()).scale(0.9), 0.4);
                 Moves.fx(m, MobFx.Kind.SHOCKWAVE, m.position(), DIVE_R, COLOR);
                 Moves.fx(m, MobFx.Kind.GROUND_RUPTURE, m.position(), 0F, DIVE_R, COLOR, false);   // 大技の演出: 急降下で床がめくれる

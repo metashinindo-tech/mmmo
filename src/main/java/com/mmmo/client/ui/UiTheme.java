@@ -33,5 +33,12 @@ public final class UiTheme {
     public static final int MENU_DIM = 0xFF5E4A32, MENU_ON_STONE = 0xFFF2E6CC, MENU_KEY_ON_STONE = 0xFFE6D6B0, MENU_GEM = 0xFFC8283A, MENU_GEM_LIGHT = 0xFFFF8C8C,
             MENU_RULE = 0x80A07A4C;
 
+    /**
+     * 読み物の画面(目録・地域の記録・冒険者の心得)の色(依頼者の指示 2026-12-23「明るい背景に暗い文字で見づらい」→ 暗い地に明るい文字)。
+     * 地・枠の中の地・枠の線・区切りの線、本文・見出し・箇条の名前・数・点と弱い文字。
+     */
+    public static final int READ_GROUND = 0xFF1E1712, READ_INSET = 0xFF120D0A, READ_EDGE = 0xFF6A5030, READ_RULE = 0x80B08A50,
+            READ_TEXT = 0xFFF2EAD8, READ_HEAD = 0xFFFFD070, READ_NAME = 0xFF9CCBFF, READ_NUM = 0xFFFFB45C, READ_DIM = 0xFFB4A48A;
+
     private UiTheme() {}
 }

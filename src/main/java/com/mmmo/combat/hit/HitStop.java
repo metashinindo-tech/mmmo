@@ -15,8 +15,6 @@ public final class HitStop {
 
     /** 1回で止められる上限(tick)。定義の書き間違いで固まり続けないための安全弁。 */
     public static final int MAX_TICKS = 10;
-    /** 通常攻撃(プレイヤーのコンボ・ダッシュ・空中)のヒットストップの間の再生の速さ(依頼者の指示 2026-11-13: 通常攻撃は短く)。0.5 = 止まる長さが半分。 */
-    public static final float COMBO_SPEED = 0.5F;
 
     /** 止まる時刻と、その間の再生の速さ(0 = 止める)。 */
     private record Stop(long until, float speed) {}
@@ -54,7 +52,7 @@ public final class HitStop {
         UNTIL.remove(entity);
     }
 
-    /** 動きの再生速度に掛ける。止まっている間は 0(通常攻撃は COMBO_SPEED)。 */
+    /** 動きの再生速度に掛ける。止まっている間は 0。 */
     public static float playSpeed(Entity entity, float speed) {
         if (!isStopped(entity)) return speed;
         Stop st = UNTIL.get(entity);

@@ -30,11 +30,23 @@ public final class ProgressionEvents {
     /** 所持品を失わない(指示書「死亡」)。バニラの決まりに任せるのが一番安全(装飾品枠の Curios も同じ決まりに従う)。 */
     @SubscribeEvent
     public static void onServerStarted(ServerStartedEvent event) {
-        GameRules.BooleanValue keep = event.getServer().getGameRules().getRule(GameRules.RULE_KEEPINVENTORY);
-        if (!keep.get()) {
-            keep.set(true, event.getServer());
-            Mmmo.LOGGER.info("keepInventory を有効にした(死亡で所持品を失わない)");
-        }
+        keepInventory(event.getServer());
+    }
+
+    /**
+     * 倒れた時にも確かめる(2026-12-23)。Essential は世界を開いた後に level.dat の古い決まりをサーバーへ書き戻すので、
+     * 始まった時に有効にしても外れ、倒れると持ち物を全部落としていた。持ち物を落とす処理(Player.dropEquipment)はこの出来事の後。
+     */
+    @SubscribeEvent(priority = net.neoforged.bus.api.EventPriority.HIGHEST)
+    public static void onDying(LivingDeathEvent event) {
+        if (event.getEntity() instanceof ServerPlayer player) keepInventory(player.server);
+    }
+
+    private static void keepInventory(net.minecraft.server.MinecraftServer server) {
+        GameRules.BooleanValue keep = server.getGameRules().getRule(GameRules.RULE_KEEPINVENTORY);
+        if (keep.get()) return;
+        keep.set(true, server);
+        Mmmo.LOGGER.info("keepInventory を有効にした(死亡で所持品を失わない)");
     }
 
     @SubscribeEvent

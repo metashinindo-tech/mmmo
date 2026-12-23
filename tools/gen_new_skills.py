@@ -102,7 +102,7 @@ SPELLS = {
     'sunbeam': ('サンビーム', '狙った先に天から光の柱を落とす。', 'irons_spellbooks:sunbeam', 8, 25, 200, None, 0xFFE08A, 'star'),
     'frostwave': ('フロストウェーブ', '自分を中心に冷気の波を広げ、周りの敵を凍えさせる。', 'irons_spellbooks:frostwave', 8, 25, 240, ('mmmo:freeze', 60), 0x9FD8F0, 'whirl'),
     'gust': ('突風', '前へ強い突風を起こし、敵を吹き飛ばす。壁に叩きつけられた敵は傷を受ける。', 'irons_spellbooks:gust', 10, 15, 160, None, 0xD8F0E8, 'wave'),
-    'gravity_fissure': ('グラビティフィッシャー', '前へ重力の裂け目を走らせ、上の敵を押し潰す。', 'irons_spellbooks:gravity_fissure', 5, 30, 300, None, 0x9A6AE0, 'whirl'),
+    'gravity_fissure': ('グラビティフィッシャー', '前へ重力の玉をゆっくり走らせ、周り(半径 3.5)の敵を引き寄せて押し潰す。玉の中の敵に 0.5 秒ごとに攻撃力の 30%。', 'irons_spellbooks:gravity_fissure', 5, 30, 300, None, 0x9A6AE0, 'whirl'),
 }
 # 魔法使いの初期スキル(classes/mage.json の skills)。専用の一覧には入れない。氷柱は初期から外したので専用(本で覚える)へ
 MAGE_INITIAL = ('firebolt', 'thunderstorm')

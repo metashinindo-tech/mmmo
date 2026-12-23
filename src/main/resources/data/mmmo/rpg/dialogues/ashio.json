@@ -100,7 +100,16 @@
       ]
     },
     "clue_ferry_lanterns": {
-      "text": "dialogue.mmmo.ashio.clue_ferry_lanterns"
+      "text": "dialogue.mmmo.ashio.clue_ferry_lanterns",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.ashio.clue_ferry_lanterns.c0"
+        },
+        {
+          "text": "dialogue.mmmo.ashio.clue_ferry_lanterns.c1",
+          "next": "idle"
+        }
+      ]
     },
     "bitter_remedy_wait": {
       "text": "dialogue.mmmo.ashio.bitter_remedy_wait",

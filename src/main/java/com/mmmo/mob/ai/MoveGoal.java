@@ -99,6 +99,14 @@ public class MoveGoal extends Goal {
         return false;
     }
 
+    /**
+     * 技の終わり(Move.onEnd)から、続けて出す技を決める(灰都の王の鎖 → 掴みなど)。技が途中で止められた時と、
+     * 次の技がもう決まっている時(形態の変わり目の咆哮や大技)は何もしない: 前はその大技を上書きして消していた(2026-12-23)。
+     */
+    public void follow(String id) {
+        if (!interrupted && forced == null) force(id);
+    }
+
     /** 怯み・崩れなどで技を止める。 */
     public void interrupt() {
         if (cur != null) interrupted = true;
@@ -140,7 +148,7 @@ public class MoveGoal extends Goal {
         for (Move m : moves) {
             if (now() < ready.getOrDefault(m.id, 0L) || (m.once && used.contains(m.id))) continue;
             if (!com.mmmo.desaria.BreakWishes.allowed(mob, m)) continue;   // デザリアの権能「禁止」
-            if (d < m.min || d > m.max || hp >= m.hpBelow) continue;
+            if (d < m.near(mob) || d > m.reach(mob) || hp >= m.hpBelow) continue;
             if (m.needSight && !mob.hasLineOfSight(tg)) continue;
             if (!m.when.test(mob, tg)) continue;
             float styleW = style != null ? style.weight(m.id) : 1F;   // ボスの型(BossStyle.weights)
@@ -306,7 +314,7 @@ public class MoveGoal extends Goal {
             if (!m.id.equals(id)) continue;
             if (m.once && used.contains(m.id)) return null;
             double d = mob.moveRange(target);
-            if (d > m.max * BossStyle.COMBO_REACH || mob.getHealth() / mob.getMaxHealth() >= m.hpBelow) return null;
+            if (d > m.reach(mob) * BossStyle.COMBO_REACH || mob.getHealth() / mob.getMaxHealth() >= m.hpBelow) return null;
             if (m.needSight && !mob.hasLineOfSight(target)) return null;
             if (!com.mmmo.desaria.BreakWishes.allowed(mob, m) || !m.when.test(mob, target)) return null;
             return m;

@@ -602,7 +602,7 @@ public class SunkenAshKing extends AltarBoss implements com.mmmo.mob.prop.IcePro
             Moves.fx(m, MobFx.Kind.DUST, k.sweepFrom.add(flatDir(a.yaw()).scale(5)), 5);
             Moves.sound(m, SoundEvents.PLAYER_ATTACK_SWEEP, 2F, 0.4F);
         }).onEnd((m, t) -> {
-            if (self(m).blue() && t != null && t.isAlive() && self(m).moveGoal != null) self(m).moveGoal.force("slam");
+            if (self(m).blue() && t != null && t.isAlive() && self(m).moveGoal != null) self(m).moveGoal.follow("slam");
         });
         // ---- 叩きつけ(地のひびの火が残る)
         Move slam = Move.of("slam").range(0, SLAM_REACH + SLAM_R).cooldown(80).weight(4).timing(20, 4, 32).grade(HitGrade.HEAVY).unparryable().sign(COLOR);
@@ -795,7 +795,7 @@ public class SunkenAshKing extends AltarBoss implements com.mmmo.mob.prop.IcePro
             Moves.fx(m, MobFx.Kind.LIGHT_RAY, ca.origin(), ca.yaw(), self(m).outside ? FIELD_R * 2 + 2 : CHAIN_LEN, CHAIN_HOT, false);
             Moves.sound(m, SoundEvents.CHAIN_BREAK, 2F, 0.4F);
         }).onEnd((m, t) -> {
-            if (t != null && t.isAlive() && (self(m).outside || m.distanceTo(t) < GRAB_R + 2) && self(m).moveGoal != null) self(m).moveGoal.force("grab");
+            if (t != null && t.isAlive() && (self(m).outside || m.distanceTo(t) < GRAB_R + 2) && self(m).moveGoal != null) self(m).moveGoal.follow("grab");
         });
         // ---- 王冠の閃光(第二形態から)
         Move flash = Move.of("flash").range(0, FLASH_R).cooldown(240).weight(2).timing(26, 6, 30).grade(HitGrade.LIGHT).unparryable().sign(0xFFF0A0).noAim()

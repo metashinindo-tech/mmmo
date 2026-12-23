@@ -63,7 +63,7 @@ public class BanditChief extends MmmoMob {
             Moves.sound(m, SoundEvents.PLAYER_ATTACK_SWEEP, 1F, 0.8F);
         });
         Move cleave = Move.of("cleave").range(0, 4.0).cooldown(120).weight(3).timing(24, 4, 24).grade(HitGrade.HEAVY)
-                .unparryable().markerSelf(CLEAVE_AHEAD + CLEAVE_R).sign(GOLD_COLOR);
+                .unparryable().markerAhead(CLEAVE_R, CLEAVE_AHEAD).sign(GOLD_COLOR);
         cleave.onFire((m, t) -> {
             Vec3 at = m.position().add(Moves.facing(m).scale(CLEAVE_AHEAD));
             Moves.quake(m, cleave, at, CLEAVE_R, Moves.atk(m, 1.9F), 0.5, 0.4, null, 0);

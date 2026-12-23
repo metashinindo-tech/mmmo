@@ -20,8 +20,8 @@ public class RecordScreen extends MmmoScreen {
 
     /** 2026-12-12: 字を大きくしたので広げた(画面に入らない時は UiLayout.panel が縮める)。 */
     private static final int W = 440, H = 280, PAD = 10, LIST_W = 140, ROW_H = 12, GAP = 3, TAB_H = 14;
-    /** 見出し・箇条の名前・数・地の文の色(紙の上で読める濃さ。2026-12-12 に濃くした)。 */
-    private static final int HEAD = 0xFF7A2208, NAME = 0xFF1A3A78, NUM = 0xFF8A3A00, BULLET = 0xFF8A7656, RULE = 0x60705030, BODY = 0xFF1C1206;
+    /** 見出し・箇条の名前・数・地の文の色(2026-12-23: 暗い地に明るい文字へ)。 */
+    private static final int HEAD = UiTheme.READ_HEAD, NAME = UiTheme.READ_NAME, NUM = UiTheme.READ_NUM, BULLET = UiTheme.READ_DIM, RULE = UiTheme.READ_RULE, BODY = UiTheme.READ_TEXT;
     /** 字の大きさの目安(GUI の倍率の何倍か)。画面の画素に揃うよう、GUI の倍率に掛けて整数へ丸める(textScale)。 */
     private static final double TEXT_SCALE = 4.0 / 3.0;
     /** 箇条と見る「:」の位置の上限(字)。 */
@@ -161,11 +161,15 @@ public class RecordScreen extends MmmoScreen {
     }
 
     @Override
+    protected void drawGround(GuiGraphics g) {
+        UiDraw.readGround(g, panel);
+    }
+
+    @Override
     protected void renderContent(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
-        UiDraw.textCentered(g, font, record.title(), panel.centerX(), panel.y() + PAD, UiTheme.TITLE);
         Rect l = list(), b = body();
-        UiDraw.inset(g, l);
-        UiDraw.inset(g, b);
+        UiDraw.readInset(g, l);
+        UiDraw.readInset(g, b);
         List<Integer> v = visible();
         int rows = listRows();
         int rh = rowH(), lh = lineH();
@@ -176,7 +180,7 @@ public class RecordScreen extends MmmoScreen {
             if (sel) g.fill(l.x() + 1, y, l.right() - 1, y + rh, 0x40F0D88C);
             else if (hover) g.fill(l.x() + 1, y, l.right() - 1, y + rh, 0x20FFFFFF);
             String full = record.pages().get(idx).title().getString(), t = UiText.fit(font, full, inner(l.w() - 8));
-            text(g, t, l.x() + 4, y + (rh - lh) / 2 + 1, sel ? UiTheme.TITLE : BODY);
+            text(g, t, l.x() + 4, y + (rh - lh) / 2 + 1, sel ? HEAD : BODY);
             if (hover && !t.equals(full)) cut = full;   // 字を大きくして切れた題は、乗せた時に全文
         }
         if (record.pages().isEmpty() || v.isEmpty()) {
@@ -184,7 +188,7 @@ public class RecordScreen extends MmmoScreen {
             return;
         }
         RecordPayload.Page p = record.pages().get(page);
-        text(g, UiText.fit(font, p.title().getString(), inner(b.w() - 8)), b.x() + 4, b.y() + 4, UiTheme.TITLE);
+        text(g, UiText.fit(font, p.title().getString(), inner(b.w() - 8)), b.x() + 4, b.y() + 4, HEAD);
         g.fill(b.x() + 4, b.y() + 5 + lh, b.right() - 4, b.y() + 6 + lh, RULE);
         List<Line> lines = bodyLines();
         int y = b.y() + 4 + lh + 5, maxY = b.bottom() - 4;

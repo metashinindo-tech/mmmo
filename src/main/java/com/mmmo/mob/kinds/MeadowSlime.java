@@ -57,18 +57,19 @@ public class MeadowSlime extends MmmoMob {
         }).active((m, t, k) -> {
             if (Moves.touch(m, t, 0.3) && m.markOnce("hit")) Moves.hit(m, tackle, t, Moves.atk(m, 1.0F), Moves.facing(m).scale(0.4), 0.15);
         });
-        Move slam = Move.of("slam").range(1.5, 7).cooldown(120).weight(2).timing(16, 6, 18).grade(HitGrade.HEAVY)
+        // 印の所へ跳んで落ちる(2026-12-23。前は構えの初めの場所へ跳び、届く前の空中で潰しの判定が出た)
+        Move slam = Move.of("slam").range(1.5, 5).cooldown(120).weight(2).timing(16, 6, 18).grade(HitGrade.HEAVY)
                 .stance(Stance.CHARGE).marker(2.5, true).unparryable().sign(SLIME_COLOR);
-        slam.onStart((m, t) -> m.setMoveVec(t.position()))
-                .onFire((m, t) -> {
-                    double d = Math.sqrt(m.distanceToSqr(m.moveVec()));
-                    Moves.leapAt(m, m.moveVec(), Math.min(0.9, d / 6.0), 0.75);
+        slam.onFire((m, t) -> {
+                    m.setMoveVec(t.position());
                     Moves.sound(m, SoundEvents.SLIME_JUMP, 1F, 0.7F);
                 })
                 .active((m, t, k) -> {
-                    if (k == 5) {
-                        Moves.quake(m, slam, m.position(), 2.5, Moves.atk(m, 1.6F), 0.6, 0.3, ModEffects.POISON, 60);
-                        Moves.fx(m, MobFx.Kind.SLIME, m.position(), 2.5, SLIME_COLOR);
+                    Moves.arc(m, m.moveVec(), 2.0, k, Moves.POUNCE_TICKS);
+                    if (k == Moves.POUNCE_TICKS) {
+                        m.setDeltaMovement(net.minecraft.world.phys.Vec3.ZERO);
+                        Moves.quake(m, slam, m.moveVec(), 2.5, Moves.atk(m, 1.6F), 0.6, 0.3, ModEffects.POISON, 60);
+                        Moves.fx(m, MobFx.Kind.SLIME, m.moveVec(), 2.5, SLIME_COLOR);
                         Moves.sound(m, SoundEvents.SLIME_SQUISH, 1.2F, 0.6F);
                     }
                 });

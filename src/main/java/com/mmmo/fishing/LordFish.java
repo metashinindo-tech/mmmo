@@ -639,7 +639,7 @@ public class LordFish extends AbstractFish implements GeoEntity {
             if (swarmTicks % 2 == 0) burst(sl, fish, swarmAt.add(0, 0.6, 0), swarmKind.r * 0.7, 6);
             if (swarmTicks % 4 == 0) burst(sl, ParticleTypes.SPLASH, swarmAt, swarmKind.r, 6);
             if (p != null && swarmTicks % 10 == 0 && in(p, swarmAt, swarmKind.r) && strike(sl, p, swarmKind, HitGrade.LIGHT, Vec3.ZERO, 0)) {
-                if (swarmKind == Skill.POISON_SWARM) p.addEffect(new MobEffectInstance(MobEffects.POISON, 60, 0));
+                if (swarmKind == Skill.POISON_SWARM) com.mmmo.mob.status.Statuses.keepPoison(p, 60);
                 if (swarmKind == Skill.SILT_SWARM) p.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 40, 1));
             }
         }

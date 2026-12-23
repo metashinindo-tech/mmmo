@@ -111,7 +111,7 @@ public final class MixFx {
     }
 
     /** pos から下へ 4 ブロックまでの地面の上(無ければ pos のまま)。 */
-    private static Vec3 ground(ClientLevel level, Vec3 pos) {
+    static Vec3 ground(ClientLevel level, Vec3 pos) {
         BlockPos.MutableBlockPos b = BlockPos.containing(pos.x, pos.y + 0.5, pos.z).mutable();
         for (int i = 0; i < 5; i++, b.move(0, -1, 0)) {
             if (level.getBlockState(b).isFaceSturdy(level, b, Direction.UP)) return new Vec3(pos.x, b.getY() + 1.0, pos.z);
@@ -383,6 +383,16 @@ public final class MixFx {
     /** 輪の上に属性の上乗せを n 個立てる(地面の輪の代わり)。big = 大きさの倍率、delay = 出るまでの tick(今から)。 */
     private static void ringAdd(SkillShows.S s, Vec3 g, double radius, int n, float big, int delay, Add add, int pal) {
         ringAt(s.mc, s.level, s.rand, g, radius, n, big, delay, add, pal);
+    }
+
+    /** 氷の魔法の輪: ringAdd の岩の代わりに氷の結晶(2026-12-23)。 */
+    private static void iceRing(SkillShows.S s, Vec3 g, double radius, int n, float big, int delay) {
+        double a0 = s.rand.nextDouble() * Math.PI * 2;
+        for (int i = 0; i < n; i++) {
+            double an = a0 + i * Math.PI * 2 / n;
+            Vec3 out = new Vec3(Math.cos(an), 0, Math.sin(an));
+            MixRender.crystal(s.rand, ground(s.level, g.add(out.scale(radius)).add(0, 0.5, 0)), (1.2F + s.rand.nextFloat() * 0.6F) * big, 0.5F * (0.7F + big * 0.3F), out.scale(0.5).add(0, 0.9, 0), 16 + Math.round(big * 4), delay + i % 3);
+        }
     }
 
     private static void ringAt(Minecraft mc, ClientLevel level, RandomSource rand, Vec3 g, double radius, int n, float big, int delay, Add add, int pal) {
@@ -1204,7 +1214,10 @@ public final class MixFx {
                 sparks(mc, rand, g.add(0, 0.6, 0), 10, 0.22, pal);
                 chips(mc, rand, g.add(0, 0.3, 0), 6, 0.18, Vec3.ZERO, pal);
             }
-            case SkillFx.Kind.MIX_WAVE -> waveArcs(mc, rand, g.add(0, 1.1, 0), Vec3.directionFromRotation(0, yaw), size, pal);   // 飛ぶ斬撃
+            case SkillFx.Kind.MIX_WAVE -> {
+                if (heavy) BookShowRecipes.fly(mc.level, mc.player == null ? -1 : mc.player.getId(), at, yaw, color, true);   // 魔刃: 見本帳の飛び刃(2026-12-23)
+                else waveArcs(mc, rand, g.add(0, 1.1, 0), Vec3.directionFromRotation(0, yaw), size, pal);   // 飛ぶ斬撃
+            }
             case SkillFx.Kind.MIX_SWING -> {                          // 空振り: 振った手の側から斜めの細い弧(当たりの演出より控えめ)
                 float pi = (float) Math.PI;
                 Vec3 look = Vec3.directionFromRotation(0, yaw), lat = new Vec3(look.z, 0, -look.x);
@@ -1218,7 +1231,12 @@ public final class MixFx {
                 glints(mc, rand, mid.add(look.scale(heavy ? 3.4 : 2.8)), 1, 0.15, Vec3.ZERO, pal);
             }
             case SkillFx.Kind.MIX_SPELL -> spellHit(mc, rand, at, g, yaw, size, heavy, pal);   // 呪文の着弾(2026-12-08)
-            case SkillFx.Kind.MIX_TORRENT -> torrent(mc, rand, at, yaw, (int) (size / SkillFx.Kind.TORRENT_STAGE), size % SkillFx.Kind.TORRENT_STAGE, pal);   // 魔装開放(2026-12-09)
+            case SkillFx.Kind.MIX_TORRENT -> {                        // 魔装開放: 見本帳の光線(2026-12-23)。込めた段が上がるほど太く長い
+                int stage = Math.max(1, Math.min(3, (int) (size / SkillFx.Kind.TORRENT_STAGE)));
+                double len = Math.max(1.5, size % SkillFx.Kind.TORRENT_STAGE);
+                Vec3 look = Vec3.directionFromRotation(0, yaw), a = at.add(0, 1.2, 0).add(look.scale(0.8));
+                com.mmmo.client.fx.book.BookShows.beam(a, at.add(0, 1.2, 0).add(look.scale(len)), len - 0.8, 0.7F + 0.4F * stage, color, true).crit(stage >= 3);
+            }
             case SkillFx.Kind.MIX_LINE -> {                           // 刃の筋: 場所から向きへ size ブロック。heavy = 両端に煙と火花
                 Vec3 a = at.add(0, 1.0, 0), b = a.add(Vec3.directionFromRotation(0, yaw).scale(Math.max(0.3F, size)));
                 MixRender.thrust(a, b, heavy ? 0.16F : 0.11F, pal, 6);
@@ -1235,7 +1253,8 @@ public final class MixFx {
                 glints(mc, rand, g.add(0, 1.2, 0), 5, 1.2, new Vec3(0, 0.04, 0), pal);
                 if (heavy) {
                     MixRender.helix(g.add(0, 0.1, 0), up, lat.scale(-1), look.scale(-1), 0.8F, 2F, RALLY_UP, 0.28F, pal, 14, 2);
-                    ringAt(mc, mc.level, rand, g, size * 0.7, 8, 1.3F, 0, addOf(pal), pal);
+                    if (size >= 4) com.mmmo.client.fx.book.BookShows.add(com.mmmo.skill.fx.BookFx.Art.LAP_CUT, new com.mmmo.client.fx.book.BookShows.Contact(g.add(look.scale(size * 0.7)), yaw, size * 0.7, 1, true), color, 0, true).crit(true);   // 魔剣解放: 見本帳の一周斬り(2026-12-23)
+                    else ringAt(mc, mc.level, rand, g, size * 0.7, 8, 1.3F, 0, addOf(pal), pal);
                     sparks(mc, rand, g.add(0, 1.2, 0), 16, 0.3, pal);
                 } else flashAt(mc, g.add(0, 1.2, 0).add(look.scale(0.5)), 0.6F, pal);
             }
@@ -1252,7 +1271,7 @@ public final class MixFx {
     }
 
     /** 跳んで斬る技で共通: 元の所に煙、跳んだ先までの細い筋。返すのは跳んだ先の体の中心。 */
-    private static Vec3 blink(SkillShows.S s, Vec3 from, int pal) {
+    static Vec3 blink(SkillShows.S s, Vec3 from, int pal) {
         Vec3 to = s.body(1.0), a = from.add(0, 1.0, 0);
         puff(s.mc, from.add(0, 0.2, 0), 1.1F, pal);
         if (a.distanceToSqr(to) > 0.25) MixRender.thrust(a, to, 0.16F, pal, 7);
@@ -1602,7 +1621,7 @@ public final class MixFx {
 
     // ---- 弓使いと上級職(狙撃手・狩人・吟遊詩人)。矢そのものは弾の見た目、当たりは案3
 
-    private static Vec3 bow(SkillShows.S s) {
+    static Vec3 bow(SkillShows.S s) {
         return s.body(1.4).add(s.look().scale(0.8));
     }
 
@@ -1786,7 +1805,7 @@ public final class MixFx {
 
     // ---- 魔導士と上級職(大魔導士・賢者・魔剣士)。呪文そのもの(Iron's Spells)と隕石(Blaze)の見た目は元のまま
 
-    private static Vec3 staff(SkillShows.S s) {
+    static Vec3 staff(SkillShows.S s) {
         return s.body(1.6).add(s.look().scale(0.8)).add(new Vec3(s.lx, 0, s.lz).scale(-0.3));
     }
 
@@ -1814,7 +1833,8 @@ public final class MixFx {
                     MixRender.arc(tip, look, lat, 0.5F, (float) Math.PI, (float) (Math.PI * 2.6), 0.2F, pal, 6, 1);
                 }
             }
-            ringAdd(s, ground(s.level, s.body(0.5)), SPELL_RING, SPELL_RING_N, 0.6F, 0, add, pal);
+            if (color == com.mmmo.skill.fx.SpellHits.ICE) iceRing(s, ground(s.level, s.body(0.5)), SPELL_RING, SPELL_RING_N, 0.6F, 0);
+            else ringAdd(s, ground(s.level, s.body(0.5)), SPELL_RING, SPELL_RING_N, 0.6F, 0, add, pal);
         });
         if (own) s.shake(e, SPELL_SHAKE, 4);
     }
@@ -1871,7 +1891,8 @@ public final class MixFx {
                 for (int i = 0; i < n; i++) {
                     double an = a0 + i * Math.PI * 2 / n;
                     Vec3 out = new Vec3(Math.cos(an), 0, Math.sin(an));
-                    MixRender.spike(rand, g.add(out.scale(0.45 * w)), (0.7F + rand.nextFloat() * 0.4F) * k * w, 0.22F * w, out.scale(0.6).add(0, 0.9, 0), pal, 16, i % 2, true);
+                    if (pal == PixelParticle.ICE) MixRender.crystal(rand, g.add(out.scale(0.45 * w)), (0.7F + rand.nextFloat() * 0.4F) * k * w, 0.3F * w, out.scale(0.6).add(0, 0.9, 0), 16, i % 2);
+                    else MixRender.spike(rand, g.add(out.scale(0.45 * w)), (0.7F + rand.nextFloat() * 0.4F) * k * w, 0.22F * w, out.scale(0.6).add(0, 0.9, 0), pal, 16, i % 2, true);
                 }
             }
             case WIND -> {
@@ -2031,14 +2052,7 @@ public final class MixFx {
         }
         s.later(Math.max(0, e - 2), () -> MixRender.thrust(staff(s), t.add(0, 1.0, 0), 0.1F, pal, 5));   // 杖から弾ける所への光の筋
         s.later(e, () -> {
-            for (int i = 0; i < 3; i++) {   // 膨らむ球
-                float big = 0.6F + i * 0.6F;
-                s.later(i, () -> flashAt(mc, t.add(0, 1.0, 0), big, pal));
-            }
-            MixRender.helix(t.add(0, 0.1, 0), new Vec3(0, 1, 0), lat, look, 0.8F, 2F, 2.5F, 0.26F, pal, 10, 0);
-            puff(mc, t.add(0, 0.3, 0), 1.4F, pal);
-            ringAdd(s, t, r * 0.6, 6, 1.2F, 0, add, pal);
-            sparks(mc, s.rand, t.add(0, 1.0, 0), side(16, own, s.rand), 0.3, pal);
+            // 膨らむ球は見本帳の砕け玉・光線に替えた(BookShowRecipes。2026-12-23)
             groundRing(t, r * 0.5F, 0.32F, pal, 8, 2);   // 外へ押す二重の輪
             groundRing(t, r * 0.9F, 0.22F, pal, 8, 4);
             // 範囲の敵それぞれ(見た目だけ: 手元に見えている相手。プレイヤーと使った人は除く)
@@ -2148,7 +2162,7 @@ public final class MixFx {
             MixRender.helix(a.add(0, 0.1, 0), up, lat, look, 0.8F, 2F, RALLY_UP, 0.28F, pal, 14, 0);
             MixRender.helix(a.add(0, 0.1, 0), up, lat.scale(-1), look.scale(-1), 0.8F, 2F, RALLY_UP, 0.28F, pal, 14, 2);
             ringAdd(s, a, r * 0.7, 2, 1.3F, 0, Add.FLAME, PixelParticle.FIRE);
-            ringAdd(s, a, r * 0.7, 2, 1.3F, 1, Add.ROCK, PixelParticle.ICE);
+            iceRing(s, a, r * 0.7, 2, 1.3F, 1);
             ringAdd(s, a, r * 0.7, 2, 1.3F, 2, Add.BOLT, PixelParticle.THUNDER);
             ringAdd(s, a, r * 0.7, 3, 1.0F, 3, Add.WIND, PixelParticle.WIND);
             bolt(s.rand, a.add((s.rand.nextDouble() - 0.5) * 2, VAULT_SKY, (s.rand.nextDouble() - 0.5) * 2), a, 8, 0.7, 0.08F, 2, 3, 2, PixelParticle.THUNDER);
@@ -2275,6 +2289,13 @@ public final class MixFx {
             sparks(mc, s.rand, hand, side(5, own, s.rand), 0.18, pal);
             chips(mc, s.rand, hand.add(look.scale(1.5)), side(4, own, s.rand), 0.14, look.scale(-0.1), pal);
         });
+    }
+
+    /** 溜めの間、砲口にきらめきが集まる(溜め砲。撃つ光線は見本帳の案: 2026-12-23)。 */
+    static void charging(SkillShows.S s, int e) {
+        int pal = PixelParticle.paletteOf(s.c);
+        boolean own = s.mc.player != null && s.p.entity() == s.mc.player.getId();
+        for (int t = 0; t < e; t += 3) s.later(t, () -> glints(s.mc, s.rand, bow(s), side(2, own, s.rand), 0.6, Vec3.ZERO, pal));
     }
 
     /** 溜め砲: 溜めの間は砲口にきらめきが集まり、溜め終わり(スキルの定義の長さ)に太い筋と巻く螺旋・閃光・煙。 */

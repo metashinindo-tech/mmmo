@@ -173,17 +173,17 @@ public class MeadowSlimeLord extends AltarBoss {
             }
             Moves.sound(m, SoundEvents.SLIME_SQUISH, 1.2F, 0.8F);
         });
-        Move roll = Move.of("roll").range(5 * BOSS_GROW, ROLL_LEN).cooldown(150).weight(2).timing(16, 22, 24).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
+        Move roll = Move.of("roll").range(5 * BOSS_GROW, ROLL_LEN).run(ROLL_SPEED, 0, 1.2 * BOSS_GROW, ROLL_HALF + 0.4 * BOSS_GROW).cooldown(150).weight(2).timing(16, 22, 24).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
         roll.onStart((m, t) -> {
             float yaw = Area.yawOf(Moves.flat(m.position(), t.position()));
             m.setYRot(yaw);
             m.yBodyRot = yaw;
-            self(m).show(Area.line(self(m).feet(), yaw, ROLL_LEN, ROLL_HALF), self(m).windup(roll));
+            self(m).show(Area.line(self(m).feet(), yaw, roll.runLen(m), ROLL_HALF), self(m).windup(roll));
         }).onFire((m, t) -> m.setMoveVec(Vec3.directionFromRotation(0F, self(m).areas.get(0).yaw())))
                 .active((m, t, k) -> {
                     if (m.moveVec() == Vec3.ZERO) return;
                     Moves.dash(m, m.moveVec(), ROLL_SPEED);
-                    for (LivingEntity e : Moves.foes(m, m.position().add(m.moveVec().scale(1.2 * BOSS_GROW)), ROLL_HALF + 0.4 * BOSS_GROW))
+                    for (LivingEntity e : Moves.lane(m, self(m).areas, m.position().add(m.moveVec().scale(1.2 * BOSS_GROW)), ROLL_HALF + 0.4 * BOSS_GROW))
                         if (m.markOnce("r" + e.getId())) Moves.hit(m, roll, e, Moves.atk(m, 1.4F), m.moveVec().scale(1.0), 0.4);
                     if (m.horizontalCollision && k > 2) {
                         Moves.fx(m, MobFx.Kind.STARS, m.position().add(0, 2.0 * BOSS_GROW, 0), 1.2);

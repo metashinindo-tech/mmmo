@@ -36,13 +36,13 @@ public class TelegraphUnifyGameTests {
         });
         helper.onEachTick(() -> {
             TelegraphPayload p = Telegraphs.lastOf(slime.getId());
-            if (p != null && p.elapsed() >= 0 && p.area().shape() == Area.Shape.CIRCLE && Math.abs(p.area().a() - 2.5F) < 1e-3) tracked[0]++;
+            if (p != null && p.elapsed() >= 0 && p.area().shape() == Area.Shape.CIRCLE && Math.abs(p.area().a() - 2.5 * slime.sizeScale()) < 1e-3) tracked[0]++;
         });
         helper.runAfterDelay(40, () -> {
             T.check(tracked[0] > 0, "押し潰しの溜めに赤いエリアの印が出ない");
             Moves.marker(slime, slime.position(), 1.5, 10);
             TelegraphPayload s = Telegraphs.lastOf(slime.getId());
-            T.check(s != null && s.elapsed() == -1 && s.ticks() == 10 && Math.abs(s.area().a() - 1.5F) < 1e-3, "止まった印: " + s);
+            T.check(s != null && s.elapsed() == -1 && s.ticks() == 10 && Math.abs(s.area().a() - 1.5 * slime.sizeScale()) < 1e-3, "止まった印: " + s);
             TelegraphPayload t = new TelegraphPayload(7, Area.circle(slime.position(), 2.0), 16, 5);
             RegistryFriendlyByteBuf buf = new RegistryFriendlyByteBuf(Unpooled.buffer(), helper.getLevel().registryAccess());
             TelegraphPayload.CODEC.encode(buf, t);

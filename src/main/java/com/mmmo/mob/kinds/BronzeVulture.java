@@ -43,10 +43,14 @@ public class BronzeVulture extends AltarBoss {
     public static final Set<String> EXPOSING = Set.of("dive", "drop");
     public static final double PECK_R = 4.5 * BOSS_GROW, PECK_HALF = 25, RAKE_R = 4.0 * BOSS_GROW, RAKE_HALF = 60, WING_R = 5.0 * BOSS_GROW, WING_HALF = 55,
             BLADE_LEN = 9 * BOSS_GROW, BLADE_HALF = 0.7 * BOSS_GROW, BLADE_SPREAD = 22, GUST_R = 5.5 * BOSS_GROW, DROP_R = 1.8 * BOSS_GROW,
-            DROP_SPREAD = 3.5 * BOSS_GROW, DROP_RANGE = 14 * BOSS_GROW, DIVE_HIT = 2.2 * BOSS_GROW, DIVE_LAND = 3.0 * BOSS_GROW, BATH_R = 4.5 * BOSS_GROW,
+            DROP_SPREAD = 3.5 * BOSS_GROW, DROP_RANGE = 14 * BOSS_GROW, DIVE_LAND = 3.0 * BOSS_GROW, BATH_R = 4.5 * BOSS_GROW,
             SPIN_R = 4.5 * BOSS_GROW;
     /** 舞い上がる速さ(1 tick)、急降下の速さ。落とす塊の数と落ちるまで。刃の羽と砂煙が床に残る長さと、打つ間(tick)。出血の長さ。 */
-    public static final double RISE = 0.28, DIVE_SPEED = 1.3;
+    public static final double RISE = 0.28;
+    /** 急降下: 舞い上がって相手の所へ着くまで(tick。発動の長さより短く)と、地から始める時の高さ。 */
+    public static final int DIVE_TICKS = 13;
+    public static final double DIVE_UP = 7.0;
+    private double diveUp;
     public static final int CHUNKS = 3, CHUNK_DELAY = 20, MARK_TICKS = 80, MARK_EVERY = 10, BLEED_TICKS = 60, POISON_TICKS = 60;
     /** 冠の縁: 真ん中からこれより外へ出たら押し戻し、さらに外か下なら真ん中へ戻す。 */
     public static final double EDGE_PUSH = Architecture.ARENA_R - 2.0, EDGE_RETURN = Architecture.ARENA_R + 1.0;
@@ -198,7 +202,9 @@ public class BronzeVulture extends AltarBoss {
             if (k < 8) m.setDeltaMovement(0, RISE, 0);
             else m.setDeltaMovement(0, 0, 0);
             if (k == 8 && t != null) {
-                for (Vec3 s : self(m).spots(t, CHUNKS, DROP_SPREAD, DROP_RANGE)) {
+                double floor = Math.min(m.getY() - 8 * RISE, t.getY());   // 浮いた高さでなく床に落とす(2026-12-23。前は当たりの高さから床の人が外れた)
+                for (Vec3 at : self(m).spots(t, CHUNKS, DROP_SPREAD, DROP_RANGE)) {
+                    Vec3 s = new Vec3(at.x, floor, at.z);
                     self(m).show(Area.circle(s, DROP_R), CHUNK_DELAY);
                     Moves.fx(m, MobFx.Kind.ROCKFALL, s, CHUNK_DELAY + 1, DROP_R, COLOR, false);   // 大技の演出: 落ちてくる青銅の塊と影
                 }
@@ -220,21 +226,18 @@ public class BronzeVulture extends AltarBoss {
             self(m).face(yaw);
             Vec3 to = t == null ? self(m).ahead(6) : t.position();
             self(m).setMoveVec(to);
-            self(m).show(Area.circle(to, DIVE_LAND), self(m).windup(dive));
+            self(m).show(Area.circle(to, DIVE_LAND), self(m).windup(dive) + DIVE_TICKS + 1);
             Moves.sound(m, SoundEvents.PHANTOM_SWOOP, 1.6F, 0.6F);
         }).active((m, t, k) -> {
-            if (k == 0) self(m).airborne(false);
+            // 地に居ても舞い上がってから落ち、着く時刻が決まっている(2026-12-23。前は地に居るとその場で着地の判定が出た)
             Vec3 to = self(m).moveVec();
-            Vec3 d = to.subtract(m.position());
-            if (!m.onGround() && d.lengthSqr() > 1) {
-                Vec3 v = d.normalize().scale(DIVE_SPEED);
-                m.setDeltaMovement(v.x, Math.min(-0.4, v.y), v.z);
-                m.hasImpulse = true;
-                for (LivingEntity e : Moves.foes(m, m.position(), DIVE_HIT))
-                    if (m.markOnce("d" + e.getId())) Moves.hit(m, dive, e, Moves.atk(m, 1.6F), v.scale(0.6), 0.3);
-            } else if (m.markOnce("land")) {
-                for (LivingEntity e : Moves.foes(m, m.position(), DIVE_LAND))
-                    if (m.markOnce("d" + e.getId())) Moves.hit(m, dive, e, Moves.atk(m, 1.2F), Moves.flat(m.position(), e.position()).scale(0.8), 0.3);
+            if (k == 0) self(m).diveUp = m.getY() - to.y < 3 ? DIVE_UP : 0.5;
+            Moves.arc(m, to, self(m).diveUp, k, DIVE_TICKS);
+            if (k == DIVE_TICKS) {
+                m.setDeltaMovement(Vec3.ZERO);
+                self(m).airborne(false);
+                for (LivingEntity e : Moves.foesIn(m, self(m).areas.get(0)))
+                    Moves.hit(m, dive, e, Moves.atk(m, 1.6F), Moves.flat(m.position(), e.position()).scale(0.8), 0.3);
                 Moves.fx(m, MobFx.Kind.SHOCKWAVE, m.position(), DIVE_LAND, COLOR);
                 Moves.fx(m, MobFx.Kind.GROUND_RUPTURE, m.position(), 0F, DIVE_LAND, COLOR, false);   // 大技の演出: 急降下で床がめくれる
                 Moves.sound(m, SoundEvents.ANVIL_LAND, 1.4F, 0.6F);
@@ -284,7 +287,7 @@ public class BronzeVulture extends AltarBoss {
             boolean poison = (boolean) o[2];
             Moves.fx(this, poison ? MobFx.Kind.DUST : MobFx.Kind.SIGN, a.origin(), poison ? BATH_R * 0.6 : 0.8, COLOR);
             for (LivingEntity e : Moves.foesIn(this, a)) {
-                if (poison) e.addEffect(new MobEffectInstance(MobEffects.POISON, POISON_TICKS, 0));
+                if (poison) com.mmmo.mob.status.Statuses.keepPoison(e, POISON_TICKS);
                 else e.addEffect(new MobEffectInstance(ModEffects.BLEED, BLEED_TICKS, 0));
             }
         }

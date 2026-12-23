@@ -308,8 +308,8 @@ public class BlightedSpirit extends MmmoMob {
                     Moves.sound(m, SoundEvents.GENERIC_EXPLODE.value(), 0.9F, 0.7F);
                 });
         // 突進: 直線。パリィ不可。壁に当たるとダウン。終わりの隙に茸がむき出し
-        Move charge = Move.of("charge").range(6 * BOSS_GROW, CHARGE_LEN).cooldown(170).weight(2).timing(24, 22, 30).grade(HitGrade.HEAVY).unparryable().sign(0xD8CFC0).noAim();
-        charge.onStart((m, t) -> self(m).show(Area.line(self(m).feet(), m.getYRot(), CHARGE_LEN, CHARGE_HALF), self(m).windup(charge)))
+        Move charge = Move.of("charge").range(6 * BOSS_GROW, CHARGE_LEN).run(CHARGE_SPEED, 0, 1.2 * BOSS_GROW, CHARGE_HALF).cooldown(170).weight(2).timing(24, 22, 30).grade(HitGrade.HEAVY).unparryable().sign(0xD8CFC0).noAim();
+        charge.onStart((m, t) -> self(m).show(Area.line(self(m).feet(), m.getYRot(), charge.runLen(m), CHARGE_HALF), self(m).windup(charge)))
                 .onFire((m, t) -> {
                     m.setMoveVec(Moves.facing(m));
                     com.mmmo.mob.Roars.play(m, 1F);
@@ -319,7 +319,7 @@ public class BlightedSpirit extends MmmoMob {
                     Moves.dash(m, m.moveVec(), CHARGE_SPEED);
                     m.setYRot(Area.yawOf(m.moveVec()));
                     if (k % 3 == 0) Moves.fx(m, MobFx.Kind.DUST, m.position(), 1.4, ROOT_COLOR);
-                    for (LivingEntity e : Moves.foes(m, m.position().add(m.moveVec().scale(1.2 * BOSS_GROW)), CHARGE_HALF))
+                    for (LivingEntity e : Moves.lane(m, self(m).areas, m.position().add(m.moveVec().scale(1.2 * BOSS_GROW)), CHARGE_HALF))
                         if (m.markOnce("hit" + e.getId())) Moves.hit(m, charge, e, Moves.atk(m, 1.6F), m.moveVec().scale(1.3), 0.45);
                     if (m.horizontalCollision && k > 2) {
                         Moves.fx(m, MobFx.Kind.STARS, m.position().add(0, 2.4 * BOSS_GROW, 0).add(m.moveVec().scale(1.2)), 1.4);

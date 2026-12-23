@@ -33,10 +33,14 @@ public final class HitFeel {
         return play(level, attacker, target, pos, grade, color, false);
     }
 
-    /** combo = プレイヤーの通常攻撃(ヒットストップを短くする: HitStop.COMBO_SPEED)。 */
+    /** combo = プレイヤーの近接の通常攻撃(ヒットストップなし: 依頼者の指示 2026-12-23。前は半分の速さ)。 */
     public static HitFeelDef play(ServerLevel level, @Nullable Entity attacker, Entity target, Vec3 pos, HitGrade grade, int color, boolean combo) {
+        return play(level, attacker, target, pos, grade, color, combo, !combo);
+    }
+
+    /** hitStop = false なら止めない(通常攻撃。弓と杖の弾は combo を立てずにこちらで止めを抜く)。 */
+    public static HitFeelDef play(ServerLevel level, @Nullable Entity attacker, Entity target, Vec3 pos, HitGrade grade, int color, boolean combo, boolean hitStop) {
         HitFeelDef def = HitFeelDefs.of(grade);
-        float speed = combo ? HitStop.COMBO_SPEED : 0F;
         // デザリアが宿った武器の一撃: 願いの色の強い打撃(依頼者の指示 2026-11-25)。光の裂け目(斬撃の弧)と破片、止まりを少し長く
         boolean desaria = attacker instanceof net.minecraft.world.entity.player.Player dp && com.mmmo.desaria.Desarias.armsBoon(dp);
         com.mmmo.desaria.Wish wish = null;
@@ -44,9 +48,9 @@ public final class HitFeel {
             wish = com.mmmo.desaria.Wish.of(com.mmmo.desaria.Desarias.get((net.minecraft.world.entity.player.Player) attacker).wish());
             if (wish != null) color = wish.color();
         }
-        int stop = def.stopTicks() + (desaria ? DESARIA_STOP : 0);
-        HitStop.start(attacker, stop, speed);
-        HitStop.start(target, stop, speed);
+        int stop = hitStop ? def.stopTicks() + (desaria ? DESARIA_STOP : 0) : 0;
+        HitStop.start(attacker, stop);
+        HitStop.start(target, stop);
         if (desaria) {
             float size = Math.max(1F, target.getBbWidth() * 1.2F);
             com.mmmo.skill.fx.SkillFx.send(level, com.mmmo.skill.fx.SkillFx.Kind.SLASH, pos, attacker.getYRot() + 90F, size * 1.4F, 50, color, true);
@@ -56,7 +60,7 @@ public final class HitFeel {
             else level.sendParticles(new net.minecraft.core.particles.DustParticleOptions(Vec3.fromRGB24(color).toVector3f(), 1.6F), pos.x, pos.y, pos.z, 10, 0.25, 0.25, 0.25, 0.15);
         }
         PacketDistributor.sendToPlayersTrackingEntityAndSelf(target,
-                new HitFxPayload(pos.x, pos.y, pos.z, attacker != null ? attacker.getId() : -1, target.getId(), grade, color, def, combo));
+                new HitFxPayload(pos.x, pos.y, pos.z, attacker != null ? attacker.getId() : -1, target.getId(), grade, color, hitStop ? def : def.withoutStop(), combo));
         // 倒した一撃は弾けさせる(依頼者の指示 2026-11-16「当たりの見た目」。プレイヤーが倒した敵だけ)
         if (attacker instanceof net.minecraft.world.entity.player.Player && target instanceof net.minecraft.world.entity.LivingEntity l && l.isDeadOrDying() && !(target instanceof net.minecraft.world.entity.player.Player)) {
             Vec3 at = target.position().add(0, target.getBbHeight() * 0.5, 0);

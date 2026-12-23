@@ -270,12 +270,14 @@ public final class Tricks {
                 yield 1;
             }
             case "meteor" -> {
-                Vec3 at = lookTarget(caster, 20);
+                // 視線の先(5 度の内)に敵が居ればその足元、居なければ見ている先の地面(2026-12-23。前は敵の体を狙うと、体の向こうの地面に落ちた)
+                LivingEntity seen = com.mmmo.combat.shot.MagicBolt.assistTarget(level, caster, caster.getEyePosition(), caster.getLookAngle());
+                Vec3 at = seen != null && seen.distanceTo(caster) <= METEOR_REACH ? seen.position() : lookTarget(caster, METEOR_REACH);
                 // 落ちる所の地面の円は送らない(降る火の玉が場所を示す: 2026-11-26)
                 SkillFx.send(level, SkillFx.Kind.METEOR, at, 0F, c.r, c.d, c.def.color(), true, caster);   // 空から燃える岩が降る(c.d tick で着く。2026-11-23)
                 Scheduler.later(level, c.d, () -> {
                     if (!caster.isAlive()) return;
-                    SkillFx.send(level, SkillFx.Kind.EXPLOSION, at, 0F, c.r, 360, c.def.color(), true, caster);
+                    SkillFx.send(level, SkillFx.Kind.EXPLOSION, at, 0F, c.r, com.mmmo.skill.fx.BookFx.angle(c.def, 360), c.def.color(), true, caster);
                     level.playSound(null, at.x, at.y, at.z, SoundEvents.GENERIC_EXPLODE.value(), SoundSource.PLAYERS, 1F, 0.8F);
                     hit(c, foes(c, at, c.r), c.s);
                 });
@@ -414,7 +416,7 @@ public final class Tricks {
                     if (poison == null) continue;
                     float seconds = poison.getDuration() / 20F;
                     t.removeEffect(com.mmmo.core.registry.ModEffects.POISON);
-                    SkillFx.send(level, SkillFx.Kind.MIX, t.position(), 0F, 1.6F, 360, c.def.color(), true);   // 相手の所で毒が弾ける(組み合わせのエフェクト: 2026-11-25)
+                    SkillFx.send(level, SkillFx.Kind.MIX, t.position(), caster.getYRot(), com.mmmo.skill.fx.BookFx.scaleOf(t), com.mmmo.skill.fx.BookFx.angle(c.def, 360), c.def.color(), true, caster);   // 相手の所で毒が弾ける(組み合わせのエフェクト: 2026-11-25)
                     n += hit(c, List.of(t), c.s * seconds * (poison.getAmplifier() + 1));
                 }
                 yield n;
@@ -426,7 +428,7 @@ public final class Tricks {
                 for (LivingEntity t : foes(c, caster.position(), c.r)) {
                     t.addEffect(new net.minecraft.world.effect.MobEffectInstance(com.mmmo.core.registry.ModEffects.POISON, ticks, com.mmmo.playerclass.JobTraits.VENOM_MAX_AMP, false, true, true));
                     com.mmmo.mob.status.Statuses.markSource(t, com.mmmo.core.registry.ModEffects.POISON, caster);   // 継続の傷はかけた人の攻撃力(2026-11-25)
-                    SkillFx.send(level, SkillFx.Kind.MIX, t.position(), 0F, 1.2F, 360, c.def.color(), false);   // 相手の所に毒の煙(組み合わせのエフェクト: 2026-11-25)
+                    SkillFx.send(level, SkillFx.Kind.MIX, t.position(), caster.getYRot(), com.mmmo.skill.fx.BookFx.scaleOf(t), com.mmmo.skill.fx.BookFx.angle(c.def, 360), c.def.color(), false, caster);   // 相手の所に毒の煙(組み合わせのエフェクト: 2026-11-25)
                     n++;
                 }
                 // 広がる煙は client/fx/MixFx.plague が描く(前の形の NOVA は送らない: 2026-11-25)
@@ -438,11 +440,11 @@ public final class Tricks {
                 caster.setDeltaMovement(v.x * 0.3, LEAP_SHOT_HANG, v.z * 0.3);
                 caster.hurtMarked = true;
                 caster.fallDistance = 0F;   // 跳び上がった分で落下の傷を受けない
-                yield shoot(c, Math.max(1, c.def.extra().count()), c.def.extra().spread(), c.s, false);
+                yield shoot(c, Math.max(1, c.def.extra().count()), c.def.extra().spread(), c.s, false, ahead(level, caster));
             }
             case "hunter_volley" -> {
                 // 狩人 散らし射ち: 宙返り撃ち(2026-11-20)。跳ぶのは動きの始まり(lunge が負: SkillRunner.start)、ここは着地で放つだけ
-                yield shoot(c, Math.max(1, c.def.extra().count()), c.def.extra().spread(), c.s, false);
+                yield shoot(c, Math.max(1, c.def.extra().count()), c.def.extra().spread(), c.s, false, ahead(level, caster));
             }
             default -> {
                 Mmmo.LOGGER.error("スキルの技 {} は無い", def.spell());
@@ -506,11 +508,35 @@ public final class Tricks {
         return SkillEffects.strikeAll(c.level, c.caster, c.def, c.grade, targets, c.atk() * scale);
     }
 
+    /** 跳んで撃つ技の狙い: 前の AHEAD_DEG 度・AHEAD_RANGE の内で一番近い、見えている敵(上下の角度は見ない)。視線の先に敵が居ればそちら。 */
+    public static final double AHEAD_RANGE = 24, AHEAD_DEG = 35, METEOR_REACH = 20;
+
+    @javax.annotation.Nullable
+    public static LivingEntity ahead(ServerLevel level, LivingEntity caster) {
+        LivingEntity seen = com.mmmo.combat.shot.MagicBolt.assistTarget(level, caster, caster.getEyePosition(), caster.getLookAngle());
+        if (seen != null) return seen;
+        Vec3 look = SkillEffects.facing(caster);
+        double cos = Math.cos(Math.toRadians(AHEAD_DEG)), near = AHEAD_RANGE;
+        LivingEntity best = null;
+        for (LivingEntity e : level.getEntitiesOfClass(LivingEntity.class, caster.getBoundingBox().inflate(AHEAD_RANGE), t -> SkillEffects.canHit(caster, t))) {
+            Vec3 d = e.position().subtract(caster.position()).multiply(1, 0, 1);
+            double l = d.length();
+            if (l > near || l > 0.5 && d.dot(look) / l < cos || !caster.hasLineOfSight(e)) continue;
+            near = l;
+            best = e;
+        }
+        return best;
+    }
+
     private static int shoot(C c, int n, float spread, float scale, boolean pierce) {
+        return shoot(c, n, spread, scale, pierce, null);
+    }
+
+    private static int shoot(C c, int n, float spread, float scale, boolean pierce, @javax.annotation.Nullable LivingEntity mark) {
         int shot = 0;
         SkillDef d = c.def.withScale(scale);
         for (int k = 0; k < n; k++) {
-            MagicBolt b = MagicBolt.shoot(c.caster, c.grade, scale, (k - (n - 1) / 2F) * spread);
+            MagicBolt b = MagicBolt.shoot(c.caster, c.grade, scale, (k - (n - 1) / 2F) * spread, 1F, mark);
             if (b == null) continue;
             b.setColor(c.def.color());
             b.setSkill(d);
@@ -529,7 +555,7 @@ public final class Tricks {
         C c = new C(level, owner, owner instanceof ServerPlayer sp ? sp : null, skill, HitGrade.HEAVY, skill.scale(), skill.radius(), 10);
         List<LivingEntity> l = foes(c, at, c.r);
         l.remove(target);
-        SkillFx.send(level, SkillFx.Kind.EXPLOSION, at, 0F, c.r, 360, skill.color(), false, owner);   // 炎の爆発(2026-11-23)
+        SkillFx.send(level, SkillFx.Kind.EXPLOSION, at, 0F, c.r, com.mmmo.skill.fx.BookFx.angle(skill, 360), skill.color(), false, owner);   // 炎の爆発(2026-11-23)
         level.playSound(null, at.x, at.y, at.z, SoundEvents.GENERIC_EXPLODE.value(), SoundSource.PLAYERS, 0.6F, 1.3F);
         hit(c, l, c.s * BLAST_SCALE);
     }
@@ -617,7 +643,7 @@ public final class Tricks {
                     inner = false;
                 }
             }
-            SkillFx.send(level, SkillFx.Kind.SLASH, hurt.position(), hurt.getYRot(), 2F, 120, 0xFFF0B0, true);
+            SkillFx.send(level, SkillFx.Kind.MIX, a.position(), (float) Math.toDegrees(Math.atan2(hurt.getX() - a.getX(), a.getZ() - hurt.getZ())), com.mmmo.skill.fx.BookFx.scaleOf(a), com.mmmo.skill.fx.BookFx.angle("riposte", 360), 0xFFD27A, true, hurt);   // 受け流した相手の所で衝撃くさび(2026-12-23)
             return;
         }
         Marks.Tag ms = Marks.get(hurt, MANA_SHIELD);

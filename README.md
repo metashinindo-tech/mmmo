@@ -6,12 +6,12 @@
 | MOD | 版 |
 | --- | --- |
 | NeoForge | 21.1.265 以上(21.1 系) |
-| GeckoLib | 4.9.3 以上 |
+| GeckoLib | 4.9.3 以上(4.9.6) |
 | Epic Fight | 21.17 系(21.17.3.1) |
-| Iron's Spells 'n Spellbooks | 1.21.1-3.16 以上(3.16.3) |
-| Iron's Lib | 1.21.1-2 系(2.3.0) |
+| Iron's Spells 'n Spellbooks | 1.21.1-3.16 以上(3.16.5) |
+| Iron's Lib | 1.21.1-2 系(2.5.0) |
 | Player Animator | 2.0.4 |
-| Curios API | 9.5.1 |
+| Curios API | 9.0 以上(9.6.1) |
 | Handcrafted | 4.0 以上(4.0.3) |
 | Resourceful Lib | 3.0.12(Handcrafted の前提) |
 | Simply Tooltips | 0.1.5 以上(クライアントだけ。装備のツールチップの枠) |

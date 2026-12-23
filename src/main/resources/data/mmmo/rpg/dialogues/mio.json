@@ -69,16 +69,52 @@
   ],
   "nodes": {
     "minamo_relic_1_wait": {
-      "text": "dialogue.mmmo.mio.minamo_relic_1_wait"
+      "text": "dialogue.mmmo.mio.minamo_relic_1_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.mio.minamo_relic_1_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.mio.minamo_relic_1_wait.c1",
+          "next": "idle"
+        }
+      ]
     },
     "minamo_relic_2_wait": {
-      "text": "dialogue.mmmo.mio.minamo_relic_2_wait"
+      "text": "dialogue.mmmo.mio.minamo_relic_2_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.mio.minamo_relic_2_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.mio.minamo_relic_2_wait.c1",
+          "next": "idle"
+        }
+      ]
     },
     "net_menders_wait": {
-      "text": "dialogue.mmmo.mio.net_menders_wait"
+      "text": "dialogue.mmmo.mio.net_menders_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.mio.net_menders_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.mio.net_menders_wait.c1",
+          "next": "idle"
+        }
+      ]
     },
     "eyes_in_water_wait": {
-      "text": "dialogue.mmmo.mio.eyes_in_water_wait"
+      "text": "dialogue.mmmo.mio.eyes_in_water_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.mio.eyes_in_water_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.mio.eyes_in_water_wait.c1",
+          "next": "idle"
+        }
+      ]
     },
     "minamo_relic_1_after": {
       "text": "dialogue.mmmo.mio.minamo_relic_1_after",
@@ -103,6 +139,10 @@
         },
         {
           "text": "dialogue.mmmo.mio.minamo_relic_1_after.c3"
+        },
+        {
+          "text": "dialogue.mmmo.mio.minamo_relic_1_after.c4",
+          "next": "idle"
         }
       ]
     },
@@ -139,6 +179,10 @@
         },
         {
           "text": "dialogue.mmmo.mio.minamo_relic_1_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.mio.minamo_relic_1_brief.c2",
+          "next": "idle"
         }
       ]
     },
@@ -153,6 +197,10 @@
         },
         {
           "text": "dialogue.mmmo.mio.minamo_relic_2_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.mio.minamo_relic_2_brief.c2",
+          "next": "idle"
         }
       ]
     },
@@ -167,6 +215,10 @@
         },
         {
           "text": "dialogue.mmmo.mio.net_menders_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.mio.net_menders_brief.c2",
+          "next": "idle"
         }
       ]
     },
@@ -181,6 +233,10 @@
         },
         {
           "text": "dialogue.mmmo.mio.eyes_in_water_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.mio.eyes_in_water_brief.c2",
+          "next": "idle"
         }
       ]
     },

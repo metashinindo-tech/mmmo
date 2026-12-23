@@ -72,7 +72,7 @@ public class HornedBoar extends MmmoMob {
             Moves.cone(m, Moves.facing(m), GORE_RANGE, GORE_HALF, e -> Moves.hit(m, gore, e, Moves.atk(m, 1.2F), Moves.facing(m).scale(0.5), 0.45));
             Moves.sound(m, SoundEvents.HOGLIN_ATTACK, 0.8F, 1.1F);
         });
-        Move charge = Move.of("charge").range(5, 14).cooldown(160).weight(3).timing(20, 24, 30).grade(HitGrade.HEAVY)
+        Move charge = Move.of("charge").range(5, 11.5).cooldown(160).weight(3).timing(20, 24, 30).grade(HitGrade.HEAVY)
                 .unparryable().marker(1.6, true).sign(0xD8CFC0);
         charge.onStart((m, t) -> Moves.sound(m, SoundEvents.HOGLIN_ANGRY, 1F, 0.9F))
                 .onFire((m, t) -> m.setMoveVec(Moves.flat(m.position(), t.position())))

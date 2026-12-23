@@ -31,13 +31,15 @@ import yesman.epicfight.client.input.EpicFightKeyMappings;
  *     入れないと、Epic Fight は照準がブロック(地面など)に当たっている時に攻撃の動きを出さない(LocalPlayerPatch.canPlayAttackAnimation)。
  * 版6: P2b で増えた武器(槍・短剣・弓)を Epic Fight の「戦闘の道具」に足す(武器を足した時は、版を上げてここを通す)。
  * 版5: 本作のメニューの仲間の頁(P)のため、バニラの「ソーシャル」(P)を割り当てなし。
+ * 版7: Epic Fight の「武器の固有技」(既定は攻撃と同じ左クリック)を割り当てなし。同じキーだと Epic Fight は長押しと見分けるため、
+ *     攻撃を釦を離した時に出し、長く押すと攻撃が出ない(ControlEngine.maybeAttack)。本作は固有技を使わない(2026-12-23)。別のキーへ変えてある人の設定には触らない。
  * 強攻撃は「使う」キー(右クリック)の長押し(CombatInput)。
  */
 @EventBusSubscriber(modid = Mmmo.MOD_ID, value = Dist.CLIENT)
 public final class ControlLayout {
 
     /** 今の配置の版。 */
-    public static final int VERSION = 6;
+    public static final int VERSION = 7;
 
     private static boolean done;
 
@@ -71,6 +73,9 @@ public final class ControlLayout {
         if (applied < 5) mc.options.keySocialInteractions.setKey(InputConstants.UNKNOWN);
         // 版 6: P2b で増えた武器(槍・短剣・弓)を、Epic Fight の「戦闘の道具」へ足す(版 4 を済ませた環境にも入れる)
         if (applied >= 4 && applied < 6) Mmmo.LOGGER.info("本作の武器を Epic Fight の戦闘の道具に {} 件足した", addCombatItems());
+        // 版 7: 攻撃と同じキーの「武器の固有技」を外す(押した瞬間に攻撃を出す)
+        if (applied < 7 && EpicFightKeyMappings.WEAPON_INNATE_SKILL.getKey().equals(EpicFightKeyMappings.ATTACK.getKey()))
+            EpicFightKeyMappings.WEAPON_INNATE_SKILL.setKey(InputConstants.UNKNOWN);
         KeyMapping.resetMapping();
         mc.options.save();
         ClientConfig.CONTROLS_VERSION.set(VERSION);

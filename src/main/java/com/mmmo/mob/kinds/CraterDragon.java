@@ -887,7 +887,7 @@ public class CraterDragon extends AltarBoss implements com.mmmo.mob.prop.Meteor.
                     }
                     Moves.dash(m, m.moveVec(), step);
                     if (k % 3 == 0) Moves.fx(m, MobFx.Kind.GUST, d.ground(), DIVE_HALF, COLOR);
-                    for (LivingEntity e : Moves.foes(m, d.ground().add(m.moveVec().scale(3.0)), DIVE_HALF + 1.0))
+                    for (LivingEntity e : Moves.lane(m, d.areas, d.ground().add(m.moveVec().scale(3.0)), DIVE_HALF + 1.0))
                         if (m.markOnce("d" + e.getId())) d.burn(dive, e, 1.5F, m.moveVec().scale(1.2), 0.45, 0);
                     if (k >= 29) m.setMoveVec(Vec3.ZERO);
                 }).onEnd((m, t) -> {

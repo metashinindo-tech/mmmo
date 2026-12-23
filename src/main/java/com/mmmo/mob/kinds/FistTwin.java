@@ -728,7 +728,7 @@ public class FistTwin extends MmmoMob {
             int w = windup(FistPose.Move.GRAB);
             if (e < w && e % 2 == 0) {
                 Vec3 c = hitCenter(FistPose.Move.GRAB);
-                Moves.markerTrack(this, new Vec3(c.x, groundY((ServerLevel) level(), c), c.z), GIANT_GRAB_R * sizeScale(), w, (int) e);
+                Moves.markerTrack(this, new Vec3(c.x, groundY((ServerLevel) level(), c), c.z), GIANT_GRAB_R, w, (int) e);
             }
         }
         if (level().isClientSide || move() != FistPose.Move.SLAM || !striker()) return;
@@ -736,7 +736,7 @@ public class FistTwin extends MmmoMob {
         int w = windup(FistPose.Move.SLAM);
         if (e < w && e % 2 == 0) {
             Vec3 c = hitCenter(FistPose.Move.SLAM);
-            Moves.markerTrack(this, new Vec3(c.x, groundY((ServerLevel) level(), c), c.z), GIANT_SLAM_R * sizeScale(), w, (int) e);
+            Moves.markerTrack(this, new Vec3(c.x, groundY((ServerLevel) level(), c), c.z), GIANT_SLAM_R, w, (int) e);
         }
     }
 

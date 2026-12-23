@@ -168,7 +168,7 @@ public final class CasinoSkills {
         List<LivingEntity> foes = level.getEntitiesOfClass(LivingEntity.class, caster.getBoundingBox().inflate(r),
                 e -> SkillEffects.canHit(caster, e) && e.distanceToSqr(caster) <= r * r);
         SkillEffects.strikeAll(level, caster, def, kind == SEVEN_THREE ? HitGrade.HEAVY : grade, foes, atk * mult);
-        SkillFx.send(level, SkillFx.Kind.EXPLOSION, at, 0F, (float) r, 360, kind == SEVEN_THREE ? 0xFFD24A : def.color(), true, caster);
+        SkillFx.send(level, SkillFx.Kind.EXPLOSION, at, 0F, (float) r, com.mmmo.skill.fx.BookFx.angle(def, 360), kind == SEVEN_THREE ? 0xFFD24A : def.color(), true, caster);
         level.playSound(null, at.x, at.y, at.z, kind == SEVEN_THREE ? SoundEvents.UI_TOAST_CHALLENGE_COMPLETE : SoundEvents.FIREWORK_ROCKET_LARGE_BLAST, SoundSource.PLAYERS, 1.0F, 1.0F);
         return foes.size();
     }

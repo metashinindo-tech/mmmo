@@ -91,10 +91,14 @@ public abstract class MmmoScreen extends Screen {
      *  2026-11-25: メニューと同じ木と金の外枠(UiSprites.PANEL を作り直した)と、暗い木の見出しの板(依頼者「MMMO の全画面」)。 */
     protected void drawFrame(GuiGraphics g) {
         UiDraw.panel(g, panel);
+        drawGround(g);
         int tw = Math.min(panel.w() - 40, this.font.width(this.title) + TITLE_PAD * 2);
         g.blitSprite(UiSprites.MENU_TITLE, panel.centerX() - tw / 2, panel.y() + TITLE_PLATE_Y, tw, TITLE_PLATE_H);
         g.drawString(this.font, this.title, panel.centerX() - this.font.width(this.title) / 2, panel.y() + TITLE_PLATE_Y + 5, UiTheme.RIBBON, true);
     }
+
+    /** 枠の中の地(枠を描いた後、見出しの板の前)。既定は枠の絵の羊皮紙のまま。 */
+    protected void drawGround(GuiGraphics g) {}
 
     /** 見出しの板の上端(枠の上端から)と高さ(メニューと同じ)。 */
     public static final int TITLE_PLATE_Y = 1, TITLE_PLATE_H = 18;

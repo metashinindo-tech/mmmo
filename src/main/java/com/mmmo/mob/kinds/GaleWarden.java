@@ -278,15 +278,15 @@ public class GaleWarden extends MmmoMob {
                 Moves.sound(m, SoundEvents.BREEZE_SHOOT, 1F, 1F);
             }
         });
-        Move charge = Move.of("charge").range(6 * BOSS_GROW, 16 * BOSS_GROW).cooldown(160).weight(2).timing(20, 24, 30).grade(HitGrade.HEAVY)
+        Move charge = Move.of("charge").range(6 * BOSS_GROW, 16 * BOSS_GROW).run(CHARGE_SPEED, 0, 0, CHARGE_HALF).cooldown(160).weight(2).timing(20, 24, 30).grade(HitGrade.HEAVY)
                 .unparryable().sign(WIND_COLOR).noAim();
-        charge.onStart((m, t) -> self(m).show(Area.line(m.position(), m.getYRot(), CHARGE_LEN, CHARGE_HALF), charge.timing(m).windup()));
+        charge.onStart((m, t) -> self(m).show(Area.line(m.position(), m.getYRot(), charge.runLen(m), CHARGE_HALF), charge.timing(m).windup()));
         charge.onFire((m, t) -> m.setMoveVec(Moves.facing(m)))
                 .active((m, t, k) -> {
                     if (m.moveVec() == Vec3.ZERO) return;
                     Moves.dash(m, m.moveVec(), CHARGE_SPEED);
                     m.setYRot((float) Math.toDegrees(Math.atan2(-m.moveVec().x, m.moveVec().z)));
-                    for (LivingEntity e : Moves.foes(m, m.position(), 1.8 * BOSS_GROW))
+                    for (LivingEntity e : Moves.lane(m, self(m).areas, m.position(), 1.8 * BOSS_GROW))
                         if (m.markOnce("hit" + e.getId())) Moves.hit(m, charge, e, Moves.atk(m, 1.5F), m.moveVec().scale(1.2), 0.4);
                     if (m.horizontalCollision && k > 2) {
                         Moves.fx(m, MobFx.Kind.STARS, m.position().add(0, 1.5 * BOSS_GROW, 0), 1.2);

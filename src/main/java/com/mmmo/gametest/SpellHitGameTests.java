@@ -36,8 +36,8 @@ public class SpellHitGameTests {
         SkillFx.spy = sent::add;
         try {
             T.check(SpellHits.hit(helper.getLevel(), p, victim, "firebolt"), "1 回目の着弾が出ない");
-            SkillFxPayload a = sent.stream().filter(q -> q.kind() == SkillFx.Kind.MIX && Math.round(q.angle()) == SkillFx.Kind.MIX_SPELL).findFirst().orElse(null);
-            T.check(a != null && a.color() == SpellHits.FIRE && a.heavy(), "火炎弾の着弾の合図: " + a);
+            SkillFxPayload a = sent.stream().filter(q -> q.kind() == SkillFx.Kind.MIX && com.mmmo.skill.fx.BookFx.read(q.angle()) == com.mmmo.skill.fx.BookFx.Art.BLOOM).findFirst().orElse(null);
+            T.check(a != null && a.color() == SpellHits.FIRE, "火炎弾の着弾の合図: " + a);
             T.check(!SpellHits.hit(helper.getLevel(), p, victim, "firebolt"), "同じ相手にすぐ 2 回目が出た");
             sent.clear();
             T.check(SpellHits.hit(helper.getLevel(), p, other, "ray_of_frost"), "別の相手には出る");

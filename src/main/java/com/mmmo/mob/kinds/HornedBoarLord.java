@@ -112,11 +112,11 @@ public class HornedBoarLord extends AltarBoss {
     }
 
     /** 相手へ向き直って、突進の直線を見せる。 */
-    private void aimCharge(LivingEntity t, int ticks) {
+    private void aimCharge(Move move, LivingEntity t, int ticks) {
         float yaw = Area.yawOf(Moves.flat(position(), t.position()));
         setYRot(yaw);
         yBodyRot = yaw;
-        show(Area.line(feet(), yaw, CHARGE_LEN, CHARGE_HALF), ticks);
+        show(Area.line(feet(), yaw, move.runLen(this), CHARGE_HALF), ticks);
     }
 
     @Override
@@ -134,9 +134,9 @@ public class HornedBoarLord extends AltarBoss {
                     Moves.fx(m, MobFx.Kind.SWEEP, m.position(), SWEEP_R, COLOR);
                     Moves.sound(m, SoundEvents.PLAYER_ATTACK_SWEEP, 1F, 0.5F);
                 });
-        Move charge = Move.of("charge").range(5 * BOSS_GROW, CHARGE_LEN).cooldown(140).weight(3).timing(20, 24, 30).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
+        Move charge = Move.of("charge").range(5 * BOSS_GROW, CHARGE_LEN).run(CHARGE_SPEED, 0, 1.2 * BOSS_GROW, CHARGE_HALF + 0.4 * BOSS_GROW).cooldown(140).weight(3).timing(20, 24, 30).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
         charge.onStart((m, t) -> {
-            self(m).aimCharge(t, self(m).windup(charge));
+            self(m).aimCharge(charge, t, self(m).windup(charge));
             Moves.sound(m, SoundEvents.RAVAGER_ROAR, 0.8F, 1.1F);
         }).onFire((m, t) -> m.setMoveVec(Vec3.directionFromRotation(0F, self(m).areas.get(0).yaw())))
                 .active((m, t, k) -> self(m).dashStep(charge, k, 1.6F, "c"));
@@ -165,16 +165,16 @@ public class HornedBoarLord extends AltarBoss {
             Moves.fx(m, MobFx.Kind.CRYSTAL_ERUPT, a.origin(), 0F, SPIKE_R, COLOR, false);   // 大技の演出: 地を割って突き出る石英の結晶の房
             Moves.sound(m, SoundEvents.AMETHYST_BLOCK_BREAK, 1.2F, 0.7F);
         });
-        Move rampage = Move.of("rampage").range(5 * BOSS_GROW, CHARGE_LEN).cooldown(240).weight(3).timing(16, 40, 30).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim()
+        Move rampage = Move.of("rampage").range(5 * BOSS_GROW, CHARGE_LEN).run(CHARGE_SPEED, RAMPAGE_FIRST, 1.2 * BOSS_GROW, CHARGE_HALF + 0.4 * BOSS_GROW).cooldown(240).weight(3).timing(16, 40, 30).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim()
                 .when((m, t) -> phase2(m));
-        rampage.onStart((m, t) -> self(m).aimCharge(t, self(m).windup(rampage)))
+        rampage.onStart((m, t) -> self(m).aimCharge(rampage, t, self(m).windup(rampage)))
                 .onFire((m, t) -> m.setMoveVec(Vec3.directionFromRotation(0F, self(m).areas.get(0).yaw())))
                 .active((m, t, k) -> {
                     HornedBoarLord s = self(m);
                     if (k < RAMPAGE_FIRST) s.dashStep(rampage, k, 1.4F, "a");
                     else if (k == RAMPAGE_FIRST) {
                         m.setMoveVec(Vec3.ZERO);
-                        if (t != null && t.isAlive()) s.aimCharge(t, RAMPAGE_WARN);
+                        if (t != null && t.isAlive()) s.aimCharge(rampage, t, RAMPAGE_WARN);
                     } else if (k == RAMPAGE_FIRST + RAMPAGE_WARN && s.areas.size() > 1) {
                         m.setMoveVec(Vec3.directionFromRotation(0F, s.areas.get(s.areas.size() - 1).yaw()));
                     } else if (k > RAMPAGE_FIRST + RAMPAGE_WARN) s.dashStep(rampage, k, 1.4F, "b");
@@ -204,7 +204,7 @@ public class HornedBoarLord extends AltarBoss {
         Moves.dash(this, moveVec(), CHARGE_SPEED);
         setYRot(Area.yawOf(moveVec()));
         if (k % 3 == 0) Moves.fx(this, MobFx.Kind.DUST, position(), 1.4, 0x8A6A48);
-        for (LivingEntity e : Moves.foes(this, position().add(moveVec().scale(1.2 * BOSS_GROW)), CHARGE_HALF + 0.4 * BOSS_GROW))
+        for (LivingEntity e : Moves.lane(this, areas, position().add(moveVec().scale(1.2 * BOSS_GROW)), CHARGE_HALF + 0.4 * BOSS_GROW))
             if (markOnce(key + e.getId())) Moves.hit(this, move, e, Moves.atk(this, mult), moveVec().scale(1.1), 0.4);
         if (horizontalCollision && k > 2) {
             Moves.fx(this, MobFx.Kind.STARS, position().add(0, 2.0 * BOSS_GROW, 0), 1.2);

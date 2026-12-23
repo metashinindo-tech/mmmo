@@ -214,7 +214,7 @@ public final class JobSkills {
                     Scheduler.later(level, 4 + k * 2, () -> {
                         if (!caster.isAlive() || caster.level() != level) return;
                         List<LivingEntity> in = foes(level, caster, at, def.radius());
-                        SkillFx.send(level, SkillFx.Kind.EXPLOSION, at, 0F, def.radius(), 360, def.color(), true, caster);
+                        SkillFx.send(level, SkillFx.Kind.EXPLOSION, at, 0F, def.radius(), com.mmmo.skill.fx.BookFx.angle(def, 360), def.color(), true, caster);
                         level.playSound(null, at.x, at.y, at.z, SoundEvents.GENERIC_EXPLODE.value(), SoundSource.PLAYERS, 0.5F, 1.2F);
                         for (LivingEntity e : in) trapped(e, caster);
                         SkillEffects.strikeAll(level, caster, def, HitGrade.HEAVY, in, atk(caster) * def.scale());
@@ -467,7 +467,7 @@ public final class JobSkills {
                 }
                 Vec3 at = front(caster, def.forward());
                 List<LivingEntity> in = foes(level, caster, at, def.radius());
-                SkillFx.send(level, SkillFx.Kind.EXPLOSION, at, 0F, def.radius(), 360, def.color(), true, caster);
+                SkillFx.send(level, SkillFx.Kind.EXPLOSION, at, caster.getYRot(), def.radius(), com.mmmo.skill.fx.BookFx.angle(def, 360), def.color(), true, caster);
                 level.playSound(null, at.x, at.y, at.z, SoundEvents.GENERIC_EXPLODE.value(), SoundSource.PLAYERS, 1.2F, 0.7F);
                 yield 1 + SkillEffects.strikeAll(level, caster, def, grade, in, atk(caster) * def.scale() * ratio * full);
             }
@@ -650,7 +650,7 @@ public final class JobSkills {
             (e.hasEffect(ModEffects.STUN) ? held : free).add(e);
             trapped(e, caster);
         }
-        SkillFx.send(level, SkillFx.Kind.EXPLOSION, at, 0F, def.radius(), 360, def.color(), false, caster);
+        SkillFx.send(level, SkillFx.Kind.EXPLOSION, at, 0F, def.radius(), com.mmmo.skill.fx.BookFx.angle(def, 360), def.color(), false, caster);
         level.playSound(null, at.x, at.y, at.z, SoundEvents.GENERIC_EXPLODE.value(), SoundSource.PLAYERS, 0.7F, 1.1F);
         SkillEffects.strikeAll(level, caster, def, HitGrade.HEAVY, free, atk(caster) * def.scale());
         SkillEffects.strikeAll(level, caster, def, HitGrade.HEAVY, held, atk(caster) * def.scale() * BLAST_STUNNED);

@@ -100,7 +100,16 @@
       ]
     },
     "clue_bitter_remedy": {
-      "text": "dialogue.mmmo.yomogi.clue_bitter_remedy"
+      "text": "dialogue.mmmo.yomogi.clue_bitter_remedy",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yomogi.clue_bitter_remedy.c0"
+        },
+        {
+          "text": "dialogue.mmmo.yomogi.clue_bitter_remedy.c1",
+          "next": "idle"
+        }
+      ]
     },
     "peat_dead_wait": {
       "text": "dialogue.mmmo.yomogi.peat_dead_wait",

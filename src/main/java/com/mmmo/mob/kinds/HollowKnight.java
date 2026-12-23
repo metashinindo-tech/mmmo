@@ -161,13 +161,13 @@ public class HollowKnight extends AltarBoss {
                     for (LivingEntity e : Moves.foesIn(m, self(m).areas.get(0))) Moves.hit(m, thrust, e, Moves.atk(m, 1.3F), Moves.facing(m).scale(0.8), 0.1);
                     Moves.sound(m, SoundEvents.TRIDENT_THROW.value(), 1F, 0.7F);
                 });
-        Move lunge = Move.of("lunge").range(5 * BOSS_GROW, LUNGE_LEN).cooldown(140).weight(2).timing(16, 14, 20).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
-        lunge.onStart((m, t) -> self(m).show(Area.line(self(m).feet(), m.getYRot(), LUNGE_LEN, LUNGE_HALF), self(m).windup(lunge)))
+        Move lunge = Move.of("lunge").range(5 * BOSS_GROW, LUNGE_LEN).run(LUNGE_SPEED, 0, BOSS_GROW, LUNGE_HALF + 0.4 * BOSS_GROW).cooldown(140).weight(2).timing(16, 14, 20).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
+        lunge.onStart((m, t) -> self(m).show(Area.line(self(m).feet(), m.getYRot(), lunge.runLen(m), LUNGE_HALF), self(m).windup(lunge)))
                 .onFire((m, t) -> m.setMoveVec(Moves.facing(m)))
                 .active((m, t, k) -> {
                     if (m.moveVec() == Vec3.ZERO) return;
                     Moves.dash(m, m.moveVec(), LUNGE_SPEED);
-                    for (LivingEntity e : Moves.foes(m, m.position().add(m.moveVec().scale(BOSS_GROW)), LUNGE_HALF + 0.4 * BOSS_GROW))
+                    for (LivingEntity e : Moves.lane(m, self(m).areas, m.position().add(m.moveVec().scale(BOSS_GROW)), LUNGE_HALF + 0.4 * BOSS_GROW))
                         if (m.markOnce("l" + e.getId())) Moves.hit(m, lunge, e, Moves.atk(m, 1.5F), m.moveVec().scale(0.9), 0.3, ModEffects.BLEED, 80);
                     if (m.horizontalCollision && k > 2) m.setMoveVec(Vec3.ZERO);
                 });

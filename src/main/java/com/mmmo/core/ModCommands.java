@@ -436,6 +436,12 @@ public final class ModCommands {
                             com.mmmo.skill.fx.SkillFx.play(p.serverLevel(), p, def);
                             return 1;
                         })))
+                // 見た目の確認用: 見本帳の案を、前の一番近い敵(居なければ前 3 ブロック)に出す(2026-12-23)
+                .then(Commands.literal("bookfx").then(Commands.argument("art", StringArgumentType.word())
+                        .suggests((ctx, b) -> SharedSuggestionProvider.suggest(java.util.Arrays.stream(com.mmmo.skill.fx.BookFx.Art.values()).map(s -> s.name().toLowerCase(java.util.Locale.ROOT)), b))
+                        .then(Commands.argument("color", StringArgumentType.word()).executes(ctx -> bookFx(ctx, false))
+                                // 横から見る: 使った人を居ないことにし、見ている向きに対して左から右へ撃つ
+                                .then(Commands.literal("side").executes(ctx -> bookFx(ctx, true))))))
                 // 見た目の確認用: 防壁系のスキルの膜を自分に張る・被弾・割れ・噛む・返す・破れる(2026-12-08)
                 .then(Commands.literal("ward").then(Commands.argument("style", StringArgumentType.word())
                         .suggests((ctx, b) -> SharedSuggestionProvider.suggest(java.util.Arrays.stream(com.mmmo.skill.fx.Wards.Style.values()).map(s -> s.name().toLowerCase(java.util.Locale.ROOT)), b))
@@ -848,6 +854,17 @@ public final class ModCommands {
         }
         com.mmmo.desaria.DesariaData data = com.mmmo.desaria.Desarias.get(source.getPlayerOrException());
         source.sendSuccess(() -> Component.translatable("commands.mmmo.desaria.info", data.wish(), data.tier(), data.exp()), false);
+        return 1;
+    }
+
+    /** 見た目の確認用: 見本帳の案 1 つを、前の一番近い敵(居なければ前 3 ブロック)に出す。 */
+    private static int bookFx(com.mojang.brigadier.context.CommandContext<CommandSourceStack> ctx, boolean side) throws com.mojang.brigadier.exceptions.CommandSyntaxException {
+        var p = ctx.getSource().getPlayerOrException();
+        var art = com.mmmo.skill.fx.BookFx.Art.valueOf(StringArgumentType.getString(ctx, "art").toUpperCase(java.util.Locale.ROOT));
+        var look = net.minecraft.world.phys.Vec3.directionFromRotation(0, p.getYRot());
+        var t = p.serverLevel().getEntitiesOfClass(net.minecraft.world.entity.Mob.class, p.getBoundingBox().inflate(8)).stream().min(java.util.Comparator.comparingDouble(e -> e.distanceToSqr(p))).orElse(null);
+        com.mmmo.skill.fx.SkillFx.send(p.serverLevel(), com.mmmo.skill.fx.SkillFx.Kind.MIX, t == null ? p.position().add(look.scale(3)) : t.position(), p.getYRot() + (side ? 70F : 0F), t == null ? 1F : com.mmmo.skill.fx.BookFx.scaleOf(t),
+                com.mmmo.skill.fx.BookFx.BASE + art.ordinal(), Integer.parseInt(StringArgumentType.getString(ctx, "color"), 16), false, side ? null : p);
         return 1;
     }
 }

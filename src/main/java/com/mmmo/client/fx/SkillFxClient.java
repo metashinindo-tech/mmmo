@@ -76,6 +76,7 @@ public final class SkillFxClient {
     public static void play(SkillFxPayload p) {
         Minecraft mc = Minecraft.getInstance();
         if (mc.level == null) return;
+        if (com.mmmo.client.fx.book.BookShows.signal(p)) return;   // 見本帳の案(angle が案の番号。2026-12-23)
         Ctx c = new Ctx(mc, mc.level, mc.level.random, p.x(), p.y(), p.z(), p.yaw(), Math.max(0.3F, p.size()), p.angle(), p.color(), p.heavy());
         switch (p.kind()) {
             case SLASH -> slash(c);

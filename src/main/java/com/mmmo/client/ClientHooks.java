@@ -315,6 +315,7 @@ public final class ClientHooks {
 
     /** 打撃演出(閃光・輪・火花・音・ヒットストップ・カメラの揺れ)。 */
     public static void hitFx(HitFxPayload payload) {
+        com.mmmo.client.fx.book.BookShows.blow(payload.attacker(), payload.target());
         HitFxClient.play(payload);
     }
 

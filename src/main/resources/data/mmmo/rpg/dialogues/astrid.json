@@ -43,13 +43,40 @@
   ],
   "nodes": {
     "glacion_wolves_wait": {
-      "text": "dialogue.mmmo.astrid.glacion_wolves_wait"
+      "text": "dialogue.mmmo.astrid.glacion_wolves_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.astrid.glacion_wolves_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.astrid.glacion_wolves_wait.c1",
+          "next": "idle"
+        }
+      ]
     },
     "ibex_horns_wait": {
-      "text": "dialogue.mmmo.astrid.ibex_horns_wait"
+      "text": "dialogue.mmmo.astrid.ibex_horns_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.astrid.ibex_horns_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.astrid.ibex_horns_wait.c1",
+          "next": "idle"
+        }
+      ]
     },
     "east_road_watch_wait": {
-      "text": "dialogue.mmmo.astrid.east_road_watch_wait"
+      "text": "dialogue.mmmo.astrid.east_road_watch_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.astrid.east_road_watch_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.astrid.east_road_watch_wait.c1",
+          "next": "idle"
+        }
+      ]
     },
     "glacion_wolves_brief": {
       "text": "dialogue.mmmo.astrid.glacion_wolves_brief",
@@ -62,6 +89,10 @@
         },
         {
           "text": "dialogue.mmmo.astrid.glacion_wolves_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.astrid.glacion_wolves_brief.c2",
+          "next": "idle"
         }
       ]
     },
@@ -76,6 +107,10 @@
         },
         {
           "text": "dialogue.mmmo.astrid.ibex_horns_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.astrid.ibex_horns_brief.c2",
+          "next": "idle"
         }
       ]
     },
@@ -90,6 +125,10 @@
         },
         {
           "text": "dialogue.mmmo.astrid.east_road_watch_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.astrid.east_road_watch_brief.c2",
+          "next": "idle"
         }
       ]
     },

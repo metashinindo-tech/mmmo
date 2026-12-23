@@ -138,7 +138,7 @@ public class EndlessProcession extends AltarBoss {
         Moves.dash(this, moveVec(), MARCH_SPEED);
         setYRot(Area.yawOf(moveVec()));
         if (k % 3 == 0) Moves.fx(this, MobFx.Kind.DUST, position(), 1.4, 0x5A5048);
-        for (LivingEntity e : Moves.foes(this, position().add(moveVec().scale(1.3 * BOSS_GROW)), MARCH_HALF + 0.3 * BOSS_GROW))
+        for (LivingEntity e : Moves.lane(this, areas, position().add(moveVec().scale(1.3 * BOSS_GROW)), MARCH_HALF + 0.3 * BOSS_GROW))
             if (markOnce("m" + e.getId())) Moves.hit(this, move, e, Moves.atk(this, 1.5F), moveVec().scale(1.0), 0.4);
         if (horizontalCollision && k > 2) {
             setMoveVec(Vec3.ZERO);
@@ -174,9 +174,9 @@ public class EndlessProcession extends AltarBoss {
                     Moves.fx(m, MobFx.Kind.DUST, a.origin(), TRAMPLE_R, 0x5A5048);
                     Moves.sound(m, SoundEvents.GENERIC_EXPLODE.value(), 0.9F, 0.7F);
                 });
-        Move march = Move.of("march").range(5 * BOSS_GROW, MARCH_LEN).cooldown(160).weight(2).timing(18, 24, 28).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
+        Move march = Move.of("march").range(5 * BOSS_GROW, MARCH_LEN).run(MARCH_SPEED, 0, 1.3 * BOSS_GROW, MARCH_HALF + 0.3 * BOSS_GROW).cooldown(160).weight(2).timing(18, 24, 28).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
         march.onStart((m, t) -> {
-            self(m).show(Area.line(self(m).feet(), m.getYRot(), MARCH_LEN, MARCH_HALF), self(m).windup(march));
+            self(m).show(Area.line(self(m).feet(), m.getYRot(), march.runLen(m), MARCH_HALF), self(m).windup(march));
             Moves.sound(m, SoundEvents.BELL_BLOCK, 1.2F, 0.6F);
         }).onFire((m, t) -> m.setMoveVec(Moves.facing(m))).active((m, t, k) -> self(m).marchStep(march, k));
         Move lanterns = Move.of("lanterns").range(0, 14 * BOSS_GROW).cooldown(170).weight(3).timing(20, 16, 18).grade(HitGrade.HEAVY).unparryable().stance(Stance.CHARGE).sign(LANTERN).noAim();

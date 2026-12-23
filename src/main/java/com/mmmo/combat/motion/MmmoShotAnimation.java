@@ -45,6 +45,7 @@ public class MmmoShotAnimation extends AttackAnimation {
         MagicBolt.ChargeShot shot = MagicBolt.chargeShotOf(entitypatch.getOriginal());
         boolean bow = com.mmmo.combat.weapon.WeaponItem.is(entitypatch.getOriginal().getMainHandItem(), com.mmmo.combat.weapon.WeaponItem.Kind.BOW);
         MagicBolt bolt = MagicBolt.shoot(entitypatch.getOriginal(), timing.grade(), MagicBolt.chargeScaleOf(entitypatch.getOriginal()), 0F, bow && shot != null ? shot.speed() : 1F);
+        if (bolt != null && entitypatch.getOriginal() instanceof net.minecraft.world.entity.player.Player) bolt.setNoHitStop();   // 通常攻撃はヒットストップなし(2026-12-23)
         if (bolt != null && com.mmmo.combat.weapon.WeaponTypes.throwing(entitypatch.getOriginal())) com.mmmo.skill.ThrownBlades.onThrow(entitypatch.getOriginal(), bolt);   // 投刃士の刃(2026-11-27)
         if (bolt != null && bow) {
             bolt.setColor(MagicBolt.ARROW_COLOR);

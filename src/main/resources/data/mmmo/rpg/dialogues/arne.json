@@ -19,7 +19,16 @@
   ],
   "nodes": {
     "recipe_findel_wait": {
-      "text": "dialogue.mmmo.arne.recipe_findel_wait"
+      "text": "dialogue.mmmo.arne.recipe_findel_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.arne.recipe_findel_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.arne.recipe_findel_wait.c1",
+          "next": "idle"
+        }
+      ]
     },
     "recipe_findel_brief": {
       "text": "dialogue.mmmo.arne.recipe_findel_brief",
@@ -32,6 +41,10 @@
         },
         {
           "text": "dialogue.mmmo.arne.recipe_findel_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.arne.recipe_findel_brief.c2",
+          "next": "idle"
         }
       ]
     },

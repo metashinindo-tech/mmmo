@@ -158,8 +158,8 @@ public class MossWolfKing extends AltarBoss {
                     for (LivingEntity e : Moves.foesIn(m, a)) Moves.hit(m, lunge, e, Moves.atk(m, 1.5F), Moves.flat(a.origin(), e.position()).scale(0.6), 0.3);
                     Moves.fx(m, MobFx.Kind.DUST, a.origin(), POUNCE_R, 0x7A6A50);
                 });
-        Move rush = Move.of("rush").range(5 * BOSS_GROW, RUSH_LEN).cooldown(150).weight(2).timing(18, 22, 26).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
-        rush.onStart((m, t) -> self(m).show(Area.line(self(m).feet(), m.getYRot(), RUSH_LEN, RUSH_HALF), self(m).windup(rush)))
+        Move rush = Move.of("rush").range(5 * BOSS_GROW, RUSH_LEN).run(RUSH_SPEED, 0, 1.2 * BOSS_GROW, RUSH_HALF + 0.4 * BOSS_GROW).cooldown(150).weight(2).timing(18, 22, 26).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
+        rush.onStart((m, t) -> self(m).show(Area.line(self(m).feet(), m.getYRot(), rush.runLen(m), RUSH_HALF), self(m).windup(rush)))
                 .onFire((m, t) -> {
                     m.setMoveVec(Moves.facing(m));
                     com.mmmo.mob.Roars.play(m, 1F);
@@ -179,9 +179,9 @@ public class MossWolfKing extends AltarBoss {
                     Moves.fx(m, MobFx.Kind.SWEEP, m.position(), TAIL_R, COLOR);
                 });
         // 駆け巡り(第二形態): 相手の脇へ回り込むように 3 回突進する。毎回、走る前に短い予兆
-        Move circle = Move.of("circle").range(3 * BOSS_GROW, 14 * BOSS_GROW).cooldown(260).weight(2).timing(10, 40, 20).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim()
+        Move circle = Move.of("circle").range(3 * BOSS_GROW, 14 * BOSS_GROW).run(RUSH_SPEED, CIRCLE_STEP - CIRCLE_WARN, 1.2 * BOSS_GROW, RUSH_HALF + 0.4 * BOSS_GROW).cooldown(260).weight(2).timing(10, 40, 20).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim()
                 .when((m, t) -> phase2(m));
-        circle.onStart((m, t) -> self(m).aimCircle(t, 0, self(m).windup(circle)))
+        circle.onStart((m, t) -> self(m).aimCircle(circle, t, 0, self(m).windup(circle)))
                 .active((m, t, k) -> {
                     MossWolfKing s = self(m);
                     int seg = k / CIRCLE_STEP, in = k % CIRCLE_STEP;
@@ -194,7 +194,7 @@ public class MossWolfKing extends AltarBoss {
                     if (in < CIRCLE_STEP - CIRCLE_WARN) s.dashStep(circle, in, 1.2F, "c" + seg);
                     else if (in == CIRCLE_STEP - CIRCLE_WARN && seg < 2 && t != null) {
                         m.setMoveVec(Vec3.ZERO);
-                        s.aimCircle(t, seg + 1, CIRCLE_WARN);
+                        s.aimCircle(circle, t, seg + 1, CIRCLE_WARN);
                     }
                 });
         Move moon = Move.of("moon").range(0, MOON_OUT).cooldown(300).weight(2).timing(30, 6, 24).grade(HitGrade.ULTIMATE).unparryable().stance(Stance.CHARGE).sign(COLOR)
@@ -213,11 +213,11 @@ public class MossWolfKing extends AltarBoss {
     }
 
     /** 駆け巡りの n 回目の向き: 相手の脇を抜ける(左右に振る)直線を予兆する。 */
-    private void aimCircle(LivingEntity t, int n, int ticks) {
+    private void aimCircle(Move move, LivingEntity t, int n, int ticks) {
         Vec3 to = Moves.flat(position(), t.position());
         float yaw = Area.yawOf(to) + (n % 2 == 0 ? -25F : 25F);
         setYRot(yaw);
-        show(Area.line(feet(), yaw, CIRCLE_LEN + 4, RUSH_HALF), ticks);
+        show(Area.line(feet(), yaw, move.runLen(this), RUSH_HALF), ticks);
     }
 
     /** 突進の 1 tick: 前へ走り、当たった相手を 1 回だけ打つ。壁に当たるとダウン。 */
@@ -226,7 +226,7 @@ public class MossWolfKing extends AltarBoss {
         Moves.dash(this, moveVec(), RUSH_SPEED);
         setYRot(Area.yawOf(moveVec()));
         if (k % 3 == 0) Moves.fx(this, MobFx.Kind.DUST, position(), 1.2, 0x7A6A50);
-        for (LivingEntity e : Moves.foes(this, position().add(moveVec().scale(1.2 * BOSS_GROW)), RUSH_HALF + 0.4 * BOSS_GROW))
+        for (LivingEntity e : Moves.lane(this, areas, position().add(moveVec().scale(1.2 * BOSS_GROW)), RUSH_HALF + 0.4 * BOSS_GROW))
             if (markOnce(key + e.getId())) Moves.hit(this, move, e, Moves.atk(this, mult), moveVec().scale(1.0), 0.4);
         if (horizontalCollision && k > 2) {
             Moves.fx(this, MobFx.Kind.STARS, position().add(0, 2.0 * BOSS_GROW, 0), 1.2);

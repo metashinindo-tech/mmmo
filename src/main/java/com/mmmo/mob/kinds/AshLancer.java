@@ -199,7 +199,7 @@ public class AshLancer extends AltarBoss implements Lancers.Rider {
         double a = getRandom().nextDouble() * Math.PI * 2;
         Vec3 dir = new Vec3(Math.cos(a), 0, Math.sin(a));
         Vec3 from = new Vec3(t.getX(), getY(), t.getZ()).subtract(dir.scale(SPIRIT_LEN / 2));
-        Area line = Area.line(from, Area.yawOf(dir), SPIRIT_LEN, SPIRIT_HALF);
+        Area line = Area.line(from, Area.yawOf(dir), SPIRIT_LEN / (sizeScale() * areaScale()), SPIRIT_HALF);
         Telegraphs.show(this, line, SPIRIT_WARN);
         Moves.sound(this, SoundEvents.HORSE_ANGRY, 2.0F, 0.5F);
         Scheduler.later(sl, SPIRIT_WARN, () -> {

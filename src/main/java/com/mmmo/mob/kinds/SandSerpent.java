@@ -217,8 +217,8 @@ public class SandSerpent extends AltarBoss {
                         Moves.sound(m, SoundEvents.GENERIC_EXPLODE.value(), 1F, 0.8F);
                     }
                 });
-        Move swim = Move.of("swim").range(4 * BOSS_GROW, SWIM_LEN).cooldown(140).weight(3).timing(16, 20, 20).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
-        swim.onStart((m, t) -> self(m).show(Area.line(self(m).feet(), m.getYRot(), SWIM_LEN, SWIM_HALF), self(m).windup(swim)))
+        Move swim = Move.of("swim").range(4 * BOSS_GROW, SWIM_LEN).run(SWIM_SPEED, 0, 1.2 * BOSS_GROW, SWIM_HALF + 0.4).cooldown(140).weight(3).timing(16, 20, 20).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
+        swim.onStart((m, t) -> self(m).show(Area.line(self(m).feet(), m.getYRot(), swim.runLen(m), SWIM_HALF), self(m).windup(swim)))
                 .onFire((m, t) -> m.setMoveVec(Moves.facing(m)))
                 .active((m, t, k) -> {
                     if (m.moveVec() == Vec3.ZERO) return;
@@ -228,7 +228,7 @@ public class SandSerpent extends AltarBoss {
                     }
                     Moves.dash(m, m.moveVec(), SWIM_SPEED);
                     if (k % 3 == 0) Moves.fx(m, MobFx.Kind.DUST, m.position(), 1.4, SAND);
-                    for (LivingEntity e : Moves.foes(m, m.position().add(m.moveVec().scale(1.2 * BOSS_GROW)), SWIM_HALF + 0.4))
+                    for (LivingEntity e : Moves.lane(m, self(m).areas, m.position().add(m.moveVec().scale(1.2 * BOSS_GROW)), SWIM_HALF + 0.4))
                         if (m.markOnce("s" + e.getId())) Moves.hit(m, swim, e, Moves.atk(m, 1.3F), m.moveVec().scale(0.8), 0.3, ModEffects.BLEED, 60);
                     if (m.horizontalCollision && k > 2) m.setMoveVec(Vec3.ZERO);
                 });

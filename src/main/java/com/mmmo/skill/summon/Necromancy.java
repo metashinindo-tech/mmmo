@@ -338,7 +338,7 @@ public final class Necromancy {
         for (LivingEntity e : army(p)) {
             Vec3 at = e.position();
             // 魂の火の爆発(青緑の炎。client/fx/Blaze。2026-11-23)
-            com.mmmo.skill.fx.SkillFx.send(level, com.mmmo.skill.fx.SkillFx.Kind.EXPLOSION, at, 0F, (float) def.radius(), 360, def.color(), false, p);
+            com.mmmo.skill.fx.SkillFx.send(level, com.mmmo.skill.fx.SkillFx.Kind.EXPLOSION, at, 0F, (float) def.radius(), com.mmmo.skill.fx.BookFx.angle(def, 360), def.color(), false, p);
             for (LivingEntity v : level.getEntitiesOfClass(LivingEntity.class, new AABB(at, at).inflate(def.radius()), Summons::foe)) {
                 if (v.distanceToSqr(at) > def.radius() * def.radius()) continue;
                 HitFeel.play(level, p, v, HitFeel.hitPos(e, v), HitGrade.HEAVY, 0x8CE0C8);

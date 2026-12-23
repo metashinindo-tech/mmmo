@@ -297,15 +297,15 @@ public class AshPhoenix extends AltarBoss {
                     Moves.fx(m, MobFx.Kind.FLAME, m.position(), WING_R, self(m).hitColor());
                     Moves.sound(m, SoundEvents.PHANTOM_FLAP, 1.6F, 0.6F);
                 });
-        Move swoop = Move.of("swoop").range(4, SWOOP_LEN).cooldown(100).weight(3).timing(22, 10, 22).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
-        swoop.onStart((m, t) -> self(m).show(Area.line(self(m).feet(), Area.yawOf(Moves.flat(m.position(), t.position())), SWOOP_LEN, SWOOP_HALF), self(m).windup(swoop)))
+        Move swoop = Move.of("swoop").range(4, SWOOP_LEN).run(1.3, 0, 0, SWOOP_HALF + 1.0).cooldown(100).weight(3).timing(22, 10, 22).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
+        swoop.onStart((m, t) -> self(m).show(Area.line(self(m).feet(), Area.yawOf(Moves.flat(m.position(), t.position())), swoop.runLen(m), SWOOP_HALF), self(m).windup(swoop)))
                 .onFire((m, t) -> m.setMoveVec(Vec3.directionFromRotation(0F, self(m).areas.get(0).yaw())))
                 .active((m, t, k) -> {
                     if (m.moveVec() == Vec3.ZERO) return;
                     Moves.dash(m, m.moveVec(), 1.3);
                     m.setYRot(Area.yawOf(m.moveVec()));
                     if (k % 2 == 0) Moves.fx(m, MobFx.Kind.FLAME, m.position(), 1.5, self(m).hitColor());
-                    for (LivingEntity e : Moves.foes(m, m.position(), SWOOP_HALF + 1.0))
+                    for (LivingEntity e : Moves.lane(m, self(m).areas, m.position(), SWOOP_HALF + 1.0))
                         if (m.markOnce("s" + e.getId())) Moves.hit(m, swoop, e, Moves.atk(m, 1.4F), m.moveVec().scale(0.9), 0.4);
                 });
         Move storm = Move.of("pages").range(0, STORM_R).cooldown(120).weight(3).timing(20, 6, 16).grade(HitGrade.LIGHT).unparryable().sign(COLOR).noAim();

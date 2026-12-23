@@ -143,7 +143,8 @@ public class DeadCityGameTests {
     }
 
     /** 硬貨撒き: 相手の周りに硬貨が残る。鐘の鳴き声: 撒いた硬貨が全部破裂して、足元の硬貨の中の相手がスタンする。 */
-    @GameTest(template = "empty", timeoutTicks = 300)
+    // 隣の試験が終わると、その区画へ入った的も消される(硬貨の所へ動かすので入る)。1 件だけの組にする
+    @GameTest(template = "empty", timeoutTicks = 300, batch = "serpent_coins")
     public static void serpentCoinsAndToll(GameTestHelper helper) {
         CoinSerpent s = helper.spawn(ModEntityTypes.COIN_SERPENT.get(), 3.5F, 2F, 2.5F);
         IronGolem foe = helper.spawnWithNoFreeWill(EntityType.IRON_GOLEM, 3.5F, 2F, 8.5F);

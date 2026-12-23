@@ -218,8 +218,8 @@ public class BanditLord extends AltarBoss {
                 .active((m, t, k) -> {
                     if (k == 8) self(m).callBandits(t);
                 });
-        Move lunge = Move.of("lunge").range(3 * S, LUNGE_LEN).cooldown(120).weight(3).timing(14, 10, 18).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
-        lunge.onStart((m, t) -> self(m).show(Area.line(self(m).feet(), m.getYRot(), LUNGE_LEN, LUNGE_HALF), self(m).windup(lunge)))
+        Move lunge = Move.of("lunge").range(3 * S, LUNGE_LEN).run(LUNGE_SPEED, 0, 0.8 * S, LUNGE_HALF + 0.4).cooldown(120).weight(3).timing(14, 10, 18).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
+        lunge.onStart((m, t) -> self(m).show(Area.line(self(m).feet(), m.getYRot(), lunge.runLen(m), LUNGE_HALF), self(m).windup(lunge)))
                 .onFire((m, t) -> m.setMoveVec(Moves.facing(m)))
                 .active((m, t, k) -> {
                     if (m.moveVec() == Vec3.ZERO) return;
@@ -228,7 +228,7 @@ public class BanditLord extends AltarBoss {
                         return;
                     }
                     Moves.dash(m, m.moveVec(), LUNGE_SPEED);
-                    for (LivingEntity e : Moves.foes(m, m.position().add(m.moveVec().scale(0.8 * S)), LUNGE_HALF + 0.4))
+                    for (LivingEntity e : Moves.lane(m, self(m).areas, m.position().add(m.moveVec().scale(0.8 * S)), LUNGE_HALF + 0.4))
                         if (m.markOnce("l" + e.getId())) Moves.hit(m, lunge, e, Moves.atk(m, 1.4F), m.moveVec().scale(0.8), 0.2);
                     if (m.horizontalCollision && k > 2) m.setMoveVec(Vec3.ZERO);
                 });

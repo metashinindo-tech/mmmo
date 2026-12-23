@@ -320,6 +320,52 @@ public class WeaponGameTests {
         });
     }
 
+    /** 通常攻撃の弾(setNoHitStop。弓・投げ刃)は、当たっても誰も止めない(依頼者の指示 2026-12-23)。 */
+    @GameTest(template = "empty", timeoutTicks = 60, batch = "weapon_bolt_nostop")
+    public static void normalBoltHasNoHitStop(GameTestHelper helper) {
+        Husk shooter = helper.spawnWithNoFreeWill(EntityType.HUSK, 6.5F, 2F, 3.5F);
+        net.minecraft.world.entity.animal.Pig target = helper.spawnWithNoFreeWill(EntityType.PIG, 6.5F, 2F, 9.5F);
+        shooter.setNoGravity(true);
+        target.setNoGravity(true);
+        shooter.setItemSlot(EquipmentSlot.MAINHAND, new ItemStack(ModItems.STAFF.get()));
+        shooter.setTarget(target);
+        float full = target.getHealth();
+        helper.runAfterDelay(5, () -> {
+            MagicBolt bolt = MagicBolt.shoot(shooter, HitGrade.HEAVY, 1F);
+            T.check(bolt != null, "弾が出ない");
+            bolt.setNoHitStop();
+        });
+        helper.onEachTick(() -> T.check(!HitStop.isStopped(target) && !HitStop.isStopped(shooter), "通常攻撃の弾で止まった"));
+        helper.succeedWhen(() -> {
+            if (target.getHealth() >= full) throw new GameTestAssertException("まだ当たっていない");
+        });
+    }
+
+    /** 通常攻撃の弾でも、会心なら止まる(依頼者の指示 2026-12-23「会心だけ入れて」)。会心でない時は上の試験。 */
+    @GameTest(template = "empty", timeoutTicks = 60, batch = "weapon_bolt_crit")
+    public static void critNormalBoltHasHitStop(GameTestHelper helper) {
+        net.minecraft.server.level.ServerPlayer p = T.fakePlayer(helper, "crit_stop");
+        net.minecraft.world.phys.Vec3 at = helper.absoluteVec(new net.minecraft.world.phys.Vec3(6.5, 2, 3.5));
+        p.moveTo(at.x, at.y, at.z, 0F, 0F);
+        p.setItemInHand(net.minecraft.world.InteractionHand.MAIN_HAND, new ItemStack(ModItems.STAFF.get()));
+        p.getAttribute(com.mmmo.core.registry.ModAttributes.CRIT_CHANCE).addOrUpdateTransientModifier(new net.minecraft.world.entity.ai.attributes.AttributeModifier(
+                Mmmo.id("test_crit"), 5.0, net.minecraft.world.entity.ai.attributes.AttributeModifier.Operation.ADD_VALUE));
+        net.minecraft.world.entity.animal.IronGolem target = helper.spawnWithNoFreeWill(EntityType.IRON_GOLEM, 6.5F, 2F, 8.5F);
+        target.setNoGravity(true);
+        float full = target.getHealth();
+        boolean[] stopped = {false};
+        helper.runAfterDelay(5, () -> {
+            MagicBolt bolt = MagicBolt.shoot(p, HitGrade.LIGHT, 1F);
+            T.check(bolt != null, "弾が出ない");
+            bolt.setNoHitStop();
+        });
+        helper.onEachTick(() -> stopped[0] |= HitStop.isStopped(target) && HitStop.isStopped(p));
+        helper.succeedWhen(() -> {
+            if (target.getHealth() >= full) throw new GameTestAssertException("まだ当たっていない");
+            if (!stopped[0]) throw new GameTestAssertException("会心の通常攻撃で止まらない");
+        });
+    }
+
     /** 武器の定義(強攻撃)が JSON から読めて、溜めた割合から倍率が出る。 */
     @GameTest(template = "empty")
     public static void weaponDefsLoadAndScale(GameTestHelper helper) {

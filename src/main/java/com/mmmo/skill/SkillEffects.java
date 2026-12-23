@@ -181,7 +181,7 @@ public final class SkillEffects {
      */
     private static int areaHits(ServerLevel level, LivingEntity caster, SkillDef def, HitGrade grade) {
         int[] at = com.mmmo.combat.motion.MotionTiming.hitTicks(com.mmmo.combat.motion.MotionTiming.hits(def.motion()));
-        double[] aim = areaAim(level, caster, def);   // 連撃で写した def は名前で引けないので、中心は元の def で決める
+        Aim aim = areaAim(level, caster, def);   // 連撃で写した def は名前で引けないので、中心は元の def で決める
         Vec3 path = pathFrom;
         if (at.length <= 1) return area(level, caster, def, grade, aim, path);
         SkillDef each = def.withScale(def.scale() / at.length);
@@ -196,10 +196,17 @@ public final class SkillEffects {
 
     /** 空へ射上げる技(矢の雨。Arrows.SKY_SHOT)が落ちる所を探す遠さ(ブロック。依頼者の指摘 2026-11-22「遠くの敵に当たらない」。私の判断)。 */
     public static final double SKY_RANGE = 24.0;
+    /** 狙った敵を追うのは、術者からこの距離まで(後ろへ跳んだ分の余裕を足す。瞬間移動した敵は追わない)。 */
+    private static final double SKY_FOLLOW = SKY_RANGE + 8;
     /** 狙いを覚えておく間(tick)。構え(演出)で決めた所へ、効果の時にも落とす。 */
     private static final long SKY_KEEP = 60;
-    /** 術者 → {落ちる所までの前の距離, 落ちる所の高さ, 決めた時刻}。 */
-    private static final java.util.Map<Integer, double[]> SKY_AIM = new java.util.concurrent.ConcurrentHashMap<>();
+    /** 術者 → 狙った敵(-1 = 居ない)、落ちる所、決めた時刻。場所で覚える(後ろへ跳んでから当てるので、前への距離で覚えると手前にずれる。2026-12-23)。 */
+    private record SkyAim(int target, Vec3 at, long time) {}
+
+    /** 範囲の技の中心: at があればその場所、無ければ術者の前 forward ブロック(高さは y)。 */
+    private record Aim(double forward, double y, @javax.annotation.Nullable Vec3 at) {}
+
+    private static final java.util.Map<Integer, SkyAim> SKY_AIM = new java.util.concurrent.ConcurrentHashMap<>();
 
     /**
      * 空へ射上げる技の落ちる所までの前の距離を決めて覚える(SkillFx の構えから)。見ている向きの線から横に半径の 8 割以内で、SKY_RANGE までの敵のうち、
@@ -210,13 +217,15 @@ public final class SkillEffects {
         if (id == null || !com.mmmo.combat.shot.Arrows.SKY_SHOT.contains(id) || !(caster.level() instanceof ServerLevel level)) return def.forward();
         Vec3 flat = facing(caster), eye = caster.getEyePosition(), look = caster.getLookAngle();
         double dist = -1, y = caster.getY(), bestDot = -2;
+        LivingEntity best = null;
         for (LivingEntity t : level.getEntitiesOfClass(LivingEntity.class, caster.getBoundingBox().inflate(SKY_RANGE), t -> canHit(caster, t))) {
             Vec3 d = t.position().subtract(caster.position());
             double along = d.x * flat.x + d.z * flat.z, side = Math.abs(d.x * flat.z - d.z * flat.x);
-            if (along < 1 || along > SKY_RANGE || side > def.radius() * 0.8) continue;
+            if (along <= 0 || along > SKY_RANGE || side > def.radius() * 0.8) continue;
             double dot = t.getBoundingBox().getCenter().subtract(eye).normalize().dot(look);
             if (dot > bestDot) {
                 bestDot = dot;
+                best = t;
                 dist = along;
                 y = t.getY();
             }
@@ -232,27 +241,34 @@ public final class SkillEffects {
                 dist = def.forward();
             }
         }
-        SKY_AIM.put(caster.getId(), new double[] {dist, y, level.getGameTime()});
+        Vec3 at = best != null ? best.position() : new Vec3(caster.getX() + flat.x * dist, y, caster.getZ() + flat.z * dist);
+        SKY_AIM.put(caster.getId(), new SkyAim(best == null ? -1 : best.getId(), at, level.getGameTime()));
         return (float) dist;
     }
 
-    /** 範囲の技の中心(空へ射上げる技は構えで決めた所。覚えが無いか古ければ今決める)と、その高さ。 */
-    private static double[] areaAim(ServerLevel level, LivingEntity caster, SkillDef def) {
-        String id = com.mmmo.skill.SkillDefs.idOf(def);
-        if (id == null || !com.mmmo.combat.shot.Arrows.SKY_SHOT.contains(id)) return new double[] {def.forward(), caster.getY()};
-        double[] a = SKY_AIM.get(caster.getId());
-        if (a == null || level.getGameTime() - a[2] > SKY_KEEP) {
+    /** 空へ射上げる技が落ちる所: 狙った敵の今の足元(依頼者の決定 2026-12-23「目の前の敵を中心に」)。敵が居なければ決めた所。覚えが無いか古ければ今決める。 */
+    public static Vec3 skyCenter(ServerLevel level, LivingEntity caster, SkillDef def) {
+        SkyAim a = SKY_AIM.get(caster.getId());
+        if (a == null || level.getGameTime() - a.time() > SKY_KEEP) {
             skyForward(caster, def);
             a = SKY_AIM.get(caster.getId());
         }
-        return a;
+        return a.target() >= 0 && level.getEntity(a.target()) instanceof LivingEntity t && t.isAlive() && t.distanceToSqr(caster) <= SKY_FOLLOW * SKY_FOLLOW ? t.position() : a.at();
     }
 
-    private static int area(ServerLevel level, LivingEntity caster, SkillDef def, HitGrade grade, double[] aim, @javax.annotation.Nullable Vec3 path) {
+    /** 範囲の技の中心(空へ射上げる技は skyCenter)。 */
+    private static Aim areaAim(ServerLevel level, LivingEntity caster, SkillDef def) {
+        String id = com.mmmo.skill.SkillDefs.idOf(def);
+        if (id == null || !com.mmmo.combat.shot.Arrows.SKY_SHOT.contains(id)) return new Aim(def.forward(), caster.getY(), null);
+        Vec3 at = skyCenter(level, caster, def);
+        return new Aim(0, at.y, at);
+    }
+
+    private static int area(ServerLevel level, LivingEntity caster, SkillDef def, HitGrade grade, Aim aim, @javax.annotation.Nullable Vec3 path) {
         Vec3 look = facing(caster);
-        Vec3 center = caster.position().add(look.scale(aim[0]));
-        AABB box = new AABB(center.x - def.radius(), aim[1] - AREA_BELOW, center.z - def.radius(),
-                center.x + def.radius(), aim[1] + AREA_ABOVE, center.z + def.radius()).inflate(1.0);
+        Vec3 center = aim.at() != null ? aim.at() : caster.position().add(look.scale(aim.forward()));
+        AABB box = new AABB(center.x - def.radius(), aim.y() - AREA_BELOW, center.z - def.radius(),
+                center.x + def.radius(), aim.y() + AREA_ABOVE, center.z + def.radius()).inflate(1.0);
         Vec3 pathTo = caster.position();
         if (path != null && path.distanceToSqr(pathTo) < 0.25) path = null;
         if (path != null) box = box.minmax(new AABB(path, pathTo).inflate(PATH_WIDTH + 1, AREA_ABOVE, PATH_WIDTH + 1));
@@ -299,6 +315,13 @@ public final class SkillEffects {
             applyingDef = beforeDef;
         }
         return hits;
+    }
+
+    /** a から b へ動いて、b の時点で後ろに置いてきた(通り抜けた)相手か。線からの横の幅は踏み込みの当たりと同じ PATH_WIDTH。 */
+    public static boolean passed(Vec3 a, Vec3 b, Vec3 target, double targetWidth) {
+        double mx = b.x - a.x, mz = b.z - a.z;
+        if (mx * mx + mz * mz < 1 || (target.x - b.x) * mx + (target.z - b.z) * mz >= 0) return false;
+        return flatDistToSegment(target, a, b) <= PATH_WIDTH + targetWidth / 2 && target.y >= Math.min(a.y, b.y) - AREA_BELOW && target.y <= Math.max(a.y, b.y) + AREA_ABOVE;
     }
 
     /** 横の距離で、点から線分 a-b までの距離。 */

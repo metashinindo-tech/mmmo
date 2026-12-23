@@ -58,7 +58,7 @@ public class IceIbex extends MmmoMob {
             Moves.cone(m, Moves.facing(m), 3.0, 50, e -> Moves.hit(m, toss, e, Moves.atk(m, 1.3F), Moves.facing(m).scale(0.4), 0.55));
             Moves.sound(m, SoundEvents.GOAT_RAM_IMPACT, 0.8F, 0.9F);
         });
-        Move charge = Move.of("charge").range(5, 14).cooldown(160).weight(3).timing(18, 20, 28).grade(HitGrade.HEAVY)
+        Move charge = Move.of("charge").range(5, 9.5).cooldown(160).weight(3).timing(18, 20, 28).grade(HitGrade.HEAVY)
                 .unparryable().marker(1.6, true).sign(COLOR);
         charge.onStart((m, t) -> Moves.sound(m, SoundEvents.GOAT_SCREAMING_PREPARE_RAM, 1F, 0.8F))
                 .onFire((m, t) -> m.setMoveVec(Moves.flat(m.position(), t.position())))

@@ -8,8 +8,8 @@
       "type": "deliver",
       "target": "mmmo:mirage_fur",
       "count": 2,
-      "x": -775,
-      "z": -3625,
+      "x": -700,
+      "z": -2875,
       "radius": 55
     },
     {

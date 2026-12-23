@@ -254,4 +254,41 @@ public class AshKingRaidGameTests {
         BlockPos p = new BlockPos(x, y, z);
         return !l.getBlockState(p).getCollisionShape(l, p).isEmpty();
     }
+
+    /** 形態の変わり目に、続けて出す技(鎖 → 掴み、青い炎の薙ぎ → 叩きつけ)の最中でも、変わり目の大技が必ず出る(前は続きの技に上書きされて消えた)。 */
+    private static void phaseMoveWins(GameTestHelper helper, String during, boolean blue, String expect) {
+        SunkenAshKing k = helper.spawn(ModEntityTypes.SUNKEN_ASH_KING.get(), 6.5F, 0F, 3.5F);
+        IronGolem foe = helper.spawnWithNoFreeWill(EntityType.IRON_GOLEM, 6.5F, 0F, 8.5F);
+        int[] at = {-1};
+        helper.runAfterDelay(2, () -> {
+            k.forceTarget(foe);
+            T.check(k.moveGoal().force(during), during + " が無い");
+        });
+        helper.onEachTick(() -> {
+            foe.setHealth(foe.getMaxHealth());
+            var cur = k.moveGoal().current();
+            if (at[0] < 0) {
+                if (cur == null || !cur.id.equals(during) || k.moveGoal().elapsed() < 4) return;
+                at[0] = (int) helper.getTick();
+                if (blue) k.enterBlue();
+                else k.enterPhase2();
+                return;
+            }
+            if (cur == null || cur.id.equals(during)) return;
+            T.check(cur.id.equals(expect), during + " の最中に形態が変わると、" + expect + " でなく " + cur.id + " が出た");
+            k.discard();
+            foe.discard();
+            helper.succeed();
+        });
+    }
+
+    @GameTest(template = "empty", timeoutTicks = 200, batch = "ashking_phase1")
+    public static void kingSinksDuringChain(GameTestHelper helper) {
+        phaseMoveWins(helper, "chain", false, "sink");
+    }
+
+    @GameTest(template = "empty", timeoutTicks = 200, batch = "ashking_phase2")
+    public static void kingDoomDuringSweep(GameTestHelper helper) {
+        phaseMoveWins(helper, "sweep", true, "doom");
+    }
 }

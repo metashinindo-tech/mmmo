@@ -31,9 +31,9 @@ public final class MotionHits {
         MotionTiming m = motionOf(event.getSource() instanceof EpicFightDamageSource ef ? ef : null, attacker, event.getSource().getDirectEntity());
         if (m == null) return;
         boolean crit = Crit.consume(target);
-        // 通常攻撃(プレイヤーの攻撃の動き)はヒットストップを短く
+        // 通常攻撃(プレイヤーの攻撃の動き)はヒットストップなし。会心の時だけ止める(依頼者の指示 2026-12-23)
         boolean combo = m.kind() == MotionTiming.Kind.ATTACK && attacker instanceof net.minecraft.world.entity.player.Player;
-        HitFeel.play(level, attacker, target, HitFeel.hitPos(attacker, target), crit ? Crit.grade(m.grade()) : m.grade(), crit ? Crit.COLOR : HitFeel.NEUTRAL_COLOR, combo);
+        HitFeel.play(level, attacker, target, HitFeel.hitPos(attacker, target), crit ? Crit.grade(m.grade()) : m.grade(), crit ? Crit.COLOR : HitFeel.NEUTRAL_COLOR, combo, !combo || crit);
         float k = MotionTiming.knock(m.name());
         if (k > 0F && attacker != null) knock(attacker, target, k);
     }

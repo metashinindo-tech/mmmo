@@ -50,6 +50,18 @@ public final class Statuses {
         return added;
     }
 
+    /** バニラの毒が効く間(tick)。残りの長さがこの倍数の刻みにだけ傷が入る。 */
+    private static final int VANILLA_POISON = 25;
+
+    /**
+     * 毒の場の中に居る間の毒(2026-12-23)。10 刻みごとに同じ長さで掛け直すと、傷の入る刻み(残り 25 の倍数)に届く前に戻って 1 度も効かない。
+     * 残りが 25 を割ってから掛け直す。
+     */
+    public static void keepPoison(LivingEntity e, int ticks) {
+        MobEffectInstance now = e.getEffect(net.minecraft.world.effect.MobEffects.POISON);
+        if (now == null || now.getDuration() < VANILLA_POISON) e.addEffect(new MobEffectInstance(net.minecraft.world.effect.MobEffects.POISON, ticks, 0));
+    }
+
     // ---- かけた人(メモリだけ。継続の傷の量を決める)
 
     private static final java.util.Map<java.util.UUID, java.util.Map<String, java.lang.ref.WeakReference<net.minecraft.world.entity.player.Player>>> SOURCES = new java.util.HashMap<>();

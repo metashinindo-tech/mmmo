@@ -227,6 +227,29 @@ def rock(name, state):
     return px
 
 
+# ---- 氷の結晶(16×16。横に 4 面、上 0.3 が尖った先。0 = 地、1 = 縁の光、2 = 突き出した時の光)
+
+def crystal(state):
+    rs = np.random.RandomState(23)
+    n = 16
+    tones = [(70, 138, 206), (104, 176, 232), (146, 208, 246), (190, 232, 253)]
+    px = np.zeros((n, n, 4), np.uint8)
+    for f in range(4):
+        slope = rs.randint(3, 9)
+        for y in range(n):
+            for x in range(4):
+                edge = x == 0 or (y == 5 and x < 3)
+                band = (x * 2 + y + slope) % 9 < 2                      # 斜めに走る照り
+                k = 3 if band else (2 if y < 5 else 1) if f % 2 == 0 else (1 if y < 5 else 0)
+                if y > 12:
+                    k = max(0, k - 1)
+                if state == 0:
+                    px[y, f * 4 + x] = (tones[3] if edge else tones[k]) + (255,)
+                elif edge or band and state == 2:
+                    px[y, f * 4 + x] = ((236, 250, 255) if state == 2 else (170, 222, 255)) + (255,)
+    return px
+
+
 def main():
     tex = os.path.join(RES, 'textures/particle')
     pdir = os.path.join(RES, 'particles')
@@ -236,7 +259,7 @@ def main():
         for f in os.listdir(d):
             if f.startswith('mix_smoke'):
                 continue   # 墨の煙は tools/gen_ink_smoke.py の物(ここで消すと、Ink Studio が無い環境では作り直せない。2026-12-09: 生成元のずれ)
-            if f.startswith(('mix_', 'fire_', 'blade_', 'rock_')) and (d != pdir or f.startswith(('mix_', 'fire_'))):
+            if f.startswith(('mix_', 'fire_', 'blade_', 'rock_', 'crystal_')) and (d != pdir or f.startswith(('mix_', 'fire_'))):
                 if d == fx or f.startswith(('mix_', 'fire_')):
                     os.remove(os.path.join(d, f))
     shown = []
@@ -293,6 +316,10 @@ def main():
             im.save(os.path.join(fx, 'rock_%s_%d.png' % (pname, s)))
             if pname in ('fire', 'phys', 'ice'):
                 shown.append(im.resize((48, 48), Image.NEAREST))
+    for s in range(3):
+        im = Image.fromarray(crystal(s), 'RGBA')
+        im.save(os.path.join(fx, 'crystal_%d.png' % s))
+        shown.append(im.resize((48, 48), Image.NEAREST))
     Image.new('RGBA', (4, 4), (255, 255, 255, 255)).save(os.path.join(fx, 'white.png'))
     W, pad = 1500, 6
     rows, x, y, h = [], pad, pad, 0

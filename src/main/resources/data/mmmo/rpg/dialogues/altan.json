@@ -43,13 +43,40 @@
   ],
   "nodes": {
     "tarun_wolves_wait": {
-      "text": "dialogue.mmmo.altan.tarun_wolves_wait"
+      "text": "dialogue.mmmo.altan.tarun_wolves_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.altan.tarun_wolves_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.altan.tarun_wolves_wait.c1",
+          "next": "idle"
+        }
+      ]
     },
     "tarun_captain_wait": {
-      "text": "dialogue.mmmo.altan.tarun_captain_wait"
+      "text": "dialogue.mmmo.altan.tarun_captain_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.altan.tarun_captain_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.altan.tarun_captain_wait.c1",
+          "next": "idle"
+        }
+      ]
     },
     "recipe_tarun_wait": {
-      "text": "dialogue.mmmo.altan.recipe_tarun_wait"
+      "text": "dialogue.mmmo.altan.recipe_tarun_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.altan.recipe_tarun_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.altan.recipe_tarun_wait.c1",
+          "next": "idle"
+        }
+      ]
     },
     "tarun_wolves_brief": {
       "text": "dialogue.mmmo.altan.tarun_wolves_brief",
@@ -62,6 +89,10 @@
         },
         {
           "text": "dialogue.mmmo.altan.tarun_wolves_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.altan.tarun_wolves_brief.c2",
+          "next": "idle"
         }
       ]
     },
@@ -76,6 +107,10 @@
         },
         {
           "text": "dialogue.mmmo.altan.tarun_captain_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.altan.tarun_captain_brief.c2",
+          "next": "idle"
         }
       ]
     },
@@ -90,6 +125,10 @@
         },
         {
           "text": "dialogue.mmmo.altan.recipe_tarun_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.altan.recipe_tarun_brief.c2",
+          "next": "idle"
         }
       ]
     },

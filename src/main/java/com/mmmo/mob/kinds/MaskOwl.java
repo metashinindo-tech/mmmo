@@ -762,14 +762,14 @@ public class MaskOwl extends AltarBoss {
                     for (LivingEntity e : Moves.foesIn(m, a)) Moves.hit(m, grab, e, Moves.atk(m, 1.4F), Vec3.ZERO, 1.1);
                     Moves.sound(m, SoundEvents.PHANTOM_SWOOP, 1.4F, 0.7F);
                 });
-        Move glide = Move.of("glide").range(4, GLIDE_LEN).cooldown(140).weight(2).timing(22, 14, 18).grade(HitGrade.HEAVY).noAim();
-        glide.onStart((m, t) -> self(m).show(Area.line(self(m).feet(), Area.yawOf(Moves.flat(m.position(), t.position())), GLIDE_LEN, GLIDE_HALF), self(m).windup(glide)))
+        Move glide = Move.of("glide").range(4, GLIDE_LEN).run(1.0, 0, 0, GLIDE_HALF + 1.0).cooldown(140).weight(2).timing(22, 14, 18).grade(HitGrade.HEAVY).noAim();
+        glide.onStart((m, t) -> self(m).show(Area.line(self(m).feet(), Area.yawOf(Moves.flat(m.position(), t.position())), glide.runLen(m), GLIDE_HALF), self(m).windup(glide)))
                 .onFire((m, t) -> m.setMoveVec(Vec3.directionFromRotation(0F, self(m).areas.get(0).yaw())))
                 .active((m, t, k) -> {
                     if (m.moveVec() == Vec3.ZERO) return;
                     Moves.dash(m, m.moveVec(), 1.0);
                     m.setYRot(Area.yawOf(m.moveVec()));
-                    for (LivingEntity e : Moves.foes(m, m.position(), GLIDE_HALF + 1.0))
+                    for (LivingEntity e : Moves.lane(m, self(m).areas, m.position(), GLIDE_HALF + 1.0))
                         if (m.markOnce("g" + e.getId())) Moves.hit(m, glide, e, Moves.atk(m, 1.1F), m.moveVec().scale(0.8), 0.3);
                 });
         Move rain = Move.of("rain").range(0, 16).cooldown(200).weight(2).timing(20, 24, 16).grade(HitGrade.LIGHT).unparryable().sign(COLOR).noAim()

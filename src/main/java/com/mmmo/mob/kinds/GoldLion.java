@@ -155,8 +155,8 @@ public class GoldLion extends AltarBoss {
                     for (LivingEntity e : Moves.foesIn(m, a)) Moves.hit(m, lunge, e, Moves.atk(m, 1.5F), Moves.flat(a.origin(), e.position()).scale(0.6), 0.3);
                     Moves.fx(m, MobFx.Kind.DUST, a.origin(), POUNCE_R, 0xD8BC84);
                 });
-        Move rush = Move.of("rush").range(5 * BOSS_GROW, RUSH_LEN).cooldown(150).weight(2).timing(18, 22, 26).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
-        rush.onStart((m, t) -> self(m).show(Area.line(self(m).feet(), m.getYRot(), RUSH_LEN, RUSH_HALF), self(m).windup(rush)))
+        Move rush = Move.of("rush").range(5 * BOSS_GROW, RUSH_LEN).run(RUSH_SPEED, 0, 1.2 * BOSS_GROW, RUSH_HALF + 0.4 * BOSS_GROW).cooldown(150).weight(2).timing(18, 22, 26).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
+        rush.onStart((m, t) -> self(m).show(Area.line(self(m).feet(), m.getYRot(), rush.runLen(m), RUSH_HALF), self(m).windup(rush)))
                 .onFire((m, t) -> {
                     m.setMoveVec(Moves.facing(m));
                     com.mmmo.mob.Roars.play(m, 1F);
@@ -166,7 +166,7 @@ public class GoldLion extends AltarBoss {
                     Moves.dash(m, m.moveVec(), RUSH_SPEED);
                     m.setYRot(Area.yawOf(m.moveVec()));
                     if (k % 3 == 0) Moves.fx(m, MobFx.Kind.DUST, m.position(), 1.2, 0xD8BC84);
-                    for (LivingEntity e : Moves.foes(m, m.position().add(m.moveVec().scale(1.2 * BOSS_GROW)), RUSH_HALF + 0.4 * BOSS_GROW))
+                    for (LivingEntity e : Moves.lane(m, self(m).areas, m.position().add(m.moveVec().scale(1.2 * BOSS_GROW)), RUSH_HALF + 0.4 * BOSS_GROW))
                         if (m.markOnce("r" + e.getId())) Moves.hit(m, rush, e, Moves.atk(m, 1.5F), m.moveVec().scale(1.0), 0.4);
                     if (m.horizontalCollision && k > 2) {
                         Moves.fx(m, MobFx.Kind.STARS, m.position().add(0, 2.0 * BOSS_GROW, 0), 1.2);

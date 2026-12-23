@@ -29,14 +29,47 @@
         },
         {
           "text": "dialogue.mmmo.tobin.horse_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.tobin.horse_brief.c2",
+          "next": "shop"
         }
       ]
     },
     "horse_wait": {
-      "text": "dialogue.mmmo.tobin.horse_wait"
+      "text": "dialogue.mmmo.tobin.horse_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tobin.horse_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.tobin.horse_wait.c1",
+          "next": "shop"
+        }
+      ]
     },
     "stable": {
       "text": "dialogue.mmmo.tobin.stable",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tobin.stable.c0",
+          "do": [
+            "shop:town_stable"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tobin.stable.c1",
+          "do": [
+            "mount_fuse"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.tobin.stable.c2"
+        }
+      ]
+    },
+    "shop": {
+      "text": "dialogue.mmmo.tobin.shop",
       "choices": [
         {
           "text": "dialogue.mmmo.tobin.stable.c0",

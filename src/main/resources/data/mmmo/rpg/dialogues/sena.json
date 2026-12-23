@@ -55,6 +55,12 @@
       "node": "calm_call_brief"
     },
     {
+      "when": [
+        "quest_done:root_source"
+      ],
+      "node": "idle_after"
+    },
+    {
       "when": [],
       "node": "idle"
     }
@@ -185,6 +191,9 @@
     },
     "idle": {
       "text": "dialogue.mmmo.sena.idle"
+    },
+    "idle_after": {
+      "text": "dialogue.mmmo.sena.idle_after"
     }
   }
 }

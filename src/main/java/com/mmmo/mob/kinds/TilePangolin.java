@@ -110,11 +110,11 @@ public class TilePangolin extends AltarBoss {
     }
 
     /** 転がる向きを相手へ合わせ、線を見せる。 */
-    private void aimRoll(LivingEntity t, int ticks) {
+    private void aimRoll(Move move, LivingEntity t, int ticks) {
         float yaw = t == null ? getYRot() : Area.yawOf(Moves.flat(position(), t.position()));
         setYRot(yaw);
         yBodyRot = yaw;
-        show(Area.line(feet(), yaw, ROLL_LEN, ROLL_HALF), ticks);
+        show(Area.line(feet(), yaw, move.runLen(this), ROLL_HALF), ticks);
         setMoveVec(Vec3.directionFromRotation(0F, yaw));
     }
 
@@ -126,9 +126,9 @@ public class TilePangolin extends AltarBoss {
                     for (LivingEntity e : Moves.foesIn(m, self(m).areas.get(0))) Moves.hit(m, gore, e, Moves.atk(m, 1.1F), Moves.facing(m).scale(0.5), 0.5);
                     Moves.sound(m, SoundEvents.PLAYER_ATTACK_SWEEP, 1F, 0.6F);
                 });
-        Move charge = Move.of("charge").range(5 * BOSS_GROW, ROLL_LEN).cooldown(140).weight(3).timing(16, 28, 30).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
+        Move charge = Move.of("charge").range(5 * BOSS_GROW, ROLL_LEN).run(ROLL_SPEED, 0, 1.0 * BOSS_GROW, ROLL_HALF + 0.4 * BOSS_GROW).cooldown(140).weight(3).timing(16, 28, 30).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
         charge.onStart((m, t) -> {
-            self(m).aimRoll(t, self(m).windup(charge));
+            self(m).aimRoll(charge, t, self(m).windup(charge));
             Moves.sound(m, SoundEvents.ARMADILLO_ROLL, 1.2F, 0.5F);
         }).onFire((m, t) -> self(m).bounces = 0)
                 .active((m, t, k) -> self(m).rollStep(charge, k, "c"));
@@ -181,16 +181,16 @@ public class TilePangolin extends AltarBoss {
                     for (int i = 1; i <= 3; i++) Moves.fx(m, MobFx.Kind.DUST, m.position().add(Moves.facing(m).scale(DIG_R * i / 3.0)), 1.6, 0xD8B878);
                     Moves.sound(m, SoundEvents.SAND_BREAK, 1.4F, 0.6F);
                 });
-        Move rampage = Move.of("rampage").range(4 * BOSS_GROW, ROLL_LEN).cooldown(240).weight(3).timing(20, 70, 34).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim()
+        Move rampage = Move.of("rampage").range(4 * BOSS_GROW, ROLL_LEN).run(ROLL_SPEED, RAMPAGE_LEG, 1.0 * BOSS_GROW, ROLL_HALF + 0.4 * BOSS_GROW).cooldown(240).weight(3).timing(20, 70, 34).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim()
                 .when((m, t) -> phase2(m));
         rampage.onStart((m, t) -> {
-            self(m).aimRoll(t, self(m).windup(rampage));
+            self(m).aimRoll(rampage, t, self(m).windup(rampage));
             Moves.sound(m, SoundEvents.ARMADILLO_ROLL, 1.4F, 0.4F);
         }).active((m, t, k) -> {
             int leg = k / RAMPAGE_LEG;
             if (k % RAMPAGE_LEG == 0) {
                 self(m).bounces = 1;   // 三連は跳ね返らない(壁で止まって次へ)
-                if (leg > 0) self(m).aimRoll(t, 6);
+                if (leg > 0) self(m).aimRoll(rampage, t, 6);
                 Moves.sound(m, SoundEvents.ARMADILLO_ROLL, 1.2F, 0.5F + 0.1F * leg);
             }
             self(m).rollStep(rampage, k, "r" + leg);
@@ -203,7 +203,7 @@ public class TilePangolin extends AltarBoss {
         if (moveVec() == Vec3.ZERO) return;
         Moves.dash(this, moveVec(), ROLL_SPEED);
         if (k % 3 == 0) Moves.fx(this, MobFx.Kind.DUST, position(), 1.2, 0xD8B878);
-        for (LivingEntity e : Moves.foes(this, position().add(moveVec().scale(1.0 * BOSS_GROW)), ROLL_HALF + 0.4 * BOSS_GROW))
+        for (LivingEntity e : Moves.lane(this, areas, position().add(moveVec().scale(1.0 * BOSS_GROW)), ROLL_HALF + 0.4 * BOSS_GROW))
             if (markOnce(tag + e.getId())) Moves.hit(this, move, e, Moves.atk(this, 1.3F), moveVec().scale(1.0), 0.5);
         if (horizontalCollision && k % RAMPAGE_LEG > 2) {
             Moves.sound(this, SoundEvents.ANVIL_LAND, 0.6F, 0.7F);

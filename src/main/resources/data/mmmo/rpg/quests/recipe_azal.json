@@ -16,8 +16,8 @@
       "type": "deliver",
       "target": "mmmo:fire_plume",
       "count": 2,
-      "x": -2125,
-      "z": -3550,
+      "x": -1825,
+      "z": -3700,
       "radius": 55
     }
   ],

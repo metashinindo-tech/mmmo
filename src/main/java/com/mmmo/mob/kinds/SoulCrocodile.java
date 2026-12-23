@@ -123,9 +123,9 @@ public class SoulCrocodile extends AltarBoss {
                     for (LivingEntity e : Moves.foesIn(m, self(m).areas.get(0))) Moves.hit(m, gore, e, Moves.atk(m, 1.2F), Moves.facing(m).scale(-0.3), 0.3);
                     Moves.sound(m, SoundEvents.EVOKER_FANGS_ATTACK, 1.2F, 0.6F);
                 });
-        Move charge = Move.of("charge").range(5 * BOSS_GROW, SLIDE_LEN).cooldown(140).weight(3).timing(18, 22, 30).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
+        Move charge = Move.of("charge").range(5 * BOSS_GROW, SLIDE_LEN).run(SLIDE_SPEED, 0, 1.2 * BOSS_GROW, SLIDE_HALF + 0.4 * BOSS_GROW).cooldown(140).weight(3).timing(18, 22, 30).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
         charge.onStart((m, t) -> {
-            self(m).aimLine(t, SLIDE_LEN, SLIDE_HALF, self(m).windup(charge));
+            self(m).aimLine(t, charge.runLen(m), SLIDE_HALF, self(m).windup(charge));
             Moves.sound(m, SoundEvents.HOGLIN_ANGRY, 1.2F, 0.5F);
         }).active((m, t, k) -> self(m).slideStep(charge, k));
         Move bristle = Move.of("bristle").range(0, 6 * BOSS_GROW).cooldown(240).weight(1).timing(6, 50, 8).stance(Stance.GUARD)
@@ -154,15 +154,15 @@ public class SoulCrocodile extends AltarBoss {
                     Moves.fx(m, MobFx.Kind.SWEEP, m.position(), TAIL_R, COLOR);
                     Moves.sound(m, SoundEvents.PLAYER_ATTACK_KNOCKBACK, 1.2F, 0.5F);
                 });
-        Move spit = Move.of("spit").range(4 * BOSS_GROW, SPIT_LEN).cooldown(100).weight(2).timing(16, 14, 14).grade(HitGrade.LIGHT).unparryable().sign(COLOR).noAim();
+        Move spit = Move.of("spit").range(4 * BOSS_GROW, SPIT_LEN).run(SPIT_LEN / 14.0, 15, 0, SPIT_HALF + 0.4).cooldown(100).weight(2).timing(16, 14, 14).grade(HitGrade.LIGHT).unparryable().sign(COLOR).noAim();
         spit.onStart((m, t) -> {
-            self(m).aimLine(t, SPIT_LEN, SPIT_HALF, self(m).windup(spit));
+            self(m).aimLine(t, spit.runLen(m), SPIT_HALF, self(m).windup(spit));
             Moves.fx(m, MobFx.Kind.GATHER, self(m).ahead(2.0 * BOSS_GROW).add(0, 1.2 * BOSS_GROW, 0), 1.2, COLOR);
         }).onFire((m, t) -> Moves.sound(m, SoundEvents.SOUL_ESCAPE.value(), 2F, 1.2F))
                 .active((m, t, k) -> {
                     Vec3 at = self(m).feet().add(self(m).moveVec().scale(SPIT_LEN * (k + 1) / 14.0)).add(0, 1.0, 0);
                     if (k % 2 == 0) Moves.fx(m, MobFx.Kind.SPORES, at, 0.8, COLOR);
-                    for (LivingEntity e : Moves.foes(m, at, SPIT_HALF + 0.4))
+                    for (LivingEntity e : Moves.lane(m, self(m).areas, at, SPIT_HALF + 0.4))
                         if (m.markOnce("spit" + e.getId())) Moves.hit(m, spit, e, Moves.atk(m, 1.0F), self(m).moveVec().scale(0.6), 0.2);
                 });
         Move wail = Move.of("wail").range(0, WAIL_R).cooldown(160).weight(2).timing(24, 4, 20).grade(HitGrade.LIGHT).unparryable().sign(COLOR).noAim();
@@ -200,7 +200,7 @@ public class SoulCrocodile extends AltarBoss {
         if (moveVec() == Vec3.ZERO) return;
         Moves.dash(this, moveVec(), SLIDE_SPEED);
         if (k % 3 == 0) Moves.fx(this, MobFx.Kind.DUST, position(), 1.2, 0x5A6A5A);
-        for (LivingEntity e : Moves.foes(this, position().add(moveVec().scale(1.2 * BOSS_GROW)), SLIDE_HALF + 0.4 * BOSS_GROW))
+        for (LivingEntity e : Moves.lane(this, areas, position().add(moveVec().scale(1.2 * BOSS_GROW)), SLIDE_HALF + 0.4 * BOSS_GROW))
             if (markOnce("c" + e.getId())) Moves.hit(this, move, e, Moves.atk(this, 1.3F), moveVec().scale(1.0), 0.5);
         if (horizontalCollision && k > 2) {
             Moves.sound(this, SoundEvents.ANVIL_LAND, 0.6F, 0.6F);

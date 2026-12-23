@@ -76,6 +76,8 @@ public class MagicBolt extends Projectile {
     /** スキルの弾なら、そのスキル(当たった時に状態異常を付ける)。保存しない。 */
     private com.mmmo.skill.SkillDef skill;
     private HitGrade grade = HitGrade.LIGHT;
+    /** 当たってもヒットストップを掛けない(プレイヤーの通常攻撃の弾。会心の時は掛ける)。保存しない。 */
+    private boolean noHitStop;
     /** 相手を貫いて進むか(弓の強攻撃と流星矢)。貫く弾は、同じ相手に 1 回だけ当たる。保存しない。 */
     private boolean pierce;
     private final java.util.Set<Integer> pierced = new java.util.HashSet<>();
@@ -139,6 +141,11 @@ public class MagicBolt extends Projectile {
      * 引き切った矢は上へ外れ、溜めの浅い矢は手前に落ちた。また出た後に速さを変えていたので、クライアントの矢は 1 tick 遅い速さで出ていた)。
      */
     public static MagicBolt shoot(LivingEntity shooter, HitGrade grade, float scale, float yawOffset, float speedK) {
+        return shoot(shooter, grade, scale, yawOffset, speedK, null);
+    }
+
+    /** aim = 狙う相手(null なら視線と狙いの補助で決める)。跳んで撃つ技は視線が相手から外れるので、相手を渡す(2026-12-23)。 */
+    public static MagicBolt shoot(LivingEntity shooter, HitGrade grade, float scale, float yawOffset, float speedK, @javax.annotation.Nullable LivingEntity mark) {
         if (!(shooter.level() instanceof ServerLevel level)) return null;
         Vec3 from = shooter.getEyePosition().add(0, -0.25, 0);
         Vec3 dir = shooter.getLookAngle();
@@ -146,7 +153,8 @@ public class MagicBolt extends Projectile {
             dir = mob.getTarget().position().add(0, mob.getTarget().getBbHeight() * 0.6, 0).subtract(from);
         if (dir.lengthSqr() < 1.0E-6) dir = Vec3.directionFromRotation(0, shooter.getYRot());
         dir = dir.normalize();
-        if (shooter instanceof Player) dir = assist(level, shooter, from, dir);   // 狙いの補助(三人称で狙いやすく)
+        if (mark != null) dir = mark.getBoundingBox().getCenter().subtract(from).normalize();
+        else if (shooter instanceof Player) dir = assist(level, shooter, from, dir);   // 狙いの補助(三人称で狙いやすく)
         boolean arrow = isBow(shooter);
         // 矢は撃った本数だけ減る。無ければ撃てない(依頼者の決定 2026-11-20)
         if (arrow && !Arrows.take(shooter, 1)) {
@@ -155,7 +163,7 @@ public class MagicBolt extends Projectile {
         }
         // 矢は落ちるので、狙った相手(モブの狙い・補助で向け直した相手)までの落ちる分だけ上を狙う
         if (arrow) {
-            LivingEntity aim = shooter instanceof Mob mob && mob.getTarget() != null && mob.getTarget().isAlive() ? mob.getTarget()
+            LivingEntity aim = mark != null ? mark : shooter instanceof Mob mob && mob.getTarget() != null && mob.getTarget().isAlive() ? mob.getTarget()
                     : shooter instanceof Player ? assistTarget(level, shooter, from, dir) : null;
             if (aim != null) {
                 // 落ちる分: 毎 tick 速さへ重力を足してから進むので、n tick で g × n(n+1)/2 落ちる。横の速さは向きで変わるので数回で詰める
@@ -385,6 +393,11 @@ public class MagicBolt extends Projectile {
         return !(getOwner() instanceof Player && target instanceof Player) || com.mmmo.arena.Arena.allows(getOwner(), target);
     }
 
+    /** ヒットストップを掛けない弾にする(通常攻撃)。 */
+    public void setNoHitStop() {
+        noHitStop = true;
+    }
+
     /** 当たる相手か(GameTest 用。判定は canHitEntity)。 */
     public boolean canHit(Entity target) {
         return canHitEntity(target);
@@ -399,9 +412,12 @@ public class MagicBolt extends Projectile {
         target.invulnerableTime = 0;
         if (target.hurt(damageSources().mobProjectile(this, owner instanceof LivingEntity living ? living : null), damage)) {
             boolean crit = Crit.consume(target);
-            HitFeel.play(level, owner, target, result.getLocation(), crit ? Crit.grade(grade) : grade, crit ? Crit.COLOR : entityData.get(COLOR));
+            float book = skill == null || com.mmmo.skill.RareSkills.EFFECT.equals(skill.effect()) && "burst_orb".equals(skill.spell()) || "explosive_arrow".equals(skill.spell()) || "leap_shot".equals(skill.spell()) ? -1 : com.mmmo.skill.fx.BookFx.angle(skill, -1);
+            if (book >= 0 && owner != null) com.mmmo.skill.fx.SkillFx.send(level, com.mmmo.skill.fx.SkillFx.Kind.MIX, target.position(), (float) Math.toDegrees(Math.atan2(owner.getX() - target.getX(), target.getZ() - owner.getZ())),
+                    com.mmmo.skill.fx.BookFx.scaleOf(target), book, entityData.get(COLOR), crit || skill.ultimate(), owner);   // 見本帳の案(2026-12-23)
+            HitFeel.play(level, owner, target, result.getLocation(), crit ? Crit.grade(grade) : grade, crit ? Crit.COLOR : entityData.get(COLOR), false, !noHitStop || crit);
             if (skill != null) com.mmmo.skill.SkillEffects.applyStatus(target, skill, owner instanceof LivingEntity living ? living : null);
-            if (skill != null && !arrow() && level instanceof ServerLevel sl) com.mmmo.skill.fx.SkillFx.impact(sl, result.getLocation(), entityData.get(COLOR), skill.ultimate());   // スキルの弾の当たり
+            if (skill != null && book < 0 && !arrow() && level instanceof ServerLevel sl) com.mmmo.skill.fx.SkillFx.impact(sl, result.getLocation(), entityData.get(COLOR), skill.ultimate());   // スキルの弾の当たり
             if (skill != null && com.mmmo.skill.Tricks.EFFECT.equals(skill.effect()) && owner instanceof LivingEntity living) com.mmmo.skill.Tricks.onBoltHit(level, living, skill, target, result.getLocation());   // 爆裂矢
             if (onHit != null) onHit.accept(target);
         }

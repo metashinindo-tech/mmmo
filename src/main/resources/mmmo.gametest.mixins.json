@@ -4,7 +4,8 @@
   "package": "com.mmmo.gametest.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-    "GameTestServerMixin"
+    "GameTestServerMixin",
+    "TelegraphsSpyMixin"
   ],
   "injectors": {
     "defaultRequire": 1

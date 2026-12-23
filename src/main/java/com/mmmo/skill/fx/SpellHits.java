@@ -55,6 +55,12 @@ public final class SpellHits {
         return COLORS.containsKey(skill);
     }
 
+    /** 当たった相手の所で見本帳の案を出す呪文か(光線と地走りは、撃つ時にクライアントが出すので除く)。 */
+    public static boolean atHit(String skill) {
+        BookFx.Art a = BookFx.of(skill);
+        return a != null && a != BookFx.Art.BEAM && a != BookFx.Art.RUNNER;
+    }
+
     public static HitGrade gradeOf(String skill) {
         return STREAM.contains(skill) ? HitGrade.LIGHT : HitGrade.HEAVY;
     }
@@ -82,8 +88,9 @@ public final class SpellHits {
         int color = colorOf(skill);
         HitGrade grade = gradeOf(skill);
         Vec3 at = HitFeel.hitPos(p, victim);
+        if (atHit(skill)) SkillFx.send(level, SkillFx.Kind.MIX, victim.position(), p.getYRot(), BookFx.scaleOf(victim), BookFx.angle(skill, SkillFx.Kind.MIX_SPELL), color, false, p);   // 見本帳の案(2026-12-23)
+        else SkillFx.send(level, SkillFx.Kind.MIX, at, p.getYRot(), Math.max(1F, victim.getBbWidth()), SkillFx.Kind.MIX_SPELL, color, grade != HitGrade.LIGHT, p);
         HitFeel.play(level, p, victim, at, grade, color);
-        SkillFx.send(level, SkillFx.Kind.MIX, at, p.getYRot(), Math.max(1F, victim.getBbWidth()), SkillFx.Kind.MIX_SPELL, color, grade != HitGrade.LIGHT, p);
         return true;
     }
 }

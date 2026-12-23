@@ -19,7 +19,16 @@
   ],
   "nodes": {
     "clue_false_coins": {
-      "text": "dialogue.mmmo.jamil.clue_false_coins"
+      "text": "dialogue.mmmo.jamil.clue_false_coins",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.jamil.clue_false_coins.c0"
+        },
+        {
+          "text": "dialogue.mmmo.jamil.clue_false_coins.c1",
+          "next": "idle"
+        }
+      ]
     },
     "idle": {
       "text": "dialogue.mmmo.jamil.idle",

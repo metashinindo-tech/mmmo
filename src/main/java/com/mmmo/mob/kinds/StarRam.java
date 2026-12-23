@@ -245,11 +245,11 @@ public class StarRam extends AltarBoss implements com.mmmo.mob.prop.IceProp.Owne
     }
 
     /** 相手へ向き直って、突進の直線を見せる。 */
-    private void aimCharge(LivingEntity t, int ticks) {
+    private void aimCharge(Move move, LivingEntity t, int ticks) {
         float yaw = Area.yawOf(Moves.flat(position(), t.position()));
         setYRot(yaw);
         yBodyRot = yaw;
-        show(Area.line(feet(), yaw, CHARGE_LEN, CHARGE_HALF), ticks);
+        show(Area.line(feet(), yaw, move.runLen(this), CHARGE_HALF), ticks);
     }
 
     /** 突進の 1 tick: 前へ走り、当たった相手を 1 回だけ打つ。水晶か壁に当たるとダウン。 */
@@ -258,7 +258,7 @@ public class StarRam extends AltarBoss implements com.mmmo.mob.prop.IceProp.Owne
         Moves.dash(this, moveVec(), CHARGE_SPEED);
         setYRot(Area.yawOf(moveVec()));
         if (k % 3 == 0) Moves.fx(this, MobFx.Kind.DUST, position(), 1.4, 0x6A6A8A);
-        for (LivingEntity e : Moves.foes(this, position().add(moveVec().scale(1.2 * BOSS_GROW)), CHARGE_HALF + 0.4 * BOSS_GROW))
+        for (LivingEntity e : Moves.lane(this, areas, position().add(moveVec().scale(1.2 * BOSS_GROW)), CHARGE_HALF + 0.4 * BOSS_GROW))
             if (markOnce("c" + e.getId())) Moves.hit(this, move, e, Moves.atk(this, 1.5F), moveVec().scale(1.1), 0.4);
         if (hornIntoCrystal()) return;
         if (horizontalCollision && k > 2) {
@@ -285,9 +285,9 @@ public class StarRam extends AltarBoss implements com.mmmo.mob.prop.IceProp.Owne
                     for (LivingEntity e : Moves.foesIn(m, self(m).areas.get(0))) Moves.hit(m, toss, e, Moves.atk(m, 1.1F), Moves.facing(m).scale(0.3), 0.9);
                     Moves.sound(m, SoundEvents.GOAT_HORN_BREAK, 1.2F, 0.8F);
                 });
-        Move charge = Move.of("charge").range(5 * BOSS_GROW, CHARGE_LEN).cooldown(120).weight(4).timing(26, 24, 34).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
+        Move charge = Move.of("charge").range(5 * BOSS_GROW, CHARGE_LEN).run(CHARGE_SPEED, 0, 1.2 * BOSS_GROW, CHARGE_HALF + 0.4 * BOSS_GROW).cooldown(120).weight(4).timing(26, 24, 34).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
         charge.onStart((m, t) -> {
-            self(m).aimCharge(t, self(m).windup(charge));
+            self(m).aimCharge(charge, t, self(m).windup(charge));
             Moves.sound(m, SoundEvents.GOAT_SCREAMING_PREPARE_RAM, 1.6F, 0.5F);
         }).onFire((m, t) -> m.setMoveVec(Vec3.directionFromRotation(0F, self(m).areas.get(0).yaw())))
                 .active((m, t, k) -> self(m).dashStep(charge, k));

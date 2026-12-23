@@ -23,7 +23,8 @@ public class CanopyWeaverGameTests {
      * 技 9 種 + 咆哮、全部の時刻が表にある。千年樹の頂の主。網投げが相手の所に当たって絡め、網が残る。手繰り寄せは当たった相手を引き寄せる。
      * 上の糸から落ちると相手の所へ跳んで降り、後に隙がある。千年樹の外では縁に縛らない。
      */
-    @GameTest(template = "empty", timeoutTicks = 700)
+    // 的は引き寄せと押し返しで隣の区画へ出る事があり、そこの試験が終わると消される。1 件だけの組にする
+    @GameTest(template = "empty", timeoutTicks = 700, batch = "canopy_weaver")
     public static void canopyWeaverWebReelDrop(GameTestHelper helper) {
         CanopyWeaver m = helper.spawn(ModEntityTypes.CANOPY_WEAVER.get(), 3.5F, 2F, 3.5F);
         IronGolem golem = helper.spawnWithNoFreeWill(EntityType.IRON_GOLEM, 3.5F, 2F, 12.0F);
@@ -68,14 +69,15 @@ public class CanopyWeaverGameTests {
                 best[0] = Math.max(best[0], golem.getDeltaMovement().dot(toBoss));
                 if (golem.getDeltaMovement().dot(toBoss) > 0.5) seen[0] = true;
             }
-            if (now != null && now.id.equals("drop")) ran[1] = true;
-            if (now != null && now.id.equals("drop") && !m.onGround()) seen[1] = true;
+            // 手繰り寄せより前に自分で選んだ「落ちる技」は、頼んだ手繰り寄せに止められるので数えない
+            if (ran[0] && now != null && now.id.equals("drop")) ran[1] = true;
+            if (ran[1] && now != null && now.id.equals("drop") && !m.onGround()) seen[1] = true;
             if (seen[1] && m.exposed()) seen[2] = true;
         });
         int t3 = t2 + rl.windup() + rl.active() + rl.recover() + 60;
         helper.runAfterDelay(t3 + dr.windup() + dr.active() + dr.recover() + 120, () -> {
             T.check(seen[0], "手繰り寄せで引き寄せない(技が出た " + ran[0] + "、引く速さ " + best[0] + ")");
-            T.check(seen[1], "落ちる技で跳ばない");
+            T.check(seen[1], "落ちる技で跳ばない(技が出た " + ran[1] + "、今の技 " + (m.moveGoal().current() == null ? "無し" : m.moveGoal().current().id) + "、的 " + golem.isAlive() + "、動ける " + m.canAct() + ")");
             T.check(seen[2], "落ちた後に隙ができない");
             m.discard();
             helper.succeed();

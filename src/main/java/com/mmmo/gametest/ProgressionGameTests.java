@@ -442,6 +442,17 @@ public class ProgressionGameTests {
         helper.succeed();
     }
 
+    /** 他の MOD(Essential)が決まりを外しても、倒れる前に持ち物を失わない決まりへ戻る(2026-12-23)。 */
+    @GameTest(template = "empty")
+    public static void keepInventoryRestoredOnDeath(GameTestHelper helper) {
+        var player = T.fakePlayer(helper, "keep_inv");
+        var server = helper.getLevel().getServer();
+        server.getGameRules().getRule(GameRules.RULE_KEEPINVENTORY).set(false, server);
+        com.mmmo.playerclass.ProgressionEvents.onDying(new net.neoforged.neoforge.event.entity.living.LivingDeathEvent(player, helper.getLevel().damageSources().generic()));
+        T.check(server.getGameRules().getBoolean(GameRules.RULE_KEEPINVENTORY), "倒れる前に keepInventory が戻っていない");
+        helper.succeed();
+    }
+
     /** クリティカル: 確率 1 なら魔力弾の傷が倍率どおりに増え、確率 0 なら増えない。 */
     @GameTest(template = "empty", timeoutTicks = 60, batch = "progression_crit")
     public static void critMultipliesDamage(GameTestHelper helper) {

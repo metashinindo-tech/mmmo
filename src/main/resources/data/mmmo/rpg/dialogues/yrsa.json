@@ -31,10 +31,28 @@
   ],
   "nodes": {
     "ridge_ibex_wait": {
-      "text": "dialogue.mmmo.yrsa.ridge_ibex_wait"
+      "text": "dialogue.mmmo.yrsa.ridge_ibex_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yrsa.ridge_ibex_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.yrsa.ridge_ibex_wait.c1",
+          "next": "idle"
+        }
+      ]
     },
     "spring_meat_wait": {
-      "text": "dialogue.mmmo.yrsa.spring_meat_wait"
+      "text": "dialogue.mmmo.yrsa.spring_meat_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yrsa.spring_meat_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.yrsa.spring_meat_wait.c1",
+          "next": "idle"
+        }
+      ]
     },
     "ridge_ibex_brief": {
       "text": "dialogue.mmmo.yrsa.ridge_ibex_brief",
@@ -47,6 +65,10 @@
         },
         {
           "text": "dialogue.mmmo.yrsa.ridge_ibex_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.yrsa.ridge_ibex_brief.c2",
+          "next": "idle"
         }
       ]
     },
@@ -61,6 +83,10 @@
         },
         {
           "text": "dialogue.mmmo.yrsa.spring_meat_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.yrsa.spring_meat_brief.c2",
+          "next": "idle"
         }
       ]
     },

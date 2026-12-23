@@ -376,8 +376,11 @@ public final class Summons {
         Vec3 at = t.position();
         float dmg = (float) (p.getAttributeValue(Attributes.ATTACK_DAMAGE) * def.scale() * TRAIT * com.mmmo.loot.Cards.ultimateScale(p));
         java.util.Set<LivingEntity> hit = new java.util.HashSet<>();
+        int ordinal = 0;
         for (com.mmmo.combat.element.Element e : SPIRITS) {
-            level.sendParticles(new DustParticleOptions(Vec3.fromRGB24(e.color).toVector3f(), 2.0F), at.x, at.y + 0.8, at.z, 30, STORM_RADIUS * 0.5, 0.8, STORM_RADIUS * 0.5, 0);
+            // 属性ごとの柱を、相手の周りの 4 か所に(2026-12-23)
+            double an = Math.PI / 2 * ordinal++ + 0.6;
+            com.mmmo.skill.fx.SkillFx.send(level, com.mmmo.skill.fx.SkillFx.Kind.MIX, at.add(Math.cos(an) * STORM_RADIUS * 0.4, 0, Math.sin(an) * STORM_RADIUS * 0.4), 0F, 1.2F, com.mmmo.skill.fx.BookFx.angle(def, 360), e.color, false, p);
             for (LivingEntity v : level.getEntitiesOfClass(LivingEntity.class, new AABB(at, at).inflate(STORM_RADIUS), Summons::foe))
                 if (v.distanceToSqr(at) <= STORM_RADIUS * STORM_RADIUS && elementHit(level, p, p, v, dmg, e)) hit.add(v);
         }
@@ -457,8 +460,7 @@ public final class Summons {
             if (!(e instanceof LivingEntity le)) continue;
             Vec3 at = t.position();
             e.teleportTo(at.x + (level.random.nextDouble() - 0.5), at.y + (e instanceof FloatingSummon ? 1.2 : 0), at.z + (level.random.nextDouble() - 0.5));
-            level.sendParticles(ParticleTypes.EXPLOSION, at.x, at.y + 0.6, at.z, 1, 0, 0, 0, 0);
-            level.sendParticles(new DustParticleOptions(Vec3.fromRGB24(COLOR).toVector3f(), 1.6F), at.x, at.y + 0.6, at.z, 20, 1.2, 0.6, 1.2, 0);
+            com.mmmo.skill.fx.SkillFx.send(level, com.mmmo.skill.fx.SkillFx.Kind.MIX, at, level.random.nextFloat() * 360F, com.mmmo.skill.fx.BookFx.scaleOf(t), com.mmmo.skill.fx.BookFx.angle(def, 360), COLOR, true, p);   // 1 体ごとに衝撃くさび(2026-12-23)
             for (LivingEntity v : level.getEntitiesOfClass(LivingEntity.class, new AABB(at, at).inflate(CHARGE_RADIUS), Summons::foe)) {
                 if (v.distanceToSqr(at) > CHARGE_RADIUS * CHARGE_RADIUS) continue;
                 HitFeel.play(level, le, v, HitFeel.hitPos(le, v), HitGrade.HEAVY, COLOR);

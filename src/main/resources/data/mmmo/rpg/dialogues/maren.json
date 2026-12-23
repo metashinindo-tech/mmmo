@@ -31,10 +31,28 @@
   ],
   "nodes": {
     "plateau_apes_wait": {
-      "text": "dialogue.mmmo.maren.plateau_apes_wait"
+      "text": "dialogue.mmmo.maren.plateau_apes_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.maren.plateau_apes_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.maren.plateau_apes_wait.c1",
+          "next": "idle"
+        }
+      ]
     },
     "ape_ice_wait": {
-      "text": "dialogue.mmmo.maren.ape_ice_wait"
+      "text": "dialogue.mmmo.maren.ape_ice_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.maren.ape_ice_wait.c0"
+        },
+        {
+          "text": "dialogue.mmmo.maren.ape_ice_wait.c1",
+          "next": "idle"
+        }
+      ]
     },
     "plateau_apes_brief": {
       "text": "dialogue.mmmo.maren.plateau_apes_brief",
@@ -47,6 +65,10 @@
         },
         {
           "text": "dialogue.mmmo.maren.plateau_apes_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.maren.plateau_apes_brief.c2",
+          "next": "idle"
         }
       ]
     },
@@ -61,6 +83,10 @@
         },
         {
           "text": "dialogue.mmmo.maren.ape_ice_brief.c1"
+        },
+        {
+          "text": "dialogue.mmmo.maren.ape_ice_brief.c2",
+          "next": "idle"
         }
       ]
     },

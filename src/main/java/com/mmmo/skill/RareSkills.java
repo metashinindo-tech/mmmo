@@ -273,12 +273,16 @@ public final class RareSkills {
     public static void burst(ServerLevel level, LivingEntity owner, SkillDef def, Vec3 at) {
         float atk = (float) owner.getAttributeValue(Attributes.ATTACK_DAMAGE);
         SkillEffects.strikeAll(level, owner, def, HitGrade.HEAVY, foes(level, owner, at, def.radius()), atk * def.scale());
-        boom(level, owner, at, (float) def.radius(), def.color(), true);
+        boom(level, owner, at, (float) def.radius(), def.color(), true, com.mmmo.skill.fx.BookFx.angle(def, 360));
     }
 
     /** 炎の爆発(client/fx/Blaze: 火の玉が膨らみ、衝撃の輪が当たりの半径まで、煙・火の粉・焦げ跡。2026-11-23)。地形は壊さない。 */
     private static void boom(ServerLevel level, LivingEntity owner, Vec3 at, float size, int color, boolean heavy) {
-        SkillFx.send(level, SkillFx.Kind.EXPLOSION, at, 0F, size, 360, color, heavy, owner);
+        boom(level, owner, at, size, color, heavy, 360);
+    }
+
+    private static void boom(ServerLevel level, LivingEntity owner, Vec3 at, float size, int color, boolean heavy, float angle) {
+        SkillFx.send(level, SkillFx.Kind.EXPLOSION, at, 0F, size, angle, color, heavy, owner);
         level.playSound(null, at.x, at.y, at.z, SoundEvents.GENERIC_EXPLODE.value(), SoundSource.PLAYERS, heavy ? 1.0F : 0.6F, 1.1F);
     }
 

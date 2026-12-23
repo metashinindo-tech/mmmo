@@ -150,7 +150,7 @@ public class FrostWyvern extends AltarBoss implements com.mmmo.mob.prop.IceProp.
         setYRot(Area.yawOf(moveVec()));
         if (k % 3 == 0) Moves.fx(this, MobFx.Kind.GUST, position(), 1.6, COLOR);
         if (k % 2 == 0) ice(MobFx.Kind.FROST_TRAIL, position(), 0F, half * 0.9);
-        for (LivingEntity e : Moves.foes(this, position().add(moveVec().scale(1.3 * BOSS_GROW)), half + 0.3 * BOSS_GROW))
+        for (LivingEntity e : Moves.lane(this, areas, position().add(moveVec().scale(1.3 * BOSS_GROW)), half + 0.3 * BOSS_GROW))
             if (markOnce("g" + e.getId())) frost(move, e, mult, moveVec().scale(1.0), 0.4, 20);
         if (horizontalCollision && k > 2) setMoveVec(Vec3.ZERO);
     }
@@ -258,10 +258,10 @@ public class FrostWyvern extends AltarBoss implements com.mmmo.mob.prop.IceProp.
             }
             if (k == CHUNK_FALL - 1) for (int i = 1; i < w.areas.size(); i++) w.erupt(gust, w.areas.get(i), 1.0F);
         });
-        Move glide = Move.of("glide").range(4 * BOSS_GROW, GLIDE_LEN).cooldown(220).weight(2).timing(16, 26, 24).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim()
+        Move glide = Move.of("glide").range(4 * BOSS_GROW, GLIDE_LEN).run(GLIDE_SPEED, 0, 1.3 * BOSS_GROW, GLIDE_HALF + 0.3 * BOSS_GROW).cooldown(220).weight(2).timing(16, 26, 24).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim()
                 .when((m, t) -> phase2(m));
         glide.onStart((m, t) -> {
-            self(m).show(Area.line(self(m).feet(), m.getYRot(), GLIDE_LEN, GLIDE_HALF), self(m).windup(glide));
+            self(m).show(Area.line(self(m).feet(), m.getYRot(), glide.runLen(m), GLIDE_HALF), self(m).windup(glide));
             Moves.sound(m, SoundEvents.ENDER_DRAGON_FLAP, 2F, 1.0F);
         }).onFire((m, t) -> m.setMoveVec(Moves.facing(m)))
                 .active((m, t, k) -> {

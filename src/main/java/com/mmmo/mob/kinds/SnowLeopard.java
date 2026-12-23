@@ -57,11 +57,12 @@ public class SnowLeopard extends MmmoMob {
             Moves.cone(m, Moves.facing(m), 2.8, 60, e -> Moves.hit(m, claw, e, Moves.atk(m, 1.0F), Moves.facing(m).scale(0.3), 0.1));
             Moves.sound(m, SoundEvents.CAT_HISS, 0.8F, 0.7F);
         });
-        Move pounce = Move.of("lunge").range(4, 11).cooldown(100).weight(3).timing(16, 6, 16).grade(HitGrade.HEAVY)
+        Move pounce = Move.of("lunge").range(3, 6).cooldown(100).weight(3).timing(16, 6, 16).grade(HitGrade.HEAVY)
                 .unparryable().marker(1.5, true).sign(COLOR);
         pounce.onStart((m, t) -> Moves.sound(m, SoundEvents.CAT_HISS, 1F, 0.5F))
-                .onFire((m, t) -> Moves.leapAt(m, t.position(), Math.min(1.3, m.distanceTo(t) / 5.0), 0.45))
+                .onFire((m, t) -> Moves.aimPounce(m, t, 0))
                 .active((m, t, k) -> {
+                    Moves.pounce(m, k);
                     if (Moves.touch(m, t, 0.5) && m.markOnce("hit")) Moves.hit(m, pounce, t, Moves.atk(m, 1.6F), Moves.facing(m).scale(0.7), 0.25);
                 });
         Move lash = Move.of("tail_lash").range(0, LASH_R).cooldown(90).weight(3).timing(12, 6, 14).grade(HitGrade.HEAVY).stance(Stance.ATTACK)

@@ -70,6 +70,8 @@ public final class FilmDirector {
     private static Writer times;
     private static Entity cam;
     private static float camYaw, camPitch, camRoll;
+    /** drive: 他の MOD が前進の入力を止めても、乗り手の前進入力を台本で押し続ける(馬の撮影)。 */
+    private static boolean driveForward;
     private static double camFov = 70;
     private static boolean hidePlayer;
 
@@ -122,6 +124,16 @@ public final class FilmDirector {
             if (phase != Phase.DONE) phaseStart = -1;
             return;
         }
+        // 撮影のカメラは別の物なので、プレイヤー自身の移動の入力は読まれない(WASD が効かない)。drive の間は前進の入力を直接置く
+        if (driveForward && phase == Phase.RECORD && pl.input != null) {
+            pl.input.forwardImpulse = 1F;
+            pl.input.up = true;
+            pl.zza = 1F;
+        }
+        // カメラが別の物の間、クライアントは自分の位置を送らない(サーバーでは動いていない事になり、踏み込む技が当たらない)。代わりに送る(2026-12-23)
+        if (mc.getCameraEntity() != pl && phase == Phase.RECORD && pl.getVehicle() == null) {
+            pl.connection.send(new net.minecraft.network.protocol.game.ServerboundMovePlayerPacket.PosRot(pl.getX(), pl.getY(), pl.getZ(), pl.getYRot(), pl.getXRot(), pl.onGround()));
+        }
         long now = System.currentTimeMillis();
         if (phaseStart < 0) phaseStart = now;
         // 入った時に開く画面(一時停止する物)が残るとゲームの時刻が止まる: 撮影の間は閉じる
@@ -147,6 +159,7 @@ public final class FilmDirector {
             case RECORD -> {
                 double t = time(mc, 0);
                 act(mc, pl, t);
+                audit(mc, pl, t);
                 // 安全: 時刻が進まない・コマが多すぎる時は打ち切る(ディスクを埋めない)
                 if (t > lastT) {
                     lastT = t;
@@ -202,6 +215,13 @@ public final class FilmDirector {
         } catch (IOException ex) {
             Mmmo.LOGGER.error("FILM 書き出し先を作れない {}", dir, ex);
         }
+        AUDIT_SEEN.clear();
+        auditOut = null;
+        if (cur.has("audit") && cur.get("audit").getAsBoolean()) try {
+            auditOut = Files.newBufferedWriter(dir.resolve("audit.jsonl"), StandardCharsets.UTF_8);
+        } catch (IOException ex) {
+            Mmmo.LOGGER.error("FILM 点検の記録を作れない {}", dir, ex);
+        }
         // playerCam: 撮影のカメラを使わず、プレイヤー自身の目(Diegesis の場面のカメラなど、ゲームが動かすカメラ)で撮る
         boolean playerCam = cur.has("playerCam") && cur.get("playerCam").getAsBoolean();
         cam = playerCam ? null : EntityType.MARKER.create(mc.level);
@@ -248,6 +268,7 @@ public final class FilmDirector {
             if (times != null) times.close();
         } catch (IOException ignored) {}
         times = null;
+        auditOut = null;
         for (KeyMapping k : mc.options.keyMappings) k.setDown(false);
         mc.setCameraEntity(mc.player);
         if (savedCamera != null) mc.options.setCameraType(savedCamera);
@@ -255,8 +276,89 @@ public final class FilmDirector {
         hidePlayer = false;
         run("tick rate 20");
         com.mmmo.client.mob.MmmoMobRenderer.hidePlates = false;
+        driveForward = false;
         for (JsonElement c : arr(cur, "after")) run(c.getAsString());
         next(mc);
+    }
+
+    // ---- 点検の記録(audit: true の場面。2026-12-23)
+
+    private static final java.util.Set<Object> AUDIT_SEEN = java.util.Collections.newSetFromMap(new java.util.IdentityHashMap<>());
+    private static Writer auditOut;
+
+    /** 1 刻みごとに 1 行の JSON: サーバーの使い手と周りの生き物(種類・番号・位置・体力・状態)と、その刻みに出た見本帳のエフェクトの場所。 */
+    private static void audit(Minecraft mc, LocalPlayer pl, double t) {
+        if (auditOut == null) return;
+        MinecraftServer server = mc.getSingleplayerServer();
+        JsonObject o = new JsonObject();
+        o.addProperty("t", Math.round(t * 1000) / 1000.0);
+        o.add("cl", at(pl.position()));
+        JsonArray fx = new JsonArray();
+        try {
+            java.lang.reflect.Field f = com.mmmo.client.fx.book.BookShows.class.getDeclaredField("SHOWS");
+            f.setAccessible(true);
+            for (Object w : new ArrayList<>((List<?>) f.get(null))) {
+                if (!AUDIT_SEEN.add(w)) continue;
+                JsonObject q = new JsonObject();
+                double[] v = new double[3];
+                String[] n = {"x", "y", "z"};
+                for (int i = 0; i < 3; i++) {
+                    var g = w.getClass().getDeclaredField(n[i]);
+                    g.setAccessible(true);
+                    v[i] = g.getDouble(w);
+                }
+                var a = w.getClass().getDeclaredField("art");
+                a.setAccessible(true);
+                q.addProperty("art", a.get(w).toString());
+                q.addProperty("mini", w.getClass().getField("mini").getInt(w));
+                q.add("at", at(new Vec3(v[0], v[1], v[2])));
+                fx.add(q);
+            }
+        } catch (ReflectiveOperationException ex) {
+            Mmmo.LOGGER.warn("FILM 点検: エフェクトを読めない", ex);
+        }
+        o.add("fx", fx);
+        Writer w = auditOut;
+        if (server == null) return;
+        server.execute(() -> {
+            ServerPlayer sp = server.getPlayerList().getPlayer(pl.getUUID());
+            if (sp == null) return;
+            o.add("me", at(sp.position()));
+            o.addProperty("hp", sp.getHealth());
+            o.addProperty("abs", sp.getAbsorptionAmount());
+            o.addProperty("yaw", sp.getYRot());
+            o.addProperty("atk", sp.getAttributeValue(net.minecraft.world.entity.ai.attributes.Attributes.ATTACK_DAMAGE));
+            o.add("fxs", effects(sp));
+            JsonArray l = new JsonArray();
+            for (Entity e : sp.serverLevel().getEntities(sp, sp.getBoundingBox().inflate(40))) {
+                if (e instanceof net.minecraft.world.entity.item.ItemEntity) continue;
+                JsonObject q = new JsonObject();
+                q.addProperty("id", e.getId());
+                q.addProperty("k", net.minecraft.core.registries.BuiltInRegistries.ENTITY_TYPE.getKey(e.getType()).toString());
+                q.add("at", at(e.position()));
+                if (e instanceof LivingEntity le) {
+                    q.addProperty("hp", le.getHealth());
+                    q.add("fxs", effects(le));
+                }
+                l.add(q);
+            }
+            o.add("mobs", l);
+            try {
+                synchronized (w) { w.write(o + "\n"); w.flush(); }
+            } catch (IOException ignored) {}
+        });
+    }
+
+    private static JsonArray at(Vec3 v) {
+        JsonArray a = new JsonArray();
+        for (double d : new double[] {v.x, v.y, v.z}) a.add(Math.round(d * 100) / 100.0);
+        return a;
+    }
+
+    private static JsonArray effects(LivingEntity e) {
+        JsonArray a = new JsonArray();
+        for (var i : e.getActiveEffects()) a.add(i.getEffect().unwrapKey().map(k -> k.location().toString()).orElse("?") + ":" + i.getAmplifier() + ":" + i.getDuration());
+        return a;
     }
 
     /** 撮影を始めてからのゲームの秒(刻みの途中まで)。 */
@@ -278,6 +380,7 @@ public final class FilmDirector {
                 else if (a.equals("click")) KeyMapping.click(k.getKey());
                 else k.setDown(a.equals("down"));
             }
+            if (d.has("drive")) driveForward = d.get("drive").getAsBoolean();
             if (d.has("face")) face(mc, pl, d.get("face"));
             if (d.has("srv")) srv(d.get("srv").getAsString());
             if (d.has("screen")) {
@@ -373,7 +476,62 @@ public final class FilmDirector {
         return base.add(right.scale(v.x)).add(0, v.y, 0).add(fwd.scale(v.z));
     }
 
+    /** 数値の列 [t, ...] から、時刻 t の値(滑らかな線形)を引く。keys = [{t, <name>}...]。 */
+    private static double keyed(JsonArray keys, String name, double t, double dflt) {
+        int n = keys.size();
+        if (n == 0) return dflt;
+        int i = 0;
+        while (i < n - 1 && num(keys.get(i + 1).getAsJsonObject(), "t", 0) <= t) i++;
+        JsonObject a = keys.get(i).getAsJsonObject(), b = keys.get(Math.min(n - 1, i + 1)).getAsJsonObject();
+        double ta = num(a, "t", 0), tb = num(b, "t", 0);
+        double u = tb > ta ? Mth.clamp((t - ta) / (tb - ta), 0, 1) : 0;
+        u = u * u * (3 - 2 * u);
+        return Mth.lerp(u, num(a, name, dflt), num(b, name, dflt));
+    }
+
+    /** steer: 乗り物の進む向きを台本で曲げる(場面の初めの向きからの差 yaw と、pitch)。プレイヤーの向きを毎コマ書く。 */
+    private static void steer(Minecraft mc, double t) {
+        if (!cur.has("steer") || mc.player == null) return;
+        JsonArray k = cur.getAsJsonArray("steer");
+        mc.player.setYRot((float) (anchorYaw + keyed(k, "yaw", t, 0)));
+        mc.player.setXRot((float) keyed(k, "pitch", t, 0));
+        mc.player.setYHeadRot(mc.player.getYRot());
+    }
+
+    /** chase: 三人称の追いかけ。乗り手の今の向き(上下も)の後ろから、向いている先を見る。chase = [{t, d(後ろへ), h(上へ), s(右へ), ahead(先を見る距離), fov}...]。 */
+    private static boolean chase(Minecraft mc, double t) {
+        if (!cur.has("chase") || cam == null || mc.player == null) return false;
+        JsonArray k = cur.getAsJsonArray("chase");
+        float pt = mc.getTimer().getGameTimeDeltaPartialTick(true);
+        LocalPlayer pl = mc.player;
+        Vec3 dir = Vec3.directionFromRotation(pl.getViewXRot(pt), pl.getViewYRot(pt)).normalize();
+        Vec3 right = new Vec3(-dir.z, 0, dir.x).normalize();
+        Vec3 eye = pl.getEyePosition(pt);
+        double d = keyed(k, "d", t, 6), h = keyed(k, "h", t, 2), s = keyed(k, "s", t, 0), ahead = keyed(k, "ahead", t, 16);
+        Vec3 pos = eye.subtract(dir.scale(d)).add(0, h, 0).add(right.scale(s));
+        Vec3 at = eye.add(dir.scale(ahead));
+        Vec3 dd = at.subtract(pos);
+        float yaw = (float) (Mth.atan2(dd.z, dd.x) * Mth.RAD_TO_DEG) - 90F, pitch = (float) -(Mth.atan2(dd.y, Math.sqrt(dd.x * dd.x + dd.z * dd.z)) * Mth.RAD_TO_DEG);
+        float lag = (float) num(cur, "lookLag", 0);
+        camYaw = frame == 0 || lag <= 0 ? yaw : camYaw + Mth.wrapDegrees(yaw - camYaw) * (1 - lag);
+        camPitch = frame == 0 || lag <= 0 ? pitch : camPitch + (pitch - camPitch) * (1 - lag);
+        camRoll = 0;
+        camFov = keyed(k, "fov", t, num(cur, "fov", 70));
+        double eh = cam.getEyeHeight();
+        cam.setPos(pos.x, pos.y - eh, pos.z);
+        cam.xo = cam.xOld = pos.x;
+        cam.yo = cam.yOld = pos.y - eh;
+        cam.zo = cam.zOld = pos.z;
+        cam.setYRot(camYaw);
+        cam.yRotO = camYaw;
+        cam.setXRot(camPitch);
+        cam.xRotO = camPitch;
+        return true;
+    }
+
     private static void place(Minecraft mc, double t) {
+        steer(mc, t);
+        if (chase(mc, t)) return;
         JsonArray keys = arr(cur, "cam");
         if (keys.isEmpty() || cam == null) return;
         int n = keys.size();
@@ -498,6 +656,12 @@ public final class FilmDirector {
         MinecraftServer server = mc.getSingleplayerServer();
         if (server == null || mc.player == null) return;
         var uuid = mc.player.getUUID();
+        if (what.equals("pos")) {
+            var cv = mc.player.getVehicle();
+            Mmmo.LOGGER.info("FILM 手元 前入力 {} 横 {} 前キー {} 乗り物 {} 手元の位置 {} 操作中 {} 走り {}", mc.player.zza, mc.player.xxa, mc.options.keyUp.isDown(),
+                    cv == null ? "無し" : cv.getClass().getSimpleName(), cv == null ? "" : String.format("%.1f,%.1f", cv.getX(), cv.getZ()),
+                    cv == null ? "" : String.valueOf(cv.isControlledByLocalInstance()), mc.player.isSprinting());
+        }
         server.execute(() -> {
             ServerPlayer sp = server.getPlayerList().getPlayer(uuid);
             if (sp == null) return;
@@ -511,6 +675,46 @@ public final class FilmDirector {
                     Mmmo.LOGGER.info("FILM 調べ {} 足 {} 地面 {} 差 {} 足元 {}", e.getType().getDescriptionId(), String.format("%.2f", e.getY()), ground,
                             String.format("%.2f", e.getY() - ground), sp.serverLevel().getBlockState(e.blockPosition()).getBlock().getDescriptionId());
                 }
+                return;
+            }
+            // surface:<x>:<z>[:向き] MMMO の世界の、その列の地面の上へ(葉は数えない)
+            if (what.startsWith("surface:")) {
+                String[] a = what.split(":");
+                var here = lv;
+                int gx = Integer.parseInt(a[1]), gz = Integer.parseInt(a[2]);
+                here.getChunk(gx >> 4, gz >> 4);
+                int gy = here.getHeight(net.minecraft.world.level.levelgen.Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, gx, gz);
+                sp.teleportTo(here, gx + 0.5, gy, gz + 0.5, a.length > 3 ? Float.parseFloat(a[3]) : 0F, 0F);
+                return;
+            }
+            // cast:<スキル> 動きつきでスキルを出す(クラス・マナ・待ち時間は見ない。2026-12-23)
+            if (what.startsWith("cast:")) {
+                var def = com.mmmo.skill.SkillDefs.of(what.substring(5));
+                if (def != null) com.mmmo.skill.SkillRunner.start(sp, def);
+                return;
+            }
+            if (what.equals("pos")) {
+                var v = sp.getVehicle();
+                Mmmo.LOGGER.info("FILM 位置 {} {} {} 向き {} 乗り物 {} {} 速さ {}", String.format("%.1f", sp.getX()), String.format("%.1f", sp.getY()), String.format("%.1f", sp.getZ()),
+                        String.format("%.0f", sp.getYRot()), v == null ? "無し" : v.getType().getDescriptionId(), v == null ? "" : String.format("%.1f,%.1f", v.getX(), v.getZ()),
+                        v == null ? "" : String.format("%.3f", v.getDeltaMovement().horizontalDistance()));
+                return;
+            }
+            if (what.equals("dungeon_list")) {
+                for (var site : com.mmmo.world.Dungeons.ALL)
+                    for (var room : site.plan().rooms())
+                        Mmmo.LOGGER.info("FILM 部屋 {} {} x{} z{} 半幅{}x{} 床{} 高さ{}", site.id(), room.id(), room.x(), room.z(), room.hw(), room.hd(), site.roomFloor(room.id()), room.air());
+                return;
+            }
+            if (what.startsWith("dungeon:")) {
+                // dungeon:<id>:<部屋>[:dx:dz] ダンジョンの部屋の真ん中(からのずれ)へ。床の上に立たせる
+                String[] a = what.split(":");
+                var site = com.mmmo.world.Dungeons.byId(a[1]);
+                if (site == null) return;
+                var room = site.plan().room(a[2]);
+                if (room == null) return;
+                double dx = a.length > 3 ? Double.parseDouble(a[3]) : 0, dz = a.length > 4 ? Double.parseDouble(a[4]) : 0;
+                sp.teleportTo(lv, room.x() + 0.5 + dx, site.roomFloor(room.id()) + 1, room.z() + 0.5 + dz, sp.getYRot(), 0F);
                 return;
             }
             if (what.equals("quests_main")) {
@@ -639,6 +843,10 @@ public final class FilmDirector {
 
     /** サーバー(同じ JVM の統合サーバー)で、プレイヤーとしてコマンドを打つ(権限 4)。 */
     private static void run(String cmd) {
+        if (cmd.startsWith("srv ")) {   // 台本の prep / setup からも srv の操作(ダンジョンへの移動など)を呼べる
+            srv(cmd.substring(4));
+            return;
+        }
         Minecraft mc = Minecraft.getInstance();
         MinecraftServer srv = mc.getSingleplayerServer();
         if (srv == null || mc.player == null) return;

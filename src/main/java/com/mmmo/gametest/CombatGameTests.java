@@ -104,16 +104,19 @@ public class CombatGameTests {
     }
 
     /**
-     * 通常攻撃のヒットストップ(依頼者の指示 2026-11-13: 短く): 止める長さは同じで、その間の再生は COMBO_SPEED の速さ(止まる長さが半分)。
+     * 通常攻撃はヒットストップなし(依頼者の指示 2026-12-23。前は半分の速さ)。スキルなどは今までどおり止まる。遅くする止め(速さ 0〜1)の仕組みは残す。
      * 普通の止め(0)と重なった時は遅い方。槍の 3 段目は当たりの始まりまでを 2 倍の速さで流す。
      */
     @GameTest(template = "empty")
-    public static void comboHitStopIsShorter(GameTestHelper helper) {
+    public static void comboHasNoHitStop(GameTestHelper helper) {
         net.minecraft.world.entity.animal.Pig pig = helper.spawnWithNoFreeWill(net.minecraft.world.entity.EntityType.PIG, 1.5F, 2F, 1.5F);
         net.minecraft.world.entity.animal.Pig other = helper.spawnWithNoFreeWill(net.minecraft.world.entity.EntityType.PIG, 3.5F, 2F, 1.5F);
-        HitStop.start(pig, 2, HitStop.COMBO_SPEED);
-        T.check(HitStop.isStopped(pig) && HitStop.playSpeed(pig, 1F) == HitStop.COMBO_SPEED && HitStop.COMBO_SPEED > 0F && HitStop.COMBO_SPEED < 1F, "通常攻撃の止めの速さ");
-        HitStop.start(other, 2, HitStop.COMBO_SPEED);
+        HitFeelDef def = HitFeel.play(helper.getLevel(), pig, other, HitFeel.hitPos(pig, other), HitGrade.HEAVY, HitFeel.NEUTRAL_COLOR, true);
+        T.check(!HitStop.isStopped(pig) && !HitStop.isStopped(other), "通常攻撃で止まった");
+        T.check(def.stopTicks() > 0 && def.withoutStop().stopTicks() == 0 && def.withoutStop().shake() == def.shake(), "止めだけを抜いた定義");
+        HitStop.start(pig, 2, 0.5F);
+        T.check(HitStop.isStopped(pig) && HitStop.playSpeed(pig, 1F) == 0.5F, "遅くする止めの速さ");
+        HitStop.start(other, 2, 0.5F);
         HitStop.start(other, 1);
         T.check(HitStop.playSpeed(other, 1F) == 0F, "普通の止めと重なったら遅い方");
         var spear = com.mmmo.combat.motion.MotionTiming.get("biped/combat/spear_combo3");
@@ -124,7 +127,7 @@ public class CombatGameTests {
         T.check(Math.abs(sword.windupSpeed() - 1.35F) < 1e-4 && sword.realRecovery() < sword.recovery(), "剣の出が速くならない");
         T.check(com.mmmo.combat.motion.MotionTiming.get("biped/combat/sword_heavy").windupSpeed() == 1F, "強攻撃が速くなった");
         helper.runAfterDelay(4, () -> {
-            T.check(!HitStop.isStopped(pig) && HitStop.playSpeed(pig, 1F) == 1F, "通常攻撃の止めが解けない");
+            T.check(!HitStop.isStopped(pig) && HitStop.playSpeed(pig, 1F) == 1F, "遅くする止めが解けない");
             helper.succeed();
         });
     }

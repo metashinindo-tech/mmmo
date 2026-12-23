@@ -126,9 +126,14 @@ public class IceApeKing extends AltarBoss {
                 k.show(Area.circle(c, BOULDER_R), k.windup(hurl) + BOULDER_FALL);
                 Moves.fx(m, MobFx.Kind.ROCKFALL, c, k.windup(hurl) + BOULDER_FALL, BOULDER_R, 0xC8ECFF, false);   // 大技の演出: 落ちてくる氷塊と影
             }
-        }).active((m, t, k) -> {
-            if (k == 0) Moves.sound(m, SoundEvents.SNOW_GOLEM_SHOOT, 1.6F, 0.4F);
-            if (k == BOULDER_FALL - 1) for (Area a : self(m).areas) self(m).crush(hurl, a, 1.4F, 0.3, FREEZE_TICKS);
+        }).onFire((m, t) -> {
+            Moves.sound(m, SoundEvents.SNOW_GOLEM_SHOOT, 1.6F, 0.4F);
+            // 投げの動きの発動は 3 刻みで、氷塊が落ちる前に終わる。落ちる時刻は予約する(2026-12-23。前は当たる刻みまで発動が続かず、誰にも当たらなかった)
+            if (!(m.level() instanceof net.minecraft.server.level.ServerLevel sl)) return;
+            List<Area> at = List.copyOf(self(m).areas);
+            com.mmmo.core.Scheduler.later(sl, BOULDER_FALL, () -> {
+                if (m.isAlive() && !m.isRemoved()) for (Area a : at) self(m).crush(hurl, a, 1.4F, 0.3, FREEZE_TICKS);
+            });
         });
         Move pound = Move.of("pound").range(0, POUND_R * 0.7).cooldown(130).weight(3).timing(24, 4, 26).grade(HitGrade.HEAVY).unparryable().stance(Stance.CHARGE).sign(COLOR).noAim();
         pound.onStart((m, t) -> self(m).show(Area.circle(self(m).feet(), POUND_R), self(m).windup(pound)))

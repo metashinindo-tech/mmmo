@@ -108,11 +108,11 @@ public class RootboundBear extends AltarBoss {
         return (RootboundBear) m;
     }
 
-    private void aimCharge(LivingEntity t, int ticks) {
+    private void aimCharge(Move move, LivingEntity t, int ticks) {
         float yaw = Area.yawOf(Moves.flat(position(), t.position()));
         setYRot(yaw);
         yBodyRot = yaw;
-        show(Area.line(feet(), yaw, CHARGE_LEN, CHARGE_HALF), ticks);
+        show(Area.line(feet(), yaw, move.runLen(this), CHARGE_HALF), ticks);
     }
 
     @Override
@@ -123,9 +123,9 @@ public class RootboundBear extends AltarBoss {
                     for (LivingEntity e : Moves.foesIn(m, self(m).areas.get(0))) Moves.hit(m, gore, e, Moves.atk(m, 1.2F), Moves.facing(m).scale(0.5), 0.6);
                     Moves.sound(m, SoundEvents.POLAR_BEAR_HURT, 1F, 0.6F);
                 });
-        Move charge = Move.of("charge").range(5 * BOSS_GROW, CHARGE_LEN).cooldown(150).weight(2).timing(18, 20, 28).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
+        Move charge = Move.of("charge").range(5 * BOSS_GROW, CHARGE_LEN).run(CHARGE_SPEED, 0, 1.2 * BOSS_GROW, CHARGE_HALF + 0.4 * BOSS_GROW).cooldown(150).weight(2).timing(18, 20, 28).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
         charge.onStart((m, t) -> {
-            self(m).aimCharge(t, self(m).windup(charge));
+            self(m).aimCharge(charge, t, self(m).windup(charge));
             Moves.sound(m, SoundEvents.POLAR_BEAR_WARNING, 1F, 0.6F);
         }).onFire((m, t) -> m.setMoveVec(Vec3.directionFromRotation(0F, self(m).areas.get(0).yaw())))
                 .active((m, t, k) -> self(m).dashStep(charge, k));
@@ -193,10 +193,8 @@ public class RootboundBear extends AltarBoss {
             Moves.sound(m, SoundEvents.ROOTED_DIRT_PLACE, 1.6F, 0.5F);
         }).onFire((m, t) -> {
             Vec3 c = self(m).areas.get(0).origin();
-            for (LivingEntity e : Moves.foes(m, c, GROVE_OUT)) {
-                double d = Math.sqrt(e.distanceToSqr(c.x, e.getY(), c.z));
-                if (d >= GROVE_IN) Moves.hit(m, grove, e, Moves.atk(m, 1.5F), Moves.flat(c, e.position()).scale(0.6), 0.9);
-            }
+            for (LivingEntity e : Moves.foesIn(m, self(m).areas.get(0)))   // 予兆の輪と同じ形(内側は安全。2026-12-23)
+                Moves.hit(m, grove, e, Moves.atk(m, 1.5F), Moves.flat(c, e.position()).scale(0.6), 0.9);
             for (int i = 0; i < 12; i++) {
                 double ang = Math.PI * 2 * i / 12, r = (GROVE_IN + GROVE_OUT) / 2;
                 Moves.fx(m, MobFx.Kind.ROOTS, c.add(Math.cos(ang) * r, 0, Math.sin(ang) * r), 1.6 * BOSS_GROW, COLOR);
@@ -213,7 +211,7 @@ public class RootboundBear extends AltarBoss {
         Moves.dash(this, moveVec(), CHARGE_SPEED);
         setYRot(Area.yawOf(moveVec()));
         if (k % 3 == 0) Moves.fx(this, MobFx.Kind.DUST, position(), 1.2, 0x6A5A3A);
-        for (LivingEntity e : Moves.foes(this, position().add(moveVec().scale(1.2 * BOSS_GROW)), CHARGE_HALF + 0.4 * BOSS_GROW))
+        for (LivingEntity e : Moves.lane(this, areas, position().add(moveVec().scale(1.2 * BOSS_GROW)), CHARGE_HALF + 0.4 * BOSS_GROW))
             if (markOnce("c" + e.getId())) Moves.hit(this, move, e, Moves.atk(this, 1.4F), moveVec().scale(1.0), 0.5);
         if (horizontalCollision && k > 2) {
             Moves.fx(this, MobFx.Kind.STARS, position().add(0, 2.0 * BOSS_GROW, 0), 1.2);

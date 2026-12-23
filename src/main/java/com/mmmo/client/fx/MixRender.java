@@ -278,6 +278,69 @@ public final class MixRender {
         add(s, at, Math.max(life, CRUMBLE + 4), delay);
     }
 
+    // ---- 氷の結晶
+
+    private static final class Crystal extends Item {
+        float[] rods;     // 柱ごとに: 幅、高さ、回り、先の向き xyz、根元のずれ x、z
+
+        @Override
+        void draw(PoseStack.Pose p, MultiBufferSource buffers, ClientLevel level, float pt) {
+            float sy = age < RISE.length ? RISE[age] : 1F, sink = 0F;
+            if (age >= life - CRUMBLE) { int k = age - (life - CRUMBLE); sy = 1F - k * 0.24F; sink = k * 0.12F; }
+            int raw = LevelRenderer.getLightColor(level, BlockPos.containing(x, y + 0.5, z));
+            int light = net.minecraft.client.renderer.LightTexture.pack(Math.max(CRYSTAL_LIGHT, net.minecraft.client.renderer.LightTexture.block(raw)), net.minecraft.client.renderer.LightTexture.sky(raw));
+            rods(buffers.getBuffer(RenderType.entityCutoutNoCull(CRYSTAL[0])), p, sy, sink, 0F, light);
+            rods(buffers.getBuffer(RenderType.entityTranslucentEmissive(CRYSTAL[age < 3 ? 2 : 1])), p, sy, sink, INFLATE, 0xF000F0);
+        }
+
+        /** 4 面の柱(上へ少し細る)と、尖った先。 */
+        private void rods(VertexConsumer vc, PoseStack.Pose p, float sy, float sink, float grow, int light) {
+            for (int i = 0; i < rods.length; i += 8) {
+                float w = rods[i] / 2 + grow, w1 = w * 0.84F, h = rods[i + 1] * sy, neck = h * 0.66F;
+                Quaternionf q = new Quaternionf().rotationTo(0F, 1F, 0F, rods[i + 3], rods[i + 4], rods[i + 5]).rotateY(rods[i + 2]);
+                Vector3f o = new Vector3f(rods[i + 6], -0.05F - sink, rods[i + 7]), tip = new Vector3f(0, h + grow, 0).rotate(q).add(o);
+                for (int k = 0; k < 4; k++) {
+                    double a = Math.PI / 4 + k * Math.PI / 2, b = a + Math.PI / 2, m = (a + b) / 2;
+                    float ax = (float) Math.cos(a) * 1.414F, az = (float) Math.sin(a) * 1.414F, bx = (float) Math.cos(b) * 1.414F, bz = (float) Math.sin(b) * 1.414F;
+                    Vector3f a0 = new Vector3f(ax * w, 0, az * w).rotate(q).add(o), b0 = new Vector3f(bx * w, 0, bz * w).rotate(q).add(o);
+                    Vector3f a1 = new Vector3f(ax * w1, neck, az * w1).rotate(q).add(o), b1 = new Vector3f(bx * w1, neck, bz * w1).rotate(q).add(o);
+                    Vector3f n = new Vector3f((float) Math.cos(m), 0, (float) Math.sin(m)).rotate(q), t = new Vector3f((float) Math.cos(m), 0.5F, (float) Math.sin(m)).normalize().rotate(q);
+                    float u = k * 0.25F, v = rods[i + 1] * 0.66F;
+                    quad(vc, p, a0, a1, b1, b0, n, u, 0.25F, 1F, 1F - Math.min(0.68F, v), light);
+                    quad(vc, p, a1, tip, tip, b1, t, u, 0.25F, 0.3F, 0F, light);
+                }
+            }
+        }
+
+        private static void quad(VertexConsumer vc, PoseStack.Pose p, Vector3f a, Vector3f b, Vector3f c, Vector3f d, Vector3f n, float u, float du, float low, float high, int light) {
+            vert(vc, p, a.x, a.y, a.z, 1, 1, 1, 1, u, low, light, n.x, n.y, n.z);
+            vert(vc, p, b.x, b.y, b.z, 1, 1, 1, 1, u, high, light, n.x, n.y, n.z);
+            vert(vc, p, c.x, c.y, c.z, 1, 1, 1, 1, u + du, high, light, n.x, n.y, n.z);
+            vert(vc, p, d.x, d.y, d.z, 1, 1, 1, 1, u + du, low, light, n.x, n.y, n.z);
+        }
+    }
+
+    /** 氷の結晶の絵(0 = 地、1 = 縁の光、2 = 突き出した時の光)と、暗い所での明るさの下限。 */
+    private static final ResourceLocation[] CRYSTAL = {Mmmo.id("textures/fx/mix/crystal_0.png"), Mmmo.id("textures/fx/mix/crystal_1.png"), Mmmo.id("textures/fx/mix/crystal_2.png")};
+    private static final int CRYSTAL_LIGHT = 11;
+
+    /** 氷の結晶の束を地面 at から突き出す(氷の魔法。前は spike の岩だった: 依頼者の指示 2026-12-23)。真ん中の太い柱と、脇の細い柱 2 本。値の意味は spike と同じ。 */
+    public static void crystal(RandomSource rand, Vec3 at, float height, float wide, Vec3 lean, int life, int delay) {
+        Crystal s = new Crystal();
+        Vec3 up = lean.lengthSqr() < 1.0E-6 ? new Vec3(0, 1, 0) : lean.normalize();
+        s.rods = new float[3 * 8];
+        double side = rand.nextDouble() * Math.PI * 2;
+        for (int i = 0; i < 3; i++) {
+            double a = side + (i - 1) * Math.PI + (rand.nextDouble() - 0.5);
+            Vec3 out = i == 0 ? Vec3.ZERO : new Vec3(Math.cos(a), 0, Math.sin(a)), dir = up.add(out.scale(0.5)).normalize();
+            float m = i == 0 ? 1F : 0.42F + rand.nextFloat() * 0.18F;
+            s.rods[i * 8] = wide * (i == 0 ? 0.62F : 0.38F); s.rods[i * 8 + 1] = height * m; s.rods[i * 8 + 2] = rand.nextFloat() * 1.5F;
+            s.rods[i * 8 + 3] = (float) dir.x; s.rods[i * 8 + 4] = (float) dir.y; s.rods[i * 8 + 5] = (float) dir.z;
+            s.rods[i * 8 + 6] = (float) out.x * wide * 0.4F; s.rods[i * 8 + 7] = (float) out.z * wide * 0.4F;
+        }
+        add(s, at, Math.max(life, CRUMBLE + 4), delay);
+    }
+
     /** 今ある数(確認用)。 */
     public static int count() {
         return ITEMS.size();

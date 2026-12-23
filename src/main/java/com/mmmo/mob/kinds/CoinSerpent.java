@@ -178,7 +178,7 @@ public class CoinSerpent extends AltarBoss {
         Moves.dash(this, moveVec(), RUSH_SPEED);
         setYRot(Area.yawOf(moveVec()));
         if (k % 3 == 0) Moves.fx(this, MobFx.Kind.DUST, position(), 1.4, 0x6A6050);
-        for (LivingEntity e : Moves.foes(this, position().add(moveVec().scale(1.3 * BOSS_GROW)), RUSH_HALF + 0.3 * BOSS_GROW))
+        for (LivingEntity e : Moves.lane(this, areas, position().add(moveVec().scale(1.3 * BOSS_GROW)), RUSH_HALF + 0.3 * BOSS_GROW))
             if (markOnce("r" + e.getId())) Moves.hit(this, move, e, Moves.atk(this, 1.5F), moveVec().scale(1.0), 0.4);
         if (horizontalCollision && k > 2) {
             setMoveVec(Vec3.ZERO);
@@ -222,8 +222,8 @@ public class CoinSerpent extends AltarBoss {
                     Moves.fx(m, MobFx.Kind.SWEEP, m.position(), TAIL_R, COLOR);
                     Moves.sound(m, SoundEvents.PLAYER_ATTACK_SWEEP, 1.2F, 0.5F);
                 });
-        Move rush = Move.of("rush").range(5 * BOSS_GROW, RUSH_LEN).cooldown(150).weight(2).timing(18, 22, 28).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
-        rush.onStart((m, t) -> self(m).show(Area.line(self(m).feet(), m.getYRot(), RUSH_LEN, RUSH_HALF), self(m).windup(rush)))
+        Move rush = Move.of("rush").range(5 * BOSS_GROW, RUSH_LEN).run(RUSH_SPEED, 0, 1.3 * BOSS_GROW, RUSH_HALF + 0.3 * BOSS_GROW).cooldown(150).weight(2).timing(18, 22, 28).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
+        rush.onStart((m, t) -> self(m).show(Area.line(self(m).feet(), m.getYRot(), rush.runLen(m), RUSH_HALF), self(m).windup(rush)))
                 .onFire((m, t) -> m.setMoveVec(Moves.facing(m)))
                 .active((m, t, k) -> self(m).runStep(rush, k));
         Move coil = Move.of("coil").range(0, 10 * BOSS_GROW).cooldown(240).weight(2).timing(14, 40, 20).grade(HitGrade.ULTIMATE).unparryable().stance(Stance.CHARGE).sign(COLOR).noAim();

@@ -61,6 +61,12 @@
       "node": "queen_again_brief"
     },
     {
+      "when": [
+        "quest_done:root_source"
+      ],
+      "node": "idle_after"
+    },
+    {
       "when": [],
       "node": "idle"
     }
@@ -178,6 +184,9 @@
     },
     "idle": {
       "text": "dialogue.mmmo.alden.idle"
+    },
+    "idle_after": {
+      "text": "dialogue.mmmo.alden.idle_after"
     }
   }
 }

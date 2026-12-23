@@ -63,11 +63,12 @@ public class MossWolf extends MmmoMob {
             Moves.cone(m, Moves.facing(m), 2.6, 50, e -> Moves.hit(m, bite, e, Moves.atk(m, 1.0F), Moves.facing(m).scale(0.3), 0.1));
             Moves.sound(m, SoundEvents.WOLF_GROWL, 0.8F, 1.1F);
         });
-        Move lunge = Move.of("lunge").range(3, 8).cooldown(90).weight(3).timing(16, 6, 14).grade(HitGrade.HEAVY)
+        Move lunge = Move.of("lunge").range(2.6, 5.5).cooldown(90).weight(3).timing(16, 6, 14).grade(HitGrade.HEAVY)
                 .unparryable().marker(1.4, true).sign(0x9BC46A);
         lunge.onStart((m, t) -> Moves.sound(m, SoundEvents.WOLF_GROWL, 1F, 0.7F))
-                .onFire((m, t) -> Moves.leapAt(m, t.position(), Math.min(1.1, m.distanceTo(t) / 5.0), 0.35))
+                .onFire((m, t) -> Moves.aimPounce(m, t, 0))
                 .active((m, t, k) -> {
+                    Moves.pounce(m, k);
                     if (Moves.touch(m, t, 0.4) && m.markOnce("hit")) Moves.hit(m, lunge, t, Moves.atk(m, 1.5F), Moves.facing(m).scale(0.6), 0.2);
                 });
         return List.of(bite, lunge);

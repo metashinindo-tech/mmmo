@@ -12,6 +12,9 @@ public final class UiDraw {
     /** ゲージの枠の太さ(素材 gauge_frame の縁の内側まで)。 */
     public static final int GAUGE_BORDER = 2;
 
+    /** 大きな枠の木と金の太さ。 */
+    private static final int READ_BORDER = 7;
+
     private UiDraw() {}
 
     /** 大きな枠。 */
@@ -22,6 +25,17 @@ public final class UiDraw {
     /** 内側の沈んだ枠(項目の背景)。 */
     public static void inset(GuiGraphics g, Rect r) {
         g.blitSprite(UiSprites.INSET, r.x(), r.y(), r.w(), r.h());
+    }
+
+    /** 読み物の画面の暗い地(枠の木と金の内側だけを塗る。枠の太さは tools/gen_ui.py の wood_frame の 7 画素)。 */
+    public static void readGround(GuiGraphics g, Rect r) {
+        g.fill(r.x() + READ_BORDER, r.y() + READ_BORDER, r.right() - READ_BORDER, r.bottom() - READ_BORDER, UiTheme.READ_GROUND);
+    }
+
+    /** 読み物の画面の内側の枠(項目の背景)。 */
+    public static void readInset(GuiGraphics g, Rect r) {
+        g.fill(r.x(), r.y(), r.right(), r.bottom(), UiTheme.READ_EDGE);
+        g.fill(r.x() + 1, r.y() + 1, r.right() - 1, r.bottom() - 1, UiTheme.READ_INSET);
     }
 
     /** ゲージ。ratio は 0〜1、rgb は中身の色(0xRRGGBB)。 */

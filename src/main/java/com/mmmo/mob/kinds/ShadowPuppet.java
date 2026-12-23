@@ -443,9 +443,9 @@ public class ShadowPuppet extends AltarBoss {
                 Moves.sound(m, SoundEvents.BREEZE_IDLE_GROUND, 1.2F, 0.6F);
             }
         });
-        Move beast = Move.of("beast").range(3, BEAST_LEN).cooldown(110).weight(3).timing(16, 10, 14).grade(HitGrade.HEAVY).sign(COLOR)
+        Move beast = Move.of("beast").range(3, BEAST_LEN).run(1.2, 8, 0, 2.6).cooldown(110).weight(3).timing(16, 10, 14).grade(HitGrade.HEAVY).sign(COLOR)
                 .when((m, t) -> dark(m) && !self(m).onWall());
-        beast.onStart((m, t) -> self(m).show(Area.line(self(m).feet(), Area.yawOf(Moves.flat(m.position(), t.position())), BEAST_LEN, BEAST_HALF), self(m).windup(beast)))
+        beast.onStart((m, t) -> self(m).show(Area.line(self(m).feet(), Area.yawOf(Moves.flat(m.position(), t.position())), beast.runLen(m), BEAST_HALF), self(m).windup(beast)))
                 .active((m, t, k) -> {
                     Area a = self(m).areas.get(0);
                     m.setYRot(a.yaw());

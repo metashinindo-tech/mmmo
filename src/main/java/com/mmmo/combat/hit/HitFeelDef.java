@@ -33,6 +33,11 @@ public record HitFeelDef(int stopTicks, float shake, int shakeTicks, float flash
             Codec.floatRange(0.5F, 2F).fieldOf("pitch").forGetter(HitFeelDef::pitch)
     ).apply(i, HitFeelDef::new));
 
+    /** ヒットストップだけを抜いた定義(プレイヤーの通常攻撃。依頼者の指示 2026-12-23)。 */
+    public HitFeelDef withoutStop() {
+        return new HitFeelDef(0, shake, shakeTicks, flash, ring, sparks, volume, pitch);
+    }
+
     /** 段階の既定値。 */
     public static HitFeelDef defaultOf(HitGrade grade) {
         return switch (grade) {

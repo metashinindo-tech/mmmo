@@ -70,7 +70,7 @@ public class LeafeMobGameTests {
             var a = w.areas().get(0);
             T.check(a.shape() == com.mmmo.mob.fx.Area.Shape.FAN && Math.abs(a.a() - GoblinWarlord.SLASH_R) < 1e-3, "戦頭の扇: " + a);
             var l = b.areas().get(0);
-            T.check(l.shape() == com.mmmo.mob.fx.Area.Shape.LINE && Math.abs(l.a() - com.mmmo.mob.kinds.CrystalBison.CHARGE_LEN) < 1e-3, "野牛の直線: " + l);
+            T.check(l.shape() == com.mmmo.mob.fx.Area.Shape.LINE && l.a() > 8 && l.a() < com.mmmo.mob.kinds.CrystalBison.CHARGE_LEN, "野牛の直線: " + l);
             T.check(l.contains(far.position(), 0), "野牛の直線が相手へ向いていない");
             w.discard();
             b.discard();

@@ -426,5 +426,6 @@ public final class SkillShows {
 
     static {
         SkillShowRecipes.register(SkillShows::put);
+        BookShowRecipes.register(SkillShows::put);   // 見本帳の案を使うスキルを置き換える(2026-12-23)
     }
 }

@@ -155,8 +155,8 @@ public class PlainsWolfLord extends AltarBoss {
                     for (LivingEntity e : Moves.foesIn(m, a)) Moves.hit(m, lunge, e, Moves.atk(m, 1.5F), Moves.flat(a.origin(), e.position()).scale(0.6), 0.3);
                     Moves.fx(m, MobFx.Kind.DUST, a.origin(), POUNCE_R, 0x8A7A58);
                 });
-        Move rush = Move.of("rush").range(5 * BOSS_GROW, RUSH_LEN).cooldown(150).weight(2).timing(18, 22, 26).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
-        rush.onStart((m, t) -> self(m).show(Area.line(self(m).feet(), m.getYRot(), RUSH_LEN, RUSH_HALF), self(m).windup(rush)))
+        Move rush = Move.of("rush").range(5 * BOSS_GROW, RUSH_LEN).run(RUSH_SPEED, 0, 1.2 * BOSS_GROW, RUSH_HALF + 0.4 * BOSS_GROW).cooldown(150).weight(2).timing(18, 22, 26).grade(HitGrade.HEAVY).unparryable().sign(COLOR).noAim();
+        rush.onStart((m, t) -> self(m).show(Area.line(self(m).feet(), m.getYRot(), rush.runLen(m), RUSH_HALF), self(m).windup(rush)))
                 .onFire((m, t) -> m.setMoveVec(Moves.facing(m)))
                 .active((m, t, k) -> self(m).dashStep(rush, k, 1.5F, "r"));
         Move howl = Move.of("howl").range(0, 16 * BOSS_GROW).cooldown(400).weight(2).timing(16, 24, 8).stance(Stance.CHARGE).sign(COLOR)
@@ -204,7 +204,7 @@ public class PlainsWolfLord extends AltarBoss {
         Moves.dash(this, moveVec(), RUSH_SPEED);
         setYRot(Area.yawOf(moveVec()));
         if (k % 3 == 0) Moves.fx(this, MobFx.Kind.DUST, position(), 1.2, 0x8A7A58);
-        for (LivingEntity e : Moves.foes(this, position().add(moveVec().scale(1.2 * BOSS_GROW)), RUSH_HALF + 0.4 * BOSS_GROW))
+        for (LivingEntity e : Moves.lane(this, areas, position().add(moveVec().scale(1.2 * BOSS_GROW)), RUSH_HALF + 0.4 * BOSS_GROW))
             if (markOnce(key + e.getId())) Moves.hit(this, move, e, Moves.atk(this, mult), moveVec().scale(1.0), 0.4);
         if (horizontalCollision && k > 2) {
             Moves.fx(this, MobFx.Kind.STARS, position().add(0, 2.0 * BOSS_GROW, 0), 1.2);
