@@ -1,0 +1,11 @@
+{
+  "role": "minion",
+  "level": 31,
+  "tier": "soldier",
+  "hp_scale": 1.1,
+  "atk_scale": 1.0,
+  "speed": 0.31,
+  "resist": {
+    "burn": 1.0
+  }
+}

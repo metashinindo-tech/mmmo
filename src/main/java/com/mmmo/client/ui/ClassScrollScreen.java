@@ -65,11 +65,11 @@ public class ClassScrollScreen extends MmmoScreen {
             UiDraw.text(g, font, Component.translatable("class.mmmo." + chosen + ".trait"), x, ty, UiTheme.TITLE);
             int ly = ty + 11;
             for (FormattedCharSequence line : UiText.clamp(font, Component.translatable("class.mmmo." + chosen + ".trait.desc"), w, 3)) {
-                g.drawString(font, line, x, ly, UiTheme.MENU_DIM, false);
+                g.drawString(font, line, x, ly, UiTheme.TEXT_DIM, false);
                 ly += 10;
             }
         } else {
-            UiDraw.text(g, font, Component.translatable("mmmo.class_scroll.pick"), x, ty, UiTheme.MENU_DIM);
+            UiDraw.text(g, font, Component.translatable("mmmo.class_scroll.pick"), x, ty, UiTheme.TEXT_DIM);
         }
     }
 }

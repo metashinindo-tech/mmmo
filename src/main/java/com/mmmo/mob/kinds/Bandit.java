@@ -15,6 +15,7 @@ import net.minecraft.world.level.Level;
 /**
  * 盗賊(カルム荒野 Lv22〜28)。遺跡の鋳型と古い硬貨を掘り出して売る一団。胸に遺跡の器の欠片を埋め込み、欠片が金に光る。
  * 技: 切り付け(パリィ可)/ 目潰しの砂(パリィ不可。近い前に砂を投げる。当たると少しの間よく見えない)。
+ * 3 つ目の技(2026-12-24): feint = 引いて誘う斬り込み(追わない)。型は ai/ThirdMoves、動きは tools/gen_third_moves.py。
  * 攻略の答え: 左手が下がったら下がる。切り付けはパリィで返す。
  */
 public class Bandit extends MmmoMob {
@@ -60,6 +61,7 @@ public class Bandit extends MmmoMob {
             Moves.fx(m, MobFx.Kind.DUST, m.position().add(Moves.facing(m).scale(2.0)).add(0, 1.0, 0), 1.6, SAND_COLOR);
             Moves.sound(m, SoundEvents.SAND_BREAK, 1.2F, 1.2F);
         });
-        return List.of(slash, sand);
+        return List.of(slash, sand,
+                com.mmmo.mob.ai.ThirdMoves.lure("feint", 4.0, 6.5, 0.9, 1.3F, 8, 18, 140, net.minecraft.sounds.SoundEvents.PLAYER_ATTACK_SWEEP, com.mmmo.core.registry.ModEffects.BLEED, 60));
     }
 }

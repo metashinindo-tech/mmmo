@@ -49,6 +49,16 @@ public class Goblin extends MmmoMob {
         return 3.5;
     }
 
+    /** 鉄くず猪に守られている間は、受ける傷が下がる(ScrapBoar。2026-12-24)。 */
+    @Override
+    public boolean hurt(net.minecraft.world.damagesource.DamageSource source, float amount) {
+        if (!level().isClientSide && source.getEntity() instanceof net.minecraft.world.entity.LivingEntity && ScrapBoar.guards(this)) {
+            amount *= 1 - ScrapBoar.GUARD_CUT;
+            Moves.sound(this, SoundEvents.SHIELD_BLOCK, 0.5F, 1.4F);
+        }
+        return super.hurt(source, amount);
+    }
+
     @Override
     protected List<Move> buildMoves() {
         Move slash = Move.of("slash").range(0, 2.8).cooldown(40).weight(4).timing(10, 12, 8).grade(HitGrade.LIGHT);

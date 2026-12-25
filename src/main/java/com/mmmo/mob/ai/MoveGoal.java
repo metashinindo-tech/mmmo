@@ -73,6 +73,12 @@ public class MoveGoal extends Goal {
         ready.put(m.id, now() + m.cooldown / 2);
     }
 
+    /** 待ちを無くす(仲間の呼び声: ai/ThirdMoves.cry)。呼び声そのものの待ちは残す。 */
+    public void hasten() {
+        for (Move m : moves) if (!m.id.equals("cry")) ready.put(m.id, now());
+        check = 0;
+    }
+
     public Move current() {
         return cur;
     }

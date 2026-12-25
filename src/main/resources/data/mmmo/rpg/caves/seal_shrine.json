@@ -19,5 +19,11 @@
     }
   ],
   "elite": "mmmo:frozen_keeper",
-  "elite_level": 40
+  "elite_level": 40,
+  "trick": {
+    "kind": "flame",
+    "color": 7332072,
+    "fx": "soul",
+    "block": "minecraft:chiseled_quartz_block"
+  }
 }

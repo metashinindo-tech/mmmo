@@ -49,7 +49,36 @@
       "text": "dialogue.mmmo.yusuf.calm_grain_scarabs_wait"
     },
     "calm_old_coins_wait": {
-      "text": "dialogue.mmmo.yusuf.calm_old_coins_wait"
+      "text": "dialogue.mmmo.yusuf.calm_old_coins_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.yusuf.calm_old_coins_wait.c0",
+          "when": [
+            "can_give:calm_old_coins:0"
+          ],
+          "do": [
+            "give:calm_old_coins:0"
+          ],
+          "next": "calm_old_coins_given0"
+        },
+        {
+          "text": "dialogue.mmmo.yusuf.calm_old_coins_wait.c1",
+          "when": [
+            "can_give:calm_old_coins:1"
+          ],
+          "do": [
+            "give:calm_old_coins:1"
+          ],
+          "next": "calm_old_coins_given1"
+        },
+        {
+          "text": "dialogue.mmmo.yusuf.calm_old_coins_wait.c2"
+        },
+        {
+          "text": "dialogue.mmmo.yusuf.calm_old_coins_wait.c3",
+          "next": "idle"
+        }
+      ]
     },
     "recipe_garfa_brief": {
       "text": "dialogue.mmmo.yusuf.recipe_garfa_brief",
@@ -95,6 +124,12 @@
     },
     "idle": {
       "text": "dialogue.mmmo.yusuf.idle"
+    },
+    "calm_old_coins_given0": {
+      "text": "dialogue.mmmo.yusuf.calm_old_coins_given0"
+    },
+    "calm_old_coins_given1": {
+      "text": "dialogue.mmmo.yusuf.calm_old_coins_given1"
     }
   }
 }

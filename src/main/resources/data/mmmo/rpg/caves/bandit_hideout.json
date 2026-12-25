@@ -19,5 +19,10 @@
     }
   ],
   "elite": "mmmo:bandit_chief",
-  "elite_level": 26
+  "elite_level": 26,
+  "trick": {
+    "kind": "plunder",
+    "block": "minecraft:barrel",
+    "prize": "minecraft:barrel"
+  }
 }

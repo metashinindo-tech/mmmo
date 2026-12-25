@@ -26,7 +26,7 @@ public class LeafeMobGameTests {
                 helper.spawnWithNoFreeWill(ModEntityTypes.FLOWER_BEE.get(), 4.5F, 2F, 2.5F),
                 helper.spawnWithNoFreeWill(ModEntityTypes.GOBLIN_WARLORD.get(), 2.5F, 2F, 5.5F),
                 helper.spawnWithNoFreeWill(ModEntityTypes.CRYSTAL_BISON.get(), 5.5F, 2F, 5.5F));
-        int[] counts = {3, 2, 4, 3};
+        int[] counts = {3, 3, 4, 3};   // 花蜂の 3 つ目は呼び声(2026-12-24)
         for (int i = 0; i < mobs.size(); i++) {
             MmmoMob m = mobs.get(i);
             T.check(m.moveGoal().moves().size() == counts[i], m.kindId() + " の技の数: " + m.moveGoal().moves().size());

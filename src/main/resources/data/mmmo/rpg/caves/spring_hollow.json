@@ -27,5 +27,10 @@
     }
   ],
   "elite": "mmmo:crystal_bison",
-  "elite_level": 10
+  "elite_level": 10,
+  "trick": {
+    "kind": "flood",
+    "block": "minecraft:cut_copper",
+    "color": 4159204
+  }
 }

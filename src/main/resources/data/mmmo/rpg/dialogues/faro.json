@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "when": [
+        "quest_active:deer_antlers"
+      ],
+      "node": "deer_antlers_say"
+    },
+    {
       "when": [],
       "node": "idle"
     }
@@ -17,6 +23,18 @@
         },
         {
           "text": "dialogue.mmmo.faro.idle.c1"
+        }
+      ]
+    },
+    "deer_antlers_say": {
+      "text": "dialogue.mmmo.faro.deer_antlers_say",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.faro.deer_antlers_say.c0"
+        },
+        {
+          "text": "dialogue.mmmo.faro.deer_antlers_say.c1",
+          "next": "idle"
         }
       ]
     }

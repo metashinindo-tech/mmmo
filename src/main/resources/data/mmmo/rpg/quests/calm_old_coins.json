@@ -5,9 +5,9 @@
   ],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:old_coin",
-      "count": 6,
+      "type": "choose",
+      "target": "calm_old_coins",
+      "count": 1,
       "x": -1525,
       "z": -3325,
       "radius": 55
@@ -15,5 +15,27 @@
   ],
   "exp_ratio": 0.04,
   "turn_in": "yusuf",
-  "chapter": -1
+  "chapter": -1,
+  "options": [
+    {
+      "give": {
+        "mmmo:old_coin": 6
+      },
+      "gift": [
+        "mmmo:calm_elixir",
+        "mmmo:calm_elixir"
+      ]
+    },
+    {
+      "give": {
+        "mmmo:salt_crystal": 4
+      },
+      "gift": [
+        "mmmo:calm_heal",
+        "mmmo:calm_heal",
+        "mmmo:calm_heal",
+        "mmmo:calm_heal"
+      ]
+    }
+  ]
 }

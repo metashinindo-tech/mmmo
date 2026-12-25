@@ -1,0 +1,27 @@
+{
+  "bite": {
+    "windup": 8,
+    "active": 3,
+    "recover": 6
+  },
+  "lunge": {
+    "windup": 14,
+    "active": 6,
+    "recover": 14
+  },
+  "discharge": {
+    "windup": 18,
+    "active": 4,
+    "recover": 16
+  },
+  "link": {
+    "windup": 14,
+    "active": 4,
+    "recover": 8
+  },
+  "cry": {
+    "windup": 14,
+    "active": 10,
+    "recover": 12
+  }
+}

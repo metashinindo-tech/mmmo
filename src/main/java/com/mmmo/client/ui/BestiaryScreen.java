@@ -55,8 +55,8 @@ public class BestiaryScreen extends MmmoScreen {
         int y = panel.y() + PAD + 14;
         MmmoButton mobs = addRenderableWidget(new MmmoButton(panel.x() + PAD, y, TAB_W, TAB_H, Component.translatable("bestiary.mmmo.tab.mobs"), () -> turn(com.mmmo.world.Bestiary.MOBS)));
         MmmoButton places = addRenderableWidget(new MmmoButton(panel.x() + PAD + TAB_W + 4, y, TAB_W, TAB_H, Component.translatable("bestiary.mmmo.tab.places"), () -> turn(com.mmmo.world.Bestiary.PLACES)));
-        mobs.active = tab != com.mmmo.world.Bestiary.MOBS;
-        places.active = tab != com.mmmo.world.Bestiary.PLACES;
+        mobs.style(MmmoButton.Style.TAB).active = tab != com.mmmo.world.Bestiary.MOBS;
+        places.style(MmmoButton.Style.TAB).active = tab != com.mmmo.world.Bestiary.PLACES;
     }
 
     private void turn(int t) {
@@ -89,8 +89,8 @@ public class BestiaryScreen extends MmmoScreen {
         for (int i = 0; i < rows && listScroll + i < list.size(); i++) {
             int idx = listScroll + i, y = top + i * ROW_H;
             boolean hover = mouseX >= panel.x() + PAD && mouseX < panel.x() + PAD + LIST_W && mouseY >= y && mouseY < y + ROW_H;
-            if (idx == selected) g.fill(panel.x() + PAD + 1, y, panel.x() + PAD + LIST_W - 1, y + ROW_H, UiTheme.SHADE);
-            else if (hover) g.fill(panel.x() + PAD + 1, y, panel.x() + PAD + LIST_W - 1, y + ROW_H, UiTheme.SHADE_LIGHT);
+            if (idx == selected) g.fill(panel.x() + PAD + 1, y, panel.x() + PAD + LIST_W - 1, y + ROW_H, UiTheme.PICK);
+            else if (hover) g.fill(panel.x() + PAD + 1, y, panel.x() + PAD + LIST_W - 1, y + ROW_H, UiTheme.HOVER);
             String name = UiText.fit(font, list.get(idx).name().getString(), LIST_W - 8);
             g.drawString(font, name, panel.x() + PAD + 4, y + 3, idx == selected ? UiTheme.TITLE : UiTheme.TEXT, false);
         }

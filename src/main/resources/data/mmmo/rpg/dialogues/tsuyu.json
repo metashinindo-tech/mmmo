@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "when": [
+        "quest_active:ferry_splinters"
+      ],
+      "node": "ferry_splinters_say"
+    },
+    {
       "when": [],
       "node": "idle"
     }
@@ -26,6 +32,18 @@
         },
         {
           "text": "dialogue.mmmo.tsuyu.idle.c1"
+        }
+      ]
+    },
+    "ferry_splinters_say": {
+      "text": "dialogue.mmmo.tsuyu.ferry_splinters_say",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tsuyu.ferry_splinters_say.c0"
+        },
+        {
+          "text": "dialogue.mmmo.tsuyu.ferry_splinters_say.c1",
+          "next": "idle"
         }
       ]
     }

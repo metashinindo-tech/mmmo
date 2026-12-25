@@ -10,7 +10,7 @@
       "group_max": 3
     },
     {
-      "mob": "mmmo:plains_wolf",
+      "mob": "mmmo:wheat_wolf",
       "weight": 1,
       "level_min": 2,
       "level_max": 3,

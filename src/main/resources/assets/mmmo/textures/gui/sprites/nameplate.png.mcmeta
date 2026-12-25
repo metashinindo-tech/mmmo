@@ -2,8 +2,8 @@
   "gui": {
     "scaling": {
       "type": "nine_slice",
-      "width": 32,
-      "height": 14,
+      "width": 216,
+      "height": 72,
       "border": 6
     }
   }

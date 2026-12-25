@@ -5,9 +5,9 @@
   ],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:toad_eye",
-      "count": 4,
+      "type": "choose",
+      "target": "eyes_in_water",
+      "count": 1,
       "x": 1150,
       "z": -1250,
       "radius": 60
@@ -15,5 +15,27 @@
   ],
   "exp_ratio": 0.024,
   "turn_in": "mio",
-  "chapter": -1
+  "chapter": -1,
+  "options": [
+    {
+      "give": {
+        "mmmo:toad_eye": 4
+      },
+      "gift": [
+        "mmmo:nocte_mana",
+        "mmmo:nocte_mana",
+        "mmmo:nocte_mana",
+        "mmmo:nocte_mana"
+      ]
+    },
+    {
+      "give": {
+        "mmmo:lantern_glass": 3
+      },
+      "gift": [
+        "mmmo:nocte_elixir",
+        "mmmo:nocte_elixir"
+      ]
+    }
+  ]
 }

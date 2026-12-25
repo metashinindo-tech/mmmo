@@ -5,15 +5,40 @@
   ],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:deer_antler",
-      "count": 3,
-      "x": -870,
-      "z": -1300,
-      "radius": 60
+      "type": "talk",
+      "target": "elsa",
+      "count": 1,
+      "x": -1461,
+      "z": -1013,
+      "radius": 3
+    },
+    {
+      "type": "talk",
+      "target": "faro",
+      "count": 1,
+      "x": -1436,
+      "z": -987,
+      "radius": 3
+    },
+    {
+      "type": "talk",
+      "target": "neri",
+      "count": 1,
+      "x": -1443,
+      "z": -975,
+      "radius": 3
+    },
+    {
+      "type": "answer",
+      "target": "deer_antlers",
+      "count": 1,
+      "x": -1433,
+      "z": -1015,
+      "radius": 3
     }
   ],
   "exp_ratio": 0.035,
   "turn_in": "yunis",
-  "chapter": -1
+  "chapter": -1,
+  "answer": 1
 }

@@ -235,6 +235,23 @@ public final class ModCommands {
                             com.mmmo.world.event.WorldEvents.reset(ctx.getSource().getLevel());
                             return 1;
                         })))
+                .then(Commands.literal("ruins").then(Commands.literal("give").then(Commands.argument("name", StringArgumentType.word())   // 遺跡の加護・呪いの試し
+                        .executes(ctx -> com.mmmo.world.ruins.Ruins.hand(ctx.getSource().getPlayerOrException(), StringArgumentType.getString(ctx, "name")) ? 1 : 0)))
+                        .then(Commands.argument("depth", IntegerArgumentType.integer(1, 200))   // 変遷する遺跡の試し: 深さ・部屋の種類・主題
+                        .then(Commands.argument("kind", StringArgumentType.word()).then(Commands.argument("theme", StringArgumentType.word())
+                                .executes(ctx -> com.mmmo.world.ruins.Ruins.go(ctx.getSource().getPlayerOrException(), IntegerArgumentType.getInteger(ctx, "depth"), StringArgumentType.getString(ctx, "kind"), StringArgumentType.getString(ctx, "theme")) ? 1 : 0)))))
+                .then(Commands.literal("trick")   // 洞窟の仕掛けの試し: 始まりの所へ行く・休みを無くす
+                        .then(Commands.literal("go").then(Commands.argument("cave", StringArgumentType.word())
+                                .suggests((ctx, b) -> SharedSuggestionProvider.suggest(com.mmmo.world.EldaCaves.EVERY.stream().map(com.mmmo.world.EldaCaves.Cave::id), b))
+                                .executes(ctx -> com.mmmo.world.cave.CaveTricks.go(ctx.getSource().getPlayerOrException(), StringArgumentType.getString(ctx, "cave")) ? 1 : 0)))
+                        .then(Commands.literal("room").then(Commands.argument("dungeon", StringArgumentType.word())   // ダンジョンの部屋の仕掛けの試し(波と扉は本物)
+                                .then(Commands.argument("room", StringArgumentType.word())
+                                        .executes(ctx -> com.mmmo.world.cave.DungeonTricks.go(ctx.getSource().getPlayerOrException(), StringArgumentType.getString(ctx, "dungeon"), StringArgumentType.getString(ctx, "room")) ? 1 : 0))))
+                        .then(Commands.literal("win").executes(ctx -> com.mmmo.world.cave.CaveTricks.win(ctx.getSource().getPlayerOrException()) ? 1 : 0))
+                        .then(Commands.literal("reset").executes(ctx -> {
+                            com.mmmo.world.cave.CaveTricks.reset();
+                            return 1;
+                        })))
                 .then(Commands.literal("desaria")
                         .then(Commands.literal("wish").then(Commands.argument("wish", StringArgumentType.word())
                                 .suggests((ctx, b) -> SharedSuggestionProvider.suggest(java.util.Arrays.stream(com.mmmo.desaria.Wish.values()).map(com.mmmo.desaria.Wish::id), b))
@@ -342,6 +359,16 @@ public final class ModCommands {
                             var at = s.waitSpot();
                             p.teleportTo(w, at.x, at.y, at.z, p.getYRot(), 0F);
                             return com.mmmo.world.Raids.tryStart(w, s, p) ? 1 : 0;
+                        })))
+                // 確認用: 燃える前の都へ、出来事を選んで入る(all = くじの代わりに頭から 3 つ、boss = 主から。2026-12-24)
+                .then(Commands.literal("memory").then(Commands.argument("scene", StringArgumentType.word())
+                        .suggests((ctx, b) -> SharedSuggestionProvider.suggest(java.util.stream.Stream.concat(java.util.stream.Stream.of("all", "boss"), java.util.Arrays.stream(com.mmmo.world.Memory.Scene.values()).map(x -> x.name().toLowerCase(java.util.Locale.ROOT))), b))
+                        .executes(ctx -> {
+                            String s = StringArgumentType.getString(ctx, "scene");
+                            java.util.List<com.mmmo.world.Memory.Scene> all = new java.util.ArrayList<>(java.util.List.of(com.mmmo.world.Memory.Scene.values()));
+                            all.sort(java.util.Comparator.comparingInt(x -> x.name().equalsIgnoreCase(s) ? 0 : 1));
+                            com.mmmo.world.Memory.enterForTest(ctx.getSource().getPlayerOrException(), java.util.List.copyOf(all.subList(0, com.mmmo.world.Memory.STEPS)), s.equals("boss"));
+                            return 1;
                         })))
                 // 確認用: その場所のレイドの場を建てて、南の上から見下ろす所へ行く(2026-11-25)
                 .then(Commands.literal("raidarena").then(Commands.argument("site", StringArgumentType.word())

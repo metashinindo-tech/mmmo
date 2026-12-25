@@ -340,6 +340,8 @@ def main(names):
     print('painted', len(done))
     if not names:
         item_art.main([])   # 最後に、形から描き直した絵を書く(依頼者の指示 2026-11-17)
+        import gen_human_items
+        gen_human_items.main()   # 人が描いた素材を元にした 170 個で上書きする(依頼者の決定 2026-12-24)
 
 
 if __name__ == '__main__':

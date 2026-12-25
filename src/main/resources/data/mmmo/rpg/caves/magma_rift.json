@@ -19,5 +19,11 @@
     }
   ],
   "elite": "mmmo:great_salt_scorpion",
-  "elite_level": 28
+  "elite_level": 28,
+  "trick": {
+    "kind": "vent",
+    "block": "minecraft:blackstone",
+    "color": 16742954,
+    "fx": "flame"
+  }
 }

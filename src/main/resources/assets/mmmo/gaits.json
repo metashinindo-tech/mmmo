@@ -102,6 +102,32 @@
       "min_speed": 12.75
     }
   ],
+  "bolt_jackal": [
+    {
+      "anim": "walk",
+      "length": 0.8,
+      "stride": 2.225,
+      "min_speed": 0.0
+    },
+    {
+      "anim": "trot",
+      "length": 0.575,
+      "stride": 3.45,
+      "min_speed": 4.4
+    },
+    {
+      "anim": "gallop",
+      "length": 0.487,
+      "stride": 4.575,
+      "min_speed": 7.8
+    },
+    {
+      "anim": "sprint",
+      "length": 0.46,
+      "stride": 8.4626,
+      "min_speed": 14.0
+    }
+  ],
   "bronze_vulture": [
     {
       "anim": "walk",
@@ -532,6 +558,26 @@
       "min_speed": 0.0
     }
   ],
+  "hive_boar": [
+    {
+      "anim": "walk",
+      "length": 0.8,
+      "stride": 0.9625,
+      "min_speed": 0.0
+    },
+    {
+      "anim": "trot",
+      "length": 0.58,
+      "stride": 1.5063,
+      "min_speed": 1.7
+    },
+    {
+      "anim": "gallop",
+      "length": 0.34,
+      "stride": 3.7375,
+      "min_speed": 5.5
+    }
+  ],
   "hollow_knight": [
     {
       "anim": "walk",
@@ -622,6 +668,14 @@
       "min_speed": 6.0
     }
   ],
+  "hourglass_bandit": [
+    {
+      "anim": "walk",
+      "length": 0.92,
+      "stride": 1.1875,
+      "min_speed": 0.0
+    }
+  ],
   "hunter_captain": [
     {
       "anim": "walk",
@@ -684,6 +738,14 @@
       "min_speed": 6.0
     }
   ],
+  "jar_bandit": [
+    {
+      "anim": "walk",
+      "length": 0.92,
+      "stride": 1.1875,
+      "min_speed": 0.0
+    }
+  ],
   "key_hunter": [
     {
       "anim": "walk",
@@ -696,6 +758,32 @@
       "length": 0.62,
       "stride": 1.9812,
       "min_speed": 2.0
+    }
+  ],
+  "lake_wolf": [
+    {
+      "anim": "walk",
+      "length": 0.8,
+      "stride": 1.1125,
+      "min_speed": 0.0
+    },
+    {
+      "anim": "trot",
+      "length": 0.575,
+      "stride": 1.725,
+      "min_speed": 2.2
+    },
+    {
+      "anim": "gallop",
+      "length": 0.487,
+      "stride": 2.2875,
+      "min_speed": 3.9
+    },
+    {
+      "anim": "sprint",
+      "length": 0.46,
+      "stride": 4.2313,
+      "min_speed": 7.0
     }
   ],
   "lantern_heron": [
@@ -733,6 +821,58 @@
       "length": 0.7,
       "stride": 5.46,
       "min_speed": 0.0
+    }
+  ],
+  "mesa_jackal": [
+    {
+      "anim": "walk",
+      "length": 0.8,
+      "stride": 2.225,
+      "min_speed": 0.0
+    },
+    {
+      "anim": "trot",
+      "length": 0.575,
+      "stride": 3.45,
+      "min_speed": 4.4
+    },
+    {
+      "anim": "gallop",
+      "length": 0.487,
+      "stride": 4.575,
+      "min_speed": 7.8
+    },
+    {
+      "anim": "sprint",
+      "length": 0.46,
+      "stride": 8.4626,
+      "min_speed": 14.0
+    }
+  ],
+  "mine_wolf": [
+    {
+      "anim": "walk",
+      "length": 0.8,
+      "stride": 1.1125,
+      "min_speed": 0.0
+    },
+    {
+      "anim": "trot",
+      "length": 0.575,
+      "stride": 1.725,
+      "min_speed": 2.2
+    },
+    {
+      "anim": "gallop",
+      "length": 0.487,
+      "stride": 2.2875,
+      "min_speed": 3.9
+    },
+    {
+      "anim": "sprint",
+      "length": 0.46,
+      "stride": 4.2313,
+      "min_speed": 7.0
     }
   ],
   "mirage_fox": [
@@ -1209,6 +1349,26 @@
       "min_speed": 1.9
     }
   ],
+  "scrap_boar": [
+    {
+      "anim": "walk",
+      "length": 0.8,
+      "stride": 0.9625,
+      "min_speed": 0.0
+    },
+    {
+      "anim": "trot",
+      "length": 0.58,
+      "stride": 1.5063,
+      "min_speed": 1.7
+    },
+    {
+      "anim": "gallop",
+      "length": 0.34,
+      "stride": 3.7375,
+      "min_speed": 5.5
+    }
+  ],
   "shadow_puppet": [
     {
       "anim": "walk",
@@ -1413,6 +1573,58 @@
       "length": 0.95,
       "stride": 1.25,
       "min_speed": 0.0
+    }
+  ],
+  "wheat_wolf": [
+    {
+      "anim": "walk",
+      "length": 0.8,
+      "stride": 1.1125,
+      "min_speed": 0.0
+    },
+    {
+      "anim": "trot",
+      "length": 0.575,
+      "stride": 1.725,
+      "min_speed": 2.2
+    },
+    {
+      "anim": "gallop",
+      "length": 0.487,
+      "stride": 2.2875,
+      "min_speed": 3.9
+    },
+    {
+      "anim": "sprint",
+      "length": 0.46,
+      "stride": 4.2313,
+      "min_speed": 7.0
+    }
+  ],
+  "wind_wolf": [
+    {
+      "anim": "walk",
+      "length": 0.8,
+      "stride": 1.1125,
+      "min_speed": 0.0
+    },
+    {
+      "anim": "trot",
+      "length": 0.575,
+      "stride": 1.725,
+      "min_speed": 2.2
+    },
+    {
+      "anim": "gallop",
+      "length": 0.487,
+      "stride": 2.2875,
+      "min_speed": 3.9
+    },
+    {
+      "anim": "sprint",
+      "length": 0.46,
+      "stride": 4.2313,
+      "min_speed": 7.0
     }
   ],
   "wisp": [

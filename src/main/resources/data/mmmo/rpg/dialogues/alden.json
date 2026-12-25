@@ -121,7 +121,36 @@
       "text": "dialogue.mmmo.alden.lost_wishes_wait"
     },
     "wish_shards_wait": {
-      "text": "dialogue.mmmo.alden.wish_shards_wait"
+      "text": "dialogue.mmmo.alden.wish_shards_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.alden.wish_shards_wait.c0",
+          "when": [
+            "can_give:wish_shards:0"
+          ],
+          "do": [
+            "give:wish_shards:0"
+          ],
+          "next": "wish_shards_given0"
+        },
+        {
+          "text": "dialogue.mmmo.alden.wish_shards_wait.c1",
+          "when": [
+            "can_give:wish_shards:1"
+          ],
+          "do": [
+            "give:wish_shards:1"
+          ],
+          "next": "wish_shards_given1"
+        },
+        {
+          "text": "dialogue.mmmo.alden.wish_shards_wait.c2"
+        },
+        {
+          "text": "dialogue.mmmo.alden.wish_shards_wait.c3",
+          "next": "idle"
+        }
+      ]
     },
     "queen_again_wait": {
       "text": "dialogue.mmmo.alden.queen_again_wait"
@@ -187,6 +216,12 @@
     },
     "idle_after": {
       "text": "dialogue.mmmo.alden.idle_after"
+    },
+    "wish_shards_given0": {
+      "text": "dialogue.mmmo.alden.wish_shards_given0"
+    },
+    "wish_shards_given1": {
+      "text": "dialogue.mmmo.alden.wish_shards_given1"
     }
   }
 }

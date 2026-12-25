@@ -71,14 +71,14 @@ public final class InventorySort {
         return out;
     }
 
-    /** 本人の持ち物を並べ替える(持ち物の画面を開いている時だけ)。 */
+    /** 本人の持ち物を並べ替える(持ち物の画面か、箱の画面を開いている時だけ)。 */
     public static void sort(ServerPlayer p) {
-        if (p.containerMenu != p.inventoryMenu || !p.isAlive()) return;
+        if (p.containerMenu != p.inventoryMenu && !BoxStack.isBox(p.containerMenu) || !p.isAlive()) return;
         List<ItemStack> now = new ArrayList<>();
         for (int i = FIRST; i < END; i++) now.add(p.getInventory().items.get(i));
         List<ItemStack> out = sorted(now);
         for (int i = FIRST; i < END; i++) p.getInventory().items.set(i, out.get(i - FIRST));
         p.getInventory().setChanged();
-        p.inventoryMenu.broadcastChanges();
+        p.containerMenu.broadcastChanges();
     }
 }

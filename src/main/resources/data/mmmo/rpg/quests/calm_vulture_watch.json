@@ -5,12 +5,12 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:fire_vulture",
-      "count": 3,
-      "x": -775,
-      "z": -3625,
-      "radius": 55
+      "type": "inspect",
+      "target": "calm_vulture_watch",
+      "count": 4,
+      "x": -788,
+      "z": -3614,
+      "radius": 8
     }
   ],
   "exp_ratio": 0.04,

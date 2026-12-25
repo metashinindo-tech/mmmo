@@ -5,12 +5,12 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:frost_wolf",
-      "count": 6,
-      "x": 500,
-      "z": -3350,
-      "radius": 55
+      "type": "escort",
+      "target": "glacion_wolves",
+      "count": 1,
+      "x": 550,
+      "z": -3347,
+      "radius": 8
     }
   ],
   "exp_ratio": 0.035,

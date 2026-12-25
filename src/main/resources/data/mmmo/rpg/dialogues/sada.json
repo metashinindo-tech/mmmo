@@ -14,6 +14,12 @@
     },
     {
       "when": [
+        "heard:ferry_splinters"
+      ],
+      "node": "ferry_splinters_ask"
+    },
+    {
+      "when": [
         "quest_active:black_coins"
       ],
       "node": "clue_black_coins"
@@ -347,6 +353,41 @@
     },
     "idle": {
       "text": "dialogue.mmmo.sada.idle"
+    },
+    "ferry_splinters_ask": {
+      "text": "dialogue.mmmo.sada.ferry_splinters_ask",
+      "choices": [
+        {
+          "text": "npc.mmmo.rokurou",
+          "do": [
+            "answer:ferry_splinters:0"
+          ],
+          "next": "ferry_splinters_wrong"
+        },
+        {
+          "text": "npc.mmmo.gou",
+          "do": [
+            "answer:ferry_splinters:1"
+          ],
+          "next": "ferry_splinters_right"
+        },
+        {
+          "text": "npc.mmmo.tsuyu",
+          "do": [
+            "answer:ferry_splinters:2"
+          ],
+          "next": "ferry_splinters_wrong"
+        },
+        {
+          "text": "dialogue.mmmo.sada.ferry_splinters_ask.c3"
+        }
+      ]
+    },
+    "ferry_splinters_right": {
+      "text": "dialogue.mmmo.sada.ferry_splinters_right"
+    },
+    "ferry_splinters_wrong": {
+      "text": "dialogue.mmmo.sada.ferry_splinters_wrong"
     }
   }
 }

@@ -1074,18 +1074,21 @@ public final class Desarias {
         trigger(p, ultimate ? PartDef.ON_ULTIMATE : PartDef.ON_SKILL);
         if (!ultimate) Breaks.charge(p, "skill");
         if (!ultimate) FormPassives.onSkill(p);
+        com.mmmo.world.ruins.BoonEffects.onSkill(p);   // 遺跡の技の加護
     }
 
     public static void onParry(ServerPlayer p, int count) {
         record(p, "parry", count);
         com.mmmo.passive.Passives.onParry(p, count);
         com.mmmo.playerclass.ClassTraits.onGuard(p, true);   // 騎士: パリィの後の攻撃
+        com.mmmo.world.ruins.BoonEffects.onGuard(p);
         trigger(p, PartDef.ON_PARRY);
         Breaks.charge(p, "parry");
     }
 
     public static void onDodge(ServerPlayer p) {
         com.mmmo.passive.Passives.onDodge(p);
+        com.mmmo.world.ruins.BoonEffects.onDodge(p);
         record(p, "dodge", 1);
         trigger(p, PartDef.ON_DODGE);
         Breaks.charge(p, "dodge");

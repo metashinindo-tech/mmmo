@@ -8,5 +8,10 @@
     "windup": 24,
     "active": 4,
     "recover": 26
+  },
+  "shards": {
+    "windup": 24,
+    "active": 5,
+    "recover": 22
   }
 }

@@ -5,15 +5,15 @@
   ],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:drowned_weed",
-      "count": 3,
-      "x": 1900,
-      "z": -2000,
-      "radius": 60
+      "type": "inspect",
+      "target": "skull_flowers",
+      "count": 4,
+      "x": 1886,
+      "z": -1990,
+      "radius": 8
     }
   ],
-  "exp_ratio": 0.027,
+  "exp_ratio": 0.055,
   "turn_in": "houji",
   "chapter": -1
 }

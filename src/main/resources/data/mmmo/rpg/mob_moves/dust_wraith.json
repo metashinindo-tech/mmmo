@@ -8,5 +8,10 @@
     "windup": 20,
     "active": 4,
     "recover": 24
+  },
+  "sandrun": {
+    "windup": 16,
+    "active": 23,
+    "recover": 20
   }
 }

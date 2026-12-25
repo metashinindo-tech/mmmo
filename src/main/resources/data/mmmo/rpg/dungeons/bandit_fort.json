@@ -81,7 +81,13 @@
             "level": 26
           }
         ]
-      ]
+      ],
+      "trick": {
+        "kind": "vent",
+        "block": "minecraft:smooth_sandstone",
+        "color": 16751162,
+        "fx": "flame"
+      }
     },
     {
       "room": "boss",

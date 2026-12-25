@@ -5,12 +5,9 @@
   ],
   "objectives": [
     {
-      "type": "kill",
+      "type": "riddle",
       "target": "mmmo:lantern_heron",
-      "count": 3,
-      "x": 1300,
-      "z": -1650,
-      "radius": 60
+      "count": 3
     }
   ],
   "exp_ratio": 0.024,

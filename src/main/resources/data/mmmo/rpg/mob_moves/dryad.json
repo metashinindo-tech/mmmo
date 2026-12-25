@@ -8,5 +8,10 @@
     "windup": 24,
     "active": 4,
     "recover": 26
+  },
+  "bramble": {
+    "windup": 18,
+    "active": 4,
+    "recover": 14
   }
 }

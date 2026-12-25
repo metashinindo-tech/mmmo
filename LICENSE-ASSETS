@@ -12,6 +12,18 @@ No part of these assets may be copied, modified, or distributed without
 the prior written permission of the copyright holder(s).
 
 Separately licensed:
+- Skill icons (assets/mmmo/textures/gui/skill, except desaria_* and break_*)
+  based on "RPG Ability Icons Collection" by frosty_rabbid (Wildan R)
+  (https://frosty-rabbid.itch.io/rpg-ability-icons), CC0 1.0. Reframed, some
+  recolored.
+- Item icons based on "Unused Textures" by malcolmriley
+  (https://github.com/malcolmriley/unused-textures), CC BY 4.0. Some were
+  recolored or recomposed. The list of files is in
+  assets/mmmo/licenses/unused_textures.txt.
+- assets/mmmo/font/board_title.ttf: Noto Serif CJK JP Black, SIL Open Font License 1.1
+  (assets/mmmo/font/ofl_noto_serif_cjk.txt).
+- assets/mmmo/font/menu_book.ttf: New Tegomin, SIL Open Font License 1.1
+  (assets/mmmo/font/ofl_new_tegomin.txt).
 - assets/mmmo/font/raid_title.ttf: Yuji Syuku, SIL Open Font License 1.1
   (assets/mmmo/font/ofl_yuji_syuku.txt).
 - Music by こんとどぅふぇ (HiLi, https://conte-de-fees.com/), used under

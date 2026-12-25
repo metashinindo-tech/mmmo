@@ -3,15 +3,15 @@
   "requires": [],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:mirage_fox",
-      "count": 4,
-      "x": -1450,
-      "z": -2875,
-      "radius": 55
+      "type": "track",
+      "target": "calm_mirage_foxes",
+      "count": 5,
+      "x": -1453,
+      "z": -3010,
+      "radius": 8
     }
   ],
-  "exp_ratio": 0.035,
+  "exp_ratio": 0.072,
   "turn_in": "rahim",
   "chapter": -1
 }

@@ -19,5 +19,10 @@
     }
   ],
   "elite": "mmmo:crystal_bison",
-  "elite_level": 4
+  "elite_level": 4,
+  "trick": {
+    "kind": "echo",
+    "block": "minecraft:ochre_froglight",
+    "color": 16765562
+  }
 }

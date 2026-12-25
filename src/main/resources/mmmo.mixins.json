@@ -12,7 +12,11 @@
     "WearableItemLayerMixin",
     "OwnDropGlowMixin",
     "RenderItemBaseMixin",
-    "HumanoidArmorLayerAccessor"
+    "HumanoidArmorLayerAccessor",
+    "SlotPlaceAccessor",
+    "ChatComponentMixin",
+    "ChatScreenMixin",
+    "GuiMessageAccessor"
   ],
   "injectors": {
     "defaultRequire": 1

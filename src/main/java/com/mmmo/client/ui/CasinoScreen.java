@@ -60,7 +60,7 @@ public class CasinoScreen extends MmmoScreen {
                 scroll = 0;
                 rebuildWidgets();
             }));
-            b.active = t != tab;
+            b.style(MmmoButton.Style.TAB).selected(t == tab).active = t != tab;
             x += TAB_W + 4;
         }
         if (tab == Tab.EXCHANGE) {
@@ -167,7 +167,7 @@ public class CasinoScreen extends MmmoScreen {
                 Rect r = new Rect(b.x(), b.y() + k * ROW_H, listW, ROW_H - 2);
                 boolean over = mouseX >= r.x() && mouseX < r.right() && mouseY >= r.y() && mouseY < r.bottom();
                 UiDraw.inset(g, r);
-                if (over) g.fill(r.x() + 1, r.y() + 1, r.right() - 1, r.bottom() - 1, UiTheme.SHADE_LIGHT);
+                if (over) g.fill(r.x() + 1, r.y() + 1, r.right() - 1, r.bottom() - 1, UiTheme.HOVER);
                 ResourceLocation id = ResourceLocation.tryParse(z.item());
                 ItemStack stack = id == null ? ItemStack.EMPTY : Casino.goods(id, z.level(), z.skill(), z.target());
                 g.renderItem(stack, r.x() + 3, r.y() + 4);

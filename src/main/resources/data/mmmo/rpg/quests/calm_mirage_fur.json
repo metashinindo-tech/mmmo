@@ -5,9 +5,9 @@
   ],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:mirage_fur",
-      "count": 3,
+      "type": "choose",
+      "target": "calm_mirage_fur",
+      "count": 1,
       "x": -2125,
       "z": -3550,
       "radius": 55
@@ -15,5 +15,27 @@
   ],
   "exp_ratio": 0.04,
   "turn_in": "aziz",
-  "chapter": -1
+  "chapter": -1,
+  "options": [
+    {
+      "give": {
+        "mmmo:mirage_fur": 3
+      },
+      "gift": [
+        "mmmo:calm_meal_treat",
+        "mmmo:calm_meal_treat",
+        "mmmo:calm_meal_treat"
+      ]
+    },
+    {
+      "give": {
+        "mmmo:desert_herb": 5
+      },
+      "gift": [
+        "mmmo:calm_meal_herb",
+        "mmmo:calm_meal_herb",
+        "mmmo:calm_meal_herb"
+      ]
+    }
+  ]
 }

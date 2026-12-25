@@ -3,13 +3,10 @@ package com.mmmo.client.ui.hud;
 import com.mmmo.casino.pachinko.PinballBoard;
 import com.mmmo.client.casino.PachinkoRender;
 import com.mmmo.client.fx.SlotReels;
-import com.mmmo.client.ui.UiDraw;
-import com.mmmo.client.ui.UiTheme;
 import com.mmmo.ui.UiLayout;
 import com.mmmo.ui.UiLayout.Rect;
 import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.chat.Component;
@@ -20,15 +17,11 @@ import net.minecraft.network.chat.Component;
  */
 public final class PachinkoHud implements HudElement {
 
-    private static final int BACK = 0x80000000, LINE = 10;
-
-    @Override
+        @Override
     public void render(GuiGraphics g, Minecraft mc, DeltaTracker delta) {
         BlockPos playing = PachinkoRender.playing(mc);
         BlockPos origin = playing != null ? playing : PachinkoRender.target(mc);
         if (origin == null) return;
-        Font font = mc.font;
-        Rect r = UiLayout.slotPay(g.guiWidth(), g.guiHeight());
         PinballBoard.Game game = playing != null ? PachinkoRender.game(origin) : null;
         Component[] lines;
         if (game != null) {
@@ -44,14 +37,9 @@ public final class PachinkoHud implements HudElement {
                     Component.translatable("mmmo.casino.pachinko.pay", String.format("%,d", PinballBoard.SCORE_PER_COIN), PinballBoard.MAX_PAYOUT),
                     Component.translatable("mmmo.casino.pachinko.points", String.format("%,d", PinballBoard.MONSTER), String.format("%,d", PinballBoard.JACKPOT))};
         }
-        g.fill(r.x(), r.y(), r.right(), r.y() + 15 + lines.length * LINE + 2, BACK);
-        UiDraw.hudText(g, font, Component.translatable("mmmo.casino.pachinko.title"), r.x() + 4, r.y() + 3, UiTheme.HUD_TITLE);
-        Component status = Component.translatable("mmmo.casino.pachinko.status", Math.max(0, SlotReels.coins()));
-        UiDraw.hudText(g, font, status, r.right() - 4 - font.width(status), r.y() + 3, UiTheme.HUD_TEXT);
-        for (int i = 0; i < lines.length; i++) {
-            Component line = Component.literal(com.mmmo.client.ui.UiText.fit(font, lines[i].getString(), r.w() - 8));
-            UiDraw.hudText(g, font, line, r.x() + 4, r.y() + 15 + i * LINE, i == 0 && game != null ? UiTheme.HUD_TITLE : i < 2 ? UiTheme.HUD_TEXT : UiTheme.HUD_TEXT_DIM);
-        }
+        Rect in = PaperTag.sheet(g, UiLayout.slotPay(g.guiWidth(), g.guiHeight()), 11 + lines.length * PaperTag.LINE, Component.translatable("mmmo.casino.pachinko.title"),
+                Component.translatable("mmmo.casino.pachinko.status", Math.max(0, SlotReels.coins())));
+        PaperTag.lines(g, in, java.util.List.of(lines), 2);
     }
 
     /** 遊んでいる間の今の様子(倒した魔物・光った穴・ボールセーブ・キックバック・マルチボール・TILT)。 */

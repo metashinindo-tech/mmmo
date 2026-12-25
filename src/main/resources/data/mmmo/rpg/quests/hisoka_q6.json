@@ -5,12 +5,9 @@
   ],
   "objectives": [
     {
-      "type": "kill",
+      "type": "riddle",
       "target": "mmmo:rotten_boatman",
-      "count": 3,
-      "x": 1100,
-      "z": -2400,
-      "radius": 60
+      "count": 3
     }
   ],
   "exp_ratio": 0.024,

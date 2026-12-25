@@ -3,15 +3,15 @@
   "requires": [],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:horned_deer",
-      "count": 3,
-      "x": -1650,
-      "z": -1080,
-      "radius": 55
+      "type": "rush",
+      "target": "glade_guard",
+      "count": 5,
+      "x": -1656,
+      "z": -1303,
+      "radius": 8
     }
   ],
-  "exp_ratio": 0.035,
+  "exp_ratio": 0.118,
   "turn_in": "tsubaki",
   "chapter": -1
 }

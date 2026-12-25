@@ -259,6 +259,33 @@ public class SkillBoardGameTests {
         helper.succeed();
     }
 
+    /** 星図の線(2026-12-23): 取ったマス全部が枝の形で根へ繋がる・枝は隣どうし・新しく取っても前の枝は組み変わらない。 */
+    @GameTest(template = "empty", timeoutTicks = 20, batch = "skill_board")
+    public static void boardLinesFormTree(GameTestHelper helper) {
+        com.mmmo.skillboard.BoardDef b = SkillBoard.board();
+        String root = b.start("mage").id();
+        java.util.Set<String> taken = new java.util.LinkedHashSet<>(java.util.List.of(root));
+        java.util.Random rnd = new java.util.Random(7);
+        java.util.Map<String, String> tree = com.mmmo.ui.BoardView.tree(b, taken, root, java.util.Map.of());
+        for (int k = 0; k < 60; k++) {
+            java.util.List<String> next = new java.util.ArrayList<>();
+            for (String id : taken) for (com.mmmo.skillboard.BoardDef.Node n : b.neighbors(b.node(id))) if (!taken.contains(n.id())) next.add(n.id());
+            taken.add(next.get(rnd.nextInt(next.size())));
+            java.util.Map<String, String> before = tree;
+            tree = com.mmmo.ui.BoardView.tree(b, taken, root, before);
+            T.check(tree.keySet().equals(taken), "線に入っていないマスがある: " + tree.size() + " / " + taken.size());
+            for (java.util.Map.Entry<String, String> e : before.entrySet()) T.check(e.getValue().equals(tree.get(e.getKey())), "前の枝が組み変わった " + e);
+            for (java.util.Map.Entry<String, String> e : tree.entrySet()) {
+                if (e.getKey().equals(root)) T.check(e.getValue().isEmpty(), "根に親がある");
+                else T.check(b.neighbors(b.node(e.getKey())).contains(b.node(e.getValue())), "隣でないマスを結んだ " + e);
+            }
+        }
+        // 振り直し: 前の線が残らない
+        tree = com.mmmo.ui.BoardView.tree(b, java.util.Set.of(root), root, tree);
+        T.check(tree.size() == 1 && com.mmmo.ui.BoardView.depths(tree).get(root) == 0, "振り直した後に線が残った " + tree);
+        helper.succeed();
+    }
+
     /** 画面の計算(見た目の作り直し 2026-12-07): 霧の歩数・一番近い道と値段・区画の番号・合計。 */
     @GameTest(template = "empty", timeoutTicks = 20, batch = "skill_board")
     public static void boardViewRouteAndFog(GameTestHelper helper) {

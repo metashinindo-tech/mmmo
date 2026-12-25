@@ -10,8 +10,16 @@
       "group_max": 2
     },
     {
-      "mob": "mmmo:coin_jackal",
+      "mob": "mmmo:bolt_jackal",
       "weight": 3,
+      "level_min": 20,
+      "level_max": 21,
+      "group_min": 2,
+      "group_max": 3
+    },
+    {
+      "mob": "mmmo:coin_jackal",
+      "weight": 1,
       "level_min": 20,
       "level_max": 21,
       "group_min": 2,

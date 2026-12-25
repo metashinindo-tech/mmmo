@@ -161,6 +161,13 @@ public class BossGameTests {
                     }
                     for (int i = 0; i <= DungeonRun.WAVE_GAP / DungeonRun.INTERVAL + 1; i++) DungeonRun.tick(lv, ps);
                 }
+                if (st.trick().isPresent()) {   // 部屋の仕掛け: 解くまで扉は開かない(2026-12-24)
+                    T.check(run.fighting && !run.solved && run.stage == s, st.room() + " の仕掛けが残っているのに開いた");
+                    run.solved = true;
+                    com.mmmo.world.cave.DungeonTricks.clear(run);
+                    for (UUID u : new ArrayList<>(run.alive)) if (lv.getEntity(u) instanceof Entity e) e.kill();
+                    DungeonRun.tick(lv, ps);
+                }
                 T.check(!run.fighting && run.stage == s + 1, st.room() + " の段が終わらない");
                 T.check(!DungeonRun.sealed(lv, st.enter()) && !DungeonRun.sealed(lv, st.exit()), st.room() + " の封印が開かない");
             }

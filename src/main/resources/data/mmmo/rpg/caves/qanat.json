@@ -19,5 +19,10 @@
     }
   ],
   "elite": "mmmo:great_salt_scorpion",
-  "elite_level": 26
+  "elite_level": 26,
+  "trick": {
+    "kind": "flood",
+    "block": "minecraft:cut_copper",
+    "color": 4159204
+  }
 }

@@ -63,8 +63,9 @@ public class UiGameTests {
         Rect vanilla = new Rect(hb.x(), hb.y() - UiLayout.HOTBAR_ROWS_H, hb.w(), hb.h() + UiLayout.HOTBAR_ROWS_H);
         UiLayout.SkillBar bar = UiLayout.skillBar(w, h);
         T.check(bar.slots().size() == 5 && bar.bounds().inside(w, h) && UiLayout.ultBar(w, h).inside(w, h), "スキルの枠の数・必殺ゲージ " + at);
-        T.check(!bar.bounds().intersects(UiLayout.hotbarFrame(w, h)) && !bar.bounds().intersects(v.hp()) && !bar.bounds().intersects(v.mana()), "スキルの台がホットバーの台・体力・マナに重なる " + at);
+        T.check(!bar.bounds().intersects(UiLayout.hotbarShown(w, h)) && !bar.bounds().intersects(v.hp()) && !bar.bounds().intersects(v.mana()), "スキルの台がホットバーの台・体力・マナに重なる " + at);
         T.check(UiLayout.ultBar(w, h).bottom() <= hb.y() && UiLayout.ultBar(w, h).y() >= v.hp().bottom(), "必殺ゲージがホットバーと体力・マナの間に無い " + at);
+        if (w >= 426) T.check(bar.bounds().x() == UiLayout.hotbarShown(w, h).right() && bar.bounds().bottom() == h, "スキルの枠がホットバーのすぐ右隣に無い " + at + ": " + bar.bounds());
         for (int i = 0; i < bar.slots().size(); i++) {
             Rect s = bar.slots().get(i);
             T.check(s.inside(w, h) && !s.intersects(vanilla), "スキルの枠 " + i + " " + at + ": " + s);
@@ -78,6 +79,14 @@ public class UiGameTests {
         T.check(mini.inside(w, h) && mini.w() == mini.h() && mini.w() >= UiLayout.MINIMAP_MIN && !mini.intersects(bar.bounds()), "ミニマップ " + at + ": " + mini);
         T.check(trMini.inside(w, h) && trMini.h() >= 30 && trMini.y() >= mini.bottom() + UiLayout.MINIMAP_LABEL_H && !trMini.intersects(mini) && !trMini.intersects(bar.bounds()), "依頼の追跡(ミニマップあり) " + at + ": " + trMini);
         T.check(UiLayout.tracker(w, h, false).equals(tr), "ミニマップなしの依頼の追跡が変わった " + at);
+        // 所持金: 画面の中、ミニマップと座標の行・依頼の追跡・スキルの枠・状態異常の印・ボスの帯の幅と重ならない(2026-12-24)
+        for (boolean shown : new boolean[] {true, false}) {
+            Rect wallet = UiLayout.wallet(w, h, shown);
+            T.check(wallet.inside(w, h) && wallet.w() >= 50 && !wallet.intersects(UiLayout.tracker(w, h, shown)) && !wallet.intersects(bar.bounds())
+                    && wallet.x() >= (w + UiLayout.BOSS_BAR_W) / 2, "所持金 " + at + " " + shown + ": " + wallet);
+            if (shown) T.check(wallet.y() >= mini.bottom() + UiLayout.MINIMAP_LABEL_H, "所持金が座標の行と重なる " + at);
+            for (int i = 0; i < UiLayout.STATUS_MAX * 2; i++) T.check(!wallet.intersects(UiLayout.statusIcon(w, h, i)), "所持金が状態異常の印と重なる " + at);
+        }
         for (int i = 0; i < UiLayout.STATUS_MAX * 2; i++) T.check(!mini.intersects(UiLayout.statusIcon(w, h, i)), "ミニマップが状態異常の印と重なる " + at);
         Rect dn = UiLayout.downed(w, h);
         T.check(dn.inside(w, h) && !dn.intersects(vanilla) && !dn.intersects(bar.bounds()) && !dn.intersects(v.hp()), "戦闘不能の案内 " + at + ": " + dn);

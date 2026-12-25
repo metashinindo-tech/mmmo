@@ -27,11 +27,16 @@ public record QuestSyncPayload(List<Quest> quests, int chapter, List<Offer> offe
                 ByteBufCodecs.VAR_INT, Goal::need, ByteBufCodecs.VAR_INT, Goal::x, ByteBufCodecs.VAR_INT, Goal::z, Goal::new);
     }
 
+    /** 受けている依頼の報酬(メニューの依頼の頁。2026-12-24)。 */
+    public record Reward(long exp, long vel) {
+        public static final StreamCodec<FriendlyByteBuf, Reward> CODEC = StreamCodec.composite(ByteBufCodecs.VAR_LONG, Reward::exp, ByteBufCodecs.VAR_LONG, Reward::vel, Reward::new);
+    }
+
     /** reportX・reportZ = 報告する NPC の場所(満たした後の道しるべ。2026-11-27)。 */
-    public record Quest(String id, boolean ready, String turnIn, List<Goal> goals, int reportX, int reportZ) {
-        public static final StreamCodec<FriendlyByteBuf, Quest> CODEC = StreamCodec.composite(
+    public record Quest(String id, boolean ready, String turnIn, List<Goal> goals, int reportX, int reportZ, Reward reward) {
+        public static final StreamCodec<FriendlyByteBuf, Quest> CODEC = net.neoforged.neoforge.network.codec.NeoForgeStreamCodecs.composite(
                 ByteBufCodecs.STRING_UTF8, Quest::id, ByteBufCodecs.BOOL, Quest::ready, ByteBufCodecs.STRING_UTF8, Quest::turnIn,
-                Goal.CODEC.apply(ByteBufCodecs.list(16)), Quest::goals, ByteBufCodecs.VAR_INT, Quest::reportX, ByteBufCodecs.VAR_INT, Quest::reportZ, Quest::new);
+                Goal.CODEC.apply(ByteBufCodecs.list(16)), Quest::goals, ByteBufCodecs.VAR_INT, Quest::reportX, ByteBufCodecs.VAR_INT, Quest::reportZ, Reward.CODEC, Quest::reward, Quest::new);
     }
 
     public static final Type<QuestSyncPayload> TYPE = new Type<>(Mmmo.id("quest_sync"));

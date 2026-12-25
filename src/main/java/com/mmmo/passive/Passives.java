@@ -383,6 +383,7 @@ public final class Passives {
             if (patch != null && com.mmmo.combat.weapon.Shield.guarding(patch)) {
                 count(p, "guard_hit", 1);
                 com.mmmo.skillboard.Keystones.onGuardHit(p);   // 不動
+                com.mmmo.world.ruins.BoonEffects.onGuard(p);   // 遺跡の技の加護
                 double back = special(p, "guard_mana_back");   // 盾の心得
                 if (back > 0) GearIds.addMana(p, p.getAttributeValue(AttributeRegistry.MAX_MANA) * back);
             }

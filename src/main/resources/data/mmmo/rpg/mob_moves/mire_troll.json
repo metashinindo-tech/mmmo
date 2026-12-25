@@ -8,5 +8,10 @@
     "windup": 24,
     "active": 4,
     "recover": 26
+  },
+  "mud": {
+    "windup": 20,
+    "active": 4,
+    "recover": 20
   }
 }

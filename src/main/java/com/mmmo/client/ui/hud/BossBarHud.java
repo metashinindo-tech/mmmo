@@ -22,17 +22,26 @@ import net.neoforged.neoforge.client.event.CustomizeGuiOverlayEvent;
 @EventBusSubscriber(modid = Mmmo.MOD_ID, value = Dist.CLIENT)
 public final class BossBarHud {
 
-    /** ボスの帯: 幅・胴の高さ・端の幅・ゲージの上下の余白、次の帯までの間。 */
-    public static final int W = 220, BODY_H = 16, CAP_W = 14, GAUGE_TOP = 5, GAUGE_H = 6, STEP = 30;
+    /** ボスの帯(墨の紙): 幅・高さ・中の余白・体力の紙の高さ、次の帯までの間。 */
+    public static final int W = 220, BODY_H = 16, PAD = 4, GAUGE_H = 8, STEP = 37;
+    /** 名札(朱の紙)の高さと、題の字・小さい字の大きさ。 */
+    private static final int NAME_H = 15;
+    /** 破れ口の出入りの深さ。 */
+    private static final float RIP = 7F;
+    private static final float NAME = 9F, SMALL = 7F;
     /** 時間の帯: 幅・高さ、次の帯までの間。 */
     public static final int TIME_W = 160, TIME_H = 8, TIME_STEP = 20;
-    /** 削られた所の淡い帯: 縮み始めるまで(ミリ秒)と、1 秒に縮む量。 */
-    private static final long TRAIL_DELAY = 450;
-    private static final float TRAIL_SPEED = 0.6F;
-    private static final net.minecraft.resources.ResourceLocation BODY = Mmmo.id("boss_bar_body"), CAP_L = Mmmo.id("boss_bar_cap_l"), CAP_R = Mmmo.id("boss_bar_cap_r"),
-            TIME_BODY = Mmmo.id("time_bar_body"), HOURGLASS = Mmmo.id("hourglass");
+    /** 削られた所の紙: 垂れ下がってから落ち始めるまでと、落ちて消えるまで(ミリ秒)。 */
+    private static final long TRAIL_DELAY = 350, FALL = 650;
+    private static final int PAPER = 0xFFD8432F, PAPER_RAGE = 0xFFF06A2A, LOOSE = 0xFFE9A48E, FIBER = 0xFFFBE3D2;
+    private static final net.minecraft.resources.ResourceLocation TIME_BODY = Mmmo.id("time_bar_body"), HOURGLASS = Mmmo.id("hourglass");
 
     private record Trail(float value, long since) {}
+
+    /** 落ちていく切れ端(割合の左と右・落ち始めた時刻)。 */
+    private record Piece(float from, float to, long born) {}
+
+    private static final java.util.Map<java.util.UUID, java.util.List<Piece>> PIECES = new java.util.HashMap<>();
 
     private static final java.util.Map<java.util.UUID, Trail> TRAILS = new java.util.HashMap<>();
     /** 時間の帯の前の値と、減っているか(点滅は減っていく帯だけ)。 */
@@ -76,43 +85,48 @@ public final class BossBarHud {
         }
     }
 
+    /** 墨の紙の帯に朱の名札。体力は赤い紙で、減った所から破れ、切れ端が落ちる(依頼者の選び 2026-12-24)。 */
     private static void drawBoss(GuiGraphics g, LerpingBossEvent boss, int y) {
         Minecraft mc = Minecraft.getInstance();
         int cx = g.guiWidth() / 2, w = Math.min(W, g.guiWidth() - 60);
         int x0 = cx - w / 2, by = y + 2;
-        UiDraw.hudTextCentered(g, mc.font, boss.getName(), cx, y - 8, UiTheme.HUD_TITLE);
+        net.minecraft.client.gui.Font font = com.mmmo.client.ui.BookFont.gui(NAME), small = com.mmmo.client.ui.BookFont.gui(SMALL);
         com.mojang.blaze3d.systems.RenderSystem.enableBlend();
-        g.blitSprite(BODY, x0 + CAP_W - 2, by, w - 2 * CAP_W + 4, BODY_H);
-        g.blitSprite(CAP_L, x0, by, CAP_W, BODY_H);
-        g.blitSprite(CAP_R, x0 + w - CAP_W, by, CAP_W, BODY_H);
+        g.blitSprite(com.mmmo.client.ui.UiSprites.STRIP, x0, by, w, BODY_H);
+        float gx = x0 + PAD, gw = w - 2 * PAD - 1, gy = by + (BODY_H - GAUGE_H) / 2F;
+        UiDraw.block(g, gx, gy, gx + gw, gy + GAUGE_H, 0xFF4A3A44);
+        float hp = net.minecraft.util.Mth.clamp(boss.getProgress(), 0F, 1F), hang = trail(boss.getId(), hp);
+        int seed = boss.getId().hashCode() & 15, paper = boss.getColor() == BossEvent.BossBarColor.RED ? PAPER_RAGE : PAPER;
+        float step = GAUGE_H / 8F;
+        if (hang > hp) UiDraw.ripped(g, gx + gw * hp, gx + gw * hang, gy + 0.7F, GAUGE_H, step, RIP, seed, hang >= 0.999F, true, LOOSE, FIBER);
+        // 残りの割合で破れ方も変わる
+        if (hp > 0F) UiDraw.ripped(g, gx, Math.max(gx + 1.5F, gx + gw * hp), gy, GAUGE_H, step, RIP, seed + (int) (hp * 40), hp >= 0.999F, false, paper, FIBER);
+        for (int k = 1; k < 10; k++) UiDraw.block(g, gx + gw * k / 10F, gy, gx + gw * k / 10F + 0.67F, gy + GAUGE_H, 0x801B1420);
+        falling(g, boss.getId(), gx, gw, gy, step, seed);
+        // 名札
+        String name = boss.getName().getString();
+        int nw = Math.min(w - 8, font.width(name) + 18);
+        g.pose().pushPose();
+        g.pose().translate(0, 0, 5);
+        g.blitSprite(com.mmmo.client.ui.UiSprites.TITLE_BAR, cx - nw / 2, y - 11, nw, NAME_H);
+        String fit = com.mmmo.client.ui.UiText.fit(font, name, nw - 8);
+        com.mmmo.client.ui.BookFont.light(g, font, fit, cx - font.width(fit) / 2F, y - 7.5F, UiTheme.ON_DARK);
+        g.pose().popPose();
         com.mojang.blaze3d.systems.RenderSystem.disableBlend();
-        // ゲージ(削られた所の淡い帯 → 体力 → 1 割ごとの刻み)
-        int gx = x0 + CAP_W, gw = w - 2 * CAP_W, gy = by + GAUGE_TOP;
-        float hp = net.minecraft.util.Mth.clamp(boss.getProgress(), 0F, 1F);
-        float trail = trail(boss.getId(), hp);
-        int rgb = boss.getColor() == BossEvent.BossBarColor.RED ? UiTheme.BOSS_RAGE : UiTheme.BOSS;
-        if (trail > hp) g.fill(gx + Math.round(gw * hp), gy, gx + Math.round(gw * trail), gy + GAUGE_H, 0xFFF4E2B8);
-        int fw = Math.round(gw * hp);
-        if (fw > 0) {
-            g.setColor((rgb >> 16 & 0xFF) / 255F, (rgb >> 8 & 0xFF) / 255F, (rgb & 0xFF) / 255F, 1F);
-            g.blitSprite(com.mmmo.client.ui.UiSprites.GAUGE_FILL, gx, gy, fw, GAUGE_H);
-            g.setColor(1F, 1F, 1F, 1F);
-        }
-        for (int k = 1; k < 10; k++) {
-            int nx = gx + gw * k / 10;
-            g.fill(nx, gy, nx + 1, gy + GAUGE_H, 0x90000000);
-        }
-        String pct = Math.round(hp * 100) + "%";
-        g.drawString(mc.font, pct, x0 + w + 3, by + 4, UiTheme.HUD_TEXT, true);
-        // 弱点の属性(帯の左。近くの同じ名前のボスから。依頼者の指示 2026-11-17)
-        com.mmmo.mob.MmmoMob mob = nearBoss(mc, boss.getName().getString());
+        g.drawString(font, Math.round(hp * 100) + "%", x0 + w + 4, by + 4, UiTheme.ON_DARK, true);
+        // 弱点の属性(帯の左の山吹の札。近くの同じ名前のボスから。依頼者の指示 2026-11-17)
+        com.mmmo.mob.MmmoMob mob = nearBoss(mc, name);
         if (mob != null) {
-            net.minecraft.network.chat.Component weak = com.mmmo.combat.element.Elements.weaknessText(mob);
-            if (!weak.getString().isEmpty()) g.drawString(mc.font, weak, x0 - 3 - mc.font.width(weak), by + 4, 0xFFFFFFFF, true);
+            String weak = com.mmmo.combat.element.Elements.weaknessText(mob).getString();
+            if (!weak.isEmpty()) {
+                int ww = small.width(weak) + 9;
+                g.blitSprite(com.mmmo.client.ui.UiSprites.CARD_MUSTARD, x0 - ww - 3, by, ww, BODY_H);
+                g.drawString(small, weak, x0 - ww + 1, by + 4, UiTheme.TEXT, false);
+            }
         }
     }
 
-    /** 削られた所の淡い帯の今の値(体力が減ってから TRAIL_DELAY の後、TRAIL_SPEED で体力まで縮む。増えたらすぐ合わせる)。 */
+    /** 削られた所の紙の右の端(割合)。体力が減ってから TRAIL_DELAY の間は垂れたまま、その後は切れ端になって落ちる。増えたらすぐ合わせる。 */
     private static float trail(java.util.UUID id, float hp) {
         long now = net.minecraft.Util.getMillis();
         Trail t = TRAILS.get(id);
@@ -120,11 +134,29 @@ public final class BossBarHud {
             TRAILS.put(id, new Trail(hp, now));
             return hp;
         }
-        long held = now - t.since();
-        if (held <= TRAIL_DELAY) return t.value();
-        float v = Math.max(hp, t.value() - TRAIL_SPEED * (held - TRAIL_DELAY) / 1000F);
-        if (v <= hp) TRAILS.put(id, new Trail(hp, now));
-        return v;
+        if (now - t.since() <= TRAIL_DELAY) return t.value();
+        PIECES.computeIfAbsent(id, k -> new java.util.ArrayList<>()).add(new Piece(hp, t.value(), now));
+        TRAILS.put(id, new Trail(hp, now));
+        return hp;
+    }
+
+    /** 落ちる切れ端: だんだん速く落ち、少し傾いて薄れる。 */
+    private static void falling(GuiGraphics g, java.util.UUID id, float gx, float gw, float gy, float step, int seed) {
+        java.util.List<Piece> list = PIECES.get(id);
+        if (list == null) return;
+        long now = net.minecraft.Util.getMillis();
+        list.removeIf(p -> now - p.born() >= FALL);
+        for (Piece p : list) {
+            float t = (now - p.born()) / (float) FALL, a = gw * p.from(), b = gw * p.to(), mid = (a + b) / 2F;
+            int alpha = Math.round(255 * (1F - t * t));
+            if (alpha < 6) continue;
+            g.pose().pushPose();
+            g.pose().translate(gx + mid, gy + 26F * t * t + 3F * t, 2);
+            g.pose().mulPose(com.mojang.math.Axis.ZP.rotationDegrees((seed % 2 == 0 ? 14F : -14F) * t));
+            UiDraw.ripped(g, a - mid, Math.max(a - mid + 1.5F, b - mid), 0F, GAUGE_H, step, RIP, seed, false, true, alpha << 24 | LOOSE & 0xFFFFFF, alpha << 24 | FIBER & 0xFFFFFF);
+            g.pose().popPose();
+        }
+        if (list.isEmpty()) PIECES.remove(id);
     }
 
     private static void drawTimer(GuiGraphics g, LerpingBossEvent boss, int y) {
@@ -132,12 +164,13 @@ public final class BossBarHud {
         int cx = g.guiWidth() / 2, w = Math.min(TIME_W, g.guiWidth() - 60);
         int x0 = cx - w / 2;
         net.minecraft.network.chat.Component name = boss.getName();
-        int nw = mc.font.width(name), iconX = cx - (nw + 12) / 2;
+        net.minecraft.client.gui.Font tf = com.mmmo.client.ui.BookFont.gui(com.mmmo.client.ui.BookFont.TEXT);
+        int nw = tf.width(name), iconX = cx - (nw + 12) / 2;
         com.mojang.blaze3d.systems.RenderSystem.enableBlend();
         g.blitSprite(HOURGLASS, iconX, y - 9, 9, 11);
         g.blitSprite(TIME_BODY, x0, y + 3, w, TIME_H);
         com.mojang.blaze3d.systems.RenderSystem.disableBlend();
-        UiDraw.hudText(g, mc.font, name, iconX + 12, y - 8, UiTheme.HUD_TEXT);
+        UiDraw.hudText(g, tf, name, iconX + 12, y - 7, UiTheme.ON_DARK);
         float v = net.minecraft.util.Mth.clamp(boss.getProgress(), 0F, 1F);
         int rgb = switch (boss.getColor()) {
             case RED -> 0xE05040;

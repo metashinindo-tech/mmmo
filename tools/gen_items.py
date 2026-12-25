@@ -791,7 +791,8 @@ SPAWN_EGGS = ['meadow_slime', 'plains_wolf', 'horned_boar', 'goblin', 'gale_ward
               'frost_wyvern', 'frost_wolf', 'ice_ibex', 'snow_leopard', 'frost_sprite', 'frozen_keeper', 'key_hunter', 'ice_ape', 'hunter_captain', 'glacier_worm', 'snow_leopard_queen', 'ice_ape_king', 'coin_agent',
               'sand_swimmer', 'salt_scorpion', 'coin_jackal', 'bandit', 'dust_wraith', 'urn_guard', 'bandit_chief', 'great_salt_scorpion', 'coin_scarab', 'mirage_fox', 'fire_vulture', 'vessel_colossus', 'bandit_lord',
               'sand_serpent', 'gold_lion', 'mirage_queen',
-              'scarecrow', 'flower_bee', 'goblin_warlord', 'crystal_bison', 'goblin_chief', 'plains_wolf_lord', 'horned_boar_lord', 'meadow_slime_lord', 'golden_chicken']
+              'scarecrow', 'flower_bee', 'goblin_warlord', 'crystal_bison', 'goblin_chief', 'plains_wolf_lord', 'horned_boar_lord', 'meadow_slime_lord', 'golden_chicken',
+              'wind_wolf', 'wheat_wolf', 'scrap_boar', 'hive_boar', 'lake_wolf', 'mine_wolf', 'jar_bandit', 'hourglass_bandit', 'mesa_jackal', 'bolt_jackal']
 
 
 # スキルの印(HUD の枠と画面。16×16 の丸い札に図柄)。剣士 = 赤銅、魔導士 = 藍、奥義 = 金

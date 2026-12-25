@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "when": [
+        "quest_active:calm_caravan_salt"
+      ],
+      "node": "calm_caravan_salt_say"
+    },
+    {
       "when": [],
       "node": "idle"
     }
@@ -29,6 +35,18 @@
         },
         {
           "text": "dialogue.mmmo.tamuz.idle.bye"
+        }
+      ]
+    },
+    "calm_caravan_salt_say": {
+      "text": "dialogue.mmmo.tamuz.calm_caravan_salt_say",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tamuz.calm_caravan_salt_say.c0"
+        },
+        {
+          "text": "dialogue.mmmo.tamuz.calm_caravan_salt_say.c1",
+          "next": "idle"
         }
       ]
     }

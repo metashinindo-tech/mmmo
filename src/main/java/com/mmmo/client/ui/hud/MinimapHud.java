@@ -45,7 +45,7 @@ public class MinimapHud implements HudElement {
         LocalPlayer p = mc.player;
         ResourceLocation tex = MapTexture.get();
         Rect r = UiLayout.minimap(g.guiWidth(), g.guiHeight());
-        UiDraw.inset(g, new Rect(r.x() - 2, r.y() - 2, r.w() + 4, r.h() + 4));
+        g.blitSprite(com.mmmo.client.ui.UiSprites.CARD, r.x() - 3, r.y() - 3, r.w() + 7, r.h() + 7);
         if (tex == null) return;
         g.enableScissor(r.x(), r.y(), r.right(), r.bottom());
         // 粗い全体の絵を下に敷き、自分の周りの区画(真上から見た平らな細かい絵)を重ねる(2026-12-14: 全体の細かい絵を丸ごと持たない)
@@ -96,7 +96,11 @@ public class MinimapHud implements HudElement {
         g.disableScissor();
         g.drawCenteredString(mc.font, "N", cx, r.y() + 1, UiTheme.HUD_TEXT);
         String pos = Mth.floor(p.getX()) + ", " + Mth.floor(p.getZ());
-        g.drawCenteredString(mc.font, pos, cx, r.bottom() + 3, UiTheme.HUD_TEXT);
+        // 座標は、地図の下の縁に貼った小さな紙
+        net.minecraft.client.gui.Font small = com.mmmo.client.ui.BookFont.gui(com.mmmo.client.ui.BookFont.SMALL);
+        int pw = small.width(pos) + 10;
+        g.blitSprite(com.mmmo.client.ui.UiSprites.CARD_MUSTARD, cx - pw / 2, r.bottom() + 1, pw, 11);
+        g.drawString(small, pos, cx - small.width(pos) / 2, r.bottom() + 3, UiTheme.TEXT, false);
     }
 
     private static final int GUIDE_STEP = 4;

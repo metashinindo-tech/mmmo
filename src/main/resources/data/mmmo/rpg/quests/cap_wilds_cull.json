@@ -3,15 +3,15 @@
   "requires": [],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:spore_fungus",
-      "count": 6,
-      "x": -2000,
+      "type": "inspect",
+      "target": "cap_wilds_cull",
+      "count": 4,
+      "x": -1986,
       "z": -1430,
-      "radius": 60
+      "radius": 8
     }
   ],
-  "exp_ratio": 0.035,
+  "exp_ratio": 0.088,
   "turn_in": "moro",
   "chapter": -1
 }

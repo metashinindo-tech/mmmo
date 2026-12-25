@@ -1,5 +1,6 @@
 package com.mmmo.client.ui.menu;
 
+import com.mmmo.ui.MenuBookLayout;
 import com.mmmo.ui.ObliqueMap;
 
 import com.mmmo.client.ClientPlayerRpg;
@@ -7,6 +8,7 @@ import com.mmmo.client.ClientQuests;
 import com.mmmo.client.ClientSkillState;
 import com.mmmo.client.input.MenuKeys;
 import com.mmmo.client.input.SkillKeys;
+import com.mmmo.client.ui.BookFont;
 import com.mmmo.client.ui.MmmoButton;
 import com.mmmo.client.ui.MmmoScreen;
 import com.mmmo.client.ui.QuestText;
@@ -27,6 +29,7 @@ import io.redspace.ironsspellbooks.api.registry.AttributeRegistry;
 import io.redspace.ironsspellbooks.player.ClientMagicData;
 import java.util.ArrayList;
 import java.util.List;
+import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.network.chat.Component;
@@ -37,7 +40,8 @@ import net.minecraft.world.entity.ai.attributes.AttributeInstance;
 import net.neoforged.neoforge.network.PacketDistributor;
 
 /**
- * 本作のメニュー(状態・依頼・地図・仲間・クランの 5 つの頁)。開いた頁のキーをもう一度押すと閉じる。
+ * 本作のメニュー(状態・技・依頼・地図・仲間の 5 つの頁)。開いた頁のキーをもう一度押すと閉じる。
+ * 見た目は「破いた頁」(依頼者の選び 2026-12-24。左に破いた紙、右に版画か地図、上にしおり、右下に札): 寸法は ui/MenuBookLayout、絵は Book、書体は BookFont。
  * 仲間: パーティの顔ぶれ、届いた招待、誘える冒険者。送る合図は PartyActionPayload(判定はサーバー)。
  * 状態: クラス・レベル・経験値・ステータスの振り分け・能力値と、スキルの一覧(説明・キー・待ち時間)。依頼: 受けている依頼の説明と目標。
  * 送る合図はステータスの振り分け(AllocateStatPayload)だけ。判定はサーバー。
@@ -47,12 +51,8 @@ public class MenuScreen extends MmmoScreen {
 
     public enum Tab { STATUS, SKILLS, QUESTS, MAP, PARTY, CLAN, DESARIA }
 
-    /** 2026-11-24 作り直し(理論書): 外枠は石と鉄で縁が 18 画素、中身は縁の内側 PAD から。頁の切替は外枠の上の帯の下(TOP)。 */
-    private static final int W = 400, H = 262, PAD = 20, TAB_W = 74, TAB_H = 18, TOP = 19, LINE = 11;
-    /** 中の切替(まとめた頁の中の頁)の幅・高さ・位置(外枠の上の帯の上。見出しの板の左)。 */
-    private static final int SUB_W = 70, SUB_H = 13, SUB_Y = 3;
-    /** 見出しの鉄の板の高さと、文字の左右の余白。 */
-    private static final int TITLE_PLATE_H = 18, TITLE_PLATE_PAD = 20;
+    /** デザリアの頁(止めている)の行の高さ。 */
+    private static final int LINE = 11;
 
     /**
      * 上の頁の切替(依頼者の指示 2026-11-17「タブの多さ」: 7 → 5)。状態とデザリア、仲間とクランは 1 つにまとめ、中の切替で選ぶ。
@@ -71,13 +71,9 @@ public class MenuScreen extends MmmoScreen {
             for (Group g : values()) for (Tab x : g.tabs) if (x == t) return g;
             return HERO;
         }
-
-        String key() {
-            return tabs.length == 1 ? "mmmo.menu." + tabs[0].name().toLowerCase() : "mmmo.menu.group." + name().toLowerCase();
-        }
     }
-    /** 仲間の頁: 1 行の高さ、小さいボタンの幅、誘える冒険者を並べる数。 */
-    private static final int PARTY_ROW = 15, PARTY_BTN = 30, PARTY_CANDIDATES = 7;
+    /** 誘える冒険者を並べる数。 */
+    private static final int PARTY_CANDIDATES = 7;
     /** 仲間の頁を作った時の、顔ぶれの版(変わったらボタンを作り直す)。 */
     private int partyStamp = -1;
     /** 依頼の頁(依頼者の指示 2026-11-17: やめる・勧められた依頼を受ける)。questTop = 一番上に見せる行、abandonArmed = やめるを一度押した依頼。 */
@@ -106,86 +102,71 @@ public class MenuScreen extends MmmoScreen {
     private final List<MmmoButton> wishButtons = new ArrayList<>();
     private static final int DES_LEFT = 152, DES_CAND_H = 30;
 
-    /** スキルの頁: 作った時の割り当ての版、1回押した「忘れる」のスキル、覚えたスキルの頁、1 行の高さ、1 頁の行数、左の欄の幅。 */
+    /** スキルの頁: 作った時の割り当ての版、覚えたスキルの頁、1 回押した「忘れる」のスキル。 */
     private int skillStamp = -1, skillPage;
     private String forgetArmed = "";
     /** スキルの頁の右の欄: false = 覚えたスキル、true = デザリアのスキル(アクティブとパッシブ)。 */
     private boolean skillDesaria = false;
     /** スキルの頁の右の欄で奇行スキルを出しているか(覚えたスキル → デザリア → 奇行 → 覚えたスキル の順に切り替え)。 */
     private boolean skillQuirks = false;
-    private static final int SKILL_ROW = 20, SKILL_ROWS = 7, SKILL_LEFT = 132;
-
-    /** 振り分けの「+」の大きさと、Shift を押している時に 1 回で振る点。 */
-    private static final int PLUS = 11, SHIFT_POINTS = 5;
-    /** スキルボードを開く押し札の幅(状態の頁の振り分けの下)。 */
-    private static final int BOARD_BUTTON_W = 90;
-
     private Tab tab;
-    private final List<MmmoButton> plus = new ArrayList<>();
 
     public MenuScreen(Tab tab) {
-        super(Component.translatable("mmmo.menu.title"), W, H);
+        super(Component.translatable("mmmo.menu.title"), MenuBookLayout.MIN_W, MenuBookLayout.MIN_H);
         this.tab = !com.mmmo.desaria.Desarias.ON && tab == Tab.DESARIA ? Tab.STATUS : tab;   // デザリアを止めている間(2026-12-08)
     }
 
-    /** 文字の倍率の段(理論書「UI 文字倍率 1.0/1.25/1.5」)と、拡大した後の画面の最小(これより狭くなる倍率は縮める)。 */
+    /** 文字の倍率の段(理論書「UI 文字倍率 1.0/1.25/1.5」)。 */
     private static final double[] TEXT_SCALES = {1.0, 1.25, 1.5};
-    private static final int SCALE_MIN_W = W + 2 * com.mmmo.ui.UiLayout.MARGIN, SCALE_MIN_H = 240;
-    /** 今の倍率(メニュー全体を拡大する。座標は拡大した後の単位)。 */
-    private double menuScale = 1.0;
+    /** 今の倍率(GUI の単位 → メニューの単位)と、1 単位の実の画素。座標は全部メニューの単位。 */
+    private double menuScale = 1.0, pixels = 2;
+    /** 書体(1 つの字を大きさだけ変えて使う): 小さい字・見出し・数・題・大きな題。本文は font。 */
+    private Font small, headFont, number, titleFont, bigFont;
+    /** 頁をめくった時刻(ミリ秒)と、めくる長さ。 */
+    private long turnedAt = -1;
+    private static final int TURN_MS = 260;
 
     @Override
     protected void init() {
-        // 文字の倍率: 画面の大きさを倍率で割った単位で組み、描く時に拡大する(2026-11-25)
         var win = minecraft.getWindow();
-        menuScale = com.mmmo.ui.UiLayout.menuScale(win.getGuiScale(), win.getGuiScaledWidth(), win.getGuiScaledHeight(),
-                com.mmmo.core.config.ClientConfig.MENU_TEXT_SCALE.get(), SCALE_MIN_W, SCALE_MIN_H);
-        this.width = (int) (win.getGuiScaledWidth() / menuScale);
-        this.height = (int) (win.getGuiScaledHeight() / menuScale);
+        pixels = MenuBookLayout.pixels(win.getWidth(), win.getHeight(), com.mmmo.core.config.ClientConfig.MENU_TEXT_SCALE.get());
+        menuScale = pixels / win.getGuiScale();
+        this.width = (int) Math.ceil(win.getWidth() / pixels);
+        this.height = (int) Math.ceil(win.getHeight() / pixels);
+        this.font = BookFont.of(9.5F, pixels);
+        small = BookFont.of(8F, pixels);
+        headFont = BookFont.of(11F, pixels);
+        number = BookFont.of(13F, pixels);
+        titleFont = BookFont.of(16F, pixels);
+        bigFont = BookFont.of(28F, pixels);
         super.init();
+        panel = new Rect(0, 0, width, height);
         Group[] groups = Group.values();
         Group now = Group.of(tab);
-        int tw = Math.min(TAB_W, (panel.w() - PAD * 2 - (groups.length - 1) * 3) / groups.length);
-        int x = panel.centerX() - (groups.length * tw + (groups.length - 1) * 3) / 2;
-        for (Group gr : groups) {
-            addRenderableWidget(new MmmoButton(x, panel.y() + TOP, tw, TAB_H, Component.translatable(gr.key()), () -> {
-                if (Group.of(tab) == gr) return;
-                tab = gr.tabs[0];
-                rebuildWidgets();
-            }).style(MmmoButton.Style.MENU_TAB).selected(gr == now).hint(keyHint(com.mmmo.client.input.MenuKeys.of(gr.tabs[0]))));
-            x += tw + 3;
+        for (int i = 0; i < groups.length; i++) {
+            Group gr = groups[i];
+            Rect r = MenuBookLayout.ribbon(i, width, gr == now);
+            addRenderableWidget(new BookButton(BookButton.Look.RIBBON, BookFont.of(12.5F, pixels), small, r.x(), r.y(), r.w(), r.h(), Component.translatable("mmmo.menu.ribbon." + gr.name().toLowerCase(java.util.Locale.ROOT)), () -> {
+                if (Group.of(tab) != gr) open(gr.tabs[0]);
+            }).on(gr == now).note(keyHint(MenuKeys.of(gr.tabs[0]))));
         }
-        // 目録(見出しの段の右。どの頁からも開ける。依頼者の指示 2026-11-22。中身はサーバーが作る: world/Catalog)
-        int cw = font.width(Component.translatable("mmmo.menu.catalog")) + 12;
-        addRenderableWidget(new MmmoButton(panel.right() - PAD - cw, panel.y() + SUB_Y, cw, SUB_H, Component.translatable("mmmo.menu.catalog"),
-                () -> net.neoforged.neoforge.network.PacketDistributor.sendToServer(com.mmmo.world.CatalogRequestPayload.INSTANCE)).style(MmmoButton.Style.MENU));
-        // 文字の倍率(目録の左。押すたびに 1.0 → 1.25 → 1.5)
+        // 下の小さな段: 目録(中身はサーバーが作る: world/Catalog)・文字の倍率(押すたびに 1.0 → 1.25 → 1.5)・称号(状態の頁だけ)
+        int x = MenuBookLayout.LEFT;
+        if (tab == Tab.STATUS) x = link(x, Component.translatable("mmmo.title.open"), () -> minecraft.setScreen(new com.mmmo.client.ui.TitleScreen()));
+        x = link(x, Component.translatable("mmmo.menu.catalog"), () -> PacketDistributor.sendToServer(com.mmmo.world.CatalogRequestPayload.INSTANCE));
         double want = com.mmmo.core.config.ClientConfig.MENU_TEXT_SCALE.get();
-        Component scaleText = Component.translatable("mmmo.menu.text_scale", want == Math.floor(want) ? String.valueOf((int) want) : String.valueOf(want));
-        int zw = font.width(scaleText) + 12;
-        addRenderableWidget(new MmmoButton(panel.right() - PAD - cw - 4 - zw, panel.y() + SUB_Y, zw, SUB_H, scaleText, () -> {
+        link(x, Component.translatable("mmmo.menu.text_scale", want == Math.floor(want) ? String.valueOf((int) want) : String.valueOf(want)), () -> {
             int at = 0;
             for (int k = 0; k < TEXT_SCALES.length; k++) if (Math.abs(TEXT_SCALES[k] - want) < 1e-6) at = k;
             com.mmmo.core.config.ClientConfig.MENU_TEXT_SCALE.set(TEXT_SCALES[(at + 1) % TEXT_SCALES.length]);
             rebuildWidgets();
-        }).style(MmmoButton.Style.MENU));
-        // 称号の画面(冒険者の頁だけ。文字の倍率の左。2026-11-25)
-        if (tab == Tab.STATUS) {
-            Component tt = Component.translatable("mmmo.title.open");
-            int tw2 = font.width(tt) + 12;
-            addRenderableWidget(new MmmoButton(panel.right() - PAD - cw - 4 - zw - 4 - tw2, panel.y() + SUB_Y, tw2, SUB_H, tt,
-                    () -> minecraft.setScreen(new com.mmmo.client.ui.TitleScreen())).style(MmmoButton.Style.MENU));
-        }
-        // まとめた頁の中の切替(見出しの段の左。中身の場所は今までのまま)
+        });
+        // まとめた頁の中の切替(題の右)
         if (now.tabs.length > 1) {
-            int sx = panel.x() + PAD;
-            int sw = Math.min(SUB_W, (panel.w() / 2 - PAD - 60) / now.tabs.length - 3);
+            int sw = 46, sx = MenuBookLayout.LEFT + MenuBookLayout.COL_W - now.tabs.length * (sw + 4) + 4;
             for (Tab t : now.tabs) {
-                addRenderableWidget(new MmmoButton(sx, panel.y() + SUB_Y, sw, SUB_H, Component.translatable("mmmo.menu.sub." + t.name().toLowerCase()), () -> {
-                    tab = t;
-                    rebuildWidgets();
-                }).style(MmmoButton.Style.MENU_TAB).selected(t == tab).hint(keyHint(com.mmmo.client.input.MenuKeys.of(t))));
-                sx += sw + 3;
+                button(BookButton.Look.LINE, font, sx, MenuBookLayout.TITLE_Y + 8, sw, 17, Component.translatable("mmmo.menu.sub." + t.name().toLowerCase(java.util.Locale.ROOT)), () -> open(t)).on(t == tab);
+                sx += sw + 4;
             }
         }
         partyStamp = com.mmmo.client.ClientParty.stamp();
@@ -204,26 +185,133 @@ public class MenuScreen extends MmmoScreen {
         if (tab == Tab.QUESTS) initQuests();
         if (tab != Tab.MAP) mapCentered = false;
         if (tab == Tab.MAP && mapUsable()) initMap();
-        plus.clear();
-        if (tab == Tab.STATUS) {
-            Rect left = statusLeft(body());
-            // 点はスキルボードで振る(2026-12-06。前の「+」は廃止)
-            int by = statsY(body()) + SECTION_H + STAT_ROW * Stat.values().length + 1;
-            plus.add(addRenderableWidget(new MmmoButton(left.x(), by, BOARD_BUTTON_W, 13, Component.translatable("board.mmmo.open"),
-                    () -> net.minecraft.client.Minecraft.getInstance().setScreen(new com.mmmo.client.ui.SkillBoardScreen())).style(MmmoButton.Style.MENU)));
-        }
+        // 点はスキルボードで振る(2026-12-06。前の「+」は廃止)
+        if (tab == Tab.STATUS) button(BookButton.Look.FILL, BookFont.of(12F, pixels), MenuBookLayout.LEFT, STATS_Y + STAT_ROW * Stat.values().length + 7, MenuBookLayout.COL_W, 27, Component.translatable("board.mmmo.open"),
+                () -> minecraft.setScreen(new com.mmmo.client.ui.SkillBoardScreen())).note(Component.translatable("mmmo.menu.stat_points", ClientPlayerRpg.get().unspent()));
+    }
+
+    /** 頁を替える(紙をめくる)。 */
+    private void open(Tab t) {
+        if (t == tab) return;
+        tab = t;
+        turnedAt = net.minecraft.Util.getMillis();
+        rebuildWidgets();
+    }
+
+    private BookButton button(BookButton.Look look, Font f, int x, int y, int w, int h, Component text, Runnable press) {
+        return addRenderableWidget(new BookButton(look, f, small, x, y, w, h, text, press));
+    }
+
+    /** 下の小さな段の字のボタン。次の x を返す。 */
+    private int link(int x, Component text, Runnable press) {
+        int w = small.width(text);
+        button(BookButton.Look.LINK, small, x, height - MenuBookLayout.FOOT, w, 11, text, press);
+        return x + w + 10;
     }
 
     @Override
     public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
-        if (menuScale == 1.0) {
-            super.render(g, mouseX, mouseY, partialTick);
-            return;
-        }
         g.pose().pushPose();
         g.pose().scale((float) menuScale, (float) menuScale, 1F);
-        super.render(g, (int) (mouseX / menuScale), (int) (mouseY / menuScale), partialTick);
+        book(g, (int) (mouseX / menuScale), (int) (mouseY / menuScale), partialTick);
         g.pose().popPose();
+    }
+
+    /** 奥から: 版画(地図の頁は地図)→ 左の紙 → 人の姿 → 左の中身・しおり・札 → めくれる紙。開く時は、左の紙が左から・しおりが上から・札が下から入る。 */
+    private void book(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
+        float k = progress(partialTick);
+        int left = Math.round((k - 1F) * MenuBookLayout.SHEET_RIGHT), down = Math.round((1F - k) * (height - 100)), up = Math.round((k - 1F) * MenuBookLayout.RIBBON_SEL_H);
+        tip = null;
+        if (tab == Tab.MAP && mapUsable()) mapArea(g, mouseX, mouseY);
+        else Book.print(g, print(), width, height, pixels);
+        at(g, left, 0, 0, () -> Book.sheet(g, height));
+        if (k >= 1F) figures(g, mouseX, mouseY);
+        at(g, left, 0, FRONT, () -> leftPage(g, mouseX, mouseY));
+        at(g, 0, down, FRONT, () -> rightPage(g, mouseX, mouseY));
+        for (var child : children()) {
+            if (!(child instanceof net.minecraft.client.gui.components.AbstractWidget w)) continue;
+            boolean ribbon = w instanceof BookButton bb && bb.look() == BookButton.Look.RIBBON, onLeft = !ribbon && w.getX() < MenuBookLayout.EDGE;
+            at(g, onLeft ? left : 0, ribbon ? up : onLeft ? 0 : down, FRONT, () -> w.render(g, mouseX, mouseY, partialTick));
+        }
+        float t = turnedAt < 0 ? 1F : (net.minecraft.Util.getMillis() - turnedAt) / (float) TURN_MS;
+        if (t < 1F) at(g, 0, 0, FRONT, () -> Book.flap(g, Math.round(MenuBookLayout.EDGE * Mth.cos(t * Mth.HALF_PI)), height));
+        at(g, 0, 0, FRONT, () -> {
+            if (tip != null && k >= 1F) Book.tooltip(g, font, tip, mouseX, mouseY, width, height);
+            com.mmmo.client.ui.ScreenNotice.render(g, font, panel, width, height);
+        });
+    }
+
+    /** 人の姿(奥行きのある絵)より手前。 */
+    private static final int FRONT = 300;
+
+    private static void at(GuiGraphics g, int dx, int dy, int z, Runnable draw) {
+        g.pose().pushPose();
+        g.pose().translate(dx, dy, z);
+        draw.run();
+        g.pose().popPose();
+    }
+
+    /** 乗せた時の吹き出し(描く間に決まり、最後に出す)。 */
+    @org.jetbrains.annotations.Nullable
+    private List<FormattedCharSequence> tip;
+
+    private static boolean in(int mouseX, int mouseY, int x, int y, int w, int h) {
+        return mouseX >= x && mouseX < x + w && mouseY >= y && mouseY < y + h;
+    }
+
+    /** 奥の版画: 技の頁は火の場面、依頼の頁は選んだ依頼の場所、ほかは今居る地域。 */
+    private String print() {
+        if (tab == Tab.SKILLS) return "fire";
+        double x = minecraft.player == null ? 0 : minecraft.player.getX(), z = minecraft.player == null ? 0 : minecraft.player.getZ();
+        if (tab == Tab.QUESTS && shownQuest != null) {
+            if (QUEST_PRINTS.containsKey(shownQuest.id())) return QUEST_PRINTS.get(shownQuest.id());
+            if (shownQuest.data() instanceof QuestSyncPayload.Quest q) {
+                QuestSyncPayload.Goal goal = questPlace(q);
+                if (goal != null) {
+                    x = goal.x();
+                    z = goal.z();
+                }
+            }
+        }
+        return switch (com.mmmo.world.Continent.regionAt(x, z)) {
+            case RIEFE -> "riefe";
+            case ELDA -> "elda";
+            case CALM -> "calm";
+            case GLACIE -> "glacie";
+            case NOCTE -> "noct";
+            case ASHVEL -> "ashvel";
+        };
+    }
+
+    /** 相手の姿の版画がある依頼。 */
+    private static final java.util.Map<String, String> QUEST_PRINTS = java.util.Map.of("boss_mask_owl", "owl");
+
+    /** 状態の頁は自分、パーティの頁は自分と、近くに居る仲間。 */
+    private void figures(GuiGraphics g, int mouseX, int mouseY) {
+        LocalPlayer p = minecraft.player;
+        if (p == null || tab != Tab.STATUS && tab != Tab.PARTY) return;
+        boolean wide = MenuBookLayout.wide(width);
+        int foot = tab == Tab.STATUS ? MenuBookLayout.skills(width, height).y() - 2 : wide ? height - 26 : partySlip().y() - 2;
+        int scale = Math.round((foot - 34) / 2.1F), x = MenuBookLayout.EDGE + (wide ? 72 : 50);
+        if (tab == Tab.PARTY) {
+            scale = Math.min(scale, wide ? 62 : 44);
+            int step = Math.round(scale * 0.72F), n = 0;
+            for (com.mmmo.party.PartyStatePayload.Member m : com.mmmo.client.ClientParty.get().members()) {
+                net.minecraft.world.entity.player.Player other = m.id().equals(p.getUUID()) ? null : minecraft.level.getPlayerByUUID(m.id());
+                if (other == null || ++n > 3) continue;
+                Book.figure(g, other, x - 14 + n * step, foot - 10 - n * 8, Math.round(scale * (1F - n * 0.08F)), mouseX, mouseY, -14F);
+            }
+            x -= 22;
+        }
+        Book.figure(g, p, x, foot, scale, mouseX, mouseY, -22F);
+    }
+
+    /** 頁の大きな題(幅に合わせて 3 段の大きさ)。 */
+    private void title(GuiGraphics g, Component text, int room) {
+        Font f = bigFont.width(text) <= room ? bigFont : BookFont.of(21F, pixels);
+        if (f.width(text) > room) f = titleFont;
+        int size = f == bigFont ? 28 : f == titleFont ? 16 : 21;
+        g.drawString(f, com.mmmo.client.ui.UiText.fit(f, text.getString(), room), MenuBookLayout.LEFT, MenuBookLayout.TITLE_Y + (28 - size) / 2, Book.INK, false);
     }
 
     @Override
@@ -234,13 +322,6 @@ public class MenuScreen extends MmmoScreen {
     @Override
     public void mouseMoved(double mouseX, double mouseY) {
         super.mouseMoved(mouseX / menuScale, mouseY / menuScale);
-    }
-
-    /** メニューのボタンは全部、金の板の見た目(2026-11-25: 状態の頁と揃える。切替のボタンは選んでいる時に宝石の印)。 */
-    @Override
-    protected <T extends net.minecraft.client.gui.components.events.GuiEventListener & net.minecraft.client.gui.components.Renderable & net.minecraft.client.gui.narration.NarratableEntry> T addRenderableWidget(T widget) {
-        if (widget instanceof MmmoButton b && (b.currentStyle() == MmmoButton.Style.BUTTON || b.currentStyle() == MmmoButton.Style.TAB)) b.style(MmmoButton.Style.MENU);
-        return super.addRenderableWidget(widget);
     }
 
     /** 依頼の検索の欄を打っている間に作り直す時(進み具合の同期・ホイール)は、作り直した欄へ打ち続けられるようにする。 */
@@ -255,67 +336,55 @@ public class MenuScreen extends MmmoScreen {
         return key.isUnbound() ? Component.empty() : key.getTranslatedKeyMessage();
     }
 
-    /** 外枠(石と鉄)・見出しの鉄の板・頁の切替の下の線・Esc の知らせ(2026-11-24 作り直し。理論書 P3・P10)。 */
-    @Override
-    protected void drawFrame(GuiGraphics g) {
-        g.blitSprite(com.mmmo.client.ui.UiSprites.MENU_FRAME, panel.x(), panel.y(), panel.w(), panel.h());
-        int tw = font.width(title) + TITLE_PLATE_PAD * 2;
-        g.blitSprite(com.mmmo.client.ui.UiSprites.MENU_TITLE, panel.centerX() - tw / 2, panel.y() + 1, tw, TITLE_PLATE_H);
-        g.drawString(font, title, panel.centerX() - font.width(title) / 2, panel.y() + 6, UiTheme.RIBBON, true);
-        // 頁の切替の下の線(選んだ頁の札がこの線を隠して、頁とつながって見える)
-        int ly = panel.y() + TOP + TAB_H - 1;
-        g.fill(panel.x() + PAD - 4, ly, panel.right() - PAD + 4, ly + 1, 0xFF0C0E16);
-        Component esc = Component.translatable("mmmo.menu.esc_hint");
-        g.drawString(font, esc, panel.right() - 20 - font.width(esc), panel.bottom() - 11, UiTheme.MENU_KEY_ON_STONE, true);
-    }
-
-    /** 状態の頁: 見出し(区切りの線つき)の高さ、振り分けの 1 行の高さ。 */
-    private static final int SECTION_H = 14, STAT_ROW = 13;
-
-    /** 状態の頁の左(冒険者と振り分け)と右(能力値とスキル)。 */
-    private static Rect statusLeft(Rect b) {
-        return new Rect(b.x(), b.y(), b.w() * 46 / 100, b.h());
-    }
-
-    private static Rect statusRight(Rect b) {
-        int x = b.x() + b.w() * 46 / 100 + 16;
-        return new Rect(x, b.y(), b.right() - x, b.h());
-    }
-
-    /** 状態の頁の、振り分けの見出しの y。 */
-    private static int statsY(Rect body) {
-        return body.y() + 40;
-    }
-
-    /** 見出し(臙脂の字と、下の細い線。右に添える字)。理論書 P4: 区切りは余白を主に、線は補助。 */
-    private void section(GuiGraphics g, Component text, int x, int y, int w, @org.jetbrains.annotations.Nullable Component right, int rightColor) {
-        g.drawString(font, text, x, y, UiTheme.TITLE, false);
-        if (right != null) g.drawString(font, right, x + w - font.width(right), y, rightColor, false);
-        g.fill(x, y + 10, x + w, y + 11, UiTheme.MENU_RULE);
-    }
-
-    /** 見出し(区切りの線つき。右に添える字なし)。2026-11-25: 状態の頁と同じ形を全部の頁へ。 */
+    /** 見出し(朱の字)。 */
     private void head(GuiGraphics g, Component text, int x, int y, int w) {
-        section(g, text, x, y, w, null, 0);
+        g.drawString(headFont, com.mmmo.client.ui.UiText.fit(headFont, text.getString(), w), x, y, Book.ACCENT, false);
     }
 
-    /** 中身を描く所(頁の切替の下。外枠の縁の内側)。 */
+    /** 折り返した文(行の高さ line。maxLines まで)。次の y を返す。 */
+    private int para(GuiGraphics g, Font f, Component text, int x, int y, int w, int color, int maxLines, int line) {
+        for (FormattedCharSequence s : com.mmmo.client.ui.UiText.clamp(f, text, w, maxLines)) {
+            g.drawString(f, s, x, y, color, false);
+            y += line;
+        }
+        return y;
+    }
+
+    /** デザリアの頁(止めている。2026-12-08)の中身を描く所。 */
     private Rect body() {
-        int y = panel.y() + TOP + TAB_H + 5;
-        return new Rect(panel.x() + PAD, y, panel.w() - PAD * 2, panel.bottom() - PAD - y);
+        return new Rect(MenuBookLayout.LEFT, MenuBookLayout.TITLE_Y + 34, 360, 185);
     }
 
     @Override
-    protected void renderContent(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
-        Rect b = body();
+    protected void renderContent(GuiGraphics g, int mouseX, int mouseY, float partialTick) {}
+
+    private void leftPage(GuiGraphics g, int mouseX, int mouseY) {
         switch (tab) {
-            case STATUS -> status(g, b, mouseX, mouseY);
-            case QUESTS -> quests(g, questBody());
-            case MAP -> map(g, b, mouseX, mouseY);
-            case PARTY -> party(g, b);
-            case CLAN -> clan(g, b, mouseX, mouseY);
-            case DESARIA -> desaria(g, b, mouseX, mouseY);
-            case SKILLS -> skills(g, b, mouseX, mouseY);
+            case STATUS -> statusLeft(g, mouseX, mouseY);
+            case QUESTS -> questsLeft(g);
+            case MAP -> mapLeft(g, mouseX, mouseY);
+            case PARTY -> partyLeft(g);
+            case CLAN -> clanLeft(g);
+            case DESARIA -> title(g, Component.translatable("mmmo.menu.desaria"), MenuBookLayout.COL_W);
+            case SKILLS -> skillsLeft(g, mouseX, mouseY);
+        }
+    }
+
+    private void rightPage(GuiGraphics g, int mouseX, int mouseY) {
+        Component esc = Component.translatable("mmmo.menu.esc_hint");
+        Book.label(g, small, esc, MenuBookLayout.SHEET_RIGHT + 12 + small.width(esc) / 2, 7, Book.SUB, 8);
+        switch (tab) {
+            case STATUS -> statusRight(g, mouseX, mouseY);
+            case QUESTS -> questsRight(g, mouseX, mouseY);
+            case MAP -> mapRight(g);
+            case PARTY -> partyRight(g);
+            case CLAN -> clanRight(g, mouseX, mouseY);
+            case DESARIA -> {
+                Rect b = body();
+                Book.slip(g, new Rect(b.x() - 8, b.y() - 8, b.w() + 16, b.h() + 16));
+                desaria(g, b, mouseX, mouseY);
+            }
+            case SKILLS -> skillsRight(g, mouseX, mouseY);
         }
     }
 
@@ -350,8 +419,7 @@ public class MenuScreen extends MmmoScreen {
         }
         for (Tab t : Tab.values()) {
             if (MenuKeys.of(t).matches(keyCode, scanCode)) {
-                tab = t;
-                rebuildWidgets();
+                open(t);
                 return true;
             }
         }
@@ -516,41 +584,60 @@ public class MenuScreen extends MmmoScreen {
         PacketDistributor.sendToServer(new com.mmmo.skill.SkillEditPayload(kind, skill, slot));
     }
 
+    /** 技の頁: 左の枠の 1 行と上端、右の札の 1 行と、説明を出す高さ。 */
+    private static final int SLOT_ROW = 28, SLOT_Y = 62, SKILL_ROW = 22, SKILL_DESC = 46, SKILL_DESC_FROM = 200;
+    /** 右の札で説明を出しているスキル(最後に乗せた物)。 */
+    private String skillShown = "";
+
+    /** 右の札(使えるスキル)。 */
+    private Rect skillSlip() {
+        com.mmmo.skill.SkillLoadoutPayload st = com.mmmo.client.ClientSkillLoadout.get();
+        int n = skillPool(st).size(), rows = skillRows();
+        return MenuBookLayout.slip(width, height, skillQuirks || skillDesaria ? 9999 : n == 0 ? 60 : 26 + Math.min(n, rows) * SKILL_ROW + (n > rows ? 20 : 6) + (skillDescShown() ? SKILL_DESC + 2 : 4));
+    }
+
+    /** 説明まで出す高さがあるか(低い画面では吹き出しだけ)。 */
+    private boolean skillDescShown() {
+        return MenuBookLayout.slipMaxH(height) >= SKILL_DESC_FROM;
+    }
+
+    /** 1 頁の行数。 */
+    private int skillRows() {
+        return Math.max(1, (MenuBookLayout.slipMaxH(height) - 26 - 20 - (skillDescShown() ? SKILL_DESC + 2 : 4)) / SKILL_ROW);
+    }
+
     private void initSkills() {
         com.mmmo.skill.SkillLoadoutPayload st = com.mmmo.client.ClientSkillLoadout.get();
-        Rect b = body();
+        int right = MenuBookLayout.LEFT + MenuBookLayout.COL_W;
         // 左: 枠の「外す」(固有スキルも外せる: 依頼者の指示 2026-11-22)
+        Component clear = Component.translatable("mmmo.menu.skill_edit.clear");
         for (int k = 0; k < st.equipped().size(); k++) {
             int slot = k;
-            if (st.equipped().get(k).isEmpty()) continue;
-            int y = b.y() + 14 + k * SKILL_ROW;
-            addRenderableWidget(new MmmoButton(b.x() + SKILL_LEFT - 30, y + 3, 28, 14, Component.translatable("mmmo.menu.skill_edit.clear"),
-                    () -> sendSkill(com.mmmo.skill.SkillLoadout.CLEAR, "", slot)));
+            if (!st.equipped().get(k).isEmpty()) button(BookButton.Look.LINK, small, right - small.width(clear), SLOT_Y + k * SLOT_ROW + 9, small.width(clear), 11, clear,
+                    () -> sendSkill(com.mmmo.skill.SkillLoadout.CLEAR, "", slot));
         }
         // パッシブの画面(2026-11-16)
-        addRenderableWidget(new MmmoButton(b.x() + SKILL_LEFT - 8 - 44, b.y() - 3, 44, 13, Component.translatable("mmmo.passive.open"),   // 左の欄の見出し「枠」の右端
-                () -> net.minecraft.client.Minecraft.getInstance().setScreen(new com.mmmo.client.ui.PassiveScreen())));
+        button(BookButton.Look.LINE, headFont, MenuBookLayout.LEFT, SLOT_Y + (st.equipped().size() + 1) * SLOT_ROW + 8, MenuBookLayout.COL_W, 21, Component.translatable("mmmo.passive.open"),
+                () -> minecraft.setScreen(new com.mmmo.client.ui.PassiveScreen()));
+        Rect s = skillSlip();
+        int rx = s.x() + 12, rr = s.right() - 12;
         // 右の欄の切り替え(覚えたスキル / デザリアのスキル)
-        int tw = 52;
-        if (com.mmmo.desaria.Desarias.ON) addRenderableWidget(new MmmoButton(b.right() - tw, b.y() - 3, tw, 13,
+        if (com.mmmo.desaria.Desarias.ON) button(BookButton.Look.LINE, small, rr - 52, s.y() + 8, 52, 13,
                 Component.translatable(skillDesaria ? "mmmo.menu.skill_edit.view_learned" : "mmmo.menu.skill_edit.view_desaria"), () -> {
             // 奇行の欄は無くした(依頼者の指示 2026-11-16)。覚えたスキルとデザリアのスキルの切り替えだけ
             skillDesaria = !skillDesaria;
             skillQuirks = false;
             rebuildWidgets();
-        }));
+        });
         if (skillDesaria || skillQuirks) return;
-        // 右: 固有スキルと覚えたスキル(頁ごと)。枠ごとの「枠 N」と「忘れる」(固有スキルは忘れられない)
+        // 右: 固有スキルと覚えたスキル(頁ごと)。枠の番号と「忘れる」(固有スキルは忘れられない)
         java.util.List<String> learned = skillPool(st);
-        int pages = Math.max(1, (learned.size() + SKILL_ROWS - 1) / SKILL_ROWS);
+        int rows = skillRows(), pages = Math.max(1, (learned.size() + rows - 1) / rows);
         skillPage = Math.max(0, Math.min(skillPage, pages - 1));
-        int rx = b.x() + SKILL_LEFT + 8;
-        for (int i = skillPage * SKILL_ROWS; i < learned.size() && i < (skillPage + 1) * SKILL_ROWS; i++) {
+        for (int i = skillPage * rows; i < learned.size() && i < (skillPage + 1) * rows; i++) {
             String id = learned.get(i);
-            int y = b.y() + 14 + (i - skillPage * SKILL_ROWS) * SKILL_ROW;
-            int bx = b.right() - 36;
-            boolean locked = st.locked().contains(id) || st.fixed().contains(id);
-            MmmoButton forget = addRenderableWidget(new MmmoButton(bx, y + 3, 36, 14,
+            int y = s.y() + 26 + (i - skillPage * rows) * SKILL_ROW, bx = rr - FORGET_W;
+            BookButton forget = button(BookButton.Look.LINK, small, bx, y + 5, FORGET_W, 11,
                     Component.translatable(forgetArmed.equals(id) ? "mmmo.menu.skill_edit.forget_sure" : "mmmo.menu.skill_edit.forget"), () -> {
                 if (forgetArmed.equals(id)) {
                     sendSkill(com.mmmo.skill.SkillLoadout.FORGET, id, 0);
@@ -559,27 +646,33 @@ public class MenuScreen extends MmmoScreen {
                     forgetArmed = id;
                 }
                 rebuildWidgets();
-            }));
-            forget.active = !locked;
+            });
+            forget.visible = !st.locked().contains(id) && !st.fixed().contains(id);
             for (int k = st.equipped().size() - 1; k >= 0; k--) {
                 int slot = k;
-                bx -= 26;
-                MmmoButton put = addRenderableWidget(new MmmoButton(bx, y + 3, 24, 14, Component.literal(String.valueOf(k + 1)),
-                        () -> sendSkill(com.mmmo.skill.SkillLoadout.EQUIP, id, slot)));
-                put.active = !id.equals(st.equipped().get(k));
+                bx -= SLOT_BTN + (k == st.equipped().size() - 1 ? 6 : 2);
+                boolean here = id.equals(st.equipped().get(k));
+                BookButton put = button(BookButton.Look.LINE, font, bx, y + 3, SLOT_BTN, 15, Component.literal(String.valueOf(k + 1)), () -> {
+                    if (!here) sendSkill(com.mmmo.skill.SkillLoadout.EQUIP, id, slot);
+                });
+                put.on(here);
             }
         }
         if (pages > 1) {
-            addRenderableWidget(new MmmoButton(rx, b.bottom() - 14, 20, 14, Component.literal("<"), () -> {
+            int y = s.bottom() - 19 - (skillDescShown() ? SKILL_DESC : 0);
+            button(BookButton.Look.LINE, font, rr - 34, y, 16, 14, Component.literal("<"), () -> {
                 skillPage = Math.max(0, skillPage - 1);
                 rebuildWidgets();
-            })).active = skillPage > 0;
-            addRenderableWidget(new MmmoButton(rx + 24, b.bottom() - 14, 20, 14, Component.literal(">"), () -> {
+            }).active = skillPage > 0;
+            button(BookButton.Look.LINE, font, rr - 16, y, 16, 14, Component.literal(">"), () -> {
                 skillPage = skillPage + 1;
                 rebuildWidgets();
-            })).active = skillPage < pages - 1;
+            }).active = skillPage < pages - 1;
         }
     }
+
+    /** 「忘れる」と枠の番号のボタンの幅。 */
+    private static final int FORGET_W = 25, SLOT_BTN = 15;
 
     /** 右の欄に並べるスキル: 固有スキル → 覚えたスキル(重なりは除く)。 */
     private static java.util.List<String> skillPool(com.mmmo.skill.SkillLoadoutPayload st) {
@@ -588,74 +681,97 @@ public class MenuScreen extends MmmoScreen {
         return out;
     }
 
-    /** スキルの印と名前の 1 行(名前は幅で切る)。 */
-    private void skillRow(GuiGraphics g, String id, int x, int y, int w, int color) {
-        skillRow(g, id, x, y, w, color, 6);
+    /** スキルのキーの字(割り当てが無ければ枠の番号)。 */
+    private static String slotKey(int slot) {
+        String k = slot < SkillKeys.KEYS.length ? keyHint(SkillKeys.KEYS[slot]).getString() : "";
+        return k.isEmpty() ? String.valueOf(slot + 1) : k;
     }
 
-    /** nameDy = 名前の行の高さ(下に 2 行目を書く時は上へ寄せる)。 */
-    private void skillRow(GuiGraphics g, String id, int x, int y, int w, int color, int nameDy) {
-        g.blit(UiSprites.skillIcon(id), x, y + 2, 0, 0, 16, 16, 16, 16);
-        g.drawString(font, com.mmmo.client.ui.UiText.fit(font, skillName(id).getString(), w - 20), x + 20, y + nameDy, color, false);   // 権能の枠(break_*)はデザリアの部品の名前(2026-11-25)
-    }
-
-    private void skills(GuiGraphics g, Rect b, int mouseX, int mouseY) {
+    private void skillsLeft(GuiGraphics g, int mouseX, int mouseY) {
         com.mmmo.skill.SkillLoadoutPayload st = com.mmmo.client.ClientSkillLoadout.get();
+        int x = MenuBookLayout.LEFT, w = MenuBookLayout.COL_W;
+        title(g, Component.translatable("mmmo.menu.ribbon.skills"), w);
+        head(g, Component.translatable("mmmo.menu.skill_edit.slots"), x, SLOT_Y - 13, w);
+        if (ClientPlayerRpg.get().classId().isEmpty()) return;
+        java.util.List<String> ids = new ArrayList<>(st.equipped());
+        String ult = ClientSkillState.get().skills().size() > com.mmmo.skill.SkillRunner.ULTIMATE_SLOT ? ClientSkillState.get().skills().get(com.mmmo.skill.SkillRunner.ULTIMATE_SLOT) : "";
+        ids.add(ult);
+        for (int k = 0; k < ids.size(); k++) {
+            boolean last = k == ids.size() - 1;
+            String id = ids.get(k);
+            int y = SLOT_Y + k * SLOT_ROW;
+            g.drawString(number, com.mmmo.client.ui.UiText.fit(number, slotKey(last ? com.mmmo.skill.SkillRunner.ULTIMATE_SLOT : k), 14), x, y + 8, id.isEmpty() ? Book.DIM : Book.INK, false);
+            if (id.isEmpty()) g.drawString(font, Component.translatable(last ? "mmmo.menu.skill_edit.no_ultimate" : "mmmo.menu.skill_edit.empty"), x + 44, y + 9, Book.DIM, false);
+            else {
+                g.blit(UiSprites.skillIcon(id), x + 16, y + 3, 22, 22, 0F, 0F, 16, 16, 16, 16);
+                g.drawString(font, com.mmmo.client.ui.UiText.fit(font, skillName(id).getString(), w - 44 - 22), x + 44, y + 9, Book.INK, false);
+                if (last) {
+                    Component mark = Component.translatable("mmmo.menu.ougi");
+                    g.drawString(small, mark, x + w - small.width(mark), y + 10, Book.SUB, false);
+                }
+                if (in(mouseX, mouseY, x, y, w - 22, SLOT_ROW)) tip = skillTip(id, st);
+            }
+            g.fill(x, y + SLOT_ROW - 1, x + w, y + SLOT_ROW, Book.RULE);
+        }
+        // 固有スキルと忘れるの説明(背の低い画面では出さない)
+        int y = SLOT_Y + ids.size() * SLOT_ROW + 38, lines = (height - MenuBookLayout.FOOT - 6 - y) / 10;
+        if (lines >= 5) para(g, small, Component.translatable("mmmo.menu.skill_edit.hint"), x, y, w, Book.SUB, lines, 10);
+    }
+
+    private List<FormattedCharSequence> skillTip(String id, com.mmmo.skill.SkillLoadoutPayload st) {
+        return com.mmmo.client.ui.UiText.split(font, com.mmmo.client.ClientSkillOwners.tip(id)
+                .append(st.locked().contains(id) ? Component.literal("\n").append(Component.translatable(lockedKey(id))) : Component.empty()), 220);
+    }
+
+    private void skillsRight(GuiGraphics g, int mouseX, int mouseY) {
+        com.mmmo.skill.SkillLoadoutPayload st = com.mmmo.client.ClientSkillLoadout.get();
+        Rect s = skillSlip();
+        Book.slip(g, s);
+        int rx = s.x() + 12, rw = s.w() - 24;
         if (ClientPlayerRpg.get().classId().isEmpty()) {
-            UiDraw.textCentered(g, font, Component.translatable("mmmo.menu.skill_edit.no_class"), b.centerX(), b.y() + 30, UiTheme.MENU_DIM);
+            para(g, font, Component.translatable("mmmo.menu.skill_edit.no_class"), rx, s.y() + 12, rw, Book.SUB, 3, 13);
             return;
         }
-        String hover = "";
-        // 左: 枠(固有は変えられない、空いた枠は選んだスキル)と必殺の枠
-        head(g, Component.translatable("mmmo.menu.skill_edit.slots"), b.x(), b.y(), SKILL_LEFT - 4);
-        int y = b.y() + 14;
-        int n = 0;
-        for (String id : st.equipped()) {
-            g.drawString(font, String.valueOf(++n), b.x(), y + 6, UiTheme.MENU_DIM, false);
-            if (id.isEmpty()) g.drawString(font, Component.translatable("mmmo.menu.skill_edit.empty"), b.x() + 30, y + 6, UiTheme.TEXT_DISABLED, false);
-            else {
-                skillRow(g, id, b.x() + 10, y, SKILL_LEFT - 42, UiTheme.TEXT);   // 明るい地の画面で読める色(前の金色は地に溶けて読めなかった)
-                if (mouseX >= b.x() && mouseX < b.x() + SKILL_LEFT - 32 && mouseY >= y && mouseY < y + SKILL_ROW) hover = id;
-            }
-            y += SKILL_ROW;
-        }
-        String ult = ClientSkillState.get().skills().size() > com.mmmo.skill.SkillRunner.ULTIMATE_SLOT ? ClientSkillState.get().skills().get(com.mmmo.skill.SkillRunner.ULTIMATE_SLOT) : "";
-        g.drawString(font, "Q", b.x(), y + 6, UiTheme.MENU_DIM, false);
-        if (ult.isEmpty()) g.drawString(font, Component.translatable("mmmo.menu.skill_edit.no_ultimate"), b.x() + 30, y + 6, UiTheme.TEXT_DISABLED, false);
-        else skillRow(g, ult, b.x() + 10, y, SKILL_LEFT - 10, UiTheme.TEXT_REPORT);   // 明るい地で読める色(2026-11-25: 前の黄色は地に溶けた)
-        wrapped(g, Component.translatable("mmmo.menu.skill_edit.hint"), b.x(), y + SKILL_ROW + 4, SKILL_LEFT, UiTheme.MENU_DIM, 4);
-        int rx = b.x() + SKILL_LEFT + 8, rw = b.right() - rx;
         if (skillQuirks) {
-            quirks(g, rx, b.y(), rw, b.bottom(), mouseX, mouseY);
-            if (!hover.isEmpty()) g.renderTooltip(font, com.mmmo.client.ui.UiText.split(font, com.mmmo.client.ClientSkillOwners.tip(hover), 220), mouseX, mouseY);
+            quirks(g, rx, s.y() + 10, rw, s.bottom() - 8, mouseX, mouseY);
             return;
         }
         if (skillDesaria) {
-            desariaSkills(g, rx, b.y(), rw, b.bottom(), mouseX, mouseY, hover, st);
+            desariaSkills(g, rx, s.y() + 10, rw, s.bottom() - 8, mouseX, mouseY, "", st);
             return;
         }
-        // 右: 固有スキルと覚えたスキル
-        head(g, Component.translatable("mmmo.menu.skill_edit.learned"), rx, b.y(), rw);
+        head(g, Component.translatable("mmmo.menu.skill_edit.learned"), rx, s.y() + 9, rw);
         java.util.List<String> learned = skillPool(st);
-        if (learned.isEmpty()) wrapped(g, Component.translatable("mmmo.menu.skill_edit.none"), rx, b.y() + 16, rw, UiTheme.MENU_DIM, 3);
-        int buttons = 36 + 26 * st.equipped().size() + 4;
-        for (int i = skillPage * SKILL_ROWS; i < learned.size() && i < (skillPage + 1) * SKILL_ROWS; i++) {
+        if (learned.isEmpty()) {
+            para(g, font, Component.translatable("mmmo.menu.skill_edit.none"), rx, s.y() + 28, rw, Book.SUB, 3, 13);
+            return;
+        }
+        boolean desc = skillDescShown();
+        int rows = skillRows(), buttons = FORGET_W + (SLOT_BTN + 2) * st.equipped().size() + 8;
+        if (!learned.contains(skillShown)) skillShown = learned.get(Math.min(learned.size() - 1, skillPage * rows));
+        for (int i = skillPage * rows; i < learned.size() && i < (skillPage + 1) * rows; i++) {
             String id = learned.get(i);
-            int ry = b.y() + 14 + (i - skillPage * SKILL_ROWS) * SKILL_ROW;
-            boolean on = st.equipped().contains(id);
-            // デザリアの能力で得たスキル(忘れられない)は桃色の名前。説明は乗せた時の吹き出し
-            // 固有スキルは名前の下の行に「固有」(忘れられない)。名前は同じ幅のまま(2026-11-26: 右に並べると 2 文字で切れていた)
-            boolean fixed = st.fixed().contains(id);
-            skillRow(g, id, rx, ry, rw - buttons, on ? UiTheme.TEXT_REPORT : st.locked().contains(id) ? 0xFFFF6AD5 : UiTheme.TEXT, fixed ? 1 : 6);
-            if (fixed) g.drawString(font, Component.translatable("mmmo.menu.skill_edit.fixed"), rx + 20, ry + 11, UiTheme.TEXT_DISABLED, false);
-            if (mouseX >= rx && mouseX < b.right() - buttons && mouseY >= ry && mouseY < ry + SKILL_ROW) hover = id;
+            int y = s.y() + 26 + (i - skillPage * rows) * SKILL_ROW;
+            boolean over = in(mouseX, mouseY, rx, y, rw - buttons, SKILL_ROW), fixed = st.fixed().contains(id);
+            if (over) {
+                skillShown = id;
+                if (!desc || st.locked().contains(id)) tip = skillTip(id, st);
+            }
+            if (desc && id.equals(skillShown)) g.fill(rx - 5, y, rx + rw + 5, y + SKILL_ROW - 1, Book.SEL);
+            g.blit(UiSprites.skillIcon(id), rx, y + 2, 17, 17, 0F, 0F, 16, 16, 16, 16);
+            // 固有スキルは「忘れる」の所に「固有」(忘れられない)
+            g.drawString(font, com.mmmo.client.ui.UiText.fit(font, skillName(id).getString(), rw - buttons - 22), rx + 22, y + 6, Book.INK, false);
+            if (fixed) g.drawString(small, Component.translatable("mmmo.menu.skill_edit.fixed"), rx + rw - FORGET_W, y + 7, Book.SUB, false);
+            g.fill(rx, y + SKILL_ROW - 1, rx + rw, y + SKILL_ROW, Book.RULE);
         }
-        if (learned.size() > SKILL_ROWS) {
-            int pages = (learned.size() + SKILL_ROWS - 1) / SKILL_ROWS;
-            g.drawString(font, (skillPage + 1) + " / " + pages, rx + 50, b.bottom() - 11, UiTheme.MENU_DIM, false);
+        if (learned.size() > rows) g.drawString(small, (skillPage + 1) + " / " + (learned.size() + rows - 1) / rows, rx, s.bottom() - 16 - (desc ? SKILL_DESC : 0), Book.SUB, false);
+        if (desc) {
+            int y = s.bottom() - SKILL_DESC;
+            g.blit(UiSprites.skillIcon(skillShown), rx, y + 2, 32, 32, 0F, 0F, 16, 16, 16, 16);
+            g.drawString(headFont, skillName(skillShown), rx + 40, y, Book.INK, false);
+            para(g, small, skillDesc(skillShown), rx + 40, y + 14, rw - 40, Book.SUB, 3, 9);
+            if (in(mouseX, mouseY, rx, y, rw, SKILL_DESC - 6)) tip = skillTip(skillShown, st);
         }
-        if (!hover.isEmpty()) g.renderTooltip(font, com.mmmo.client.ui.UiText.split(font, com.mmmo.client.ClientSkillOwners.tip(hover)
-                .append(st.locked().contains(hover) ? Component.literal("\n").append(Component.translatable(lockedKey(hover))) : Component.empty()), 220), mouseX, mouseY);
     }
 
     /** スキルの頁の右の欄の「奇行スキル」(依頼者の決定 2026-11-14: 覚えた物は名前と説明、未知の物は「???」、数は「覚えた数/全部」)。 */
@@ -694,7 +810,7 @@ public class MenuScreen extends MmmoScreen {
         Component tip = null;
         if (!st.hasClass() || st.tier() <= 0) {
             head(g, Component.translatable("mmmo.menu.desaria.actives"), rx, y, rw);
-            wrapped(g, Component.translatable("mmmo.menu.skill_edit.desaria_none"), rx, y + LINE + 5, rw, UiTheme.MENU_DIM, 4);
+            wrapped(g, Component.translatable("mmmo.menu.skill_edit.desaria_none"), rx, y + LINE + 5, rw, UiTheme.TEXT_DIM, 4);
         } else {
             java.util.List<String> passives = new java.util.ArrayList<>(st.parts());
             passives.removeAll(st.actives());
@@ -703,12 +819,12 @@ public class MenuScreen extends MmmoScreen {
                 if (y > bottom - LINE * 2) break;
                 head(g, Component.translatable(sec == 0 ? "mmmo.menu.desaria.actives" : "mmmo.menu.desaria.passives"), rx, y, rw);
                 y += LINE + 4;
-                if (list.isEmpty()) y = wrapped(g, Component.translatable(sec == 0 ? "mmmo.menu.desaria.no_actives" : "mmmo.menu.desaria.no_passives"), rx, y, rw, UiTheme.MENU_DIM, 2) + 3;
+                if (list.isEmpty()) y = wrapped(g, Component.translatable(sec == 0 ? "mmmo.menu.desaria.no_actives" : "mmmo.menu.desaria.no_passives"), rx, y, rw, UiTheme.TEXT_DIM, 2) + 3;
                 for (String part : list) {
                     if (y > bottom - LINE * 2) break;
                     Component name = Component.translatable("desaria.mmmo.part." + part), desc = Component.translatable("desaria.mmmo.part." + part + ".desc");
                     g.drawString(font, com.mmmo.client.ui.UiText.fit(font, name.getString(), rw), rx, y, color, false);
-                    g.drawString(font, com.mmmo.client.ui.UiText.fit(font, desc.getString(), rw), rx, y + LINE, UiTheme.MENU_DIM, false);
+                    g.drawString(font, com.mmmo.client.ui.UiText.fit(font, desc.getString(), rw), rx, y + LINE, UiTheme.TEXT_DIM, false);
                     if (mouseX >= rx && mouseX < rx + rw && mouseY >= y && mouseY < y + LINE * 2) tip = name.copy().append("\n").append(desc);
                     y += LINE * 2 + 3;
                 }
@@ -756,7 +872,7 @@ public class MenuScreen extends MmmoScreen {
     private void desaria(GuiGraphics g, Rect b, int mouseX, int mouseY) {
         com.mmmo.desaria.DesariaPayload st = com.mmmo.client.ClientDesaria.get();
         if (!st.hasClass()) {
-            UiDraw.textCentered(g, font, Component.translatable("mmmo.menu.desaria.asleep"), b.centerX(), b.y() + 30, UiTheme.MENU_DIM);
+            UiDraw.textCentered(g, font, Component.translatable("mmmo.menu.desaria.asleep"), b.centerX(), b.y() + 30, UiTheme.TEXT_DIM);
             return;
         }
         if (st.wish().isEmpty()) {
@@ -769,9 +885,9 @@ public class MenuScreen extends MmmoScreen {
                 com.mmmo.desaria.Wish w = com.mmmo.desaria.Wish.values()[shown];
                 UiDraw.text(g, font, Component.translatable(w.nameKey()), rx, b.y() + 16, 0xFF000000 | w.color());
                 int y = wrapped(g, Component.translatable("mmmo.menu.desaria.grows", Component.translatable(w.descKey())), rx, b.y() + 30, rw, UiTheme.TEXT, 4);
-                wrapped(g, Component.translatable("mmmo.menu.desaria.seed_hint"), rx, y + 6, rw, UiTheme.MENU_DIM, 4);
+                wrapped(g, Component.translatable("mmmo.menu.desaria.seed_hint"), rx, y + 6, rw, UiTheme.TEXT_DIM, 4);
             } else {
-                wrapped(g, Component.translatable("mmmo.menu.desaria.seed_hover"), rx, b.y() + 16, rw, UiTheme.MENU_DIM, 4);
+                wrapped(g, Component.translatable("mmmo.menu.desaria.seed_hover"), rx, b.y() + 16, rw, UiTheme.TEXT_DIM, 4);
             }
             return;
         }
@@ -789,10 +905,10 @@ public class MenuScreen extends MmmoScreen {
                 UiDraw.text(g, font, Component.translatable(st.needsBranch() ? f.branchKey(id) : f.subKey(id)), fx, b.y() + 16, color);
                 wrapped(g, Component.translatable(st.needsBranch() ? f.branchKey(id) + ".desc" : f.subDescKey(id)), fx, b.y() + 30, fw, UiTheme.TEXT, 7);
             } else {
-                wrapped(g, Component.translatable("mmmo.menu.desaria.form_hover"), fx, b.y() + 16, fw, UiTheme.MENU_DIM, 4);
+                wrapped(g, Component.translatable("mmmo.menu.desaria.form_hover"), fx, b.y() + 16, fw, UiTheme.TEXT_DIM, 4);
             }
             int hintY = b.y() + 16 + (opts.size() + 1) / 2 * 20 + 6;
-            wrapped(g, Component.translatable(st.needsBranch() ? "mmmo.menu.desaria.branch_hint" : "mmmo.menu.desaria.form_hint"), b.x(), Math.max(b.y() + 82, hintY), 168, UiTheme.MENU_DIM, 5);
+            wrapped(g, Component.translatable(st.needsBranch() ? "mmmo.menu.desaria.branch_hint" : "mmmo.menu.desaria.form_hint"), b.x(), Math.max(b.y() + 82, hintY), 168, UiTheme.TEXT_DIM, 5);
             return;
         }
         if (formChooser(st)) {
@@ -810,16 +926,16 @@ public class MenuScreen extends MmmoScreen {
                 int fy = wrapped(g, Component.translatable(f.descKey()), fx, b.y() + 30, fw, UiTheme.TEXT, 6);
                 if (!f.ready()) wrapped(g, Component.translatable("mmmo.menu.desaria.form_later"), fx, fy + 6, fw, 0xFFE0A050, 3);
             } else {
-                wrapped(g, Component.translatable("mmmo.menu.desaria.form_hover"), fx, b.y() + 16, fw, UiTheme.MENU_DIM, 4);
+                wrapped(g, Component.translatable("mmmo.menu.desaria.form_hover"), fx, b.y() + 16, fw, UiTheme.TEXT_DIM, 4);
             }
-            wrapped(g, Component.translatable("mmmo.menu.desaria.form_hint"), b.x(), b.y() + 82, 168, UiTheme.MENU_DIM, 5);
+            wrapped(g, Component.translatable("mmmo.menu.desaria.form_hint"), b.x(), b.y() + 82, 168, UiTheme.TEXT_DIM, 5);
             return;
         }
         if (st.tier() <= 0) {
             // 種(観察中): 孵化までの経験値と、孵化のきっかけ
             UiDraw.text(g, font, Component.translatable("mmmo.menu.desaria.observing", Component.translatable("desaria.mmmo.wish." + st.wish())), b.x(), b.y(), color);
             int y = wrapped(g, Component.translatable("mmmo.menu.desaria.hatch_hint"), b.x(), b.y() + 16, b.w(), UiTheme.TEXT, 4);
-            if (st.need() > 0) g.drawString(font, Component.translatable("mmmo.menu.desaria.progress", Math.min(st.exp(), st.need()), st.need()), b.x(), y + 6, UiTheme.MENU_DIM, false);
+            if (st.need() > 0) g.drawString(font, Component.translatable("mmmo.menu.desaria.progress", Math.min(st.exp(), st.need()), st.need()), b.x(), y + 6, UiTheme.TEXT_DIM, false);
             return;
         }
         // 左: 名前・形態・リソース・補正・武器の性能・必殺スキル・次まで
@@ -831,7 +947,7 @@ public class MenuScreen extends MmmoScreen {
                 Component.translatable("mmmo.menu.desaria.tier." + band), Component.translatable("desaria.mmmo.wish." + st.wish())), b.x(), b.y() + 13, UiTheme.TEXT, false);
         int y = b.y() + 66;
         if (com.mmmo.desaria.Form.effective(st.form()) != com.mmmo.desaria.Form.ARMOR)
-            g.drawString(font, com.mmmo.client.ui.UiText.fit(font, Component.translatable("mmmo.menu.desaria.hint." + com.mmmo.desaria.Form.effective(st.form()).id()).getString(), DES_LEFT), b.x(), b.y() + 50, UiTheme.MENU_DIM, false);
+            g.drawString(font, com.mmmo.client.ui.UiText.fit(font, Component.translatable("mmmo.menu.desaria.hint." + com.mmmo.desaria.Form.effective(st.form()).id()).getString(), DES_LEFT), b.x(), b.y() + 50, UiTheme.TEXT_DIM, false);
         if (st.broken() > 0) {
             g.drawString(font, Component.translatable("mmmo.menu.desaria.broken", (st.broken() + 19) / 20), b.x(), y, 0xFFE06060, false);
             y += LINE;
@@ -842,7 +958,7 @@ public class MenuScreen extends MmmoScreen {
         }
         Component next = st.tier() >= 7 ? Component.translatable("mmmo.menu.desaria.max")
                 : st.need() > 0 ? Component.translatable("mmmo.menu.desaria.progress", Math.min(st.exp(), st.need()), st.need()) : Component.translatable("mmmo.menu.desaria.hidden");
-        if (y < b.bottom() - LINE) wrapped(g, next, b.x(), Math.max(y + 2, b.bottom() - LINE * 2), DES_LEFT, UiTheme.MENU_DIM, 2);
+        if (y < b.bottom() - LINE) wrapped(g, next, b.x(), Math.max(y + 2, b.bottom() - LINE * 2), DES_LEFT, UiTheme.TEXT_DIM, 2);
         // 右: 進化できる時は候補、できない時は固有の能力
         if (st.canEvolve()) {
             head(g, Component.translatable("mmmo.menu.desaria.evolve", st.tier() + 1), rx, b.y(), rw);
@@ -912,65 +1028,107 @@ public class MenuScreen extends MmmoScreen {
             StringBuilder line = new StringBuilder();
             for (var e : grows.entrySet()) line.append(line.length() == 0 ? "" : " / ").append(Component.translatable("desaria.mmmo.part." + e.getKey()).getString()).append(e.getValue() > 1 ? " ×" + e.getValue() : "");
             for (String id : boosts) line.append(line.length() == 0 ? "" : " / ").append(Component.translatable("desaria.mmmo.part." + id).getString());
-            wrapped(g, Component.literal(line.toString()), rx, y, w, UiTheme.MENU_DIM, 3);
+            wrapped(g, Component.literal(line.toString()), rx, y, w, UiTheme.TEXT_DIM, 3);
         }
     }
 
     private void initClan() {
         if (minecraft == null || minecraft.player == null) return;
-        Rect b = body();
         com.mmmo.party.ClanStatePayload st = com.mmmo.client.ClientClan.get();
         java.util.UUID me = minecraft.player.getUUID();
         boolean leader = st.inClan() && st.leader().equals(me);
         boolean staff = leader || st.officers().contains(me);
-        int half = b.w() / 2 - 6;
-        int y = b.y() + LINE * 2 + 6;
+        int x = MenuBookLayout.LEFT, right = x + MenuBookLayout.COL_W;
         if (!st.inClan()) {
             // 入っていない: 名前を打って作る(3000 ヴェル)
-            y = b.y() + LINE + 4;
-            clanName = addRenderableWidget(new net.minecraft.client.gui.components.EditBox(font, b.x(), y + PARTY_ROW, half - 44, 16, Component.translatable("mmmo.menu.clan.name")));
+            clanName = field(x, CLAN_Y + 4, MenuBookLayout.COL_W - 44, Component.translatable("mmmo.menu.clan.name"));
             clanName.setMaxLength(com.mmmo.party.Clans.NAME_MAX);
-            addRenderableWidget(new MmmoButton(b.x() + half - 40, y + PARTY_ROW, 40, 16, Component.translatable("mmmo.menu.clan.create"), () -> sendClan(com.mmmo.party.ClanActionPayload.CREATE, me, clanName.getValue())));
+            button(BookButton.Look.FILL, font, right - 38, CLAN_Y, 38, 17, Component.translatable("mmmo.menu.clan.create"), () -> sendClan(com.mmmo.party.ClanActionPayload.CREATE, me, clanName.getValue()));
         }
+        int y = CLAN_Y;
         for (com.mmmo.party.ClanStatePayload.Member m : st.members()) {
             boolean other = !m.id().equals(me), mStaff = m.id().equals(st.leader()) || st.officers().contains(m.id());
+            int bx = right;
+            if (other && (leader || (staff && !mStaff))) bx = small(bx, y + 1, "mmmo.menu.party.kick", () -> sendClan(com.mmmo.party.ClanActionPayload.KICK, m.id(), ""));
             if (leader && other) {
-                // 副リーダーの任命・解任、リーダーの譲渡、追放
-                addRenderableWidget(new MmmoButton(b.x() + half - PARTY_BTN * 3 - 4, y - 2, PARTY_BTN, PARTY_ROW - 2,
-                        Component.translatable(st.officers().contains(m.id()) ? "mmmo.menu.clan.officer_off" : "mmmo.menu.clan.officer_on"), () -> sendClan(com.mmmo.party.ClanActionPayload.OFFICER, m.id(), "")));
-                addRenderableWidget(new MmmoButton(b.x() + half - PARTY_BTN * 2 - 2, y - 2, PARTY_BTN, PARTY_ROW - 2, Component.translatable("mmmo.menu.party.promote"), () -> sendClan(com.mmmo.party.ClanActionPayload.PROMOTE, m.id(), "")));
+                // 副リーダーの任命・解任、リーダーの譲渡
+                bx = small(bx, y + 1, "mmmo.menu.party.promote", () -> sendClan(com.mmmo.party.ClanActionPayload.PROMOTE, m.id(), ""));
+                small(bx, y + 1, st.officers().contains(m.id()) ? "mmmo.menu.clan.officer_off" : "mmmo.menu.clan.officer_on", () -> sendClan(com.mmmo.party.ClanActionPayload.OFFICER, m.id(), ""));
             }
-            if (other && (leader || (staff && !mStaff)))
-                addRenderableWidget(new MmmoButton(b.x() + half - PARTY_BTN, y - 2, PARTY_BTN, PARTY_ROW - 2, Component.translatable("mmmo.menu.party.kick"), () -> sendClan(com.mmmo.party.ClanActionPayload.KICK, m.id(), "")));
-            y += PARTY_ROW;
+            y += CLAN_ROW;
         }
-        if (st.inClan()) addRenderableWidget(new MmmoButton(b.x(), b.bottom() - 16, 44, 16, Component.translatable("mmmo.menu.party.leave"), () -> sendClan(com.mmmo.party.ClanActionPayload.LEAVE, me, "")));
-        if (leader) {
-            addRenderableWidget(new MmmoButton(b.x() + 48, b.bottom() - 16, 44, 16, Component.translatable("mmmo.menu.clan.disband"), () -> sendClan(com.mmmo.party.ClanActionPayload.DISBAND, me, "")));
-            // 紋章: 形と色を 1 つずつ送る
-            addRenderableWidget(new MmmoButton(b.x() + 96, b.bottom() - 16, 44, 16, Component.translatable("mmmo.menu.clan.emblem_shape"),
-                    () -> sendClan(com.mmmo.party.ClanActionPayload.EMBLEM, me, ((st.emblemShape() + 1) % com.mmmo.party.Clans.EMBLEM_SHAPES) + "," + st.emblemColor())));
-            addRenderableWidget(new MmmoButton(b.x() + 144, b.bottom() - 16, 44, 16, Component.translatable("mmmo.menu.clan.emblem_color"),
-                    () -> sendClan(com.mmmo.party.ClanActionPayload.EMBLEM, me, st.emblemShape() + "," + ((st.emblemColor() + 1) % com.mmmo.party.Clans.EMBLEM_COLORS))));
+        if (st.inClan()) {
+            // 下の段: 抜ける・解散・紋章の形と色(1 つずつ送る)・砦と攻城戦(2026-11-23)
+            y = CLAN_Y + CLAN_ROW * com.mmmo.party.Clans.MAX + 6;
+            int w = (MenuBookLayout.COL_W - 8) / 3;
+            button(BookButton.Look.LINE, font, x, y, w, 16, Component.translatable("mmmo.menu.clan.forts"),
+                    () -> PacketDistributor.sendToServer(new com.mmmo.world.SiegeActionPayload(com.mmmo.world.SiegeActionPayload.OPEN, "")));
+            button(BookButton.Look.LINE, font, x + w + 4, y, w, 16, Component.translatable("mmmo.menu.party.leave"), () -> sendClan(com.mmmo.party.ClanActionPayload.LEAVE, me, ""));
+            if (leader) {
+                button(BookButton.Look.LINE, font, x + (w + 4) * 2, y, w, 16, Component.translatable("mmmo.menu.clan.disband"), () -> sendClan(com.mmmo.party.ClanActionPayload.DISBAND, me, ""));
+                button(BookButton.Look.LINE, font, x, y + 19, w, 16, Component.translatable("mmmo.menu.clan.emblem_shape"),
+                        () -> sendClan(com.mmmo.party.ClanActionPayload.EMBLEM, me, ((st.emblemShape() + 1) % com.mmmo.party.Clans.EMBLEM_SHAPES) + "," + st.emblemColor()));
+                button(BookButton.Look.LINE, font, x + w + 4, y + 19, w, 16, Component.translatable("mmmo.menu.clan.emblem_color"),
+                        () -> sendClan(com.mmmo.party.ClanActionPayload.EMBLEM, me, st.emblemShape() + "," + ((st.emblemColor() + 1) % com.mmmo.party.Clans.EMBLEM_COLORS)));
+            }
         }
-        // 砦と攻城戦(2026-11-23)
-        if (st.inClan()) addRenderableWidget(new MmmoButton(b.x() + (leader ? 192 : 48), b.bottom() - 16, 44, 16, Component.translatable("mmmo.menu.clan.forts"),
-                () -> PacketDistributor.sendToServer(new com.mmmo.world.SiegeActionPayload(com.mmmo.world.SiegeActionPayload.OPEN, ""))));
-        int rx = partyRightX(b), rw = b.right() - rx;
-        y = b.y() + LINE + 4;
-        for (com.mmmo.party.ClanStatePayload.Invite inv : st.invites()) {
-            addRenderableWidget(new MmmoButton(rx + rw - PARTY_BTN * 2 - 2, y - 2, PARTY_BTN, PARTY_ROW - 2, Component.translatable("mmmo.menu.party.accept"), () -> sendClan(com.mmmo.party.ClanActionPayload.ACCEPT, inv.clan(), "")));
-            addRenderableWidget(new MmmoButton(rx + rw - PARTY_BTN, y - 2, PARTY_BTN, PARTY_ROW - 2, Component.translatable("mmmo.menu.party.decline"), () -> sendClan(com.mmmo.party.ClanActionPayload.DECLINE, inv.clan(), "")));
-            y += PARTY_ROW;
+        // 右の札: 届いた招待と、誘える冒険者
+        Rect s = clanSlip();
+        int rr = s.right() - 12;
+        y = s.y() + 10 + clanTop(st);
+        if (clanInvites(st)) {
+            y += HEAD_ROW;
+            for (com.mmmo.party.ClanStatePayload.Invite inv : st.invites()) {
+                int bx = small(rr, y + 1, "mmmo.menu.party.decline", () -> sendClan(com.mmmo.party.ClanActionPayload.DECLINE, inv.clan(), ""));
+                small(bx, y + 1, "mmmo.menu.party.accept", () -> sendClan(com.mmmo.party.ClanActionPayload.ACCEPT, inv.clan(), ""));
+                y += LIST_ROW;
+            }
+            y += (st.invites().isEmpty() ? LIST_ROW : 0) + 6;
         }
-        if (st.invites().isEmpty()) y += PARTY_ROW;
-        y += LINE + 6;
+        y += HEAD_ROW;
         boolean canInvite = staff && st.members().size() < com.mmmo.party.Clans.MAX;
         for (net.minecraft.client.multiplayer.PlayerInfo info : clanCandidates()) {
-            MmmoButton invite = addRenderableWidget(new MmmoButton(rx + rw - PARTY_BTN, y - 2, PARTY_BTN, PARTY_ROW - 2, Component.translatable("mmmo.menu.party.invite"), () -> sendClan(com.mmmo.party.ClanActionPayload.INVITE, info.getProfile().getId(), "")));
-            invite.active = canInvite;
-            y += PARTY_ROW;
+            if (y + LIST_ROW > s.bottom() - 6) break;
+            if (canInvite) small(rr, y + 1, "mmmo.menu.party.invite", () -> sendClan(com.mmmo.party.ClanActionPayload.INVITE, info.getProfile().getId(), ""));
+            y += LIST_ROW;
         }
+    }
+
+    /** 仲間とクランの頁: クランの顔ぶれの上端と 1 行、パーティの顔ぶれの上端と 1 行、右の札の見出しと 1 行。 */
+    private static final int CLAN_Y = 82, CLAN_ROW = 17, PARTY_Y = 66, PARTY_ROW = 25, HEAD_ROW = 17, LIST_ROW = 17;
+
+    /** 右端 right に寄せた小さなボタン。次(左隣)の右端を返す。 */
+    private int small(int right, int y, String key, Runnable press) {
+        Component text = Component.translatable(key);
+        int w = small.width(text) + 7;
+        button(BookButton.Look.LINE, small, right - w, y, w, 13, text, press);
+        return right - w - 2;
+    }
+
+    /** 枠の無い入力欄(下に線を引く)。 */
+    private net.minecraft.client.gui.components.EditBox field(int x, int y, int w, Component hint) {
+        net.minecraft.client.gui.components.EditBox e = new net.minecraft.client.gui.components.EditBox(font, x, y, w, 12, hint);
+        e.setBordered(false);
+        addRenderableWidget(e);
+        e.setTextColor(Book.INK & 0xFFFFFF);
+        e.setHint(hint.copy().withStyle(s -> s.withColor(Book.DIM & 0xFFFFFF)));
+        return e;
+    }
+
+    /** 右の札の上に、週の依頼と特典を出す高さ。 */
+    private static int clanTop(com.mmmo.party.ClanStatePayload st) {
+        return st.inClan() ? HEAD_ROW + com.mmmo.party.Clans.Weekly.values().length * 13 + 20 : 0;
+    }
+
+    /** 届いた招待の段を出すか(入っている間は、届いている時だけ)。 */
+    private static boolean clanInvites(com.mmmo.party.ClanStatePayload st) {
+        return !st.inClan() || !st.invites().isEmpty();
+    }
+
+    private Rect clanSlip() {
+        com.mmmo.party.ClanStatePayload st = com.mmmo.client.ClientClan.get();
+        int h = 18 + clanTop(st) + (clanInvites(st) ? HEAD_ROW + Math.max(1, st.invites().size()) * LIST_ROW + 6 : 0) + HEAD_ROW + Math.max(1, clanCandidates().size()) * LIST_ROW;
+        return MenuBookLayout.slip(width, height, h);
     }
 
     /** 誘える冒険者(サーバーに居て、自分でも同じクランでもない人)。 */
@@ -986,81 +1144,86 @@ public class MenuScreen extends MmmoScreen {
         return out;
     }
 
-    private void clan(GuiGraphics g, Rect b, int mouseX, int mouseY) {
+    private void clanLeft(GuiGraphics g) {
         if (minecraft.player == null) return;
-        clanPerkHover = null;
         com.mmmo.party.ClanStatePayload st = com.mmmo.client.ClientClan.get();
-        int half = b.w() / 2 - 6;
-        int y = b.y() + LINE + 4;
+        int x = MenuBookLayout.LEFT, w = MenuBookLayout.COL_W;
+        title(g, Component.translatable("mmmo.menu.ribbon.friends"), 70);
         if (!st.inClan()) {
-            head(g, Component.translatable("mmmo.menu.clan.none"), b.x(), b.y(), half);
-            g.drawString(font, Component.translatable("mmmo.menu.clan.create_hint", com.mmmo.party.Clans.NAME_MIN, com.mmmo.party.Clans.NAME_MAX, com.mmmo.party.Clans.CREATE_COST), b.x(), y, UiTheme.MENU_DIM, false);
-        } else {
-            // 紋章・名前・人数、レベルと経験値
-            Component emblem = Component.literal(com.mmmo.party.Clans.EMBLEM_GLYPHS[st.emblemShape()]).withStyle(com.mmmo.party.Clans.EMBLEM_TINTS[st.emblemColor()]);
-            Component title = Component.empty().append(emblem).append(" ").append(Component.translatable("mmmo.menu.clan.members", st.name(), st.members().size(), com.mmmo.party.Clans.MAX));
-            head(g, title, b.x(), b.y(), half);
-            int lv = st.level();
-            Component lvText = lv >= com.mmmo.party.Clans.MAX_LEVEL ? Component.translatable("mmmo.menu.clan.level_max", lv)
-                    : Component.translatable("mmmo.menu.clan.level", lv, st.exp(), com.mmmo.party.Clans.LEVEL_EXP[lv]);
-            g.drawString(font, com.mmmo.client.ui.UiText.fit(font, lvText.getString(), half), b.x(), b.y() + LINE + 3, UiTheme.TEXT, false);   // 見出しの線の下(2026-11-25)
-            y = b.y() + LINE * 2 + 6;
+            head(g, Component.translatable("mmmo.menu.clan.none"), x, 51, w);
+            g.drawString(small, Component.translatable("mmmo.menu.clan.create_hint", com.mmmo.party.Clans.NAME_MIN, com.mmmo.party.Clans.NAME_MAX, com.mmmo.party.Clans.CREATE_COST), x, 66, Book.SUB, false);
+            g.fill(x, CLAN_Y + 16, x + w - 44, CLAN_Y + 17, Book.INK);
+            return;
         }
+        // 紋章・名前・人数、レベルと経験値
+        Component emblem = Component.literal(com.mmmo.party.Clans.EMBLEM_GLYPHS[st.emblemShape()]).withStyle(com.mmmo.party.Clans.EMBLEM_TINTS[st.emblemColor()]);
+        g.fill(x, 49, x + 13, 62, Book.INK);   // 紋の色は明るい物が多いので、墨の地に置く
+        g.drawString(minecraft.font, emblem, x + 7 - minecraft.font.width(emblem) / 2, 52, 0xFFFFFFFF, false);
+        head(g, Component.translatable("mmmo.menu.clan.members", st.name(), st.members().size(), com.mmmo.party.Clans.MAX), x + 18, 51, w - 18);
+        int lv = st.level();
+        boolean top = lv >= com.mmmo.party.Clans.MAX_LEVEL;
+        Component lvText = top ? Component.translatable("mmmo.menu.clan.level_max", lv) : Component.translatable("mmmo.menu.clan.level", lv, st.exp(), com.mmmo.party.Clans.LEVEL_EXP[lv]);
+        g.drawString(small, com.mmmo.client.ui.UiText.fit(small, lvText.getString(), w), x, 65, Book.SUB, false);
+        Book.bar(g, x, 75, w, 3, top ? 1F : st.exp() / (float) Math.max(1, com.mmmo.party.Clans.LEVEL_EXP[lv]), Book.ACCENT);
+        int y = CLAN_Y;
+        boolean leader = st.leader().equals(minecraft.player.getUUID());
         for (com.mmmo.party.ClanStatePayload.Member m : st.members()) {
-            String head = (m.id().equals(st.leader()) ? "★" : st.officers().contains(m.id()) ? "☆" : "") + m.name();
-            g.drawString(font, com.mmmo.client.ui.UiText.fit(font, head, half - PARTY_BTN * 3 - 8), b.x(), y, m.online() ? UiTheme.TEXT : UiTheme.TEXT_DISABLED, false);
-            y += PARTY_ROW;
+            String name = (m.id().equals(st.leader()) ? "★" : st.officers().contains(m.id()) ? "☆" : "") + m.name();
+            g.drawString(font, com.mmmo.client.ui.UiText.fit(font, name, w - (leader ? 76 : 26)), x, y + 3, m.online() ? Book.INK : Book.DIM, false);
+            g.fill(x, y + CLAN_ROW - 1, x + w, y + CLAN_ROW, Book.RULE);
+            y += CLAN_ROW;
         }
-        if (st.inClan()) {
-            // 週の依頼と特典
-            y = Math.max(y, b.y() + LINE * 2 + 6 + PARTY_ROW * 3) + 2;
-            head(g, Component.translatable("mmmo.menu.clan.weekly"), b.x(), y, half);
-            y += LINE + 3;
-            for (com.mmmo.party.Clans.Weekly w : com.mmmo.party.Clans.Weekly.values()) {
-                int n = st.weekly()[w.ordinal()];
-                Component line = Component.translatable("mmmo.menu.clan.weekly_line", Component.translatable("clan.mmmo.weekly." + w.name().toLowerCase(java.util.Locale.ROOT)), n, w.goal);
-                g.drawString(font, com.mmmo.client.ui.UiText.fit(font, line.getString(), half), b.x(), y, n >= w.goal ? UiTheme.TITLE : UiTheme.TEXT, false);
-                y += LINE;
-            }
-            int lv = st.level();
-            Component perk = Component.translatable("mmmo.menu.clan.perks", Math.round(com.mmmo.party.Clans.PERK_STEP * 100 * lv));
-            g.drawString(font, com.mmmo.client.ui.UiText.fit(font, perk.getString(), half), b.x(), y + 2, UiTheme.MENU_DIM, false);
-            if (mouseX >= b.x() && mouseX < b.x() + half && mouseY >= y + 1 && mouseY < y + 1 + LINE) clanPerkHover = com.mmmo.client.ui.UiText.split(font, Component.translatable("mmmo.menu.clan.perks_tip",
-                    Math.round(com.mmmo.party.Clans.PERK_STEP * 100), com.mmmo.party.Clans.ALLY_LEVEL, Math.round(com.mmmo.party.Clans.ALLY_DAMAGE * 100),
-                    com.mmmo.party.Clans.DEATH_LEVEL, com.mmmo.party.Clans.FRAME_LEVEL), 220);
-        }
-        int rx = partyRightX(b);
-        head(g, Component.translatable("mmmo.menu.party.invites"), rx, b.y(), b.right() - rx);
-        y = b.y() + LINE + 4;
-        if (st.invites().isEmpty()) g.drawString(font, Component.translatable("mmmo.menu.party.no_invites"), rx, y, UiTheme.MENU_DIM, false);
-        for (com.mmmo.party.ClanStatePayload.Invite inv : st.invites()) {
-            g.drawString(font, com.mmmo.client.ui.UiText.fit(font, inv.name(), b.right() - rx - PARTY_BTN * 2 - 6), rx, y, UiTheme.TEXT, false);
-            y += PARTY_ROW;
-        }
-        if (st.invites().isEmpty()) y += PARTY_ROW;
-        head(g, Component.translatable("mmmo.menu.party.candidates"), rx, y + 4, b.right() - rx);
-        y += LINE + 6;
-        List<net.minecraft.client.multiplayer.PlayerInfo> list = clanCandidates();
-        if (list.isEmpty()) g.drawString(font, Component.translatable("mmmo.menu.party.no_candidates"), rx, y, UiTheme.MENU_DIM, false);
-        for (net.minecraft.client.multiplayer.PlayerInfo info : list) {
-            g.drawString(font, com.mmmo.client.ui.UiText.fit(font, info.getProfile().getName(), b.right() - rx - PARTY_BTN * 2 - 8), rx, y, UiTheme.TEXT, false);
-            y += PARTY_ROW;
-        }
-        if (clanPerkHover != null) g.renderTooltip(font, clanPerkHover, mouseX, mouseY);
     }
 
-    /** クランの特典の吹き出し(乗せた時)。 */
-    private List<FormattedCharSequence> clanPerkHover;
+    private void clanRight(GuiGraphics g, int mouseX, int mouseY) {
+        if (minecraft.player == null) return;
+        com.mmmo.party.ClanStatePayload st = com.mmmo.client.ClientClan.get();
+        Rect s = clanSlip();
+        Book.slip(g, s);
+        int x = s.x() + 12, w = s.w() - 24, y = s.y() + 10;
+        if (st.inClan()) {
+            // 週の依頼と特典
+            head(g, Component.translatable("mmmo.menu.clan.weekly"), x, y, w);
+            int wy = y + HEAD_ROW - 1;
+            for (com.mmmo.party.Clans.Weekly wk : com.mmmo.party.Clans.Weekly.values()) {
+                int n = st.weekly()[wk.ordinal()];
+                String count = n + " / " + wk.goal;
+                g.drawString(font, com.mmmo.client.ui.UiText.fit(font, Component.translatable("clan.mmmo.weekly." + wk.name().toLowerCase(java.util.Locale.ROOT)).getString(), w - 60), x, wy, n >= wk.goal ? Book.ACCENT : Book.INK, false);
+                g.drawString(font, count, x + w - font.width(count), wy, n >= wk.goal ? Book.ACCENT : Book.INK, false);
+                wy += 13;
+            }
+            Component perk = Component.translatable("mmmo.menu.clan.perks", Math.round(com.mmmo.party.Clans.PERK_STEP * 100 * st.level()));
+            g.drawString(small, com.mmmo.client.ui.UiText.fit(small, perk.getString(), w), x, wy + 2, Book.SUB, false);
+            if (in(mouseX, mouseY, x, wy, w, 12)) tip = com.mmmo.client.ui.UiText.split(font, Component.translatable("mmmo.menu.clan.perks_tip",
+                    Math.round(com.mmmo.party.Clans.PERK_STEP * 100), com.mmmo.party.Clans.ALLY_LEVEL, Math.round(com.mmmo.party.Clans.ALLY_DAMAGE * 100),
+                    com.mmmo.party.Clans.DEATH_LEVEL, com.mmmo.party.Clans.FRAME_LEVEL), 220);
+            y += clanTop(st);
+        }
+        if (clanInvites(st)) y = names(g, "mmmo.menu.party.invites", "mmmo.menu.party.no_invites", st.invites().stream().map(com.mmmo.party.ClanStatePayload.Invite::name).toList(), x, y, w, 52, s.bottom()) + 6;
+        names(g, "mmmo.menu.party.candidates", "mmmo.menu.party.no_candidates", clanCandidates().stream().map(i -> i.getProfile().getName()).toList(), x, y, w, 28, s.bottom());
+    }
+
+    /** 見出しと名前の並び(右の room はボタンの分)。次の y を返す。 */
+    private int names(GuiGraphics g, String key, String none, List<String> list, int x, int y, int w, int room, int bottom) {
+        head(g, Component.translatable(key), x, y, w);
+        y += HEAD_ROW;
+        if (list.isEmpty()) {
+            g.drawString(font, Component.translatable(none), x, y + 3, Book.DIM, false);
+            return y + LIST_ROW;
+        }
+        for (String n : list) {
+            if (y + LIST_ROW > bottom - 6) break;
+            g.drawString(font, com.mmmo.client.ui.UiText.fit(font, n, w - room), x, y + 3, Book.INK, false);
+            g.fill(x, y + LIST_ROW - 1, x + w, y + LIST_ROW, Book.RULE);
+            y += LIST_ROW;
+        }
+        return y;
+    }
 
     // ---- 仲間
 
     private static void send(int kind, java.util.UUID target) {
         PacketDistributor.sendToServer(new com.mmmo.party.PartyActionPayload(kind, target));
-    }
-
-    /** 右の欄(招待と、誘える冒険者)の左端。 */
-    private static int partyRightX(Rect b) {
-        return b.x() + b.w() / 2 + 6;
     }
 
     /** 誘える冒険者(サーバーに居て、自分でも仲間でもない人)。 */
@@ -1076,48 +1239,52 @@ public class MenuScreen extends MmmoScreen {
         return out;
     }
 
-    /** 仲間の頁のボタン(顔ぶれが変わるたびに作り直す)。並びは party(描く側)と同じ。 */
+    private Rect partySlip() {
+        return MenuBookLayout.slip(width, height, 18 + (HEAD_ROW + 3) * 2 + (Math.max(1, com.mmmo.client.ClientParty.get().invites().size()) + Math.max(1, candidates().size())) * LIST_ROW);
+    }
+
+    /** 仲間の頁のボタン(顔ぶれが変わるたびに作り直す)。並びは partyLeft・partyRight(描く側)と同じ。 */
     private void initParty() {
         if (minecraft == null || minecraft.player == null) return;
-        Rect b = body();
         com.mmmo.party.PartyStatePayload st = com.mmmo.client.ClientParty.get();
         java.util.UUID me = minecraft.player.getUUID();
         boolean leader = st.inParty() && st.leader().equals(me);
-        int half = b.w() / 2 - 6;
-        int y = b.y() + LINE + 4;
+        int x = MenuBookLayout.LEFT, right = x + MenuBookLayout.COL_W, y = PARTY_Y;
         for (com.mmmo.party.PartyStatePayload.Member m : st.members()) {
+            int bx = right;
             if (leader && !m.id().equals(me)) {
-                addRenderableWidget(new MmmoButton(b.x() + half - PARTY_BTN * 2 - 2, y - 2, PARTY_BTN, PARTY_ROW - 2, Component.translatable("mmmo.menu.party.promote"), () -> send(com.mmmo.party.PartyActionPayload.PROMOTE, m.id())));
-                addRenderableWidget(new MmmoButton(b.x() + half - PARTY_BTN, y - 2, PARTY_BTN, PARTY_ROW - 2, Component.translatable("mmmo.menu.party.kick"), () -> send(com.mmmo.party.PartyActionPayload.KICK, m.id())));
+                bx = small(bx, y + 5, "mmmo.menu.party.kick", () -> send(com.mmmo.party.PartyActionPayload.KICK, m.id()));
+                bx = small(bx, y + 5, "mmmo.menu.party.promote", () -> send(com.mmmo.party.PartyActionPayload.PROMOTE, m.id()));
             }
-            // 取引の申し込み(依頼者の指示 2026-11-23。/trade <名前> と同じ。8 ブロックまで)。リーダーは「任せる・外す」の左、他は右端
-            if (!m.id().equals(me) && m.online())
-                addRenderableWidget(new MmmoButton(b.x() + half - PARTY_BTN * (leader ? 3 : 1) - (leader ? 4 : 0), y - 2, PARTY_BTN, PARTY_ROW - 2, Component.translatable("mmmo.menu.party.trade"), () -> requestTrade(m.name())));
+            // 取引の申し込み(依頼者の指示 2026-11-23。/trade <名前> と同じ。8 ブロックまで)
+            if (!m.id().equals(me) && m.online()) small(bx, y + 5, "mmmo.menu.party.trade", () -> requestTrade(m.name()));
             y += PARTY_ROW;
         }
-        if (st.inParty()) addRenderableWidget(new MmmoButton(b.x(), b.bottom() - 16, 60, 16, Component.translatable("mmmo.menu.party.leave"), () -> send(com.mmmo.party.PartyActionPayload.LEAVE, me)));
-        // パーティ募集の掲示板(依頼者の決定 2026-11-24。どこでも開ける。party/Recruits)
-        int rw0 = font.width(Component.translatable("mmmo.recruit.open")) + 12;
-        addRenderableWidget(new MmmoButton(b.right() - rw0, b.bottom() - 16, rw0, 16, Component.translatable("mmmo.recruit.open"),
-                () -> PacketDistributor.sendToServer(new com.mmmo.party.RecruitActionPayload(com.mmmo.party.RecruitActionPayload.OPEN, "", ""))));
-        // 戦闘不能の間だけ: 蘇生を待たずに町へ帰還する
-        if (com.mmmo.client.ClientParty.selfDownedTicks() >= 0)
-            addRenderableWidget(new MmmoButton(b.x() + 64, b.bottom() - 16, 70, 16, Component.translatable("mmmo.menu.party.give_up"), () -> send(com.mmmo.party.PartyActionPayload.GIVE_UP, me)));
-        int rx = partyRightX(b), rw = b.right() - rx;
-        y = b.y() + LINE + 4;
+        // 下の段: パーティ募集の掲示板(依頼者の決定 2026-11-24。どこでも開ける。party/Recruits)・抜ける・戦闘不能の間だけ町へ帰還
+        y = PARTY_Y + Math.max(1, st.members().size()) * PARTY_ROW + 7;
+        boolean down = com.mmmo.client.ClientParty.selfDownedTicks() >= 0;
+        int w = down ? 76 : 100;
+        button(BookButton.Look.FILL, font, x, y, w, 18, Component.translatable("mmmo.recruit.open"),
+                () -> PacketDistributor.sendToServer(new com.mmmo.party.RecruitActionPayload(com.mmmo.party.RecruitActionPayload.OPEN, "", "")));
+        if (st.inParty()) button(BookButton.Look.LINE, font, x + w + 4, y, 40, 18, Component.translatable("mmmo.menu.party.leave"), () -> send(com.mmmo.party.PartyActionPayload.LEAVE, me));
+        if (down) button(BookButton.Look.LINE, font, right - 52, y, 52, 18, Component.translatable("mmmo.menu.party.give_up"), () -> send(com.mmmo.party.PartyActionPayload.GIVE_UP, me));
+        Rect s = partySlip();
+        int rr = s.right() - 12;
+        y = s.y() + 10 + HEAD_ROW;
         for (com.mmmo.party.PartyStatePayload.Invite inv : st.invites()) {
-            addRenderableWidget(new MmmoButton(rx + rw - PARTY_BTN * 2 - 2, y - 2, PARTY_BTN, PARTY_ROW - 2, Component.translatable("mmmo.menu.party.accept"), () -> send(com.mmmo.party.PartyActionPayload.ACCEPT, inv.from())));
-            addRenderableWidget(new MmmoButton(rx + rw - PARTY_BTN, y - 2, PARTY_BTN, PARTY_ROW - 2, Component.translatable("mmmo.menu.party.decline"), () -> send(com.mmmo.party.PartyActionPayload.DECLINE, inv.from())));
-            y += PARTY_ROW;
+            int bx = small(rr, y + 1, "mmmo.menu.party.decline", () -> send(com.mmmo.party.PartyActionPayload.DECLINE, inv.from()));
+            small(bx, y + 1, "mmmo.menu.party.accept", () -> send(com.mmmo.party.PartyActionPayload.ACCEPT, inv.from()));
+            y += LIST_ROW;
         }
         // 誘えるのは、組んでいない時か、リーダーで席が空いている時
         boolean canInvite = !st.inParty() || (leader && st.members().size() < com.mmmo.party.PartyBook.MAX);
-        y += LINE + 6;
+        y += (st.invites().isEmpty() ? LIST_ROW : 0) + 6 + HEAD_ROW;
         for (net.minecraft.client.multiplayer.PlayerInfo info : candidates()) {
-            MmmoButton invite = addRenderableWidget(new MmmoButton(rx + rw - PARTY_BTN, y - 2, PARTY_BTN, PARTY_ROW - 2, Component.translatable("mmmo.menu.party.invite"), () -> send(com.mmmo.party.PartyActionPayload.INVITE, info.getProfile().getId())));
-            invite.active = canInvite;
-            addRenderableWidget(new MmmoButton(rx + rw - PARTY_BTN * 2 - 2, y - 2, PARTY_BTN, PARTY_ROW - 2, Component.translatable("mmmo.menu.party.trade"), () -> requestTrade(info.getProfile().getName())));
-            y += PARTY_ROW;
+            if (y + LIST_ROW > s.bottom() - 6) break;
+            int bx = rr;
+            if (canInvite) bx = small(bx, y + 1, "mmmo.menu.party.invite", () -> send(com.mmmo.party.PartyActionPayload.INVITE, info.getProfile().getId()));
+            small(bx, y + 1, "mmmo.menu.party.trade", () -> requestTrade(info.getProfile().getName()));
+            y += LIST_ROW;
         }
     }
 
@@ -1126,160 +1293,142 @@ public class MenuScreen extends MmmoScreen {
         if (minecraft != null && minecraft.player != null) minecraft.player.connection.sendCommand("trade " + name);
     }
 
-    private void party(GuiGraphics g, Rect b) {
+    private void partyLeft(GuiGraphics g) {
         if (minecraft.player == null) return;
         com.mmmo.party.PartyStatePayload st = com.mmmo.client.ClientParty.get();
-        int half = b.w() / 2 - 6;
-        head(g, Component.translatable("mmmo.menu.party.members", st.members().size(), com.mmmo.party.PartyBook.MAX), b.x(), b.y(), half);
-        int y = b.y() + LINE + 4;
-        if (!st.inParty()) g.drawString(font, Component.translatable("mmmo.menu.party.none"), b.x(), y, UiTheme.MENU_DIM, false);
+        int x = MenuBookLayout.LEFT, w = MenuBookLayout.COL_W, y = PARTY_Y;
+        title(g, Component.translatable("mmmo.menu.ribbon.friends"), 70);
+        head(g, Component.translatable("mmmo.menu.party.members", st.members().size(), com.mmmo.party.PartyBook.MAX), x, 51, w);
+        if (st.members().isEmpty()) g.drawString(font, Component.translatable("mmmo.menu.party.none"), x, y + 6, Book.DIM, false);
+        boolean leader = st.inParty() && st.leader().equals(minecraft.player.getUUID());
         for (com.mmmo.party.PartyStatePayload.Member m : st.members()) {
-            Component cls = Component.translatable("class.mmmo." + (m.classId().isEmpty() ? "none" : m.classId()));
-            String head = (m.id().equals(st.leader()) ? "★" : "") + m.name();
-            // リーダーの画面はボタンが 3 つ(取引・任せる・外す)なので、名前と職の欄をその分だけ左へ
-            boolean leader = minecraft.player != null && st.inParty() && st.leader().equals(minecraft.player.getUUID());
-            int btns = leader ? PARTY_BTN * 3 + 4 : PARTY_BTN * 2 + 2;
-            Component info = cls.copy().append(" ").append(Component.translatable("mmmo.hud.level", m.level()));
-            int infoX = b.x() + half - btns - 4 - font.width(info);
-            g.drawString(font, com.mmmo.client.ui.UiText.fit(font, head, Math.max(0, infoX - b.x() - 4)), b.x(), y, m.online() ? UiTheme.TEXT : UiTheme.TEXT_DISABLED, false);
-            g.drawString(font, info, infoX, y, UiTheme.MENU_DIM, false);
-            y += PARTY_ROW;
-        }
-        int rx = partyRightX(b);
-        head(g, Component.translatable("mmmo.menu.party.invites"), rx, b.y(), b.right() - rx);
-        y = b.y() + LINE + 4;
-        if (st.invites().isEmpty()) g.drawString(font, Component.translatable("mmmo.menu.party.no_invites"), rx, y, UiTheme.MENU_DIM, false);
-        for (com.mmmo.party.PartyStatePayload.Invite inv : st.invites()) {
-            g.drawString(font, com.mmmo.client.ui.UiText.fit(font, inv.name(), b.right() - rx - PARTY_BTN * 2 - 6), rx, y, UiTheme.TEXT, false);
-            y += PARTY_ROW;
-        }
-        if (st.invites().isEmpty()) y += PARTY_ROW;
-        head(g, Component.translatable("mmmo.menu.party.candidates"), rx, y + 4, b.right() - rx);
-        y += LINE + 6;
-        List<net.minecraft.client.multiplayer.PlayerInfo> list = candidates();
-        if (list.isEmpty()) g.drawString(font, Component.translatable("mmmo.menu.party.no_candidates"), rx, y, UiTheme.MENU_DIM, false);
-        for (net.minecraft.client.multiplayer.PlayerInfo info : list) {
-            g.drawString(font, com.mmmo.client.ui.UiText.fit(font, info.getProfile().getName(), b.right() - rx - PARTY_BTN * 2 - 8), rx, y, UiTheme.TEXT, false);
+            boolean me = m.id().equals(minecraft.player.getUUID());
+            int room = w - (me ? 0 : leader ? 78 : 28);
+            g.drawString(font, com.mmmo.client.ui.UiText.fit(font, (m.id().equals(st.leader()) ? "★" : "") + m.name(), room), x, y + 2, m.online() ? Book.INK : Book.DIM, false);
+            Component info = Component.translatable("class.mmmo." + (m.classId().isEmpty() ? "none" : m.classId())).append("  ").append(Component.translatable("mmmo.hud.level", m.level()));
+            g.drawString(small, info, x, y + 13, Book.SUB, false);
+            g.fill(x, y + PARTY_ROW - 1, x + w, y + PARTY_ROW, Book.RULE);
             y += PARTY_ROW;
         }
     }
 
+    private void partyRight(GuiGraphics g) {
+        if (minecraft.player == null) return;
+        com.mmmo.party.PartyStatePayload st = com.mmmo.client.ClientParty.get();
+        Rect s = partySlip();
+        Book.slip(g, s);
+        int x = s.x() + 12, w = s.w() - 24;
+        int y = names(g, "mmmo.menu.party.invites", "mmmo.menu.party.no_invites", st.invites().stream().map(com.mmmo.party.PartyStatePayload.Invite::name).toList(), x, s.y() + 10, w, 52, s.bottom());
+        names(g, "mmmo.menu.party.candidates", "mmmo.menu.party.no_candidates", candidates().stream().map(i -> i.getProfile().getName()).toList(), x, y + 6, w, 52, s.bottom());
+    }
+
     // ---- 状態
 
-    /**
-     * 状態の頁(2026-11-24 作り直し。理論書 P2・P4・P6・P7): 左 = 冒険者(職・レベル・所持金・経験値・極め)と能力の振り分け(5 つで 1 塊)、
-     * 右 = 能力値(6 つを 2 列)とスキル(2 列 × 3 段。説明は乗せた時の吹き出し: 段階的な開示)。字は全部等倍、弱い字も対比 4.5:1 以上。
-     */
-    private void status(GuiGraphics g, Rect b, int mouseX, int mouseY) {
+    /** 状態の頁: ステータスの上端と 1 行の高さ、棒がいっぱいになる値(これより高いステータスがあればその値)。 */
+    private static final int STATS_Y = 80, STAT_ROW = 23, STAT_BAR_FULL = 50;
+
+    /** 左: 職・レベル・経験値・極め、ステータス(一番高い物の棒は朱)。 */
+    private void statusLeft(GuiGraphics g, int mouseX, int mouseY) {
         LocalPlayer p = minecraft.player;
         if (p == null) return;
         PlayerRpgPayload rpg = ClientPlayerRpg.get();
-        Rect left = statusLeft(b), right = statusRight(b);
-        int x = left.x(), y = left.y(), lw = left.w();
-        Component cls = rpg.job().isEmpty() ? Component.translatable("class.mmmo." + (rpg.classId().isEmpty() ? "none" : rpg.classId()))
-                : Component.translatable("job.mmmo." + rpg.job());
-        net.minecraft.network.chat.MutableComponent head = cls.copy().append("  ").append(Component.translatable("mmmo.hud.level", rpg.level()));
-        Component money = Component.translatable("mmmo.vel", com.mmmo.client.ClientWallet.get());
-        int headRoom = lw - font.width(money) - 6;
-        // 同行補正の間は、補正後のレベルも出す。所持金に重なるなら短い形(→ Lv)、それでも入らなければ「…」で、全文は乗せた時の吹き出し(2026-11-23)
-        Component fullHead = head;
-        if (rpg.syncLevel() != rpg.level()) {
-            fullHead = head.copy().append(" ").append(Component.translatable("mmmo.menu.sync_level", rpg.syncLevel()));
-            head = font.width(fullHead) <= headRoom ? fullHead.copy() : head.append(" ").append(Component.translatable("mmmo.menu.sync_level_short", rpg.syncLevel()));
-        }
-        String shown = com.mmmo.client.ui.UiText.fit(font, head.getString(), headRoom);
-        UiDraw.text(g, font, Component.literal(shown), x, y, UiTheme.TITLE);
-        if (!shown.equals(fullHead.getString()) && mouseX >= x && mouseX < x + headRoom && mouseY >= y - 1 && mouseY < y + 10) headHover = com.mmmo.client.ui.UiText.split(font, fullHead, 220);
-        else headHover = null;
-        g.drawString(font, money, x + lw - font.width(money), y, UiTheme.TEXT, false);
-        y += LINE + 2;
-        UiDraw.gauge(g, new Rect(x, y, lw, 8), rpg.expToNext() > 0 ? (float) rpg.exp() / rpg.expToNext() : 0F, UiTheme.EXP);
-        y += 11;
-        Component expText = Component.translatable("mmmo.menu.exp", rpg.exp(), rpg.expToNext());
-        g.drawString(font, expText, x, y, UiTheme.MENU_DIM, false);
-        // 職の極め(経験値の行の右。見出し・小さいゲージ・極め度。乗せると中身)
-        masteryHover = null;
+        int x = MenuBookLayout.LEFT, w = MenuBookLayout.COL_W, right = x + w;
+        title(g, rpg.job().isEmpty() ? Component.translatable("class.mmmo." + (rpg.classId().isEmpty() ? "none" : rpg.classId())) : Component.translatable("job.mmmo." + rpg.job()), w);
+        // レベル・経験値の棒・経験値(同行補正の間は「→ Lv」。全文は乗せた時の吹き出し)
+        int y = 50;
+        Component lv = Component.translatable("mmmo.hud.level", rpg.level());
+        if (rpg.syncLevel() != rpg.level()) lv = lv.copy().append(" ").append(Component.translatable("mmmo.menu.sync_level_short", rpg.syncLevel()));
+        g.drawString(number, lv, x, y - 1, Book.INK, false);
+        if (rpg.syncLevel() != rpg.level() && in(mouseX, mouseY, x, y - 2, number.width(lv), 14))
+            tip = com.mmmo.client.ui.UiText.split(font, Component.translatable("mmmo.hud.level", rpg.level()).append(" ").append(Component.translatable("mmmo.menu.sync_level", rpg.syncLevel())), 220);
+        String exp = String.format("%,d / %,d", rpg.exp(), rpg.expToNext());
+        int bx = x + number.width(lv) + 8, ex = right - small.width(exp);
+        if (ex - bx < 24) ex = right;
+        else g.drawString(small, exp, ex, y + 2, Book.SUB, false);
+        Book.bar(g, bx, y + 4, (ex == right ? right : ex - 7) - bx, 3, rpg.expToNext() > 0 ? (float) rpg.exp() / rpg.expToNext() : 0F, Book.ACCENT);
+        if (in(mouseX, mouseY, bx, y - 1, right - bx, 12)) tip = List.of(Component.translatable("mmmo.menu.exp", rpg.exp(), rpg.expToNext()).getVisualOrderText());
+        // 職の極め(乗せると中身)
         com.mmmo.playerclass.MasteryPayload ms = com.mmmo.client.ClientMastery.get();
         if (!ms.source().isEmpty()) {
-            String val = Math.round(ms.degree() * 100) + "%";
+            y = 65;
             Component label = Component.translatable("mmmo.menu.mastery");
-            int rr = x + lw, vx = rr - font.width(val), room = vx - (x + font.width(expText) + 6);
-            int gw = Math.min(24, room - 8 - font.width(label));
-            int lx = vx;
-            if (gw >= 8) {
-                int gx = vx - 4 - gw;
-                lx = gx - 4 - font.width(label);
-                g.drawString(font, label, lx, y, UiTheme.MENU_DIM, false);
-                UiDraw.gauge(g, new Rect(gx, y + 1, gw, 6), ms.degree(), UiTheme.EXP);
-            } else if (room >= font.width(label) + 4) {
-                lx = vx - 4 - font.width(label);
-                g.drawString(font, label, lx, y, UiTheme.MENU_DIM, false);
-            }
-            g.drawString(font, val, vx, y, UiTheme.TEXT, false);
-            if (mouseX >= lx && mouseX < rr && mouseY >= y - 1 && mouseY < y + 10) masteryHover = masteryTip(ms);
+            String val = Math.round(ms.degree() * 100) + "%";
+            g.drawString(small, label, x, y, Book.SUB, false);
+            g.drawString(small, val, right - small.width(val), y, Book.SUB, false);
+            Book.bar(g, x + small.width(label) + 8, y + 3, w - small.width(label) - small.width(val) - 15, 2, ms.degree(), Book.BAR);
+            if (in(mouseX, mouseY, x, y - 2, w, 11)) tip = masteryTip(ms);
         }
-        // 能力の振り分け(残りの点・ステータスごとの点・今の効果・「+」。振った時点で確定: 理論書の決定)
-        y = statsY(b);
-        Component pts = Component.translatable("mmmo.menu.stat_points", rpg.unspent());
-        section(g, Component.translatable("mmmo.menu.stats"), x, y, lw, pts, rpg.unspent() > 0 ? UiTheme.TITLE : UiTheme.MENU_DIM);
-        y += SECTION_H;
+        // ステータス(点はスキルボードで振る)
+        int best = 0;
+        for (Stat s : Stat.values()) best = Math.max(best, rpg.stat(s));
+        y = STATS_Y;
         for (Stat s : Stat.values()) {
-            g.drawString(font, Component.translatable(s.nameKey()), x, y + 1, UiTheme.MENU_DIM, false);
-            g.drawString(font, String.valueOf(rpg.stat(s)), x + 32, y + 1, UiTheme.TEXT, false);
-            String effect = statEffect(rpg, s);
-            g.drawString(font, effect, x + lw - font.width(effect), y + 1, UiTheme.TEXT, false);
+            int v = rpg.stat(s);
+            String n = String.valueOf(v);
+            g.drawString(font, Component.translatable(s.nameKey()), x, y + 7, Book.INK, false);
+            g.drawString(number, n, x + 50 - number.width(n), y + 5, Book.INK, false);
+            Book.bar(g, x + 58, y + 5, w - 58, 4, v / (float) Math.max(STAT_BAR_FULL, best), v == best && v > 0 ? Book.ACCENT : Book.BAR);
+            g.drawString(small, com.mmmo.client.ui.UiText.fit(small, statEffect(rpg, s), w - 58), x + 58, y + 12, Book.SUB, false);
+            g.fill(x, y + STAT_ROW - 1, right, y + STAT_ROW, Book.RULE);
             y += STAT_ROW;
         }
-        List<FormattedCharSequence> tip = masteryHover != null ? masteryHover : headHover;
+        String money = Component.translatable("mmmo.vel", String.format("%,d", com.mmmo.client.ClientWallet.get())).getString();
+        g.drawString(small, money, right - small.width(money), height - MenuBookLayout.FOOT + 2, Book.INK, false);
+    }
 
-        // 右: 能力値(2 列)
-        int rx = right.x(), rw = right.w(), ry = right.y();
-        section(g, Component.translatable("mmmo.menu.values"), rx, ry, rw, null, 0);
-        ry += SECTION_H;
+    /** 右: 今居る所、スキルの札(説明は乗せた時の吹き出し)、能力値の札。 */
+    private void statusRight(GuiGraphics g, int mouseX, int mouseY) {
+        LocalPlayer p = minecraft.player;
+        if (p == null) return;
+        Rect v = MenuBookLayout.values(width, height), s = MenuBookLayout.skills(width, height);
+        String town = p.level().dimension().equals(ModDimensions.WORLD) ? com.mmmo.ui.TownEntry.townAt(p.getX(), p.getZ(), null) : null;
+        Component place = Component.translatable(town != null ? "site.mmmo." + town : "region.mmmo." + com.mmmo.world.Continent.regionAt(p.getX(), p.getZ()).id);
+        Book.label(g, number, place, (MenuBookLayout.wide(width) ? v.right() - 3 : MenuBookLayout.ribbon(0, width, true).x() - 9) - number.width(place) / 2, v.y() - 20, Book.INK, 13);
+
+        Book.slip(g, v);
         AttributeInstance mana = p.getAttribute(AttributeRegistry.MAX_MANA);
         String[][] values = {
-                {"mmmo.menu.hp", Mth.ceil(p.getHealth()) + " / " + Mth.ceil(p.getMaxHealth())},
-                {"mmmo.menu.mana", ClientMagicData.getPlayerMana() + " / " + (mana != null ? Mth.floor(mana.getValue()) : 0)},
-                {"mmmo.menu.crit_chance", percent(p.getAttributeValue(ModAttributes.CRIT_CHANCE))},
-                {"mmmo.menu.crit_damage", Math.round(p.getAttributeValue(ModAttributes.CRIT_DAMAGE) * 100) + "%"},
-                {"mmmo.menu.reduction", percent(p.getAttributeValue(ModAttributes.DAMAGE_REDUCTION))},
-                {"mmmo.menu.evasion", percent(p.getAttributeValue(ModAttributes.EVASION))}};
-        // 「クリティカル倍率」が 2 列だと切れるので 1 列にする(用語の統一 2026-12-08)
-        int colW = rw;
+                {"hp", Mth.ceil(p.getHealth()) + "/" + Mth.ceil(p.getMaxHealth())},
+                {"mana", ClientMagicData.getPlayerMana() + "/" + (mana != null ? Mth.floor(mana.getValue()) : 0)},
+                {"crit_chance", percent(p.getAttributeValue(ModAttributes.CRIT_CHANCE))},
+                {"crit_damage", Math.round(p.getAttributeValue(ModAttributes.CRIT_DAMAGE) * 100) + "%"},
+                {"reduction", percent(p.getAttributeValue(ModAttributes.DAMAGE_REDUCTION))},
+                {"evasion", percent(p.getAttributeValue(ModAttributes.EVASION))}};
+        int colW = (v.w() - 16) / 3;
         for (int i = 0; i < values.length; i++) {
-            int cx = rx, cy = ry + i * 11;
-            String v = values[i][1];
-            int vw = font.width(v);
-            g.drawString(font, com.mmmo.client.ui.UiText.fit(font, Component.translatable(values[i][0]).getString(), colW - vw - 4), cx, cy, UiTheme.MENU_DIM, false);
-            g.drawString(font, v, cx + colW - vw, cy, UiTheme.TEXT, false);
+            int cx = v.x() + 9 + (i % 3) * colW, cy = v.y() + 8 + (i / 3) * 25;
+            g.drawString(small, Component.translatable("mmmo.menu.short." + values[i][0]), cx, cy, Book.SUB, false);
+            Font f = headFont.width(values[i][1]) <= colW - 3 ? headFont : small;
+            g.drawString(f, com.mmmo.client.ui.UiText.fit(f, values[i][1], colW - 1), cx, cy + (f == small ? 11 : 9), Book.INK, false);
+            if (in(mouseX, mouseY, cx, cy, colW, 23)) tip = List.of(Component.translatable("mmmo.menu." + values[i][0]).append("  " + values[i][1]).getVisualOrderText());
         }
-        ry += 11 * values.length + 4;
 
-        // 右: スキル(2 列 × 3 段。名前とキー・待ち時間。説明は吹き出し)
-        section(g, Component.translatable("mmmo.menu.skills"), rx, ry, rw, null, 0);
-        ry += SECTION_H;
+        Book.slip(g, s);
         SkillStatePayload st = ClientSkillState.get();
-        int cellW = (rw - 6) / 2, cellH = 22;
+        int n = Math.max(1, st.skills().size()), cell = (s.w() - 10) / n;
         for (int i = 0; i < st.skills().size(); i++) {
             String id = st.skills().get(i);
-            int cx = rx + (i % 2) * (cellW + 6), cy = ry + (i / 2) * cellH;
-            UiDraw.inset(g, new Rect(cx, cy, 20, 20));
+            int cx = s.x() + 5 + i * cell + cell / 2, ix = cx - 16, iy = s.y() + 7;
             if (id.isEmpty()) {
-                g.drawString(font, Component.translatable("mmmo.menu.no_skill"), cx + 24, cy + 6, UiTheme.MENU_DIM, false);
-                continue;
+                g.fill(ix, iy, ix + 32, iy + 32, Book.BAR_BACK);
+                Component none = Component.translatable("mmmo.menu.no_skill");
+                g.drawString(small, none, cx - small.width(none) / 2, iy + 41, Book.DIM, false);
+            } else {
+                g.blit(UiSprites.skillIcon(id), ix, iy, 32, 32, 0F, 0F, 16, 16, 16, 16);
+                List<FormattedCharSequence> name = com.mmmo.client.ui.UiText.clamp(small, skillName(id), cell - 1, 2);
+                for (int k = 0; k < name.size(); k++) g.drawString(small, name.get(k), cx - small.width(name.get(k)) / 2, iy + (name.size() == 1 ? 41 : 36 + k * 9), Book.INK, false);
             }
-            g.blit(UiSprites.skillIcon(id), cx + 2, cy + 2, 0, 0, 16, 16, 16, 16);
-            Component name = skillName(id);
-            g.drawString(font, com.mmmo.client.ui.UiText.fit(font, name.getString(), cellW - 26), cx + 24, cy + 1, UiTheme.TEXT, false);
-            Component key = i < SkillKeys.KEYS.length ? keyHint(SkillKeys.KEYS[i]) : Component.empty();
-            int total = i < st.total().size() ? st.total().get(i) : 0;
-            Component sub = key.getString().isEmpty() ? Component.empty() : Component.translatable("mmmo.menu.skill_key", key);
-            if (total > 0) sub = sub.copy().append(sub.getString().isEmpty() ? "" : "  ").append(Component.translatable("mmmo.menu.cooldown", total / 20));
-            g.drawString(font, com.mmmo.client.ui.UiText.fit(font, sub.getString(), cellW - 26), cx + 24, cy + 11, UiTheme.MENU_DIM, false);
-            if (mouseX >= cx && mouseX < cx + cellW && mouseY >= cy && mouseY < cy + cellH - 2)
-                tip = com.mmmo.client.ui.UiText.split(font, name.copy().append("\n").append(skillDesc(id)), 220);
+            String key = com.mmmo.client.ui.UiText.fit(small, slotKey(i), 26);
+            int kw = Math.max(10, small.width(key) + 5);
+            g.fill(ix + 33 - kw, iy + 23, ix + 33, iy + 33, id.isEmpty() ? Book.DIM : Book.ACCENT);
+            BookFont.light(g, small, key, ix + 33 - kw + (kw - small.width(key)) / 2F, iy + 24, Book.ON);
+            if (!id.isEmpty() && in(mouseX, mouseY, cx - cell / 2, s.y(), cell, s.h())) {
+                int total = i < st.total().size() ? st.total().get(i) : 0;
+                net.minecraft.network.chat.MutableComponent text = skillName(id).copy().append("  ").append(Component.translatable("mmmo.menu.skill_key", slotKey(i)));
+                if (total > 0) text.append("  ").append(Component.translatable("mmmo.menu.cooldown", total / 20));
+                tip = com.mmmo.client.ui.UiText.split(font, text.append("\n").append(skillDesc(id)), 220);
+            }
         }
-        if (tip != null) g.renderTooltip(font, tip, mouseX, mouseY);
     }
 
     /** スキルの名前(権能の枠 break_* はデザリアの部品の名前)。 */
@@ -1309,11 +1458,6 @@ public class MenuScreen extends MmmoScreen {
         return s + "%";
     }
 
-    /** 乗せている時の、極めの中身(状態の頁を描く間だけ)。 */
-    private List<FormattedCharSequence> masteryHover;
-    /** 状態の見出し(職とレベル)が縮んだ時の全文。 */
-    private List<FormattedCharSequence> headHover;
-
     /** 極めの効果の量(効果の種類ごとの見せ方)。 */
     private static String masteryEffect(com.mmmo.playerclass.MasteryPayload ms) {
         double k = switch (ms.effect()) {
@@ -1340,54 +1484,31 @@ public class MenuScreen extends MmmoScreen {
         if (ms.has(com.mmmo.playerclass.MasteryPayload.LOOSE) && !ms.cond().isEmpty())
             lines.add(Component.translatable("mmmo.mastery.tip.loose", Component.translatable("mmmo.mastery.cond." + ms.cond() + ".loose")));
         if (com.mmmo.playerclass.Mastery.DESARIA) {   // デザリアとの絡みは一旦止めている(2026-11-16)
-            lines.add(Component.translatable("mmmo.mastery.tip.final").withStyle(st -> st.withColor(UiTheme.MENU_DIM & 0xFFFFFF)));
-            lines.add(Component.translatable("mmmo.mastery.tip.rewrite").withStyle(st -> st.withColor(UiTheme.MENU_DIM & 0xFFFFFF)));
+            lines.add(Component.translatable("mmmo.mastery.tip.final").withStyle(st -> st.withColor(UiTheme.TEXT_DIM & 0xFFFFFF)));
+            lines.add(Component.translatable("mmmo.mastery.tip.rewrite").withStyle(st -> st.withColor(UiTheme.TEXT_DIM & 0xFFFFFF)));
         }
         List<FormattedCharSequence> out = new java.util.ArrayList<>();
         for (Component c : lines) out.addAll(com.mmmo.client.ui.UiText.split(font, c, 220));
         return out;
     }
 
-    private int stat(GuiGraphics g, int x, int y, int w, String key, String value) {
-        g.drawString(font, Component.translatable(key), x, y, UiTheme.MENU_DIM, false);
-        g.drawString(font, value, x + w - 8 - font.width(value), y, UiTheme.TEXT, false);
-        return y + LINE;
-    }
-
-    private List<FormattedCharSequence> wrap(Component text, int w, int maxLines) {
-        return com.mmmo.client.ui.UiText.clamp(font, text, w, maxLines);
-    }
-
     // ---- 依頼
 
-    /** 依頼の頁の 1 行。並びは Wynncraft と同じ: 進行中 → 受けられる → まだ受けられない(レベル不足)→ 終えた(依頼者の決定 2026-11-17)。y と h は頁の上からの画素。 */
-    private record QuestRow(int kind, String id, int y, int h, Object data) {
+    /** 依頼の一覧の 1 行。並びは Wynncraft と同じ: 進行中 → 受けられる → まだ受けられない(レベル不足)→ 終えた(依頼者の決定 2026-11-17)。 */
+    private record QuestRow(int kind, String id, Object data) {
         static final int ACTIVE = 0, HEADING = 1, OFFER = 2, LOCKED = 3, DONE = 4;
     }
 
-    /** 右に置くボタンの幅(名前の行が重ならないように空ける)と、状態の印の幅。 */
-    private static final int QUEST_BTN = 40, OFFER_DESC_LINES = 2, QUEST_MARK = 10;
-    /** 状態の印の色: 進行中・受けられる・まだ受けられない・終えた。 */
-    private static final int[] QUEST_MARK_COLOR = {0xFFD08A2C, 0xFF4E9A3A, 0xFF8A8478, 0xFF6A6458};
-    private static final String[] QUEST_MARK_GLYPH = {"!", "+", "×", "✔"};
+    /** 一覧の上端(題・探す欄・絞り込みと並べ替えの下)と 1 行の高さ。 */
+    private static final int QUEST_LIST_Y = 86, QUEST_ROW = 18;
+    /** 選んだ依頼(右の札に出す)と、その行。 */
+    private static String questPick = "";
+    @org.jetbrains.annotations.Nullable
+    private QuestRow shownQuest;
 
-    /** 依頼の頁の道具の段(探す・絞る・並べ替え)の高さ。 */
-    private static final int QUEST_TOOL_H = 18, QUEST_SEARCH_W = 120, QUEST_TOOL_BTN = 84;
-
-    /** 依頼の行を描く所(道具の段の下)。 */
-    private Rect questBody() {
-        Rect b = body();
-        return new Rect(b.x(), b.y() + QUEST_TOOL_H, b.w(), b.h() - QUEST_TOOL_H);
-    }
-
-    private List<QuestRow> questRows(Rect b) {
+    private List<QuestRow> questRows() {
         QuestSyncPayload qs = ClientQuests.get();
         List<QuestRow> rows = new ArrayList<>();
-        int[] y = {0};
-        java.util.function.BiConsumer<String, Integer> heading = (key, n) -> {
-            rows.add(new QuestRow(QuestRow.HEADING, key, y[0], LINE + 4, n));
-            y[0] += LINE + 4;
-        };
         // 検索・絞り込み・並べ替え(群の並びは Wynncraft のまま、群の中だけを並べ替える: ui/QuestFilter)
         List<com.mmmo.ui.QuestFilter.Entry> all = new ArrayList<>();
         java.util.Map<String, Object> data = new java.util.HashMap<>();
@@ -1411,59 +1532,61 @@ public class MenuScreen extends MmmoScreen {
             if (e.group() != last) {
                 last = e.group();
                 com.mmmo.ui.QuestFilter.Group gr = last;
-                heading.accept(switch (gr) {
+                rows.add(new QuestRow(QuestRow.HEADING, switch (gr) {
                     case ACTIVE -> "mmmo.menu.quest.active";
                     case OFFER -> "mmmo.menu.quest.offers";
                     case LOCKED -> "mmmo.menu.quest.locked";
                     case DONE -> "mmmo.menu.quest.done";
-                }, (int) shown.stream().filter(x -> x.group() == gr).count());
+                }, (int) shown.stream().filter(x -> x.group() == gr).count()));
             }
-            switch (e.group()) {
-                case ACTIVE -> {
-                    QuestSyncPayload.Quest q = (QuestSyncPayload.Quest) data.get("A" + e.id());
-                    int h = LINE + com.mmmo.client.ui.UiText.split(font, QuestText.desc(q.id()), b.w() - 6).size() * 9 + 2
-                            + (q.ready() ? LINE : 0) + q.goals().size() * LINE + 6;
-                    rows.add(new QuestRow(QuestRow.ACTIVE, q.id(), y[0], h, q));
-                    y[0] += h;
-                }
-                case OFFER, LOCKED -> {
-                    QuestSyncPayload.Offer o = (QuestSyncPayload.Offer) data.get("O" + e.id());
-                    int lines = Math.min(OFFER_DESC_LINES, com.mmmo.client.ui.UiText.split(font, QuestText.desc(o.id()), b.w() - 6).size());
-                    int h = LINE + 9 + 9 + lines * 9 + 6;   // 報酬の行(2026-11-21)
-                    rows.add(new QuestRow(o.locked() ? QuestRow.LOCKED : QuestRow.OFFER, o.id(), y[0], h, o));
-                    y[0] += h;
-                }
-                case DONE -> {
-                    rows.add(new QuestRow(QuestRow.DONE, e.id(), y[0], LINE, null));
-                    y[0] += LINE;
-                }
-            }
+            rows.add(switch (e.group()) {
+                case ACTIVE -> new QuestRow(QuestRow.ACTIVE, e.id(), data.get("A" + e.id()));
+                case OFFER -> new QuestRow(QuestRow.OFFER, e.id(), data.get("O" + e.id()));
+                case LOCKED -> new QuestRow(QuestRow.LOCKED, e.id(), data.get("O" + e.id()));
+                case DONE -> new QuestRow(QuestRow.DONE, e.id(), null);
+            });
         }
         return rows;
     }
 
-    /** 見せる行(questTop から、頁に全部収まる所まで)と、その画面の y。 */
-    private List<int[]> visibleQuestRows(Rect b, List<QuestRow> rows) {
-        List<int[]> out = new ArrayList<>();
-        if (rows.isEmpty()) return out;
-        questTop = Mth.clamp(questTop, 0, rows.size() - 1);
-        int base = rows.get(questTop).y();
-        for (int i = questTop; i < rows.size(); i++) {
-            int y = b.y() + rows.get(i).y() - base;
-            int need = rows.get(i).kind() == QuestRow.ACTIVE || rows.get(i).kind() == QuestRow.OFFER || rows.get(i).kind() == QuestRow.LOCKED ? rows.get(i).h() - 6 : rows.get(i).h();
-            if (y + need > b.bottom() && i > questTop) break;
-            out.add(new int[] {i, y});
-        }
-        return out;
+    private int questVisible() {
+        return MenuBookLayout.list(height, QUEST_LIST_Y).h() / QUEST_ROW;
+    }
+
+    /** 依頼の行き先(満たした依頼は報告する人、ほかはまだの目標。場所が無ければ null)。 */
+    @org.jetbrains.annotations.Nullable
+    private static QuestSyncPayload.Goal questPlace(QuestSyncPayload.Quest q) {
+        if (q.ready()) return ClientQuests.reportGoal(q);
+        for (QuestSyncPayload.Goal goal : q.goals())
+            if (!QuestText.done(goal) && (goal.x() != 0 || goal.z() != 0) && !ClientQuests.locked(goal.x(), goal.z())) return goal;
+        return null;
+    }
+
+    /** 右の札の中身(ボタンと描く側で同じ寸法を使う)。 */
+    private record QuestSlip(Rect at, List<FormattedCharSequence> desc, boolean cut) {}
+
+    /** 背の低い画面: 札の見出しを減らして、文に行を回す。 */
+    private boolean questTight() {
+        return MenuBookLayout.slipMaxH(height) < 200;
+    }
+
+    private QuestSlip questSlip(QuestRow r) {
+        int w = MenuBookLayout.slip(width, height, 1).w() - 24;
+        Component desc = QuestText.desc(r.id());
+        boolean tight = questTight();
+        int rest = 9 + 21 + 9;
+        if (r.data() instanceof QuestSyncPayload.Quest q) rest += (tight ? 3 : 17) + q.goals().size() * 14 + (q.ready() ? 13 : 0) + (tight ? 18 : 31) + 26;
+        else if (r.data() instanceof QuestSyncPayload.Offer o) rest += 12 + (tight ? 18 : 31) + (o.locked() ? 0 : 26);
+        int lines = com.mmmo.client.ui.UiText.split(font, desc, w).size(), fit = Math.max(1, (MenuBookLayout.slipMaxH(height) - rest) / 12), n = Math.min(lines, fit);
+        return new QuestSlip(MenuBookLayout.slip(width, height, rest + n * 12), com.mmmo.client.ui.UiText.clamp(font, desc, w, n), lines > n);
     }
 
     private void initQuests() {
-        // 道具の段: 探す(依頼と頼んだ人の名前)・絞る・並べ替え(2026-11-25)
-        Rect tb = body();
-        questSearch = addRenderableWidget(new net.minecraft.client.gui.components.EditBox(font, tb.x(), tb.y(), QUEST_SEARCH_W, 14, Component.translatable("mmmo.menu.quest.search")));
+        int x = MenuBookLayout.LEFT, w = MenuBookLayout.COL_W;
+        // 探す(依頼と頼んだ人の名前)・絞る・並べ替え(2026-11-25)
+        questSearch = field(x, 51, w, Component.translatable("mmmo.menu.quest.search"));
         questSearch.setMaxLength(24);
         questSearch.setValue(questQuery);
-        questSearch.setHint(Component.translatable("mmmo.menu.quest.search"));
         questSearch.setResponder(v -> {
             if (v.equals(questQuery)) return;
             questQuery = v;
@@ -1472,118 +1595,156 @@ public class MenuScreen extends MmmoScreen {
         });
         if (questSearchFocus) setFocused(questSearch);
         questSearchFocus = false;
-        addRenderableWidget(new MmmoButton(tb.x() + QUEST_SEARCH_W + 6, tb.y(), QUEST_TOOL_BTN, 14,
-                Component.translatable("mmmo.menu.quest.show." + questShow.name().toLowerCase(java.util.Locale.ROOT)), () -> {
+        button(BookButton.Look.LINE, small, x, 67, w / 2 - 2, 14, Component.translatable("mmmo.menu.quest.show." + questShow.name().toLowerCase(java.util.Locale.ROOT)), () -> {
             questShow = questShow.next();
             questTop = 0;
             rebuildWidgets();
-        }).style(MmmoButton.Style.MENU));
-        addRenderableWidget(new MmmoButton(tb.x() + QUEST_SEARCH_W + 6 + QUEST_TOOL_BTN + 4, tb.y(), QUEST_TOOL_BTN, 14,
-                Component.translatable("mmmo.menu.quest.sort." + questSort.name().toLowerCase(java.util.Locale.ROOT)), () -> {
+        });
+        button(BookButton.Look.LINE, small, x + w / 2 + 2, 67, w / 2 - 2, 14, Component.translatable("mmmo.menu.quest.sort." + questSort.name().toLowerCase(java.util.Locale.ROOT)), () -> {
             questSort = questSort.next();
             questTop = 0;
             rebuildWidgets();
-        }).style(MmmoButton.Style.MENU));
-        Rect b = questBody();
-        List<QuestRow> rows = questRows(b);
-        for (int[] v : visibleQuestRows(b, rows)) {
-            QuestRow r = rows.get(v[0]);
-            int y = v[1];
-            if (r.kind() == QuestRow.ACTIVE) {
-                boolean armed = abandonArmed.equals(r.id());
-                addRenderableWidget(new MmmoButton(b.right() - QUEST_BTN, y - 2, QUEST_BTN, 12,
-                        Component.translatable(armed ? "mmmo.menu.quest.abandon_confirm" : "mmmo.menu.quest.abandon"), () -> {
-                    if (abandonArmed.equals(r.id())) {
-                        abandonArmed = "";
-                        PacketDistributor.sendToServer(new com.mmmo.quest.QuestActionPayload(com.mmmo.quest.QuestActionPayload.ABANDON, r.id()));
-                    } else {
-                        abandonArmed = r.id();
-                    }
-                    rebuildWidgets();
-                }));
-                // 追う(道しるべ・地図の線をこの依頼へ。依頼者の決定 2026-11-17)
-                boolean tracked = r.id().equals(ClientQuests.tracked());
-                addRenderableWidget(new MmmoButton(b.right() - QUEST_BTN * 2 - 4, y - 2, QUEST_BTN, 12,
-                        Component.translatable(tracked ? "mmmo.menu.quest.tracking" : "mmmo.menu.quest.track"), () -> {
-                    ClientQuests.track(r.id());
-                    rebuildWidgets();
-                }).style(MmmoButton.Style.TAB).selected(tracked));
-            } else if (r.kind() == QuestRow.OFFER) {
-                addRenderableWidget(new MmmoButton(b.right() - QUEST_BTN, y - 2, QUEST_BTN, 12, Component.translatable("mmmo.menu.quest.accept"),
-                        () -> PacketDistributor.sendToServer(new com.mmmo.quest.QuestActionPayload(com.mmmo.quest.QuestActionPayload.ACCEPT, r.id()))));
-            }
+        });
+        List<QuestRow> rows = questRows();
+        questTop = Mth.clamp(questTop, 0, Math.max(0, rows.size() - questVisible()));
+        shownQuest = null;
+        for (QuestRow r : rows) if (r.kind() != QuestRow.HEADING && (shownQuest == null || r.id().equals(questPick))) shownQuest = r;
+        for (int i = questTop; i < rows.size() && i < questTop + questVisible(); i++) {
+            QuestRow r = rows.get(i);
+            if (r.kind() == QuestRow.HEADING) continue;
+            button(BookButton.Look.ROW, font, x - 6, QUEST_LIST_Y + (i - questTop) * QUEST_ROW, w + 12, QUEST_ROW, QuestText.title(r.id()), () -> {
+                questPick = r.id();
+                abandonArmed = "";
+                rebuildWidgets();
+            }).on(r == shownQuest);
+        }
+        if (shownQuest == null) return;
+        Rect s = questSlip(shownQuest).at();
+        int bx = s.x() + 12, by = s.bottom() - 29, bw = s.w() - 24;
+        String id = shownQuest.id();
+        if (shownQuest.data() instanceof QuestSyncPayload.Quest q) {
+            QuestSyncPayload.Goal place = questPlace(q);
+            // 地図で見る: 地図の頁を開いて、そこへ寄せる
+            button(BookButton.Look.FILL, font, bx, by, bw - 104, 19, Component.translatable("mmmo.menu.quest.on_map"), () -> {
+                open(Tab.MAP);
+                if (mapUsable()) flyTo(place.x(), place.z(), MapTexture.height(place.x(), place.z()), MAP_DETAIL_ZOOM);
+            }).active = place != null && minecraft.level != null && minecraft.level.dimension().equals(ModDimensions.WORLD);
+            // 追う(道しるべ・地図の線をこの依頼へ。依頼者の決定 2026-11-17)
+            boolean tracked = id.equals(ClientQuests.tracked());
+            button(BookButton.Look.LINE, font, bx + bw - 100, by, 48, 19, Component.translatable(tracked ? "mmmo.menu.quest.tracking" : "mmmo.menu.quest.track"), () -> {
+                ClientQuests.track(id);
+                rebuildWidgets();
+            }).on(tracked);
+            button(BookButton.Look.LINE, font, bx + bw - 48, by, 48, 19, Component.translatable(abandonArmed.equals(id) ? "mmmo.menu.quest.abandon_confirm" : "mmmo.menu.quest.abandon"), () -> {
+                if (abandonArmed.equals(id)) {
+                    abandonArmed = "";
+                    PacketDistributor.sendToServer(new com.mmmo.quest.QuestActionPayload(com.mmmo.quest.QuestActionPayload.ABANDON, id));
+                } else {
+                    abandonArmed = id;
+                }
+                rebuildWidgets();
+            });
+        } else if (shownQuest.kind() == QuestRow.OFFER) {
+            button(BookButton.Look.FILL, font, bx, by, bw, 19, Component.translatable("mmmo.menu.quest.accept"),
+                    () -> PacketDistributor.sendToServer(new com.mmmo.quest.QuestActionPayload(com.mmmo.quest.QuestActionPayload.ACCEPT, id)));
         }
     }
 
-    /** 状態の印(色の四角と記号)。 */
-    private void questMark(GuiGraphics g, int kind, int x, int y) {
-        int k = kind == QuestRow.ACTIVE ? 0 : kind == QuestRow.OFFER ? 1 : kind == QuestRow.LOCKED ? 2 : 3;
-        g.fill(x, y - 1, x + 8, y + 8, QUEST_MARK_COLOR[k]);
-        g.drawString(font, QUEST_MARK_GLYPH[k], x + 4 - font.width(QUEST_MARK_GLYPH[k]) / 2, y, 0xFFFFFFFF, false);
+    /** 状態の印: 進行中 = 朱の四角、受けられる = 朱の枠、まだ・終えた = 薄い枠。 */
+    private static void questMark(GuiGraphics g, int kind, int x, int y) {
+        g.fill(x, y, x + 5, y + 5, kind == QuestRow.ACTIVE || kind == QuestRow.OFFER ? Book.ACCENT : Book.DIM);
+        if (kind != QuestRow.ACTIVE) Book.paper(g, x + 1, y + 1, 3, 3);
     }
 
-    private void quests(GuiGraphics g, Rect b) {
-        List<QuestRow> rows = questRows(b);
+    private void questsLeft(GuiGraphics g) {
+        int x = MenuBookLayout.LEFT, w = MenuBookLayout.COL_W;
+        title(g, Component.translatable("mmmo.menu.ribbon.quests"), w);
+        g.fill(x, 62, x + w, 63, Book.INK);
+        List<QuestRow> rows = questRows();
         if (rows.isEmpty()) {
             QuestSyncPayload qs = ClientQuests.get();
             boolean none = qs.quests().isEmpty() && qs.offers().isEmpty() && qs.done().isEmpty();
-            UiDraw.textCentered(g, font, Component.translatable(none ? "mmmo.menu.no_quest" : "mmmo.menu.quest.no_match"), b.centerX(), b.centerY() - 4, UiTheme.MENU_DIM);
+            para(g, font, Component.translatable(none ? "mmmo.menu.no_quest" : "mmmo.menu.quest.no_match"), x, QUEST_LIST_Y + 6, w, Book.DIM, 2, 13);
             return;
         }
-        List<int[]> vis = visibleQuestRows(b, rows);
-        for (int[] v : vis) {
-            QuestRow r = rows.get(v[0]);
-            int y = v[1];
-            int x = b.x() + QUEST_MARK;
+        int end = Math.min(rows.size(), questTop + questVisible());
+        for (int i = questTop; i < end; i++) {
+            QuestRow r = rows.get(i);
+            int y = QUEST_LIST_Y + (i - questTop) * QUEST_ROW;
             if (r.kind() == QuestRow.HEADING) {
-                head(g, Component.translatable(r.id(), r.data()), b.x(), y + 2, b.w());
+                head(g, Component.translatable(r.id(), r.data()), x, y + 5, w);
                 continue;
             }
-            questMark(g, r.kind(), b.x(), y);
-            if (r.kind() == QuestRow.DONE) {
-                g.drawString(font, com.mmmo.client.ui.UiText.fit(font, QuestText.title(r.id()).getString(), b.w() - QUEST_MARK), x, y, UiTheme.MENU_DIM, false);
-                continue;
-            }
-            if (r.kind() == QuestRow.OFFER || r.kind() == QuestRow.LOCKED) {
-                QuestSyncPayload.Offer o = (QuestSyncPayload.Offer) r.data();
-                boolean locked = r.kind() == QuestRow.LOCKED;
-                int titleW = b.w() - QUEST_MARK - (locked ? 0 : QUEST_BTN + 4);
-                g.drawString(font, com.mmmo.client.ui.UiText.fit(font, QuestText.title(o.id()).getString(), titleW), x, y, locked ? UiTheme.MENU_DIM : UiTheme.TITLE, false);
-                y += LINE;
-                g.drawString(font, com.mmmo.client.ui.UiText.fit(font, Component.translatable(locked ? "mmmo.menu.quest.locked_info" : "mmmo.menu.quest.offer_info", o.level(),
-                        Component.translatable(com.mmmo.npc.NpcDef.nameKey(o.npc()))).getString(), b.w() - QUEST_MARK), x, y, UiTheme.MENU_DIM, false);
-                y += 9;
-                // 報酬(受ける前に見せる: 依頼者の指示 2026-11-21)
-                g.drawString(font, com.mmmo.client.ui.UiText.fit(font, Component.translatable("mmmo.quest.reward_preview", o.exp(), o.vel()).getString(), b.w() - QUEST_MARK), x, y,
-                        locked ? UiTheme.MENU_DIM : UiTheme.TEXT_REPORT, false);
-                y += 9;
-                for (FormattedCharSequence line : com.mmmo.client.ui.UiText.clamp(font, QuestText.desc(o.id()), b.w() - QUEST_MARK, OFFER_DESC_LINES)) {
-                    g.drawString(font, line, x, y, locked ? UiTheme.MENU_DIM : UiTheme.TEXT, false);
-                    y += 9;
-                }
-                continue;
-            }
-            QuestSyncPayload.Quest q = (QuestSyncPayload.Quest) r.data();
-            g.drawString(font, com.mmmo.client.ui.UiText.fit(font, QuestText.title(q.id()).getString(), b.w() - QUEST_MARK - QUEST_BTN * 2 - 8), x, y, UiTheme.TITLE, false);
-            y += LINE;
-            for (FormattedCharSequence line : com.mmmo.client.ui.UiText.split(font, QuestText.desc(q.id()), b.w() - 6)) {
-                g.drawString(font, line, b.x() + 6, y, UiTheme.TEXT, false);
-                y += 9;
-            }
-            y += 2;
-            if (q.ready()) {
-                g.drawString(font, QuestText.report(q), b.x() + 6, y, UiTheme.TEXT_REPORT, false);
-                y += LINE;
-            }
+            boolean old = r.kind() == QuestRow.LOCKED || r.kind() == QuestRow.DONE;
+            if (shownQuest != null && r.id().equals(shownQuest.id())) g.fill(x - 6, y, x + w + 6, y + QUEST_ROW - 1, Book.SEL);
+            questMark(g, r.kind(), x, y + 6);
+            String note = "";
+            if (r.data() instanceof QuestSyncPayload.Quest q) note = q.ready() ? Component.translatable("mmmo.menu.quest.ready").getString()
+                    : q.id().equals(ClientQuests.tracked()) ? Component.translatable("mmmo.menu.quest.tracking").getString() : "";
+            else if (r.data() instanceof QuestSyncPayload.Offer o) note = Component.translatable("mmmo.hud.level", o.level()).getString();
+            int nw = small.width(note);
+            g.drawString(small, note, x + w - nw, y + 5, r.kind() == QuestRow.ACTIVE ? Book.ACCENT : Book.SUB, false);
+            g.drawString(font, com.mmmo.client.ui.UiText.fit(font, QuestText.title(r.id()).getString(), w - 12 - (nw > 0 ? nw + 5 : 0)), x + 12, y + 4, old ? Book.DIM : Book.INK, false);
+            g.fill(x, y + QUEST_ROW - 1, x + w, y + QUEST_ROW, Book.RULE);
+        }
+        // 一覧の位置(右の細い棒。ホイールで送る)
+        if (rows.size() > questVisible()) {
+            int top = QUEST_LIST_Y, h = questVisible() * QUEST_ROW, len = Math.max(10, h * questVisible() / rows.size());
+            int by = top + (h - len) * questTop / Math.max(1, rows.size() - questVisible());
+            g.fill(x + w + 8, top, x + w + 10, top + h, Book.BAR_BACK);
+            g.fill(x + w + 8, by, x + w + 10, by + len, Book.BAR);
+        }
+    }
+
+    private void questsRight(GuiGraphics g, int mouseX, int mouseY) {
+        QuestRow r = shownQuest;
+        if (r == null) return;
+        QuestSlip slip = questSlip(r);
+        Rect s = slip.at();
+        Book.slip(g, s);
+        int x = s.x() + 12, w = s.w() - 24, y = s.y() + 9;
+        Font tf = titleFont.width(QuestText.title(r.id())) <= w ? titleFont : headFont;
+        g.drawString(tf, com.mmmo.client.ui.UiText.fit(tf, QuestText.title(r.id()).getString(), w), x, y + (tf == headFont ? 3 : 0), Book.INK, false);
+        y += 21;
+        if (r.data() instanceof QuestSyncPayload.Offer o) {
+            g.drawString(small, com.mmmo.client.ui.UiText.fit(small, Component.translatable(o.locked() ? "mmmo.menu.quest.locked_info" : "mmmo.menu.quest.offer_info", o.level(),
+                    Component.translatable(com.mmmo.npc.NpcDef.nameKey(o.npc()))).getString(), w), x, y, Book.SUB, false);
+            y += 12;
+        }
+        if (slip.cut() && in(mouseX, mouseY, x, y, w, slip.desc().size() * 12)) tip = com.mmmo.client.ui.UiText.split(font, QuestText.desc(r.id()), 220);
+        for (FormattedCharSequence line : slip.desc()) {
+            g.drawString(font, line, x, y, Book.INK, false);
+            y += 12;
+        }
+        if (r.data() instanceof QuestSyncPayload.Quest q) {
+            if (!questTight()) head(g, Component.translatable("mmmo.menu.quest.todo"), x, y + 4, w);
+            y += questTight() ? 3 : 17;
             for (QuestSyncPayload.Goal goal : q.goals()) {
                 boolean done = QuestText.done(goal);
-                g.drawString(font, Component.literal(done ? "✔ " : "・").append(QuestText.goal(goal)), b.x() + 6, y, done ? UiTheme.TEXT_DONE : UiTheme.TEXT, false);
-                y += LINE;
+                questMark(g, done ? QuestRow.DONE : QuestRow.ACTIVE, x, y + 4);
+                String text = QuestText.goal(goal).getString();
+                g.drawString(font, com.mmmo.client.ui.UiText.fit(font, text, w - 11), x + 11, y + 2, done ? Book.DIM : Book.INK, false);
+                y += 14;
             }
+            if (q.ready()) {
+                g.drawString(font, com.mmmo.client.ui.UiText.fit(font, QuestText.report(q).getString(), w), x, y + 1, Book.ACCENT, false);
+                y += 13;
+            }
+            reward(g, q.reward().exp(), q.reward().vel(), x, y, w);
+        } else if (r.data() instanceof QuestSyncPayload.Offer o) {
+            reward(g, o.exp(), o.vel(), x, y, w);
         }
-        // まだ下・上に行がある印(ホイールで送る)
-        if (!vis.isEmpty() && vis.get(vis.size() - 1)[0] < rows.size() - 1) g.drawString(font, "▼", b.right() - 8, b.bottom() - 8, UiTheme.MENU_DIM, false);
-        if (questTop > 0) g.drawString(font, "▲", b.right() - 8, b.y() - 10, UiTheme.MENU_DIM, false);
+    }
+
+    private void reward(GuiGraphics g, long exp, long vel, int x, int y, int w) {
+        Component title = Component.translatable("mmmo.menu.quest.reward");
+        head(g, title, x, y + 4, w);
+        if (questTight()) {
+            x += headFont.width(title) + 8;
+            w -= headFont.width(title) + 8;
+            y -= 14;
+        }
+        g.drawString(font, com.mmmo.client.ui.UiText.fit(font, Component.translatable("mmmo.menu.quest.reward_line", String.format("%,d", exp), String.format("%,d", vel)).getString(), w), x, y + 19, Book.INK, false);
     }
 
     // ---- 地図
@@ -1635,13 +1796,11 @@ public class MenuScreen extends MmmoScreen {
     }
 
     private Rect mapRect() {
-        Rect b = body();
-        int side = Math.min(b.w(), b.h());
-        return new Rect(b.centerX() - side / 2, b.y(), side, side);
+        return MenuBookLayout.map(width, height);
     }
 
     private static boolean over(Rect r, double x, double y) {
-        return x >= r.x() && x < r.right() && y >= r.y() && y < r.bottom();
+        return x >= Math.max(r.x(), MenuBookLayout.SHEET_RIGHT) && x < r.right() && y >= r.y() && y < r.bottom();
     }
 
     private boolean mapUsable() {
@@ -1668,7 +1827,7 @@ public class MenuScreen extends MmmoScreen {
 
     /** 1 ブロックの GUI の画素(拡大 zoom の時)。 */
     private static double mapScale(Rect m, double zoom) {
-        return m.w() * zoom / (WorldMap.HALF * 2.0);
+        return Math.min(m.w(), m.h()) * zoom / (WorldMap.HALF * 2.0);
     }
 
     /** 中心と拡大を、目指す所へ寄せる(滑らかに。毎フレーム)。 */
@@ -1716,6 +1875,9 @@ public class MenuScreen extends MmmoScreen {
         cyTarget = c[1];
     }
 
+    /** 地図の頁の左: 切替の上端と 1 行の高さ。 */
+    private static final int MAP_CHECK_Y = 80, MAP_CHECK = 16;
+
     private void initMap() {
         if (!mapCentered && minecraft.player != null) {
             mapCentered = true;
@@ -1727,46 +1889,28 @@ public class MenuScreen extends MmmoScreen {
             cxTarget = mapCx;
             cyTarget = mapCy;
         }
-        Rect b = body(), m = mapRect();
-        int x = m.right() + 8, w = b.right() - x, y = b.y();
-        String[] keys = {"facility", "zones", "quests", "party"};
-        for (int k = 0; k < keys.length; k++) {
-            int index = k;
-            boolean on = switch (k) {
-                case 0 -> mapFacility;
-                case 1 -> mapZones;
-                case 2 -> mapQuests;
-                default -> mapParty;
-            };
-            addRenderableWidget(new MmmoButton(x, y, w, 14, Component.literal(on ? "■ " : "□ ").append(Component.translatable("mmmo.map.filter." + keys[k])), () -> {
-                switch (index) {
-                    case 0 -> mapFacility = !mapFacility;
-                    case 1 -> mapZones = !mapZones;
-                    case 2 -> mapQuests = !mapQuests;
-                    default -> mapParty = !mapParty;
-                }
-                rebuildWidgets();
-            }));
-            y += 16;
-        }
-        y += 4;
-        addRenderableWidget(new MmmoButton(x, y, w, 14, Component.translatable("mmmo.map.self"), () -> {
+        int x = MenuBookLayout.LEFT, w = MenuBookLayout.COL_W, y = MAP_CHECK_Y;
+        check(y, "mmmo.map.filter.facility", mapFacility, () -> mapFacility = !mapFacility);
+        check(y += MAP_CHECK, "mmmo.map.filter.zones", mapZones, () -> mapZones = !mapZones);
+        check(y += MAP_CHECK, "mmmo.map.filter.quests", mapQuests, () -> mapQuests = !mapQuests);
+        check(y += MAP_CHECK, "mmmo.map.filter.party", mapParty, () -> mapParty = !mapParty);
+        check(y += MAP_CHECK, "mmmo.map.minimap", com.mmmo.core.config.ClientConfig.MINIMAP.get(), com.mmmo.client.input.MinimapKey::toggle);
+        // 地図の絵柄(立体 / 平面。重い時は平面: 依頼者 2026-12-14)
+        check(y += MAP_CHECK, "mmmo.map.solid", !flatMap(), this::toggleMapStyle);
+        y += MAP_CHECK + 6;
+        button(BookButton.Look.FILL, font, x, y, w / 2 - 2, 19, Component.translatable("mmmo.map.self"), () -> {
             if (minecraft.player == null) return;
             flyTo(minecraft.player.getX(), minecraft.player.getZ(), minecraft.player.getY(), MAP_DETAIL_ZOOM);
-        }));
-        addRenderableWidget(new MmmoButton(x, y + 16, w, 14, Component.translatable("mmmo.map.all"), () -> {
-            flyTo(com.mmmo.world.Continent.CX, com.mmmo.world.Continent.CZ, ObliqueMap.BASE, 1);
-        }));
-        boolean mini = com.mmmo.core.config.ClientConfig.MINIMAP.get();
-        addRenderableWidget(new MmmoButton(x, y + 36, w, 14, Component.translatable(mini ? "mmmo.map.minimap_on" : "mmmo.map.minimap_off"), () -> {
-            com.mmmo.client.input.MinimapKey.toggle();
+        });
+        button(BookButton.Look.LINE, font, x + w / 2 + 2, y, w / 2 - 2, 19, Component.translatable("mmmo.map.all"),
+                () -> flyTo(com.mmmo.world.Continent.CX, com.mmmo.world.Continent.CZ, ObliqueMap.BASE, 1));
+    }
+
+    private void check(int y, String key, boolean on, Runnable flip) {
+        button(BookButton.Look.CHECK, font, MenuBookLayout.LEFT, y, MenuBookLayout.COL_W, MAP_CHECK, Component.translatable(key), () -> {
+            flip.run();
             rebuildWidgets();
-        }));
-        // 地図の絵柄(立体 / 平面。重い時は平面: 依頼者 2026-12-14)
-        addRenderableWidget(new MmmoButton(x, y + 52, w, 14, Component.translatable(flatMap() ? "mmmo.map.style_flat" : "mmmo.map.style_3d"), () -> {
-            toggleMapStyle();
-            rebuildWidgets();
-        }));
+        }).on(on);
     }
 
     @Override
@@ -1774,8 +1918,8 @@ public class MenuScreen extends MmmoScreen {
         mouseX /= menuScale;
         mouseY /= menuScale;
         if (tab == Tab.QUESTS && scrollY != 0) {
-            int n = questRows(questBody()).size();
-            int next = Mth.clamp(questTop + (scrollY > 0 ? -1 : 1), 0, Math.max(0, n - 1));
+            int n = questRows().size();
+            int next = Mth.clamp(questTop + (scrollY > 0 ? -1 : 1), 0, Math.max(0, n - questVisible()));
             if (next != questTop) {
                 questTop = next;
                 rebuildWidgets();
@@ -1881,17 +2025,18 @@ public class MenuScreen extends MmmoScreen {
         };
     }
 
-    private void map(GuiGraphics g, Rect b, int mouseX, int mouseY) {
+    /** 地図の外(海の色。地図の海と続いて見える)。 */
+    private static final int SEA = 0xFF204498;
+
+    /** 地図(紙の右いっぱい)と印。 */
+    private void mapArea(GuiGraphics g, int mouseX, int mouseY) {
         LocalPlayer p = minecraft.player;
-        if (p == null || minecraft.level == null || !minecraft.level.dimension().equals(ModDimensions.WORLD)) {
-            UiDraw.textCentered(g, font, Component.translatable("mmmo.menu.no_map"), b.centerX(), b.centerY() - 4, UiTheme.MENU_DIM);
-            return;
-        }
         Rect m = mapRect();
-        UiDraw.inset(g, new Rect(m.x() - 2, m.y() - 2, m.w() + 4, m.h() + 4));
+        g.fill(0, 0, width, height, SEA);
         ResourceLocation tex = flatMap() ? MapTexture.get() : MapTexture.oblique();
         if (tex == null) {
-            UiDraw.textCentered(g, font, Component.translatable("mmmo.menu.map_loading"), m.centerX(), m.centerY() - 4, UiTheme.MENU_DIM);
+            Component wait = Component.translatable("mmmo.menu.map_loading");
+            Book.label(g, font, wait, m.centerX(), m.centerY() - 4, Book.INK, 10);
             return;
         }
         easeMap(m);
@@ -2041,6 +2186,14 @@ public class MenuScreen extends MmmoScreen {
         placed.add(new int[] {m.right(), m.y() - 4000, m.right() + 4000, m.bottom() + 4000});
         placed.add(new int[] {m.x() - 4000, m.y() - 4000, m.right() + 4000, m.y()});
         placed.add(new int[] {m.x() - 4000, m.bottom(), m.right() + 4000, m.bottom() + 4000});
+        // しおり・紙の縁・操作の説明の札の所にも出さない
+        placed.add(new int[] {m.x(), 0, MenuBookLayout.SHEET_RIGHT + 20 + small.width(Component.translatable("mmmo.menu.esc_hint")), 19});
+        placed.add(new int[] {m.x(), height - 17, m.right(), height});
+        placed.add(new int[] {m.x(), m.y(), MenuBookLayout.SHEET_RIGHT + 2, m.bottom()});
+        for (int k = 0; k < Group.values().length; k++) {
+            Rect rb = MenuBookLayout.ribbon(k, width, Group.values()[k] == Group.MAP);
+            placed.add(new int[] {rb.x() - 2, rb.y(), rb.right() + 2, rb.bottom() + 2});
+        }
         // 印の所は先に取っておく(名前の札が他の印に重ならない)
         for (Marker mk : marks) {
             int px = sx(m, mk.x()), py = sz(m, mk.x(), mk.z()), s = mk.icon() != null ? ICON_SIZE / 2 : mk.size();
@@ -2064,8 +2217,8 @@ public class MenuScreen extends MmmoScreen {
                     g.fill(px - s, py - s, px + s + 1, py + s + 1, mk.color());
                 }
             }
-            if (mk.label() != null && placeLabel(placed, px, py + (s == 0 ? -4 : s + 2), font.width(mk.label()))) {
-                UiDraw.textCentered(g, font, mk.label(), px, py + (s == 0 ? -4 : s + 2), mk.color());
+            if (mk.label() != null && placeLabel(placed, px, py + (s == 0 ? -4 : s + 3), small.width(mk.label()) + 6)) {
+                Book.label(g, small, mk.label(), px, py + (s == 0 ? -4 : s + 3), mk.color() == 0xFFE05040 ? Book.ACCENT : Book.INK, 8);
             }
             double d = (mouseX - px) * (mouseX - px) + (mouseY - py) * (mouseY - py);
             if (d < best && over(m, mouseX, mouseY)) {
@@ -2077,29 +2230,43 @@ public class MenuScreen extends MmmoScreen {
         int px = sx(m, p.getX()), py = sz(m, p.getX(), p.getY(), p.getZ());
         com.mmmo.client.ui.PlayerMarker.draw(g, px, py, p.getYRot(), 6);
         g.disableScissor();
-        // 左: 地域と推奨レベル、拡大、目印までの距離、操作の説明
-        int lw = m.x() - 8 - b.x(), y = b.y();
-        // 今居る地域と、カーソルの下の地域
-        String regionHere = com.mmmo.world.Continent.regionAt(p.getX(), p.getZ()).id;
-        String regionCursor = over(m, mouseX, mouseY) ? com.mmmo.world.Continent.regionAt(wx(m, mouseX), wz(m, mouseX, mouseY)).id : regionHere;
-        for (com.mmmo.world.MapInfoPayload.Region r : info.regions()) {
-            if (!r.id().equals(regionHere) && !r.id().equals(regionCursor)) continue;
-            y = wrapped(g, Component.translatable("region.mmmo." + r.id()), b.x(), y, lw, r.id().equals(regionHere) ? UiTheme.TITLE : UiTheme.TEXT, 2);
-            g.drawString(font, Component.translatable("mmmo.map.region_level", r.levelMin(), r.levelMax()), b.x(), y, UiTheme.TEXT, false);
-            y += LINE + 4;
+        if (hover != null) tip = List.of(hover.tip().getVisualOrderText());
+    }
+
+    /** 地図の頁の左: 今居る地域(地図に乗せている間はその下の地域)と推奨レベル、座標・拡大・目印までの距離。 */
+    private void mapLeft(GuiGraphics g, int mouseX, int mouseY) {
+        int x = MenuBookLayout.LEFT, w = MenuBookLayout.COL_W;
+        title(g, Component.translatable("mmmo.menu.ribbon.map"), w);
+        LocalPlayer p = minecraft.player;
+        if (p == null || !mapUsable()) {
+            para(g, font, Component.translatable("mmmo.menu.no_map"), x, 54, w, Book.SUB, 2, 13);
+            return;
         }
-        g.drawString(font, Component.translatable("mmmo.map.zoom", (int) Math.round(mapZoom * 100)), b.x(), y, UiTheme.MENU_DIM, false);
-        y += LINE;
-        if (travelFrom != null) y = wrapped(g, Component.translatable("mmmo.map.travel_hint"), b.x(), y, lw, TRAVEL_COLOR, 2);
+        Rect m = mapRect();
+        boolean over = over(m, mouseX, mouseY);
+        String region = (over ? com.mmmo.world.Continent.regionAt(wx(m, mouseX), wz(m, mouseX, mouseY)) : com.mmmo.world.Continent.regionAt(p.getX(), p.getZ())).id;
+        g.drawString(number, Component.translatable("region.mmmo." + region), x, 50, Book.INK, false);
+        for (com.mmmo.world.MapInfoPayload.Region r : com.mmmo.client.ClientMapInfo.get().regions())
+            if (r.id().equals(region)) g.drawString(small, Component.translatable("mmmo.map.region_level", r.levelMin(), r.levelMax()), x, 66, Book.SUB, false);
+        int y = MAP_CHECK_Y + MAP_CHECK * 6 + 32;
+        g.drawString(small, Component.translatable("mmmo.map.here", Mth.floor(p.getX()), Mth.floor(p.getZ())), x, y, Book.SUB, false);
+        Component zoom = Component.translatable("mmmo.map.zoom", (int) Math.round(mapZoom * 100));
+        g.drawString(small, zoom, x + w - small.width(zoom), y, Book.SUB, false);
+        y += 11;
+        if (over) g.drawString(small, Component.translatable("mmmo.map.pointer", Mth.floor(wx(m, mouseX)), Mth.floor(wz(m, mouseX, mouseY))), x, y, Book.SUB, false);
         if (waypoint != null) {
-            y = wrapped(g, Component.translatable("mmmo.map.waypoint", (int) Math.round(Math.hypot(waypoint[0] - p.getX(), waypoint[1] - p.getZ()))), b.x(), y, lw, 0xFFFF5050, 2);
+            Component far = Component.translatable("mmmo.map.waypoint", (int) Math.round(Math.hypot(waypoint[0] - p.getX(), waypoint[1] - p.getZ())));
+            g.drawString(small, far, x + w - small.width(far), y, Book.ACCENT, false);
         }
-        wrapped(g, Component.translatable("mmmo.map.hint"), b.x(), y + 4, lw, UiTheme.MENU_DIM, 8);
-        // 右下: カーソルの座標と現在地
-        int rx = m.right() + 8;
-        if (over(m, mouseX, mouseY)) g.drawString(font, Component.translatable("mmmo.map.cursor", Mth.floor(wx(m, mouseX)), Mth.floor(wz(m, mouseX, mouseY))), rx, m.bottom() - 20, UiTheme.TEXT, false);
-        g.drawString(font, Component.translatable("mmmo.map.here", Mth.floor(p.getX()), Mth.floor(p.getZ())), rx, m.bottom() - 9, UiTheme.MENU_DIM, false);
-        if (hover != null) g.renderTooltip(font, hover.tip(), mouseX, mouseY);
+        if (com.mmmo.client.ClientTravel.here(p) != null) para(g, small, Component.translatable("mmmo.map.travel_hint"), x, y + 11, w, Book.ACCENT, 1, 10);
+    }
+
+    /** 地図の下の操作の説明。 */
+    private void mapRight(GuiGraphics g) {
+        if (mapUsable()) {
+            String hint = com.mmmo.client.ui.UiText.fit(small, Component.translatable("mmmo.map.hint").getString(), width - MenuBookLayout.SHEET_RIGHT - 24);
+            Book.label(g, small, Component.literal(hint), MenuBookLayout.SHEET_RIGHT + 12 + small.width(hint) / 2, height - 14, Book.SUB, 8);
+        }
     }
 
     /** 世界の x → 画面の x(拡大と中心を反映)。 */
@@ -2119,7 +2286,7 @@ public class MenuScreen extends MmmoScreen {
     /** 斜めの地図を描く: 全体の絵、寄った時は区画の細かい絵を北から順に重ねる。 */
     private void drawOblique(GuiGraphics g, Rect m, ResourceLocation overview) {
         double s = mapScale(m, mapZoom);
-        g.fill(m.x(), m.y(), m.right(), m.bottom(), 0xFF22344E);
+        g.fill(m.x(), m.y(), m.right(), m.bottom(), SEA);
         g.enableScissor((int) (m.x() * menuScale), (int) (m.y() * menuScale), (int) Math.ceil(m.right() * menuScale), (int) Math.ceil(m.bottom() * menuScale));
         boolean flat = flatMap();
         double ppb = flat ? 1.0 / MapTexture.FLAT_STEP : MapTexture.OVERVIEW_PPB, tilt = flat ? 1 : ObliqueMap.TILT;

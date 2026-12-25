@@ -1,0 +1,46 @@
+{
+  "type": "raid",
+  "x": -1980,
+  "z": -3120,
+  "radius": 60,
+  "per_day": 0.15,
+  "duration": 6000,
+  "waves": [
+    [
+      {
+        "mob": "mmmo:coin_jackal",
+        "count": 4,
+        "level": 23
+      }
+    ],
+    [
+      {
+        "mob": "mmmo:bandit",
+        "count": 4,
+        "level": 24
+      },
+      {
+        "mob": "mmmo:jar_bandit",
+        "count": 1,
+        "level": 24
+      }
+    ],
+    [
+      {
+        "mob": "mmmo:bandit",
+        "count": 3,
+        "level": 25
+      },
+      {
+        "mob": "mmmo:hourglass_bandit",
+        "count": 2,
+        "level": 25
+      },
+      {
+        "mob": "mmmo:bandit_chief",
+        "count": 1,
+        "level": 26
+      }
+    ]
+  ]
+}

@@ -59,7 +59,7 @@ public final class ScreenNotice {
     }
 
     /** MmmoScreen が全部を描いた後に呼ぶ。 */
-    static void render(GuiGraphics g, Font font, Rect panel, int screenW, int screenH) {
+    public static void render(GuiGraphics g, Font font, Rect panel, int screenW, int screenH) {
         Component now = current();
         if (now == null) return;
         long left = SHOW_MS - (Util.getMillis() - shownAt);

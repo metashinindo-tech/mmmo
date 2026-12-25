@@ -19,5 +19,11 @@
     }
   ],
   "elite": "mmmo:sapling_sentinel",
-  "elite_level": 18
+  "elite_level": 18,
+  "trick": {
+    "kind": "vent",
+    "block": "minecraft:muddy_mangrove_roots",
+    "color": 10335082,
+    "fx": "spores"
+  }
 }

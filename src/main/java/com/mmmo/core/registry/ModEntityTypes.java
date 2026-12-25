@@ -132,6 +132,17 @@ public final class ModEntityTypes {
     public static final DeferredHolder<EntityType<?>, EntityType<RottenBoatman>> ROTTEN_BOATMAN = mob("rotten_boatman", RottenBoatman::new, 0.8F, 2.2F);
     public static final DeferredHolder<EntityType<?>, EntityType<PeatWalker>> PEAT_WALKER = mob("peat_walker", PeatWalker::new, 0.8F, 2.1F);
     public static final DeferredHolder<EntityType<?>, EntityType<PuppetSpider>> PUPPET_SPIDER = mob("puppet_spider", PuppetSpider::new, 1.5F, 1.0F);
+    // 場所ごとの変種 10(mob/Variants。依頼者の決定 2026-12-24)。大きさは元の種類と同じ
+    public static final DeferredHolder<EntityType<?>, EntityType<com.mmmo.mob.kinds.WindWolf>> WIND_WOLF = mob("wind_wolf", com.mmmo.mob.kinds.WindWolf::new, 0.8F, 0.9F);
+    public static final DeferredHolder<EntityType<?>, EntityType<com.mmmo.mob.kinds.WheatWolf>> WHEAT_WOLF = mob("wheat_wolf", com.mmmo.mob.kinds.WheatWolf::new, 0.8F, 0.9F);
+    public static final DeferredHolder<EntityType<?>, EntityType<com.mmmo.mob.kinds.ScrapBoar>> SCRAP_BOAR = mob("scrap_boar", com.mmmo.mob.kinds.ScrapBoar::new, 1.1F, 1.1F);
+    public static final DeferredHolder<EntityType<?>, EntityType<com.mmmo.mob.kinds.HiveBoar>> HIVE_BOAR = mob("hive_boar", com.mmmo.mob.kinds.HiveBoar::new, 1.1F, 1.1F);
+    public static final DeferredHolder<EntityType<?>, EntityType<com.mmmo.mob.kinds.LakeWolf>> LAKE_WOLF = mob("lake_wolf", com.mmmo.mob.kinds.LakeWolf::new, 0.8F, 0.9F);
+    public static final DeferredHolder<EntityType<?>, EntityType<com.mmmo.mob.kinds.MineWolf>> MINE_WOLF = mob("mine_wolf", com.mmmo.mob.kinds.MineWolf::new, 0.8F, 0.9F);
+    public static final DeferredHolder<EntityType<?>, EntityType<com.mmmo.mob.kinds.JarBandit>> JAR_BANDIT = mob("jar_bandit", com.mmmo.mob.kinds.JarBandit::new, 0.7F, 2.1F);
+    public static final DeferredHolder<EntityType<?>, EntityType<com.mmmo.mob.kinds.HourglassBandit>> HOURGLASS_BANDIT = mob("hourglass_bandit", com.mmmo.mob.kinds.HourglassBandit::new, 0.7F, 2.1F);
+    public static final DeferredHolder<EntityType<?>, EntityType<com.mmmo.mob.kinds.MesaJackal>> MESA_JACKAL = mob("mesa_jackal", com.mmmo.mob.kinds.MesaJackal::new, calm(0.8F), calm(0.9F));
+    public static final DeferredHolder<EntityType<?>, EntityType<com.mmmo.mob.kinds.BoltJackal>> BOLT_JACKAL = mob("bolt_jackal", com.mmmo.mob.kinds.BoltJackal::new, calm(0.8F), calm(0.9F));
     // リーフェ P4 の新しい敵
     public static final DeferredHolder<EntityType<?>, EntityType<Scarecrow>> SCARECROW = mob("scarecrow", Scarecrow::new, 0.6F, 1.7F);
     public static final DeferredHolder<EntityType<?>, EntityType<GoblinWarlord>> GOBLIN_WARLORD = mob("goblin_warlord", GoblinWarlord::new, 0.9F, 2.0F);
@@ -367,7 +378,7 @@ public final class ModEntityTypes {
                 WANDER_KNIGHT, MIST_RIDER, ASH_LANCER,
                 SCARECROW, GOBLIN_WARLORD, FLOWER_BEE, CRYSTAL_BISON, GOBLIN_CHIEF, PLAINS_WOLF_LORD, HORNED_BOAR_LORD, MEADOW_SLIME_LORD, CRYSTAL_MOLE, ROOTBOUND_BEAR, TILE_PANGOLIN, SOUL_CROCODILE, GLACIER_MAMMOTH, BRONZE_VULTURE, FROST_KOI, WISP_SHROUD, CANOPY_WEAVER, SKY_WARDEN,
                 ASH_BONE_GUARD, PAGE_SCRIBE, COIN_BONE_HOUND, SUNKEN_ASH_KING,
-                ROLLING_STONE, FLOWER_PIXIE, MANDRAGORA, CHEST_MIMIC, DRYAD, CENTAUR_ARCHER, BLACK_UNICORN, LAMP_DJINN, GLASS_GOLEM, LAMIA, MANTICORE, RIME_ELEMENTAL, BLIZZARD_HARPY, GRIFFON, FROST_GIANT, MIRE_TROLL, BANSHEE, MIRE_LICH, MIRE_HYDRA, ASH_IFRIT, OBSIDIAN_GARGOYLE, CHIMERA, GOLDEN_CHICKEN)) event.put(t.get(), MmmoMob.baseAttributes().build());
+                ROLLING_STONE, FLOWER_PIXIE, MANDRAGORA, CHEST_MIMIC, WIND_WOLF, WHEAT_WOLF, SCRAP_BOAR, HIVE_BOAR, LAKE_WOLF, MINE_WOLF, JAR_BANDIT, HOURGLASS_BANDIT, MESA_JACKAL, BOLT_JACKAL, DRYAD, CENTAUR_ARCHER, BLACK_UNICORN, LAMP_DJINN, GLASS_GOLEM, LAMIA, MANTICORE, RIME_ELEMENTAL, BLIZZARD_HARPY, GRIFFON, FROST_GIANT, MIRE_TROLL, BANSHEE, MIRE_LICH, MIRE_HYDRA, ASH_IFRIT, OBSIDIAN_GARGOYLE, CHIMERA, GOLDEN_CHICKEN)) event.put(t.get(), MmmoMob.baseAttributes().build());
         event.put(NPC.get(), NpcEntity.attributes().build());
         event.put(ESCORT.get(), com.mmmo.guild.EscortEntity.attributes().build());
         event.put(PEDDLER.get(), NpcEntity.attributes().build());

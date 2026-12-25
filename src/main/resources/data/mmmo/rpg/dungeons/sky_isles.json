@@ -67,7 +67,13 @@
             "level": 56
           }
         ]
-      ]
+      ],
+      "trick": {
+        "kind": "vent",
+        "block": "minecraft:gilded_blackstone",
+        "color": 13625586,
+        "fx": "gust"
+      }
     },
     {
       "room": "hall2",
@@ -144,7 +150,12 @@
             "level": 57
           }
         ]
-      ]
+      ],
+      "trick": {
+        "kind": "echo",
+        "block": "minecraft:gilded_blackstone",
+        "color": 16173911
+      }
     },
     {
       "room": "boss",

@@ -19,5 +19,11 @@
     }
   ],
   "elite": "mmmo:crystal_bison",
-  "elite_level": 5
+  "elite_level": 5,
+  "trick": {
+    "kind": "vent",
+    "block": "minecraft:cobblestone",
+    "color": 14543846,
+    "fx": "gust"
+  }
 }

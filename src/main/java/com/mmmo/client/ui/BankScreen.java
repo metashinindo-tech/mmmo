@@ -66,7 +66,7 @@ public class BankScreen extends MmmoScreen {
                 scroll = 0;
                 rebuildWidgets();
             }));
-            b.active = t != tab;
+            b.style(MmmoButton.Style.TAB).selected(t == tab).active = t != tab;
             x += TAB_W + 4;
         }
         // 交易場は交易場の係から開く(依頼者の決定 2026-11-20: 銀行員からは開けない)
@@ -180,7 +180,7 @@ public class BankScreen extends MmmoScreen {
             Rect r = new Rect(l.x(), l.y() + k * ROW_H, l.w(), ROW_H - 2);
             boolean over = mouseX >= r.x() && mouseX < r.right() && mouseY >= r.y() && mouseY < r.bottom();
             UiDraw.inset(g, r);
-            if (over) g.fill(r.x() + 1, r.y() + 1, r.right() - 1, r.bottom() - 1, UiTheme.SHADE_LIGHT);
+            if (over) g.fill(r.x() + 1, r.y() + 1, r.right() - 1, r.bottom() - 1, UiTheme.HOVER);
             ItemStack icon = com.mmmo.craft.Crafting.withTier(new ItemStack(itemOf(row.item())), row.tier());
             g.renderItem(icon, r.x() + 2, r.y() + 1);
             Component count = Component.translatable("mmmo.bank.count", row.count());

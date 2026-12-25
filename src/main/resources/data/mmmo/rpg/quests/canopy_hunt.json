@@ -3,12 +3,12 @@
   "requires": [],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:moss_wolf",
-      "count": 5,
-      "x": -950,
-      "z": -2050,
-      "radius": 60
+      "type": "guard",
+      "target": "canopy_hunt",
+      "count": 60,
+      "x": -1688,
+      "z": -2042,
+      "radius": 8
     }
   ],
   "exp_ratio": 0.035,

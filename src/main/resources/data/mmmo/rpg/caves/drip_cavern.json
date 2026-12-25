@@ -19,5 +19,10 @@
     }
   ],
   "elite": "mmmo:queen_spider",
-  "elite_level": 13
+  "elite_level": 13,
+  "trick": {
+    "kind": "flood",
+    "block": "minecraft:cut_copper",
+    "color": 4159204
+  }
 }

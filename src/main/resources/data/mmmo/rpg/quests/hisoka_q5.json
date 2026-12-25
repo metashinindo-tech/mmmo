@@ -5,12 +5,9 @@
   ],
   "objectives": [
     {
-      "type": "kill",
+      "type": "riddle",
       "target": "mmmo:weed_embracer",
-      "count": 3,
-      "x": 1900,
-      "z": -2000,
-      "radius": 60
+      "count": 3
     }
   ],
   "exp_ratio": 0.024,

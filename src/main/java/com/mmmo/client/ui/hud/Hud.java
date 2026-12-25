@@ -28,7 +28,7 @@ public final class Hud {
     /** 本作の段の高さを確保する層(バニラの体力の層の直前)。 */
     public static final ResourceLocation ROWS_LAYER = Mmmo.id("hud_rows");
 
-    private static final List<HudElement> ELEMENTS = List.of(new VitalsHud(), new StatusHud(), new SkillBarHud(), new QuestTrackerHud(), new MinimapHud(), new PartyHud(), new PuppetHud(), new DownedHud(), new BannerHud(), new TownTitleHud(), new BossGuideHud(), new BuildModeHud(), new MountHud(), new WyvernHud(), new SlotHud(), new TableHud(), new PachinkoHud(), new SlotFxHud(), new CasinoWinHud());
+    private static final List<HudElement> ELEMENTS = List.of(new VitalsHud(), new StatusHud(), new SkillBarHud(), new QuestTrackerHud(), new MinimapHud(), new WalletHud(), new PartyHud(), new PuppetHud(), new DownedHud(), new BannerHud(), new TownTitleHud(), new BossGuideHud(), new BuildModeHud(), new MountHud(), new WyvernHud(), new SlotHud(), new TableHud(), new PachinkoHud(), new SlotFxHud(), new CasinoWinHud(), new SceneHud(), new ToastHud());
 
     /**
      * 専用HUDが置き換える表示: バニラの体力・効果の印・防具・空腹(空腹の仕組みは止めてある。playerclass/NoHunger)・経験値の帯と数字(本作のレベルに置き換え)、
@@ -50,9 +50,15 @@ public final class Hud {
         return ClientConfig.CUSTOM_HUD.get();
     }
 
+    /** 会話と店の間は、話す人と紙だけを見せる(依頼者の選び 2026-12-24)。 */
+    public static boolean quiet() {
+        var screen = Minecraft.getInstance().screen;
+        return screen instanceof com.mmmo.client.ui.DialogueScreen || screen instanceof com.mmmo.client.ui.ShopScreen;
+    }
+
     public static void render(GuiGraphics g, DeltaTracker delta) {
         Minecraft mc = Minecraft.getInstance();
-        if (!enabled() || mc.options.hideGui || mc.player == null || mc.player.isSpectator()) return;
+        if (!enabled() || mc.options.hideGui || mc.player == null || mc.player.isSpectator() || quiet()) return;
         for (HudElement element : ELEMENTS) element.render(g, mc, delta);
     }
 
@@ -67,13 +73,17 @@ public final class Hud {
         mc.gui.rightHeight = Math.max(mc.gui.rightHeight, ROW_HEIGHT);
     }
 
+    /** 会話と店の間に隠す層(持ち物の枠・照準など。知らせとチャットは残す)。 */
+    private static final Set<ResourceLocation> QUIET = Set.of(VanillaGuiLayers.HOTBAR, VanillaGuiLayers.CROSSHAIR, VanillaGuiLayers.SELECTED_ITEM_NAME, VanillaGuiLayers.JUMP_METER,
+            VanillaGuiLayers.VEHICLE_HEALTH, VanillaGuiLayers.AIR_LEVEL, HotbarFrameHud.LAYER, com.mmmo.client.input.ThirdPersonAim.LAYER);
+
     /** 自分の馬に乗っている間に MountHud が置き換える表示: バニラの跳ぶ力の帯と乗り物の体力(馬は傷を受けない)。 */
     private static final Set<ResourceLocation> REPLACED_ON_MOUNT = Set.of(VanillaGuiLayers.JUMP_METER, VanillaGuiLayers.VEHICLE_HEALTH);
 
     @SubscribeEvent
     public static void onLayer(RenderGuiLayerEvent.Pre event) {
         if (!enabled()) return;
-        if (REPLACED.contains(event.getName())) event.setCanceled(true);
+        if (REPLACED.contains(event.getName()) || quiet() && QUIET.contains(event.getName())) event.setCanceled(true);
         else if (REPLACED_ON_MOUNT.contains(event.getName()) && Minecraft.getInstance().player != null
                 && (Minecraft.getInstance().player.getVehicle() instanceof com.mmmo.mount.MountEntity
                 || Minecraft.getInstance().player.getVehicle() instanceof com.mmmo.mount.WyvernEntity)) event.setCanceled(true);

@@ -5,12 +5,12 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:rotten_boatman",
+      "type": "inspect",
+      "target": "grave_flats_clear",
       "count": 4,
-      "x": 1000,
-      "z": -1750,
-      "radius": 60
+      "x": 1015,
+      "z": -1732,
+      "radius": 8
     }
   ],
   "exp_ratio": 0.027,

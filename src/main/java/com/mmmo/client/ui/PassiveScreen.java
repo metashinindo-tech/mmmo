@@ -118,7 +118,7 @@ public class PassiveScreen extends MmmoScreen {
                 tab = tier;
                 page = 0;
                 rebuildWidgets();
-            })).active = !tab.equals(tier);
+            })).style(MmmoButton.Style.TAB).active = !tab.equals(tier);
             tx += tw + 2;
         }
         if (UNIQUE.equals(tab)) return;

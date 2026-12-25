@@ -3,28 +3,27 @@ package com.mmmo.client.ui;
 import com.mmmo.Mmmo;
 import net.minecraft.resources.ResourceLocation;
 
-/** 専用UIの素材の名前(assets/mmmo/textures/gui/sprites/)。絵と九分割の指定は tools/gen_ui.py が作る。 */
+/**
+ * 専用UIの素材の名前(assets/mmmo/textures/gui/sprites/)。紙(依頼者の選び 2026-12-24「は 切り貼りの色紙」)は tools/gen_paper_ui.py、ゲージは tools/gen_ui.py が作る。
+ */
 public final class UiSprites {
 
-    public static final ResourceLocation PANEL = Mmmo.id("panel");
-    public static final ResourceLocation INSET = Mmmo.id("inset");
-    public static final ResourceLocation BUTTON = Mmmo.id("button");
-    public static final ResourceLocation BUTTON_HOVER = Mmmo.id("button_hover");
-    public static final ResourceLocation BUTTON_DISABLED = Mmmo.id("button_disabled");
-    public static final ResourceLocation GAUGE_FRAME = Mmmo.id("gauge_frame");
+    /** 大きな紙・会話の紙・読み物の墨の紙・項目の紙。 */
+    public static final ResourceLocation PANEL = Mmmo.id("panel"), DIALOG = Mmmo.id("dialog"), READ_GROUND = Mmmo.id("read_ground"), INSET = Mmmo.id("inset");
+    /** 見出しの紙(朱)と名札(山吹)。 */
+    public static final ResourceLocation TITLE_BAR = Mmmo.id("title_bar"), NAMEPLATE = Mmmo.id("nameplate");
+    public static final ResourceLocation BUTTON = Mmmo.id("button"), BUTTON_HOVER = Mmmo.id("button_hover"), BUTTON_DISABLED = Mmmo.id("button_disabled");
+    public static final ResourceLocation TAB = Mmmo.id("tab"), TAB_SELECTED = Mmmo.id("tab_selected");
+    /** 選択肢(一番上は朱、ほかは青緑、乗せると山吹)。 */
+    public static final ResourceLocation CHOICE = Mmmo.id("choice"), CHOICE_FIRST = Mmmo.id("choice_first"), CHOICE_HOVER = Mmmo.id("choice_hover");
+    /** 小さな札(店の品・スキルの枠・HUD): 生成り・山吹・青緑・色あせ、選んだ印の朱の縁、墨の帯。 */
+    public static final ResourceLocation CARD = Mmmo.id("card"), CARD_MUSTARD = Mmmo.id("card_mustard"), CARD_TEAL = Mmmo.id("card_teal"), CARD_FADED = Mmmo.id("card_faded"),
+            CARD_RING = Mmmo.id("card_ring"), STRIP = Mmmo.id("strip");
     public static final ResourceLocation GAUGE_FILL = Mmmo.id("gauge_fill");
-    /** 見出しの帯・頁の切替・会話の窓・名札・顔の枠・選択肢の行(依頼者の指示 2026-11-17「見た目の質感」。tools/gen_ui.py)。 */
-    public static final ResourceLocation TITLE_BAR = Mmmo.id("title_bar"), TAB = Mmmo.id("tab"), TAB_SELECTED = Mmmo.id("tab_selected"),
-            DIALOG = Mmmo.id("dialog"), NAMEPLATE = Mmmo.id("nameplate"), PORTRAIT = Mmmo.id("portrait"), CHOICE = Mmmo.id("choice"), CHOICE_HOVER = Mmmo.id("choice_hover");
 
     private UiSprites() {}
 
-    /** メニュー(冒険の記録)の素材(2026-11-24。外枠は石と鉄、読む面は羊皮紙、押せる物は鉄の板。tools/gen_ui.py)。 */
-    public static final ResourceLocation MENU_FRAME = Mmmo.id("menu_frame"), MENU_TITLE = Mmmo.id("menu_title"),
-            MENU_TAB = Mmmo.id("menu_tab"), MENU_TAB_HOVER = Mmmo.id("menu_tab_hover"), MENU_TAB_SELECTED = Mmmo.id("menu_tab_selected"),
-            MENU_BUTTON = Mmmo.id("menu_button"), MENU_BUTTON_HOVER = Mmmo.id("menu_button_hover"), MENU_BUTTON_DISABLED = Mmmo.id("menu_button_disabled");
-
-    /** スキルの印(textures/gui/skill/&lt;スキル&gt;.png、16×16。tools/gen_items.py)。 */
+    /** スキルの印(textures/gui/skill/&lt;スキル&gt;.png、tools/gen_human_skills.py)。 */
     public static ResourceLocation skillIcon(String skill) {
         return Mmmo.id("textures/gui/skill/" + skill + ".png");
     }

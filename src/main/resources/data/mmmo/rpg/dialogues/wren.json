@@ -2,6 +2,12 @@
   "entries": [
     {
       "when": [
+        "quest_active:grania_crystal"
+      ],
+      "node": "grania_crystal_say"
+    },
+    {
+      "when": [
         "quest_active:grania_goblins"
       ],
       "node": "grania_goblins_wait"
@@ -37,6 +43,18 @@
     },
     "idle": {
       "text": "dialogue.mmmo.wren.idle"
+    },
+    "grania_crystal_say": {
+      "text": "dialogue.mmmo.wren.grania_crystal_say",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.wren.grania_crystal_say.c0"
+        },
+        {
+          "text": "dialogue.mmmo.wren.grania_crystal_say.c1",
+          "next": "idle"
+        }
+      ]
     }
   }
 }

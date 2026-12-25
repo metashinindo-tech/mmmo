@@ -16,29 +16,28 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.util.Mth;
 
 /**
- * スキルの枠(1〜4 と必殺技)。木の台に羊皮紙の枠、スキル発動のキーで出す選択中の枠は金の縁と紫、必殺技の枠は金の縁(ホットバーと揃える。依頼者の指示 2026-11-24。絵は tools/gen_hud.py)。
+ * スキルの枠(1〜4 と必殺技)。破いた紙の札に印を貼る(依頼者の選び 2026-12-24「は 切り貼りの色紙」)。スキル発動のキーで出す選択中の枠は朱の縁、必殺技の枠は山吹。キーは右下の朱の小さな紙。
  * クールタイムは上から影が引いていき、残りの秒を出す。必殺ゲージはホットバーの台の溝(HotbarFrameHud)、満ちると必殺技の枠が光る。
  */
 public final class SkillBarHud implements HudElement {
 
     private static final int ICON = 16;
-    private static final float KEY_SCALE = 0.6F, CHARGE_SCALE = 0.75F;
-    private static final net.minecraft.resources.ResourceLocation PLATE = com.mmmo.Mmmo.id("hud_plate"), SLOT = com.mmmo.Mmmo.id("hud_slot"),
-            SLOT_SELECTED = com.mmmo.Mmmo.id("hud_slot_selected"), SLOT_ULT = com.mmmo.Mmmo.id("hud_slot_ult");
+    private static final float CHARGE_SCALE = 0.75F;
 
     @Override
     public void render(GuiGraphics g, Minecraft mc, DeltaTracker delta) {
         if (mc.player == null) return;
         SkillStatePayload st = ClientSkillState.get();
-        UiLayout.SkillBar bar = UiLayout.skillBar(g.guiWidth(), g.guiHeight());
+        UiLayout.SkillBar bar = UiLayout.skillBar(g.guiWidth(), g.guiHeight(),
+                mc.player.getMainArm() == net.minecraft.world.entity.HumanoidArm.LEFT && !mc.player.getOffhandItem().isEmpty() ? UiLayout.OFFHAND_W : 0);
         boolean full = st.gauge() >= SkillRunner.GAUGE_MAX;
-        Rect plate = bar.bounds();
-        g.blitSprite(PLATE, plate.x(), plate.y(), plate.w(), plate.h());
+        net.minecraft.client.gui.Font small = com.mmmo.client.ui.BookFont.gui(com.mmmo.client.ui.BookFont.SMALL);
         for (int i = 0; i < bar.slots().size() && i < st.skills().size(); i++) {
             Rect s = bar.slots().get(i);
             String id = st.skills().get(i);
             boolean selected = i == com.mmmo.client.input.SkillSelect.selected() && !id.isEmpty();
-            g.blitSprite(selected ? SLOT_SELECTED : i == SkillRunner.ULTIMATE_SLOT ? SLOT_ULT : SLOT, s.x(), s.y(), s.w(), s.h());
+            if (selected) g.blitSprite(UiSprites.CARD_RING, s.x() - 3, s.y() - 3, s.w() + 7, s.h() + 7);
+            g.blitSprite(i == SkillRunner.ULTIMATE_SLOT ? UiSprites.CARD_MUSTARD : UiSprites.CARD, s.x() - 1, s.y() - 1, s.w() + 3, s.h() + 3);
             int ix = s.x() + (s.w() - ICON) / 2, iy = s.y() + (s.h() - ICON) / 2;
             if (!id.isEmpty()) g.blit(UiSprites.skillIcon(id), ix, iy, 0, 0, ICON, ICON, ICON, ICON);
             int left = ClientSkillState.cooldownLeft(i), total = i < st.total().size() ? st.total().get(i) : 0;
@@ -69,12 +68,10 @@ public final class SkillBarHud implements HudElement {
                 g.drawString(mc.font, n, -mc.font.width(n), 0, charges > 0 ? UiTheme.HUD_TEXT : UiTheme.HUD_TEXT_DIM, true);
                 g.pose().popPose();
             }
-            g.pose().pushPose();
-            g.pose().translate(s.right() - 1, s.bottom() - 5, 0F);
-            g.pose().scale(KEY_SCALE, KEY_SCALE, 1F);
-            Component key = SkillKeys.KEYS[i].getTranslatedKeyMessage();
-            g.drawString(mc.font, key, -mc.font.width(key), 0, UiTheme.HUD_TEXT_DIM, true);
-            g.pose().popPose();
+            String key = com.mmmo.client.ui.UiText.fit(small, SkillKeys.KEYS[i].getTranslatedKeyMessage().getString(), s.w() - 2);
+            int kw = Math.max(7, small.width(key) + 3);
+            g.fill(s.right() + 1 - kw, s.bottom() - 7, s.right() + 1, s.bottom() + 1, UiTheme.TITLE);
+            com.mmmo.client.ui.BookFont.light(g, small, key, s.right() + 1 - kw + (kw - small.width(key)) / 2F, s.bottom() - 6, UiTheme.ON_DARK);
         }
     }
 }

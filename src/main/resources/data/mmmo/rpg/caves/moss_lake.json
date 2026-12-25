@@ -19,5 +19,10 @@
     }
   ],
   "elite": "mmmo:sapling_sentinel",
-  "elite_level": 17
+  "elite_level": 17,
+  "trick": {
+    "kind": "flood",
+    "block": "minecraft:cut_copper",
+    "color": 4159204
+  }
 }

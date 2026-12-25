@@ -19,5 +19,10 @@
     }
   ],
   "elite": "mmmo:goblin_warlord",
-  "elite_level": 4
+  "elite_level": 4,
+  "trick": {
+    "kind": "flood",
+    "block": "minecraft:cut_copper",
+    "color": 4159204
+  }
 }

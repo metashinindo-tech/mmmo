@@ -8,5 +8,10 @@
     "windup": 18,
     "active": 12,
     "recover": 22
+  },
+  "bounce": {
+    "windup": 14,
+    "active": 18,
+    "recover": 22
   }
 }

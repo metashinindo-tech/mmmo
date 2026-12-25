@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "when": [
+        "quest_active:grania_crystal"
+      ],
+      "node": "grania_crystal_say"
+    },
+    {
       "when": [],
       "node": "idle"
     }
@@ -35,6 +41,18 @@
         },
         {
           "text": "dialogue.mmmo.petra.idle.c5"
+        }
+      ]
+    },
+    "grania_crystal_say": {
+      "text": "dialogue.mmmo.petra.grania_crystal_say",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.petra.grania_crystal_say.c0"
+        },
+        {
+          "text": "dialogue.mmmo.petra.grania_crystal_say.c1",
+          "next": "idle"
         }
       ]
     }

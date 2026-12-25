@@ -5,15 +5,40 @@
   ],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:quartz_tusk",
-      "count": 2,
-      "x": 520,
-      "z": -120,
-      "radius": 55
+      "type": "talk",
+      "target": "harold",
+      "count": 1,
+      "x": 462,
+      "z": 317,
+      "radius": 3
+    },
+    {
+      "type": "talk",
+      "target": "edmund",
+      "count": 1,
+      "x": 458,
+      "z": 317,
+      "radius": 3
+    },
+    {
+      "type": "talk",
+      "target": "hollis",
+      "count": 1,
+      "x": 454,
+      "z": 317,
+      "radius": 3
+    },
+    {
+      "type": "answer",
+      "target": "milfen_tusks",
+      "count": 1,
+      "x": 475,
+      "z": 315,
+      "radius": 3
     }
   ],
   "exp_ratio": 0.035,
   "turn_in": "ines",
-  "chapter": -1
+  "chapter": -1,
+  "answer": 2
 }

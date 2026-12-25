@@ -8,5 +8,10 @@
     "windup": 14,
     "active": 2,
     "recover": 12
+  },
+  "webbing": {
+    "windup": 16,
+    "active": 4,
+    "recover": 14
   }
 }

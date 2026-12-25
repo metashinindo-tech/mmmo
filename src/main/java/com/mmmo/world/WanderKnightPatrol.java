@@ -148,6 +148,17 @@ public final class WanderKnightPatrol {
         return null;
     }
 
+    /** 倒した人と近くの仲間の 1 人に 1 本ずつ、良い槍(騎士の Lv、レア以上・未鑑定)。依頼者の決定「倒すと良い槍を落とす」(p4-lancers.md)。 */
+    public static void giveSpears(WanderKnight k, ServerPlayer killer) {
+        for (ServerPlayer p : com.mmmo.party.Parties.sharing(killer)) {
+            com.mmmo.core.balance.GearRarity r = com.mmmo.loot.GearGen.rollRarity(com.mmmo.core.balance.Baseline.data(), p.getRandom());
+            if (r.ordinal() < com.mmmo.core.balance.GearRarity.RARE.ordinal()) r = com.mmmo.core.balance.GearRarity.RARE;
+            var spear = com.mmmo.loot.Gear.markUnidentified(com.mmmo.loot.GearGen.create(com.mmmo.core.balance.Baseline.data(), com.mmmo.core.registry.ModItems.SPEAR.get(), k.mobLevel(), r, p.getRandom()));
+            p.sendSystemMessage(net.minecraft.network.chat.Component.translatable("mmmo.quest.reward_item", spear.getHoverName()));
+            com.mmmo.house.Mail.give(p, spear);
+        }
+    }
+
     /** 倒された時(WanderKnight.die から)。RESPAWN の後、道のどこかにまた現れる。 */
     public static void onDefeated(ServerLevel level) {
         alive = null;

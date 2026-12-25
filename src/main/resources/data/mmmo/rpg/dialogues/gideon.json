@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "when": [
+        "quest_active:grania_crystal"
+      ],
+      "node": "grania_crystal_say"
+    },
+    {
       "when": [],
       "node": "idle"
     }
@@ -17,6 +23,18 @@
         },
         {
           "text": "dialogue.mmmo.gideon.idle.c1"
+        }
+      ]
+    },
+    "grania_crystal_say": {
+      "text": "dialogue.mmmo.gideon.grania_crystal_say",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.gideon.grania_crystal_say.c0"
+        },
+        {
+          "text": "dialogue.mmmo.gideon.grania_crystal_say.c1",
+          "next": "idle"
         }
       ]
     }

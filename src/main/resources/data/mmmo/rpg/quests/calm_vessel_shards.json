@@ -5,12 +5,12 @@
   ],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:vessel_shard",
-      "count": 4,
-      "x": -925,
-      "z": -3850,
-      "radius": 55
+      "type": "haul",
+      "target": "calm_vessel_shards",
+      "count": 1,
+      "x": -1468,
+      "z": -4002,
+      "radius": 8
     }
   ],
   "exp_ratio": 0.05,

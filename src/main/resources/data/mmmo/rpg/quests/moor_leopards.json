@@ -5,12 +5,12 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:snow_leopard",
+      "type": "inspect",
+      "target": "moor_leopards",
       "count": 4,
-      "x": 1000,
-      "z": -3250,
-      "radius": 55
+      "x": 987,
+      "z": -3268,
+      "radius": 8
     }
   ],
   "exp_ratio": 0.04,

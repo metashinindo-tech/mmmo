@@ -3,15 +3,15 @@
   "requires": [],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:salt_scorpion",
-      "count": 6,
-      "x": -1825,
-      "z": -3700,
-      "radius": 55
+      "type": "rush",
+      "target": "calm_salt_flats",
+      "count": 5,
+      "x": -1659,
+      "z": -3762,
+      "radius": 8
     }
   ],
-  "exp_ratio": 0.04,
+  "exp_ratio": 0.137,
   "turn_in": "nasra",
   "chapter": -1
 }

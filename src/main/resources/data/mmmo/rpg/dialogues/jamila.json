@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "when": [
+        "quest_active:calm_caravan_salt"
+      ],
+      "node": "calm_caravan_salt_say"
+    },
+    {
       "when": [],
       "node": "idle"
     }
@@ -26,6 +32,18 @@
         },
         {
           "text": "dialogue.mmmo.jamila.idle.c1"
+        }
+      ]
+    },
+    "calm_caravan_salt_say": {
+      "text": "dialogue.mmmo.jamila.calm_caravan_salt_say",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.jamila.calm_caravan_salt_say.c0"
+        },
+        {
+          "text": "dialogue.mmmo.jamila.calm_caravan_salt_say.c1",
+          "next": "idle"
         }
       ]
     }

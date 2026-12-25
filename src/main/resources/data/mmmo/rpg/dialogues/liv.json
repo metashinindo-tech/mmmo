@@ -2,6 +2,12 @@
   "entries": [
     {
       "when": [
+        "heard:frost_petals"
+      ],
+      "node": "frost_petals_ask"
+    },
+    {
+      "when": [
         "quest_active:coin_buyer"
       ],
       "node": "clue_coin_buyer"
@@ -81,6 +87,41 @@
     },
     "idle": {
       "text": "dialogue.mmmo.liv.idle"
+    },
+    "frost_petals_ask": {
+      "text": "dialogue.mmmo.liv.frost_petals_ask",
+      "choices": [
+        {
+          "text": "npc.mmmo.oddvar",
+          "do": [
+            "answer:frost_petals:0"
+          ],
+          "next": "frost_petals_wrong"
+        },
+        {
+          "text": "npc.mmmo.tilda",
+          "do": [
+            "answer:frost_petals:1"
+          ],
+          "next": "frost_petals_wrong"
+        },
+        {
+          "text": "npc.mmmo.saga",
+          "do": [
+            "answer:frost_petals:2"
+          ],
+          "next": "frost_petals_right"
+        },
+        {
+          "text": "dialogue.mmmo.liv.frost_petals_ask.c3"
+        }
+      ]
+    },
+    "frost_petals_right": {
+      "text": "dialogue.mmmo.liv.frost_petals_right"
+    },
+    "frost_petals_wrong": {
+      "text": "dialogue.mmmo.liv.frost_petals_wrong"
     }
   }
 }

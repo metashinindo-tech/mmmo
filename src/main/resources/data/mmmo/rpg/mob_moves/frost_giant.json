@@ -8,5 +8,10 @@
     "windup": 24,
     "active": 4,
     "recover": 26
+  },
+  "avalanche": {
+    "windup": 26,
+    "active": 31,
+    "recover": 26
   }
 }

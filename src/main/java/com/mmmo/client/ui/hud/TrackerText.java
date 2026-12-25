@@ -19,21 +19,23 @@ final class TrackerText {
     private static final int MAX_LINES = 128;
     private final Cache<Key, FormattedCharSequence> cache = CacheBuilder.newBuilder().maximumSize(MAX_LINES).build();
     private Language language;
+    private net.minecraft.client.gui.Font fontUsed;
     private boolean unicode, japanese;
 
-    FormattedCharSequence firstLine(Minecraft mc, Component text, int width) {
+    FormattedCharSequence firstLine(Minecraft mc, net.minecraft.client.gui.Font font, Component text, int width) {
         Language current = Language.getInstance();   // リソースの読み直しでも入れ替わる
         boolean forceUnicode = mc.options.forceUnicodeFont().get(), japaneseVariants = mc.options.japaneseGlyphVariants().get();
-        if (current != language || unicode != forceUnicode || japanese != japaneseVariants) {
+        if (current != language || fontUsed != font || unicode != forceUnicode || japanese != japaneseVariants) {
             cache.invalidateAll();
             language = current;
+            fontUsed = font;
             unicode = forceUnicode;
             japanese = japaneseVariants;
         }
         Key key = new Key(text.getString(), text.getStyle(), width);
         FormattedCharSequence first = cache.getIfPresent(key);
         if (first == null) {
-            var lines = UiText.lines(mc.font, key.text(), width);
+            var lines = UiText.lines(font, key.text(), width);
             first = lines.isEmpty() ? FormattedCharSequence.EMPTY : FormattedCharSequence.forward(lines.getFirst(), key.style());
             cache.put(key, first);
         }

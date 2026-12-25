@@ -41,21 +41,21 @@ public class TitleScreen extends MmmoScreen {
             int x = panel.x() + PAD + (k % 2) * (bw + GAP), y = top + (k / 2) * ROW;
             boolean on = id.equals(st.selected());
             addRenderableWidget(new MmmoButton(x, y, bw, BTN_H, Component.literal(UiText.fit(font, Component.translatable(Titles.nameKey(id)).getString(), bw - 14)),
-                    () -> PacketDistributor.sendToServer(new TitleSelectPayload(on ? "" : id))).style(MmmoButton.Style.MENU).selected(on));
+                    () -> PacketDistributor.sendToServer(new TitleSelectPayload(on ? "" : id))).selected(on));
         }
         int fy = panel.bottom() - PAD - BTN_H;
         MmmoButton off = addRenderableWidget(new MmmoButton(panel.right() - PAD - 60, fy, 60, BTN_H, Component.translatable("mmmo.title.off"),
-                () -> PacketDistributor.sendToServer(new TitleSelectPayload(""))).style(MmmoButton.Style.MENU));
+                () -> PacketDistributor.sendToServer(new TitleSelectPayload(""))));
         off.active = !st.selected().isEmpty();
         if (pages > 1) {
             addRenderableWidget(new MmmoButton(panel.x() + PAD, fy, 20, BTN_H, Component.literal("<"), () -> {
                 page--;
                 rebuildWidgets();
-            }).style(MmmoButton.Style.MENU)).active = page > 0;
+            })).active = page > 0;
             addRenderableWidget(new MmmoButton(panel.x() + PAD + 24, fy, 20, BTN_H, Component.literal(">"), () -> {
                 page++;
                 rebuildWidgets();
-            }).style(MmmoButton.Style.MENU)).active = page < pages - 1;
+            })).active = page < pages - 1;
         }
     }
 
@@ -73,14 +73,14 @@ public class TitleScreen extends MmmoScreen {
         Component now = st.selected().isEmpty() ? Component.translatable("mmmo.title.none_selected")
                 : Component.translatable("mmmo.title.selected", Component.translatable(Titles.nameKey(st.selected())));
         String nowText = UiText.fit(font, now.getString(), w / 2);
-        g.drawString(font, nowText, x + w - font.width(nowText), y, UiTheme.MENU_DIM, false);
-        g.fill(x, y + 10, x + w, y + 11, UiTheme.MENU_RULE);
+        g.drawString(font, nowText, x + w - font.width(nowText), y, UiTheme.TEXT_DIM, false);
+        g.fill(x, y + 10, x + w, y + 11, UiTheme.RULE);
         if (st.earned().isEmpty()) {
-            UiDraw.textCentered(g, font, Component.translatable("mmmo.title.empty"), panel.centerX(), panel.centerY() - 4, UiTheme.MENU_DIM);
+            UiDraw.textCentered(g, font, Component.translatable("mmmo.title.empty"), panel.centerX(), panel.centerY() - 4, UiTheme.TEXT_DIM);
             return;
         }
         int per = perPage(), pages = Math.max(1, (st.earned().size() + per - 1) / per);
-        if (pages > 1) g.drawString(font, (page + 1) + " / " + pages, x + 50, panel.bottom() - PAD - BTN_H + 4, UiTheme.MENU_DIM, false);
+        if (pages > 1) g.drawString(font, (page + 1) + " / " + pages, x + 50, panel.bottom() - PAD - BTN_H + 4, UiTheme.TEXT_DIM, false);
         // 乗せた称号の取り方(取った後だけ見える)
         int bw = (w - GAP) / 2, top = panel.y() + TOP + 14;
         for (int i = page * per; i < st.earned().size() && i < (page + 1) * per; i++) {

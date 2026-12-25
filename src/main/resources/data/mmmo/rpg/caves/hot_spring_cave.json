@@ -19,5 +19,10 @@
     }
   ],
   "elite": "mmmo:ice_ape",
-  "elite_level": 35
+  "elite_level": 35,
+  "trick": {
+    "kind": "flood",
+    "block": "minecraft:cut_copper",
+    "color": 5814216
+  }
 }

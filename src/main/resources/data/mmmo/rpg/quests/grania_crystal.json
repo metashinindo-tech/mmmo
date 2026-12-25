@@ -5,15 +5,40 @@
   ],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:bison_crystal",
-      "count": 2,
-      "x": 600,
-      "z": -560,
-      "radius": 55
+      "type": "talk",
+      "target": "gideon",
+      "count": 1,
+      "x": 405,
+      "z": -784,
+      "radius": 3
+    },
+    {
+      "type": "talk",
+      "target": "petra",
+      "count": 1,
+      "x": 433,
+      "z": -809,
+      "radius": 3
+    },
+    {
+      "type": "talk",
+      "target": "wren",
+      "count": 1,
+      "x": 409,
+      "z": -827,
+      "radius": 3
+    },
+    {
+      "type": "answer",
+      "target": "grania_crystal",
+      "count": 1,
+      "x": 402,
+      "z": -767,
+      "radius": 3
     }
   ],
   "exp_ratio": 0.045,
   "turn_in": "magnus",
-  "chapter": -1
+  "chapter": -1,
+  "answer": 2
 }

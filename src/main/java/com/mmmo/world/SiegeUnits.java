@@ -1328,7 +1328,7 @@ public final class SiegeUnits {
         if (dead.level().isClientSide || !(dead instanceof MmmoMob mob) || mob.summoned() || isUnit(dead) || Necromancy.raised(dead)) return;
         ServerPlayer p = event.getSource().getEntity() instanceof ServerPlayer sp ? sp : dead.getKillCredit() instanceof ServerPlayer kc ? kc : null;
         if (p == null) return;
-        String id = BuiltInRegistries.ENTITY_TYPE.getKey(dead.getType()).getPath();
+        String id = com.mmmo.mob.Variants.countsAs(dead).getPath();   // 変種は元の種類として数える
         if (!hireable(id)) return;
         for (ServerPlayer member : Parties.sharing(p)) {
             record(member, id);

@@ -86,7 +86,6 @@ public class FortScreen extends MmmoScreen {
 
     @Override
     protected void renderContent(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
-        UiDraw.textCentered(g, font, title, panel.centerX(), panel.y() + PAD, UiTheme.TITLE);
         FortStatePayload st = ClientForts.get();
         Rect l = list(), k = kit();
         UiDraw.inset(g, l);

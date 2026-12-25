@@ -44,7 +44,7 @@ public class GlacierStoryGameTests {
             // 店の人は台の奥に立つことがあるので、2 マス先まで歩ければよい(話しかけられる距離)
             T.check(Paths.walk(new BlockPos(near.x(), near.y(), near.z() + 1), d.x(), d.z(), 2) >= 0, near.id() + " から " + id + " へ歩いて行けない");
         }
-        T.check(n == 45, "グラシエの NPC の数: " + n);   // 氷上釣りのオッドヴァル(2026-12-13)・装飾品屋フレイヤ・カーリを外した(2026-11-16)・交易場のレイフ・ユルヴァ(2026-11-20)・天巣の隠れ里の 3 人(2026-11-22)
+        T.check(n == 46, "グラシエの NPC の数: " + n);   // 遺跡守オルム(2026-12-24)・氷上釣りのオッドヴァル(2026-12-13)・装飾品屋フレイヤ・カーリを外した(2026-11-16)・交易場のレイフ・ユルヴァ(2026-11-20)・天巣の隠れ里の 3 人(2026-11-22)
         helper.succeed();
     }
 
@@ -95,6 +95,8 @@ public class GlacierStoryGameTests {
             String dia = com.mmmo.gametest.T.resourceJson("/data/mmmo/rpg/dialogues/" + d.turnIn() + ".json").toString();
             T.check(dia.contains("\"" + q + "_brief\"") && dia.contains("accept:" + q), q + " を " + d.turnIn() + " から受けられない");
             for (QuestDef.Objective o : d.objectives()) {
+                if (com.mmmo.quest.QuestScene.KINDS.contains(o.type())) continue;   // 場面の点は questScenesStandable が見る
+                if (o.type().equals("choose") || o.type().equals("talk") || o.type().equals("answer")) continue;   // 選ぶ・嘘を当てる依頼は questPicks・questLiars が見る(2026-12-24)
                 if (o.type().equals("kill") && o.target().equals("mmmo:glacier_worm")) {
                     var boss = com.mmmo.world.OldMineLayout.PLAN.room("boss");
                     T.check(o.x() == boss.x() && o.z() == boss.z(), q + " の大蟲の場所");

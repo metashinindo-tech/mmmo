@@ -68,7 +68,7 @@ public class CharacterScreen extends MmmoScreen {
         }
         int x = panel.x() + PAD, y = panel.y() + 28 + CARD_H + 8, w = panel.w() - PAD * 2;
         for (FormattedCharSequence line : UiText.clamp(font, Component.translatable("mmmo.chara.note"), w, NOTE_LINES)) {
-            g.drawString(font, line, x, y, UiTheme.MENU_DIM, false);
+            g.drawString(font, line, x, y, UiTheme.TEXT_DIM, false);
             y += 10;
         }
     }

@@ -5,12 +5,12 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:coin_loach",
-      "count": 5,
-      "x": 1150,
-      "z": -1250,
-      "radius": 60
+      "type": "guard",
+      "target": "net_menders",
+      "count": 60,
+      "x": 1272,
+      "z": -1151,
+      "radius": 8
     }
   ],
   "exp_ratio": 0.024,

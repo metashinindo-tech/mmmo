@@ -8,5 +8,10 @@
     "windup": 12,
     "active": 2,
     "recover": 12
+  },
+  "feint": {
+    "windup": 8,
+    "active": 24,
+    "recover": 18
   }
 }

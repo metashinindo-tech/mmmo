@@ -5,15 +5,40 @@
   ],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:boat_splinter",
-      "count": 4,
-      "x": 1100,
-      "z": -2400,
-      "radius": 60
+      "type": "talk",
+      "target": "rokurou",
+      "count": 1,
+      "x": 1502,
+      "z": -1918,
+      "radius": 3
+    },
+    {
+      "type": "talk",
+      "target": "gou",
+      "count": 1,
+      "x": 1467,
+      "z": -1915,
+      "radius": 3
+    },
+    {
+      "type": "talk",
+      "target": "tsuyu",
+      "count": 1,
+      "x": 1481,
+      "z": -1887,
+      "radius": 3
+    },
+    {
+      "type": "answer",
+      "target": "ferry_splinters",
+      "count": 1,
+      "x": 1505,
+      "z": -1921,
+      "radius": 3
     }
   ],
   "exp_ratio": 0.024,
   "turn_in": "sada",
-  "chapter": -1
+  "chapter": -1,
+  "answer": 1
 }

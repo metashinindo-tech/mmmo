@@ -19,5 +19,10 @@
     }
   ],
   "elite": "mmmo:great_salt_scorpion",
-  "elite_level": 24
+  "elite_level": 24,
+  "trick": {
+    "kind": "nest",
+    "block": "minecraft:packed_mud",
+    "color": 13081187
+  }
 }

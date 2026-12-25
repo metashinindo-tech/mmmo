@@ -1,0 +1,706 @@
+{
+ "wataribe_wolves": {
+  "from": [
+   -144,
+   66,
+   -180
+  ],
+  "kind": "escort",
+  "to": [
+   -260,
+   60
+  ],
+  "length": 150
+ },
+ "halven_wolves": {
+  "from": [
+   -460,
+   72,
+   -32
+  ],
+  "kind": "guard",
+  "to": [
+   -600,
+   120
+  ],
+  "length": 55
+ },
+ "miel_bees": {
+  "from": [
+   200,
+   86,
+   -579
+  ],
+  "kind": "lure",
+  "to": [
+   330,
+   -380
+  ],
+  "length": 10
+ },
+ "grania_goblins": {
+  "from": [
+   409,
+   77,
+   -827
+  ],
+  "kind": "track",
+  "to": [
+   600,
+   -560
+  ],
+  "length": 120
+ },
+ "ruxe_boars": {
+  "from": [
+   638,
+   76,
+   149
+  ],
+  "kind": "rush",
+  "to": [
+   520,
+   -120
+  ],
+  "length": 190,
+  "n": 5,
+  "back": true
+ },
+ "milfen_bees": {
+  "from": [
+   458,
+   71,
+   317
+  ],
+  "kind": "inspect",
+  "to": [
+   220,
+   480
+  ],
+  "n": 4
+ },
+ "elda_trail_patrol": {
+  "from": [
+   -1433,
+   74,
+   -1015
+  ],
+  "kind": "escort",
+  "to": [
+   -1225,
+   -900
+  ],
+  "length": 150
+ },
+ "canopy_hunt": {
+  "from": [
+   -1717,
+   71,
+   -2067
+  ],
+  "kind": "guard",
+  "to": [
+   -950,
+   -2050
+  ],
+  "length": 60
+ },
+ "fen_lights": {
+  "from": [
+   -1577,
+   67,
+   -1708
+  ],
+  "kind": "lure",
+  "to": [
+   -1430,
+   -1740
+  ],
+  "length": 10
+ },
+ "hollow_watch": {
+  "from": [
+   -1193,
+   71,
+   -1782
+  ],
+  "kind": "track",
+  "to": [
+   -1200,
+   -2360
+  ],
+  "length": 120
+ },
+ "glade_guard": {
+  "from": [
+   -1651,
+   89,
+   -1309
+  ],
+  "kind": "rush",
+  "to": [
+   -1650,
+   -1080
+  ],
+  "length": 170,
+  "n": 5
+ },
+ "kiln_spiders": {
+  "from": [
+   -1193,
+   71,
+   -1782
+  ],
+  "kind": "inspect",
+  "to": [
+   -1650,
+   -1930
+  ],
+  "n": 4
+ },
+ "calm_caravan_guard": {
+  "from": [
+   -1346,
+   72,
+   -3303
+  ],
+  "kind": "escort",
+  "to": [
+   -1600,
+   -3100
+  ],
+  "length": 160
+ },
+ "calm_nomad_jackals": {
+  "from": [
+   -1944,
+   69,
+   -3530
+  ],
+  "kind": "guard",
+  "to": [
+   -2125,
+   -3550
+  ],
+  "length": 50
+ },
+ "calm_grain_scarabs": {
+  "from": [
+   -1703,
+   71,
+   -3366
+  ],
+  "kind": "lure",
+  "to": [
+   -1525,
+   -3325
+  ],
+  "length": 10
+ },
+ "calm_mirage_foxes": {
+  "from": [
+   -1350,
+   71,
+   -3635
+  ],
+  "kind": "track",
+  "to": [
+   -1450,
+   -2875
+  ],
+  "length": 130
+ },
+ "calm_windward_wraiths": {
+  "from": [
+   -867,
+   70,
+   -3519
+  ],
+  "kind": "rush",
+  "to": [
+   -775,
+   -3625
+  ],
+  "length": 190,
+  "n": 5,
+  "back": true
+ },
+ "calm_wadi_vultures": {
+  "from": [
+   -1984,
+   73,
+   -3152
+  ],
+  "kind": "inspect",
+  "to": [
+   -2125,
+   -3100
+  ],
+  "n": 4
+ },
+ "glacion_wolves": {
+  "from": [
+   720,
+   89,
+   -3362
+  ],
+  "kind": "escort",
+  "to": [
+   500,
+   -3350
+  ],
+  "length": 150
+ },
+ "ridge_ibex": {
+  "from": [
+   1464,
+   87,
+   -2762
+  ],
+  "kind": "guard",
+  "to": [
+   1500,
+   -2650
+  ],
+  "length": 40
+ },
+ "lake_sprites": {
+  "from": [
+   575,
+   74,
+   -3077
+  ],
+  "kind": "lure",
+  "to": [
+   700,
+   -2850
+  ],
+  "length": 10
+ },
+ "pass_hunters": {
+  "from": [
+   592,
+   86,
+   -3562
+  ],
+  "kind": "track",
+  "to": [
+   1250,
+   -3050
+  ],
+  "length": 120
+ },
+ "plateau_apes": {
+  "from": [
+   1281,
+   151,
+   -3561
+  ],
+  "kind": "rush",
+  "to": [
+   1150,
+   -3400
+  ],
+  "length": 190,
+  "n": 5,
+  "back": true
+ },
+ "moor_leopards": {
+  "from": [
+   610,
+   117,
+   -3598
+  ],
+  "kind": "inspect",
+  "to": [
+   1000,
+   -3250
+  ],
+  "n": 4
+ },
+ "marsh_patrol": {
+  "from": [
+   1600,
+   67,
+   -1318
+  ],
+  "kind": "escort",
+  "to": [
+   1550,
+   -1500
+  ],
+  "length": 150
+ },
+ "reed_cutters": {
+  "from": [
+   1036,
+   66,
+   -1911
+  ],
+  "kind": "guard",
+  "to": [
+   1300,
+   -1650
+  ],
+  "length": 60
+ },
+ "toad_pond_watch": {
+  "from": [
+   1036,
+   66,
+   -1911
+  ],
+  "kind": "lure",
+  "to": [
+   1150,
+   -1250
+  ],
+  "length": 10
+ },
+ "peat_graves": {
+  "from": [
+   1748,
+   70,
+   -1954
+  ],
+  "kind": "track",
+  "to": [
+   1600,
+   -2400
+  ],
+  "length": 120
+ },
+ "bell_mist": {
+  "from": [
+   1369,
+   68,
+   -2339
+  ],
+  "kind": "rush",
+  "to": [
+   1600,
+   -2400
+  ],
+  "length": 170,
+  "n": 5
+ },
+ "grave_flats_clear": {
+  "from": [
+   1600,
+   67,
+   -1238
+  ],
+  "kind": "inspect",
+  "to": [
+   1000,
+   -1750
+  ],
+  "n": 4
+ },
+ "shiosaki_slimes": {
+  "from": [
+   -512,
+   66,
+   537
+  ],
+  "kind": "lure",
+  "to": [
+   -420,
+   380
+  ],
+  "length": 10
+ },
+ "ashihara_goblins": {
+  "from": [
+   -229,
+   71,
+   -828
+  ],
+  "kind": "track",
+  "to": [
+   -430,
+   -560
+  ],
+  "length": 120
+ },
+ "cap_wilds_cull": {
+  "from": [
+   -1290,
+   73,
+   -1433
+  ],
+  "kind": "inspect",
+  "to": [
+   -2000,
+   -1430
+  ],
+  "n": 4
+ },
+ "east_heights_herd": {
+  "from": [
+   -1076,
+   66,
+   -1541
+  ],
+  "kind": "track",
+  "to": [
+   -950,
+   -2050
+  ],
+  "length": 130
+ },
+ "fen_spores": {
+  "from": [
+   -1577,
+   67,
+   -1708
+  ],
+  "kind": "rush",
+  "to": [
+   -1430,
+   -1740
+  ],
+  "length": 150,
+  "n": 5
+ },
+ "web_cut": {
+  "from": [
+   -1717,
+   71,
+   -2067
+  ],
+  "kind": "guard",
+  "to": [
+   -1650,
+   -1930
+  ],
+  "length": 45
+ },
+ "wild_caps_hollows": {
+  "from": [
+   -1290,
+   73,
+   -1433
+  ],
+  "kind": "escort",
+  "to": [
+   -1750,
+   -2350
+  ],
+  "length": 150
+ },
+ "calm_dune_patrol": {
+  "from": [
+   -1349,
+   72,
+   -3297
+  ],
+  "kind": "escort",
+  "to": [
+   -1450,
+   -2875
+  ],
+  "length": 150
+ },
+ "calm_hufra_pans": {
+  "from": [
+   -1031,
+   71,
+   -3152
+  ],
+  "kind": "guard",
+  "to": [
+   -850,
+   -3325
+  ],
+  "length": 50
+ },
+ "calm_salt_flats": {
+  "from": [
+   -1664,
+   75,
+   -3770
+  ],
+  "kind": "rush",
+  "to": [
+   -1825,
+   -3700
+  ],
+  "length": 170,
+  "n": 5
+ },
+ "calm_swimmer_hunt": {
+  "from": [
+   -1349,
+   72,
+   -3297
+  ],
+  "kind": "lure",
+  "to": [
+   -700,
+   -2875
+  ],
+  "length": 10
+ },
+ "calm_vulture_watch": {
+  "from": [
+   -1349,
+   72,
+   -3297
+  ],
+  "kind": "inspect",
+  "to": [
+   -775,
+   -3625
+  ],
+  "n": 4
+ },
+ "east_road_watch": {
+  "from": [
+   720,
+   89,
+   -3362
+  ],
+  "kind": "track",
+  "to": [
+   1000,
+   -3250
+  ],
+  "length": 120
+ },
+ "isholt_apes": {
+  "from": [
+   1318,
+   90,
+   -3899
+  ],
+  "kind": "rush",
+  "to": [
+   1300,
+   -3800
+  ],
+  "length": 170,
+  "n": 5,
+  "back": true
+ },
+ "tarun_wolves": {
+  "from": [
+   1544,
+   122,
+   -3255
+  ],
+  "kind": "guard",
+  "to": [
+   1550,
+   -3100
+  ],
+  "length": 60
+ },
+ "sky_keepers": {
+  "from": [
+   1550,
+   -1,
+   -3150
+  ],
+  "kind": "inspect",
+  "to": [
+   1550,
+   -3100
+  ],
+  "n": 4
+ },
+ "ape_ice": {
+  "from": [
+   1281,
+   151,
+   -3561
+  ],
+  "kind": "rush",
+  "to": [
+   1150,
+   -3400
+  ],
+  "length": 170,
+  "n": 5,
+  "back": true
+ },
+ "keeper_shards": {
+  "from": [
+   1250,
+   151,
+   -3616
+  ],
+  "kind": "inspect",
+  "to": [
+   1400,
+   -3650
+  ],
+  "n": 4
+ },
+ "drowned_ferrymen": {
+  "from": [
+   1505,
+   69,
+   -1921
+  ],
+  "kind": "lure",
+  "to": [
+   1100,
+   -2400
+  ],
+  "length": 10
+ },
+ "net_menders": {
+  "from": [
+   1309,
+   66,
+   -1170
+  ],
+  "kind": "guard",
+  "to": [
+   1150,
+   -1250
+  ],
+  "length": 50
+ },
+ "roof_weeds": {
+  "from": [
+   1871,
+   64,
+   -1112
+  ],
+  "kind": "rush",
+  "to": [
+   1600,
+   -1050
+  ],
+  "length": 160,
+  "n": 5
+ },
+ "skull_flowers": {
+  "from": [
+   1748,
+   70,
+   -1954
+  ],
+  "kind": "inspect",
+  "to": [
+   1900,
+   -2000
+  ],
+  "n": 4
+ },
+ "string_bell": {
+  "from": [
+   1369,
+   68,
+   -2339
+  ],
+  "kind": "escort",
+  "to": [
+   1600,
+   -2400
+  ],
+  "length": 150
+ }
+}

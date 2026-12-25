@@ -19,5 +19,10 @@
     }
   ],
   "elite": "mmmo:bandit_chief",
-  "elite_level": 29
+  "elite_level": 29,
+  "trick": {
+    "kind": "flame",
+    "color": 16757575,
+    "block": "minecraft:chiseled_sandstone"
+  }
 }

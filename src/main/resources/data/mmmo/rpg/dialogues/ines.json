@@ -2,6 +2,12 @@
   "entries": [
     {
       "when": [
+        "heard:milfen_tusks"
+      ],
+      "node": "milfen_tusks_ask"
+    },
+    {
+      "when": [
         "quest_active:milfen_tusks"
       ],
       "node": "milfen_tusks_wait"
@@ -37,6 +43,41 @@
     },
     "idle": {
       "text": "dialogue.mmmo.ines.idle"
+    },
+    "milfen_tusks_ask": {
+      "text": "dialogue.mmmo.ines.milfen_tusks_ask",
+      "choices": [
+        {
+          "text": "npc.mmmo.harold",
+          "do": [
+            "answer:milfen_tusks:0"
+          ],
+          "next": "milfen_tusks_wrong"
+        },
+        {
+          "text": "npc.mmmo.edmund",
+          "do": [
+            "answer:milfen_tusks:1"
+          ],
+          "next": "milfen_tusks_wrong"
+        },
+        {
+          "text": "npc.mmmo.hollis",
+          "do": [
+            "answer:milfen_tusks:2"
+          ],
+          "next": "milfen_tusks_right"
+        },
+        {
+          "text": "dialogue.mmmo.ines.milfen_tusks_ask.c3"
+        }
+      ]
+    },
+    "milfen_tusks_right": {
+      "text": "dialogue.mmmo.ines.milfen_tusks_right"
+    },
+    "milfen_tusks_wrong": {
+      "text": "dialogue.mmmo.ines.milfen_tusks_wrong"
     }
   }
 }

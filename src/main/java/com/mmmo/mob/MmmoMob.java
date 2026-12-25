@@ -151,6 +151,12 @@ public abstract class MmmoMob extends Monster implements GeoEntity {
         return 3.0;
     }
 
+    /** 立ちたい所(仲間の前・後ろ、相手の裏など)。ここから離れている間は、間合いより先にここへ行く(ai/ApproachGoal)。null = 無し。 */
+    @Nullable
+    public Vec3 holdSpot() {
+        return null;
+    }
+
     public static AttributeSupplier.Builder baseAttributes() {
         return Monster.createMonsterAttributes().add(Attributes.MAX_HEALTH, 10).add(Attributes.ATTACK_DAMAGE, 2)
                 .add(Attributes.MOVEMENT_SPEED, 0.25).add(Attributes.FOLLOW_RANGE, 24);
@@ -659,6 +665,18 @@ public abstract class MmmoMob extends Monster implements GeoEntity {
         return 1.0;
     }
 
+    /** 遺跡の敵の印: 経験値の割合(負 = ふつうの敵)。遺跡の敵はヴェルも品も落とさず、報酬は袋だけ(依頼者の決定 2026-12-25。割合は Ruins.EXP_SHARE)。 */
+    private double bagExp = -1;
+
+    public void setBagOnly(double expShare) {
+        bagExp = expShare;
+    }
+
+    /** 品とヴェルを直接は落とさない敵か(変遷する遺跡)。 */
+    public boolean bagOnly() {
+        return bagExp >= 0;
+    }
+
     /** レベル差の報酬の倍率(経験値・ヴェル・装備・強化石。灰に沈む王は外す: SunkenAshKing)。 */
     public double levelFactor(int playerLevel) {
         return Baseline.rewardFactor(playerLevel, mobLevel());
@@ -669,17 +687,21 @@ public abstract class MmmoMob extends Monster implements GeoEntity {
         MobDef d = def();
         int pl = Progression.get(player).level();
         // 補正は足し算(依頼者の決定 2026-11-25。DamageSum.sum)。格下狩りと分配は決まり(掛け算)
-        long exp = Math.round(com.mmmo.mob.AshvelBossExp.baseExp(this, d) * expScale() * levelFactor(pl) * share
+        long exp = Math.round(com.mmmo.mob.AshvelBossExp.baseExp(this, d) * expScale() * levelFactor(pl) * share * (bagOnly() ? bagExp : 1)
                 * com.mmmo.combat.DamageSum.sum(com.mmmo.loot.GearIds.xpScale(player), com.mmmo.world.event.WorldEvents.expScale(player), com.mmmo.economy.TownServices.blessScale(player),
                         com.mmmo.casino.Casino.expScale(player), com.mmmo.party.Clans.perkScale(player), com.mmmo.craft.Meals.expScale(player)));
         if (exp > 0) Progression.addExp(player, exp, false);
-        Money.add(player, Math.round(Baseline.mobVel(Baseline.data(), d.role(), mobLevel()) * levelFactor(pl)
+        if (!bagOnly()) Money.add(player, Math.round(Baseline.mobVel(Baseline.data(), d.role(), mobLevel()) * levelFactor(pl)
                 * com.mmmo.combat.DamageSum.sum(com.mmmo.desaria.Desarias.velScale(player), com.mmmo.quirk.Quirks.velScale(player), com.mmmo.loot.GlacieBossCards.velScale(player),
                         com.mmmo.party.Clans.perkScale(player))));   // クランの特典(2026-11-23)
         com.mmmo.party.Clans.onKill(player, d.role());
         com.mmmo.desaria.Desarias.onKill(player);
-        com.mmmo.npc.Affinity.onKill(player, net.minecraft.core.registries.BuiltInRegistries.ENTITY_TYPE.getKey(getType()));
-        com.mmmo.guild.Guild.onKill(player, net.minecraft.core.registries.BuiltInRegistries.ENTITY_TYPE.getKey(getType()));
+        com.mmmo.npc.Affinity.onKill(player, Variants.countsAs(this));
+        com.mmmo.guild.Guild.onKill(player, Variants.countsAs(this));
+        if (bagOnly()) {   // 遺跡: 品は袋からだけ
+            if (d.role() == com.mmmo.core.balance.MobRole.ELITE) com.mmmo.quest.Secrets.onElite(player);
+            return;
+        }
         // 装備の落とし物(確率とレア度は基準表。場所の表があればその品。その人だけが拾える)
         // Lv51 以上の敵(灰都のダンジョンとボス)は落とす割合と数を増やす(loot/AshvelGear。依頼者の決定 2026-12-09)
         for (int piece = com.mmmo.loot.AshvelGear.pieces(d.role(), mobLevel()); piece > 0; piece--) {

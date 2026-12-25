@@ -40,10 +40,12 @@ public class MountScreen extends AbstractContainerScreen<MountMenu> {
     @Override
     protected void init() {
         super.init();
+        font = com.mmmo.client.ui.BookFont.gui(com.mmmo.client.ui.BookFont.TEXT);
         name = new EditBox(font, leftPos + PAD, topPos + NAME_Y, NAME_W, NAME_H, Component.translatable("mmmo.mount.menu.name_hint"));
         name.setMaxLength(MountRules.NAME_MAX);
         name.setValue(menu.view().name());
         name.setHint(Mounts.name(menu.view()).copy().withColor(UiTheme.TEXT_DIM));
+        com.mmmo.client.ui.MmmoScreen.ink(name);
         addRenderableWidget(name);
         addRenderableWidget(new MmmoButton(leftPos + BTN_X, topPos + NAME_Y - 1, BTN_W, BTN_H, Component.translatable("mmmo.mount.menu.rename"), this::rename));
     }
@@ -69,6 +71,7 @@ public class MountScreen extends AbstractContainerScreen<MountMenu> {
     @Override
     protected void renderBg(GuiGraphics g, float partialTick, int mouseX, int mouseY) {
         UiDraw.panel(g, new Rect(leftPos, topPos, imageWidth, imageHeight));
+        UiDraw.inset(g, new Rect(leftPos + PAD, topPos + NAME_Y, NAME_W, NAME_H));
         for (Slot s : menu.slots) UiDraw.inset(g, new Rect(leftPos + s.x - 1, topPos + s.y - 1, 18, 18));
     }
 

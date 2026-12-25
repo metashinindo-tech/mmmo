@@ -5,15 +5,15 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:horned_boar",
-      "count": 4,
-      "x": 520,
-      "z": -120,
-      "radius": 55
+      "type": "rush",
+      "target": "ruxe_boars",
+      "count": 5,
+      "x": 542,
+      "z": 46,
+      "radius": 8
     }
   ],
-  "exp_ratio": 0.035,
+  "exp_ratio": 0.202,
   "turn_in": "maris",
   "chapter": -1
 }

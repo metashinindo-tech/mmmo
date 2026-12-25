@@ -8,5 +8,10 @@
     "windup": 22,
     "active": 5,
     "recover": 22
+  },
+  "bog": {
+    "windup": 18,
+    "active": 4,
+    "recover": 20
   }
 }

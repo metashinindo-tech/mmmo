@@ -5,9 +5,9 @@
   ],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:cursed_straw",
-      "count": 3,
+      "type": "choose",
+      "target": "ruxe_straw",
+      "count": 1,
       "x": 520,
       "z": -120,
       "radius": 55
@@ -15,5 +15,27 @@
   ],
   "exp_ratio": 0.035,
   "turn_in": "maris",
-  "chapter": -1
+  "chapter": -1,
+  "options": [
+    {
+      "give": {
+        "mmmo:cursed_straw": 3
+      },
+      "gift": [
+        "mmmo:riefe_elixir",
+        "mmmo:riefe_elixir"
+      ]
+    },
+    {
+      "give": {
+        "mmmo:slime_gel": 4
+      },
+      "gift": [
+        "mmmo:riefe_heal",
+        "mmmo:riefe_heal",
+        "mmmo:riefe_heal",
+        "mmmo:riefe_heal"
+      ]
+    }
+  ]
 }

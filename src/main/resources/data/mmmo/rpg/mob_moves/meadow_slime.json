@@ -8,5 +8,10 @@
     "windup": 16,
     "active": 6,
     "recover": 18
+  },
+  "hops": {
+    "windup": 12,
+    "active": 27,
+    "recover": 18
   }
 }

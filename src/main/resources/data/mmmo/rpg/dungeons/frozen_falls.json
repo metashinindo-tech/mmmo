@@ -62,7 +62,12 @@
             "level": 39
           }
         ]
-      ]
+      ],
+      "trick": {
+        "kind": "flood",
+        "block": "minecraft:packed_ice",
+        "color": 7324648
+      }
     },
     {
       "room": "hall2",
@@ -119,7 +124,12 @@
             "level": 40
           }
         ]
-      ]
+      ],
+      "trick": {
+        "kind": "echo",
+        "block": "minecraft:blue_ice",
+        "color": 10477823
+      }
     },
     {
       "room": "boss",

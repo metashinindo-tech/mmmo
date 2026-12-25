@@ -18,7 +18,7 @@
       "group_max": 2
     },
     {
-      "mob": "mmmo:frost_wolf",
+      "mob": "mmmo:lake_wolf",
       "weight": 2,
       "level_min": 31,
       "level_max": 33,

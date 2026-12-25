@@ -49,7 +49,36 @@
       "text": "dialogue.mmmo.aziz.calm_nomad_jackals_wait"
     },
     "calm_mirage_fur_wait": {
-      "text": "dialogue.mmmo.aziz.calm_mirage_fur_wait"
+      "text": "dialogue.mmmo.aziz.calm_mirage_fur_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.aziz.calm_mirage_fur_wait.c0",
+          "when": [
+            "can_give:calm_mirage_fur:0"
+          ],
+          "do": [
+            "give:calm_mirage_fur:0"
+          ],
+          "next": "calm_mirage_fur_given0"
+        },
+        {
+          "text": "dialogue.mmmo.aziz.calm_mirage_fur_wait.c1",
+          "when": [
+            "can_give:calm_mirage_fur:1"
+          ],
+          "do": [
+            "give:calm_mirage_fur:1"
+          ],
+          "next": "calm_mirage_fur_given1"
+        },
+        {
+          "text": "dialogue.mmmo.aziz.calm_mirage_fur_wait.c2"
+        },
+        {
+          "text": "dialogue.mmmo.aziz.calm_mirage_fur_wait.c3",
+          "next": "idle"
+        }
+      ]
     },
     "recipe_azal_brief": {
       "text": "dialogue.mmmo.aziz.recipe_azal_brief",
@@ -95,6 +124,12 @@
     },
     "idle": {
       "text": "dialogue.mmmo.aziz.idle"
+    },
+    "calm_mirage_fur_given0": {
+      "text": "dialogue.mmmo.aziz.calm_mirage_fur_given0"
+    },
+    "calm_mirage_fur_given1": {
+      "text": "dialogue.mmmo.aziz.calm_mirage_fur_given1"
     }
   }
 }

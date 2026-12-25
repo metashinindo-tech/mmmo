@@ -18,6 +18,7 @@ import net.minecraft.world.level.Level;
 /**
  * 霜の精(グラシエ山脈 Lv31〜36。依頼者の決定 2026-11-14: 案 A「氷と封印」)。凍った願いの欠片が花の形に固まった精。骨と動きは迷い火と同じ。
  * 技: 氷の礫(遠くから撃つ弾。当たると凍え)/ 霜の花開き(溜めの構え。体の周りの円が凍る。パリィ不可)。
+ * 3 つ目の技(2026-12-24): petals = 外輪(懐へ入る)。型は ai/ThirdMoves、動きは tools/gen_third_moves.py。
  * 攻略の答え: 溜めの間にスキルを当てて崩すか、円の外へ。弾は横へ動けば当たらない。
  */
 public class FrostSprite extends MmmoMob {
@@ -70,6 +71,7 @@ public class FrostSprite extends MmmoMob {
             Moves.fx(m, MobFx.Kind.BURST, m.position().add(0, 1.1, 0), BURST_R, COLOR);
             Moves.sound(m, SoundEvents.GLASS_BREAK, 1.2F, 0.8F);
         });
-        return List.of(bolt, burst);
+        return List.of(bolt, burst,
+                com.mmmo.mob.ai.ThirdMoves.nova("petals", 2.0, 5.0, 1.0F, 22, 20, 170, COLOR, com.mmmo.mob.fx.MobFx.Kind.ICE_SHATTER, net.minecraft.sounds.SoundEvents.GLASS_BREAK, com.mmmo.core.registry.ModEffects.FREEZE, FREEZE_TICKS));
     }
 }

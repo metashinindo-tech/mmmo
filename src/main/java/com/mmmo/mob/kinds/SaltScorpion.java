@@ -14,6 +14,7 @@ import net.minecraft.world.level.Level;
 /**
  * 塩晶蠍(カルム荒野 Lv22〜28)。塩の平原の蠍。尾の節が塩の結晶に置き換わり、毒針は光る結晶。
  * 技: 鋏の挟み(パリィ可)/ 尾の突き(パリィ不可、毒。前の細い範囲)。
+ * 3 つ目の技(2026-12-24): burrow = 消えて後ろへ出る(振り向いて離れる)。型は ai/ThirdMoves、動きは tools/gen_third_moves.py。
  * 攻略の答え: 尾を引いたら横へ。挟みはパリィで返す。
  */
 public class SaltScorpion extends MmmoMob {
@@ -72,6 +73,7 @@ public class SaltScorpion extends MmmoMob {
             Moves.cone(m, Moves.facing(m), 3.4 * G, 25, e -> Moves.hit(m, sting, e, Moves.atk(m, 1.4F), Moves.facing(m).scale(0.3), 0.1, ModEffects.POISON, 80));
             Moves.sound(m, SoundEvents.AMETHYST_BLOCK_HIT, 1.2F, 0.8F);
         });
-        return List.of(bite, sting);
+        return List.of(bite, sting,
+                com.mmmo.mob.ai.ThirdMoves.vanish("burrow", 3, 11, 2.2, 1.2F, 16, 20, 170, SALT_COLOR, com.mmmo.mob.fx.MobFx.Kind.DUST, net.minecraft.sounds.SoundEvents.SAND_BREAK, com.mmmo.core.registry.ModEffects.POISON, 60));
     }
 }

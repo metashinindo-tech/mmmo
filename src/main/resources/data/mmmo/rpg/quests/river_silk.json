@@ -3,12 +3,12 @@
   "requires": [],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:spider_silk",
-      "count": 4,
-      "x": -1650,
-      "z": -1930,
-      "radius": 55
+      "type": "haul",
+      "target": "river_silk",
+      "count": 1,
+      "x": -1135,
+      "z": -1632,
+      "radius": 8
     }
   ],
   "exp_ratio": 0.035,

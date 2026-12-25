@@ -62,7 +62,13 @@
             "level": 30
           }
         ]
-      ]
+      ],
+      "trick": {
+        "kind": "beam",
+        "block": "minecraft:waxed_cut_copper",
+        "color": 15902298,
+        "prize": "minecraft:ochre_froglight"
+      }
     },
     {
       "room": "chest",
@@ -119,7 +125,12 @@
             "level": 30
           }
         ]
-      ]
+      ],
+      "trick": {
+        "kind": "echo",
+        "block": "minecraft:waxed_exposed_cut_copper",
+        "color": 15902298
+      }
     },
     {
       "room": "boss",

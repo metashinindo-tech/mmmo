@@ -143,7 +143,7 @@ public class NoctStoryGameTests {
         for (var e : QuestDefs.LOADER.all().entrySet()) {
             if (e.getKey().getPath().startsWith("boss_")) continue;   // ギルドのボス討伐の依頼(2026-12-08。受付から受ける別の枠)
             QuestDef d = e.getValue();
-            boolean noct = d.objectives().stream().allMatch(o -> Continent.regionAt(o.x(), o.z()) == Continent.Region.NOCTE);
+            boolean noct = d.objectives().stream().allMatch(o -> QuestRunner.RIDDLE.equals(o.type()) || Continent.regionAt(o.x(), o.z()) == Continent.Region.NOCTE);
             if (!noct || d.chapter() == 5) continue;   // 終章の依頼(渡し場と灯の材料はノクトにある。AshFerryGameTests)
             T.check(d.level() >= 40 && d.level() <= 50, e.getKey().getPath() + " の目安のレベル: " + d.level());
             if (d.chapter() == 4) main++;

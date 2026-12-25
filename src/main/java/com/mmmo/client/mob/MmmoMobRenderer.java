@@ -29,7 +29,11 @@ public class MmmoMobRenderer<T extends MmmoMob> extends GeoEntityRenderer<T> {
     private static final float ICON_SIZE = 0.5F, ICON_GAP = 0.45F;
     /** 頭の上の札: 出す距離・頭からの高さ・文字の大きさ・帯の幅と高さ(文字の単位)。 */
     public static final double PLATE_RANGE = 16;
-    private static final float PLATE_GAP = 0.35F, PLATE_SCALE = 0.025F, BAR_W = 40, BAR_H = 4;
+    private static final float PLATE_GAP = 0.35F, PLATE_SCALE = 0.025F, BAR_W = 48, BAR_H = 4;
+    /** 札の字の大きさと、字の絵の細かさ(札の単位あたりの画素。近くで見てもぼやけないように)。 */
+    private static final float PLATE_TEXT = 8.2F;
+    private static final double PLATE_PIXELS = 3;
+    private static final int INK = 0xF02A2030, INK_EDGE = 0xFFA79FA6, TRACK = 0xFF4A3A44, PAPER = 0xFFD8432F, FIBER = 0xFFFBE3D2, GOLD = 0xFFFFD98A;
     private static final int FULL_BRIGHT = 0xF000F0;
 
     public MmmoMobRenderer(EntityRendererProvider.Context ctx, String kind, float scale, float shadow) {
@@ -106,40 +110,43 @@ public class MmmoMobRenderer<T extends MmmoMob> extends GeoEntityRenderer<T> {
         return e.distanceToSqr(p) <= PLATE_RANGE * PLATE_RANGE && p.hasLineOfSight(e);
     }
 
-    /** 名前とレベル(本人との差で色)、体力の帯と数。 */
+    /** 墨の紙の札(名前とレベル。レベルは本人との差で色)と、その下の体力の紙(減ると右から破れる。依頼者の選び 2026-12-24)。 */
     private void plate(T e, PoseStack pose, MultiBufferSource buffers) {
-        net.minecraft.client.gui.Font font = getFont();
+        net.minecraft.client.gui.Font font = com.mmmo.client.ui.BookFont.of(PLATE_TEXT, PLATE_PIXELS), small = com.mmmo.client.ui.BookFont.of(6F, PLATE_PIXELS);
+        var normal = net.minecraft.client.gui.Font.DisplayMode.POLYGON_OFFSET;
         pose.pushPose();
         pose.translate(0, e.getBbHeight() + PLATE_GAP, 0);
         pose.mulPose(entityRenderDispatcher.cameraOrientation());
         pose.scale(PLATE_SCALE, -PLATE_SCALE, PLATE_SCALE);
         Matrix4f m = pose.last().pose();
-        int lv = e.mobLevel();
-        net.minecraft.network.chat.Component name = net.minecraft.network.chat.Component.literal("Lv" + lv + " ").withColor(levelColor(lv))
-                .append(e.getDisplayName().copy().withColor(0xFFFFFF));
-        float w = font.width(name);
-        font.drawInBatch(name, -w / 2, -12, 0xFFFFFFFF, false, m, buffers, net.minecraft.client.gui.Font.DisplayMode.NORMAL, 0x40000000, FULL_BRIGHT);
-        // 体力の帯(枠・減った所・残り)と数
-        float hp = Math.max(0, e.getHealth()), max = Math.max(1, e.getMaxHealth()), r = Math.min(1, hp / max);
-        float x0 = -BAR_W / 2, x1 = BAR_W / 2, fill = x0 + BAR_W * r;
+        int lv = e.mobLevel(), lc = levelColor(lv);
+        String name = e.getDisplayName().getString(), level = "Lv " + lv;
+        float nameW = font.width(name), w = Math.max(BAR_W, nameW + font.width(level) + 13), x0 = -w / 2, x1 = w / 2;
         VertexConsumer vc = buffers.getBuffer(RenderType.textBackground());
-        quad(vc, m, x0 - 1, -1, x1 + 1, BAR_H + 1, 0xC0101014, 0F);
-        quad(vc, m, x0, 0, x1, BAR_H, 0xFF3A1414, 0.01F);
-        quad(vc, m, x0, 0, fill, BAR_H, r > 0.5F ? 0xFF4CC04C : r > 0.25F ? 0xFFE0B030 : 0xFFE04040, 0.02F);
-        // 弱点の属性(体力の帯の右。依頼者の指示 2026-11-17)
-        net.minecraft.network.chat.Component weak = com.mmmo.combat.element.Elements.weaknessText(e);
-        if (!weak.getString().isEmpty()) {
-            pose.pushPose();
-            pose.scale(0.6F, 0.6F, 0.6F);
-            font.drawInBatch(weak, (x1 + 3) / 0.6F, (BAR_H / 2F) / 0.6F - 4, 0xFFFFFFFF, false, pose.last().pose(), buffers, net.minecraft.client.gui.Font.DisplayMode.NORMAL, 0x40000000, FULL_BRIGHT);
-            pose.popPose();
+        // 札(薄い縁 → 墨)
+        quad(vc, m, x0 - 0.7F, -14.7F, x1 + 0.7F, -2.3F, INK_EDGE, 0F);
+        quad(vc, m, x0, -14F, x1, -3F, INK, 0.01F);
+        // 体力の紙
+        float r = Math.min(1, Math.max(0, e.getHealth()) / Math.max(1, e.getMaxHealth())), step = BAR_H / 4F, tip = x0 + 1 + Math.max(1.5F, (w - 2) * r);
+        quad(vc, m, x0, -1F, x1, BAR_H + 1, INK, 0F);
+        quad(vc, m, x0 + 1, 0, x1 - 1, BAR_H, TRACK, 0.01F);
+        for (int k = 0; k < 4; k++) {
+            float end = r >= 0.999F ? x1 - 1 : Math.max(x0 + 1.5F, tip - 3.2F * com.mmmo.client.ui.UiDraw.rip(k + e.getId()));
+            quad(vc, m, x0 + 1, k * step, end, (k + 1) * step, PAPER, 0.02F);
+            if (r < 0.999F) quad(vc, m, Math.max(x0 + 1, end - 0.9F), k * step, end, (k + 1) * step, FIBER, 0.03F);
         }
-        String num = (int) Math.ceil(hp) + " / " + (int) Math.ceil(max);
-        pose.pushPose();
-        pose.scale(0.6F, 0.6F, 0.6F);
-        float nw = font.width(num);
-        font.drawInBatch(num, -nw / 2, (BAR_H + 2) / 0.6F, 0xFFE8E8E8, false, pose.last().pose(), buffers, net.minecraft.client.gui.Font.DisplayMode.NORMAL, 0, FULL_BRIGHT);
-        pose.popPose();
+        pose.translate(0, 0, 0.12F);   // 字は札より手前
+        m = pose.last().pose();
+        font.drawInBatch(name, x0 + 4, -12, 0xFFFBF0D2, false, m, buffers, normal, 0, FULL_BRIGHT);
+        font.drawInBatch(level, x1 - 4 - font.width(level), -12, lc == 0xFFFFFF ? GOLD : 0xFF000000 | lc, false, m, buffers, normal, 0, FULL_BRIGHT);
+        // 弱点の属性(体力の紙の右。依頼者の指示 2026-11-17)
+        String weak = com.mmmo.combat.element.Elements.weaknessText(e).getString();
+        if (!weak.isEmpty()) {
+            float ww = small.width(weak);
+            quad(buffers.getBuffer(RenderType.textBackground()), m, x1 + 2.5F, -1F, x1 + 6.5F + ww, 7.4F, 0xFFD9A441, 0F);
+            pose.translate(0, 0, 0.12F);
+            small.drawInBatch(weak, x1 + 4.5F, 0F, 0xFF2A2030, false, pose.last().pose(), buffers, normal, 0, FULL_BRIGHT);
+        }
         pose.popPose();
     }
 

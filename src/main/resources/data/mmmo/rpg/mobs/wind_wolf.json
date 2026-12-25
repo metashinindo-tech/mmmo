@@ -1,0 +1,11 @@
+{
+  "role": "minion",
+  "level": 4,
+  "tier": "soldier",
+  "hp_scale": 0.9,
+  "atk_scale": 1.0,
+  "speed": 0.34,
+  "resist": {
+    "bleed": 0.3
+  }
+}

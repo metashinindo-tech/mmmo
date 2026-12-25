@@ -15,6 +15,7 @@ import net.minecraft.world.level.Level;
  * 硬貨豺(カルム荒野 Lv20〜26)。砂色の細い豺。背に古いヴェル硬貨が鱗のように生える(遺跡の硬貨を埋めて集めるうちに体へ食い込んだ)。
  * 群れ: 仲間が打たれると、近くの硬貨豺が全部向かう。
  * 技: 噛みつき(パリィ可)/ 回り込んで跳びかかり(パリィ不可。相手の足元に印)。
+ * 3 つ目の技(2026-12-24): cry = 呼び声(近くの同じ種類が急ぐ。溜めをスキルで崩す)。型は ai/ThirdMoves、動きは tools/gen_third_moves.py。
  * 攻略の答え: 囲まれる前に下がって一匹ずつ。跳びかかりは横へ避けて着地の隙に打つ。
  */
 public class CoinJackal extends MmmoMob {
@@ -55,6 +56,27 @@ public class CoinJackal extends MmmoMob {
         return 5.5 * G;
     }
 
+    /** 裏へ回る所と、残りの長さ(台地豺が決める: MesaJackal)。 */
+    private net.minecraft.world.phys.Vec3 flank;
+    private int flankLeft;
+
+    public void flank(@javax.annotation.Nullable net.minecraft.world.phys.Vec3 at, int ticks) {
+        flank = at;
+        flankLeft = ticks;
+    }
+
+    @Override
+    @javax.annotation.Nullable
+    public net.minecraft.world.phys.Vec3 holdSpot() {
+        return flank;
+    }
+
+    @Override
+    public void aiStep() {
+        super.aiStep();
+        if (!level().isClientSide && flankLeft > 0 && --flankLeft == 0) flank = null;
+    }
+
     @Override
     public boolean hurt(DamageSource source, float amount) {
         boolean ok = super.hurt(source, amount);
@@ -83,6 +105,7 @@ public class CoinJackal extends MmmoMob {
                     Moves.pounce(m, k);
                     if (Moves.touch(m, t, 0.5 * G) && m.markOnce("hit")) Moves.hit(m, lunge, t, Moves.atk(m, 1.5F), Moves.facing(m).scale(0.6), 0.2);
                 });
-        return List.of(bite, lunge);
+        return List.of(bite, lunge,
+                com.mmmo.mob.ai.ThirdMoves.cry("cry", 12, 14, 12, 260, 0xE8C060, net.minecraft.sounds.SoundEvents.FOX_SCREECH));
     }
 }

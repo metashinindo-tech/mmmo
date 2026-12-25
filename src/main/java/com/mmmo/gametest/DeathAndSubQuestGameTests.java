@@ -79,22 +79,22 @@ public class DeathAndSubQuestGameTests {
         Progression.assignClass(p, ClassDefs.KNIGHT);
         long vel0 = Money.get(p);
         // 討伐
-        T.check(QuestRunner.accept(p, "canopy_hunt"), "根深の狼を受けられない");
-        QuestRunner.count(p, "kill", "mmmo:moss_wolf", 4);
-        T.check(QuestRunner.log(p).state("canopy_hunt") == QuestLog.ACTIVE, "4 体で終わった");
-        QuestRunner.count(p, "kill", "mmmo:moss_wolf", 1);
-        T.check(QuestRunner.log(p).state("canopy_hunt") == QuestLog.DONE, "満たしても終わらない");
+        T.check(QuestRunner.accept(p, "calm_dig_raid", true), "掘り場の盗賊を受けられない");
+        QuestRunner.count(p, "kill", "mmmo:bandit", 6);
+        T.check(QuestRunner.log(p).state("calm_dig_raid") == QuestLog.ACTIVE, "頭を残して終わった");
+        QuestRunner.count(p, "kill", "mmmo:bandit_chief", 1);
+        T.check(QuestRunner.log(p).state("calm_dig_raid") == QuestLog.DONE, "満たしても終わらない");
         T.check(Money.get(p) > vel0, "報酬のヴェルが入らない");
         // 納品: 受けた時に揃っていればその場で納めて終わる
-        p.getInventory().add(new ItemStack(ModItems.MOSS_PELT.get(), 5));
-        T.check(QuestRunner.accept(p, "noll_pelts"), "冬の毛皮を受けられない");
-        T.check(QuestRunner.log(p).state("noll_pelts") == QuestLog.DONE && p.getInventory().countItem(ModItems.MOSS_PELT.get()) == 1, "受けた時に揃っていても終わらない");
+        p.getInventory().add(new ItemStack(net.minecraft.core.registries.BuiltInRegistries.ITEM.get(com.mmmo.Mmmo.id("lantern_glass")), 5));
+        T.check(QuestRunner.accept(p, "heron_glass", true), "灯りの硝子を受けられない");
+        T.check(QuestRunner.log(p).state("heron_glass") == QuestLog.DONE && p.getInventory().countItem(net.minecraft.core.registries.BuiltInRegistries.ITEM.get(com.mmmo.Mmmo.id("lantern_glass"))) == 1, "受けた時に揃っていても終わらない");
         // 納品: 受けた後に揃えると、見回りでその場で終わる
-        T.check(QuestRunner.accept(p, "river_silk"), "筏の綱を受けられない");
-        p.getInventory().add(new ItemStack(ModItems.SPIDER_SILK.get(), 4));
+        T.check(QuestRunner.accept(p, "hermit_strings", true), "隠者の糸巻きを受けられない");
+        p.getInventory().add(new ItemStack(ModItems.PUPPET_STRING.get(), 4));
         p.tickCount = QuestRunner.REACH_INTERVAL * 7;
         QuestRunner.onTick(new PlayerTickEvent.Post(p));
-        T.check(QuestRunner.log(p).state("river_silk") == QuestLog.DONE && p.getInventory().countItem(ModItems.SPIDER_SILK.get()) == 0, "揃えても終わらない");
+        T.check(QuestRunner.log(p).state("hermit_strings") == QuestLog.DONE && p.getInventory().countItem(ModItems.PUPPET_STRING.get()) == 0, "揃えても終わらない");
         // 届け: 届け先と話した時に終わる
         T.check(QuestRunner.accept(p, "noll_letter"), "丘への便りを受けられない");
         QuestRunner.count(p, "talk", "kuro", 1);

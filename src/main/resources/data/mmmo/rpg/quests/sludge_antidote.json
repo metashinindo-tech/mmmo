@@ -5,15 +5,40 @@
   ],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:drowned_weed",
-      "count": 4,
-      "x": 1600,
-      "z": -1050,
-      "radius": 60
+      "type": "talk",
+      "target": "kusu",
+      "count": 1,
+      "x": 1427,
+      "z": -981,
+      "radius": 3
+    },
+    {
+      "type": "talk",
+      "target": "tatara",
+      "count": 1,
+      "x": 1412,
+      "z": -976,
+      "radius": 3
+    },
+    {
+      "type": "talk",
+      "target": "sawa",
+      "count": 1,
+      "x": 1408,
+      "z": -952,
+      "radius": 3
+    },
+    {
+      "type": "answer",
+      "target": "sludge_antidote",
+      "count": 1,
+      "x": 1455,
+      "z": -975,
+      "radius": 3
     }
   ],
   "exp_ratio": 0.024,
   "turn_in": "yomogi",
-  "chapter": -1
+  "chapter": -1,
+  "answer": 2
 }

@@ -31,7 +31,12 @@
             "level": 14
           }
         ]
-      ]
+      ],
+      "trick": {
+        "kind": "echo",
+        "block": "minecraft:mossy_stone_bricks",
+        "color": 10215546
+      }
     },
     {
       "room": "court",
@@ -112,7 +117,13 @@
             "level": 15
           }
         ]
-      ]
+      ],
+      "trick": {
+        "kind": "beam",
+        "block": "minecraft:chiseled_stone_bricks",
+        "color": 16177270,
+        "prize": "minecraft:shroomlight"
+      }
     },
     {
       "room": "shadow",

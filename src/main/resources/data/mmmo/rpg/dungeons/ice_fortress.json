@@ -62,7 +62,13 @@
             "level": 38
           }
         ]
-      ]
+      ],
+      "trick": {
+        "kind": "flame",
+        "block": "minecraft:polished_blackstone",
+        "color": 8378623,
+        "fx": "soul"
+      }
     },
     {
       "room": "great_hall",
@@ -112,7 +118,13 @@
             "level": 39
           }
         ]
-      ]
+      ],
+      "trick": {
+        "kind": "beam",
+        "block": "minecraft:packed_ice",
+        "color": 12578815,
+        "prize": "minecraft:sea_lantern"
+      }
     },
     {
       "room": "boss",

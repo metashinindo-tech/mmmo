@@ -19,5 +19,10 @@
     }
   ],
   "elite": "mmmo:frozen_keeper",
-  "elite_level": 36
+  "elite_level": 36,
+  "trick": {
+    "kind": "echo",
+    "block": "minecraft:blue_ice",
+    "color": 12577023
+  }
 }

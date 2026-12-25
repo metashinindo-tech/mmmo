@@ -3,8 +3,8 @@
   "requires": [],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:heartwood",
+      "type": "choose",
+      "target": "heartwood_tonic",
       "count": 1,
       "x": -2100,
       "z": -1280,
@@ -13,5 +13,27 @@
   ],
   "exp_ratio": 0.04,
   "turn_in": "pell",
-  "chapter": -1
+  "chapter": -1,
+  "options": [
+    {
+      "give": {
+        "mmmo:heartwood": 1
+      },
+      "gift": [
+        "mmmo:elda_elixir",
+        "mmmo:elda_elixir"
+      ]
+    },
+    {
+      "give": {
+        "mmmo:forest_herb": 5
+      },
+      "gift": [
+        "mmmo:elda_heal",
+        "mmmo:elda_heal",
+        "mmmo:elda_heal",
+        "mmmo:elda_heal"
+      ]
+    }
+  ]
 }

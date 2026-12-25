@@ -5,15 +5,15 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:key_hunter",
+      "type": "track",
+      "target": "pass_hunters",
       "count": 5,
-      "x": 1250,
-      "z": -3050,
-      "radius": 55
+      "x": 1171,
+      "z": -3100,
+      "radius": 8
     }
   ],
-  "exp_ratio": 0.04,
+  "exp_ratio": 0.065,
   "turn_in": "sigrid",
   "chapter": -1
 }

@@ -79,7 +79,7 @@ public class MarketScreen extends MmmoScreen {
                 armed = -1;
                 rebuildWidgets();
             }));
-            b.active = t != tab;
+            b.style(MmmoButton.Style.TAB).selected(t == tab).active = t != tab;
             x += TAB_W + 4;
         }
         Rect b = body();
@@ -184,8 +184,8 @@ public class MarketScreen extends MmmoScreen {
                 ItemStack s = inv.items.get(slot);
                 Rect row = new Rect(area.x(), area.y() + k * ROW_H, area.w(), ROW_H - 2);
                 UiDraw.inset(g, row);
-                if (slot == selectedSlot) g.fill(row.x() + 1, row.y() + 1, row.right() - 1, row.bottom() - 1, 0x60F0D88C);
-                else if (in(row, mouseX, mouseY)) g.fill(row.x() + 1, row.y() + 1, row.right() - 1, row.bottom() - 1, UiTheme.SHADE_LIGHT);
+                if (slot == selectedSlot) g.fill(row.x() + 1, row.y() + 1, row.right() - 1, row.bottom() - 1, UiTheme.PICK);
+                else if (in(row, mouseX, mouseY)) g.fill(row.x() + 1, row.y() + 1, row.right() - 1, row.bottom() - 1, UiTheme.HOVER);
                 g.renderItem(s, row.x() + 1, row.y() + 1);
                 g.renderItemDecorations(font, s, row.x() + 1, row.y() + 1);
                 g.drawString(font, UiText.fit(font, s.getHoverName().getString(), row.w() - 24), row.x() + 20, row.y() + 5, UiTheme.TEXT, false);
@@ -208,7 +208,7 @@ public class MarketScreen extends MmmoScreen {
                 Rect row = new Rect(area.x(), area.y() + k * ROW_H, area.w(), ROW_H - 2);
                 UiDraw.inset(g, row);
                 if (e.id() == armed) g.fill(row.x() + 1, row.y() + 1, row.right() - 1, row.bottom() - 1, 0x60E05050);
-                else if (in(row, mouseX, mouseY)) g.fill(row.x() + 1, row.y() + 1, row.right() - 1, row.bottom() - 1, UiTheme.SHADE_LIGHT);
+                else if (in(row, mouseX, mouseY)) g.fill(row.x() + 1, row.y() + 1, row.right() - 1, row.bottom() - 1, UiTheme.HOVER);
                 g.renderItem(e.stack(), row.x() + 1, row.y() + 1);
                 g.renderItemDecorations(font, e.stack(), row.x() + 1, row.y() + 1);
                 String priceText = Component.translatable("mmmo.market.price_v", e.price()).getString();
@@ -216,7 +216,7 @@ public class MarketScreen extends MmmoScreen {
                 String who = e.mine() ? "" : e.seller();
                 int ww = Math.min(80, font.width(who));
                 Component label = e.id() == armed ? Component.translatable(tab == Tab.BUY ? "mmmo.market.buy_confirm" : "mmmo.market.cancel_confirm") : e.stack().getHoverName();
-                g.drawString(font, UiText.fit(font, label.getString(), row.w() - 30 - pw - ww - 12), row.x() + 20, row.y() + 5, e.id() == armed ? 0xFFFF8080 : UiTheme.TEXT, false);
+                g.drawString(font, UiText.fit(font, label.getString(), row.w() - 30 - pw - ww - 12), row.x() + 20, row.y() + 5, e.id() == armed ? UiTheme.TITLE : UiTheme.TEXT, false);
                 if (!who.isEmpty()) g.drawString(font, UiText.fit(font, who, 80), row.right() - 8 - pw - 8 - ww, row.y() + 5, UiTheme.TEXT_DIM, false);
                 g.drawString(font, priceText, row.right() - 6 - pw, row.y() + 5, UiTheme.TEXT_REPORT, false);
                 if (in(row, mouseX, mouseY)) tipStack = e.stack();

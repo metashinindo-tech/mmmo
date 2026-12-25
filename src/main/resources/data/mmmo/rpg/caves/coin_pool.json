@@ -19,5 +19,10 @@
     }
   ],
   "elite": "mmmo:puppet_spider",
-  "elite_level": 44
+  "elite_level": 44,
+  "trick": {
+    "kind": "flood",
+    "block": "minecraft:cut_copper",
+    "color": 4095878
+  }
 }

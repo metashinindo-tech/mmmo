@@ -8,5 +8,10 @@
     "windup": 24,
     "active": 4,
     "recover": 26
+  },
+  "dig": {
+    "windup": 16,
+    "active": 18,
+    "recover": 20
   }
 }

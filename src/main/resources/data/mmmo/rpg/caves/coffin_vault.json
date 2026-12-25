@@ -19,5 +19,11 @@
     }
   ],
   "elite": "mmmo:puppet_spider",
-  "elite_level": 50
+  "elite_level": 50,
+  "trick": {
+    "kind": "flame",
+    "color": 7332072,
+    "fx": "soul",
+    "block": "minecraft:polished_deepslate"
+  }
 }

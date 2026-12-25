@@ -85,7 +85,10 @@ public class WanderKnight extends MmmoMob implements Lancers.Rider {
     @Override
     public void die(net.minecraft.world.damagesource.DamageSource source) {
         super.die(source);
-        if (patrol && level() instanceof net.minecraft.server.level.ServerLevel sl) com.mmmo.world.WanderKnightPatrol.onDefeated(sl);
+        if (!patrol || !(level() instanceof net.minecraft.server.level.ServerLevel sl)) return;
+        com.mmmo.world.WanderKnightPatrol.onDefeated(sl);
+        var by = source.getEntity() instanceof net.minecraft.server.level.ServerPlayer p ? p : getKillCredit();
+        if (by instanceof net.minecraft.server.level.ServerPlayer p) com.mmmo.world.WanderKnightPatrol.giveSpears(this, p);
     }
 
     @Override

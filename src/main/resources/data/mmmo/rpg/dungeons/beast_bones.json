@@ -62,7 +62,12 @@
             "level": 47
           }
         ]
-      ]
+      ],
+      "trick": {
+        "kind": "souls",
+        "block": "minecraft:bone_block",
+        "color": 10475775
+      }
     },
     {
       "room": "hall2",
@@ -119,7 +124,13 @@
             "level": 48
           }
         ]
-      ]
+      ],
+      "trick": {
+        "kind": "vent",
+        "block": "minecraft:bone_block",
+        "color": 13625586,
+        "fx": "gust"
+      }
     },
     {
       "room": "boss",

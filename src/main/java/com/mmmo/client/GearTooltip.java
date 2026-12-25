@@ -69,11 +69,7 @@ public final class GearTooltip {
         // 要求ステータス(Wynncraft。足りないと効かない。2026-11-16)
         java.util.Map<String, Integer> req = stack.get(com.mmmo.core.registry.ModDataComponents.GEAR_REQ.get());
         if (req != null && !req.isEmpty()) {
-            com.mmmo.playerclass.PlayerRpgPayload me = com.mmmo.client.ClientPlayerRpg.get();
-            java.util.Map<String, Integer> points = new java.util.HashMap<>();
-            for (com.mmmo.playerclass.Stat st : com.mmmo.playerclass.Stat.values())
-                points.put(st.id(), me != null && st.ordinal() < me.stats().size() ? me.stats().get(st.ordinal()) : 0);
-            boolean ok = com.mmmo.loot.Gear.meets(stack, points);
+            boolean ok = com.mmmo.loot.Gear.meets(stack, points());
             lines.add(Component.translatable("mmmo.gear.req", com.mmmo.client.ui.CraftScreen.reqLabel(com.mmmo.craft.Crafting.reqText(req)))
                     .withStyle(ok ? net.minecraft.ChatFormatting.GOLD : net.minecraft.ChatFormatting.RED));
             if (!ok) lines.add(Component.translatable("mmmo.gear.req_unmet").withStyle(net.minecraft.ChatFormatting.RED));
@@ -92,9 +88,8 @@ public final class GearTooltip {
         Component rarity = Component.translatable(desaria ? DESARIA_RARITY : Gear.labelKey(stack));
         String maker = makerText(stack);
         if (maker != null && !maker.isEmpty()) rarity = rarity.copy().append(" " + maker);   // 銘(札が無い時の行。2026-11-23)
-        // Simply Tooltips の枠ではレア度は札に出る(EpicFightTooltipOff)ので、ここはレベルだけ
-        boolean badge = net.neoforged.fml.ModList.get() != null && net.neoforged.fml.ModList.get().isLoaded("simplytooltips");
-        out.add((badge ? Component.translatable("gear.mmmo.level_only", g.level()) : Component.translatable("gear.mmmo.level", g.level(), rarity)).withStyle(s -> s.withColor(color)));
+        Component label = rarity;
+        out.add(Component.translatable("gear.mmmo.level", g.level(), label).withStyle(s -> s.withColor(color)));
         if (g.level() > playerLevel) out.add(Component.translatable("gear.mmmo.level_locked", g.level()).withStyle(s -> s.withColor(LOCKED)));
         // 未鑑定(Wynncraft の鑑定): 数値と補正値は見えず、着けても効かない
         if (Gear.unidentified(stack)) {
@@ -117,24 +112,10 @@ public final class GearTooltip {
             else if (mana != 0) out.add(main("gear.mmmo.mana", signed(mana)));
         }
         // 属性: 武器は傷の割合、防具は素の守り(どちらもジェムの分を含む)と、ジェムの枠
-        List<Component> elem = new ArrayList<>();
-        if (slot == GearSlot.WEAPON) {
-            List<Component> parts = new ArrayList<>();
-            for (var e : com.mmmo.combat.element.Elements.shares(stack).entrySet())
-                parts.add(Component.translatable("gear.mmmo.element_part", Component.translatable(e.getKey().nameKey()), Math.round(e.getValue() * 100)).withStyle(st -> st.withColor(e.getKey().color)));
-            joined(elem, "gear.mmmo.element_share", parts);
-        }
-        List<Component> defs = new ArrayList<>();
-        for (var e : com.mmmo.combat.element.Elements.armorRaw(stack).entrySet())
-            defs.add(Component.translatable("gear.mmmo.element_def_part", Component.translatable(e.getKey().nameKey()), signed(e.getValue())).withStyle(st -> st.withColor(e.getKey().color)));
-        joined(elem, "gear.mmmo.element_guard", defs);
-        section(out, "gear.mmmo.section.element", elem);
+        section(out, "gear.mmmo.section.element", elementLines(stack, PER_LINE));
         List<Component> affixes = new ArrayList<>();
         for (GearData.Affix a : g.affixes()) {
-            double v = Gear.affixValue(d, g, a);
-            String text = a.type() == com.mmmo.loot.AffixType.CRIT_DAMAGE ? String.format("%+.2f", v)
-                    : a.type().scale() == com.mmmo.loot.AffixType.Scale.PCT ? String.format("%+d%%", Math.round(v * 100))
-                    : a.type().scale() == com.mmmo.loot.AffixType.Scale.TIER ? String.format("%+.1f", v) : signed(v);
+            String text = affixText(d, g, a);
             int lineColor = a.negative() ? LOCKED : AFFIX;
             int pct = Gear.rollPercent(a), pctColor = pctColor(pct);
             affixes.add(Component.translatable(a.type().nameKey(), text).withStyle(s -> s.withColor(lineColor))
@@ -162,6 +143,39 @@ public final class GearTooltip {
         return out;
     }
 
+    /** 属性の行(傷の割合・耐性)。perLine = 1 行に並べる数。 */
+    public static List<Component> elementLines(ItemStack stack, int perLine) {
+        List<Component> elem = new ArrayList<>();
+        if (Gear.slotOf(stack) == GearSlot.WEAPON) {
+            List<Component> parts = new ArrayList<>();
+            for (var e : com.mmmo.combat.element.Elements.shares(stack).entrySet())
+                parts.add(Component.translatable("gear.mmmo.element_part", Component.translatable(e.getKey().nameKey()), Math.round(e.getValue() * 100)).withStyle(st -> st.withColor(e.getKey().color)));
+            joined(elem, "gear.mmmo.element_share", parts, perLine);
+        }
+        List<Component> defs = new ArrayList<>();
+        for (var e : com.mmmo.combat.element.Elements.armorRaw(stack).entrySet())
+            defs.add(Component.translatable("gear.mmmo.element_def_part", Component.translatable(e.getKey().nameKey()), signed(e.getValue())).withStyle(st -> st.withColor(e.getKey().color)));
+        joined(elem, "gear.mmmo.element_guard", defs, perLine);
+        return elem;
+    }
+
+    /** 追加効果の値の文(単位は言語の文の側)。 */
+    public static String affixText(BaselineData d, GearData g, GearData.Affix a) {
+        double v = Gear.affixValue(d, g, a);
+        return a.type() == com.mmmo.loot.AffixType.CRIT_DAMAGE ? String.format("%+.2f", v)
+                : a.type().scale() == com.mmmo.loot.AffixType.Scale.PCT ? String.format("%+d%%", Math.round(v * 100))
+                : a.type().scale() == com.mmmo.loot.AffixType.Scale.TIER ? String.format("%+.1f", v) : signed(v);
+    }
+
+    /** 本人のステータスの点(要求と比べる)。 */
+    public static java.util.Map<String, Integer> points() {
+        com.mmmo.playerclass.PlayerRpgPayload me = com.mmmo.client.ClientPlayerRpg.get();
+        java.util.Map<String, Integer> points = new java.util.HashMap<>();
+        for (com.mmmo.playerclass.Stat st : com.mmmo.playerclass.Stat.values())
+            points.put(st.id(), me != null && st.ordinal() < me.stats().size() ? me.stats().get(st.ordinal()) : 0);
+        return points;
+    }
+
     /** 見出しと中身(中身が無ければ何も足さない)。 */
     private static void section(List<Component> out, String titleKey, List<Component> body) {
         if (body.isEmpty()) return;
@@ -169,11 +183,11 @@ public final class GearTooltip {
         out.addAll(body);
     }
 
-    /** 見出しの語(「属性」「守り」)の後に、部品を「・」でつないで 3 つずつ 1 行に。 */
-    private static void joined(List<Component> out, String key, List<Component> parts) {
-        for (int k = 0; k < parts.size(); k += PER_LINE) {
+    /** 見出しの語(「属性」「守り」)の後に、部品を「・」でつないで perLine ずつ 1 行に。 */
+    private static void joined(List<Component> out, String key, List<Component> parts, int perLine) {
+        for (int k = 0; k < parts.size(); k += perLine) {
             net.minecraft.network.chat.MutableComponent line = Component.empty();
-            for (int j = k; j < Math.min(parts.size(), k + PER_LINE); j++) {
+            for (int j = k; j < Math.min(parts.size(), k + perLine); j++) {
                 if (j > k) line.append(Component.literal("・").withStyle(st -> st.withColor(DIM)));
                 line.append(parts.get(j));
             }

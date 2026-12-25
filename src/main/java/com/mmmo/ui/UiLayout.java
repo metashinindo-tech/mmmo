@@ -25,7 +25,7 @@ public final class UiLayout {
     /** 状態異常の印の大きさと間隔、一列の最大数。 */
     public static final int STATUS_ICON = 18, STATUS_STEP = 20, STATUS_MAX = 8, STATUS_ROW_H = STATUS_ICON + 10;
     /** スキルの枠の大きさ・間・必殺技の前の空き・後ろの木の台の縁(必殺ゲージはホットバーの台の溝。2026-11-24)。 */
-    public static final int SLOT = 20, SLOT_GAP = 2, ULT_GAP = 6, PLATE = 3;
+    public static final int SLOT = 20, SLOT_GAP = 2, ULT_GAP = 4, PLATE = 3;
     /** バニラのホットバーの大きさと、その上の段(本作の体力・レベル・マナ)に空けておく高さ。 */
     public static final int HOTBAR_W = 182, HOTBAR_H = 22, HOTBAR_ROWS_H = 30;
     /** 依頼の追跡の幅(最大)と、上端(ボスの体力の帯 2 本の下)。 */
@@ -57,6 +57,11 @@ public final class UiLayout {
             return x < o.right() && o.x < right() && y < o.bottom() && o.y < bottom();
         }
 
+        /** 点が中にあるか。 */
+        public boolean has(double px, double py) {
+            return px >= x && px < right() && py >= y && py < bottom();
+        }
+
         /** 画面の中に収まっているか。 */
         public boolean inside(int screenW, int screenH) {
             return x >= 0 && y >= 0 && right() <= screenW && bottom() <= screenH && w > 0 && h > 0;
@@ -81,15 +86,23 @@ public final class UiLayout {
 
     private UiLayout() {}
 
-    /** 画面の中央に置く枠。望む大きさが画面に収まらなければ、余白を残して縮める。 */
-    /**
-     * メニューの文字の倍率(依頼者の指示 2026-11-25: UI 理論書「UI 文字倍率 1.0/1.25/1.5」)。メニュー全体を拡大する。
-     * 実の画素で整数倍になる一番近い値(半分は小さい方。文字をにじませない: 理論書「小数スケール禁止」)にし、拡大した後の画面が minW×minH より狭くなるなら縮める。1 未満にはしない。
-     */
-    public static double menuScale(double guiScale, int screenW, int screenH, double want, int minW, int minH) {
-        double fit = Math.min(screenW / (double) minW, screenH / (double) minH);
-        double px = Math.min(Math.ceil(guiScale * want - 0.5), Math.floor(guiScale * fit + 1e-9));
-        return Math.max(1.0, px / guiScale);
+    /** 店の画面: 端の余白・上の段の高さ・札の大きさと間・下の説明の高さ・札の列の下限と上限・左の店の名前の幅。 */
+    public static final int SHOP_EDGE = 14, SHOP_TOP = 17, CARD_W = 60, CARD_H = 60, CARD_GAP = 6, SHOP_INFO = 52, SHOP_COLS_MIN = 2, SHOP_COLS_MAX = 5, SHOP_NAME_W = 124;
+
+    /** 店の品の札の並び(列・段・置く所)と、下の説明の紙。 */
+    public record ShopGrid(int cols, int rows, Rect body, Rect info) {
+        /** 見えている中で k 番目の札。 */
+        public Rect card(int k) {
+            return new Rect(body.x() + (k % cols) * (CARD_W + CARD_GAP), body.y() + (k / cols) * (CARD_H + CARD_GAP), CARD_W, CARD_H);
+        }
+    }
+
+    /** 札は画面の右半分に寄せる(真ん中に居る店の人を隠さない)。 */
+    public static ShopGrid shop(int screenW, int screenH) {
+        int step = CARD_W + CARD_GAP, cols = Math.max(SHOP_COLS_MIN, Math.min(SHOP_COLS_MAX, (screenW / 2 - SHOP_EDGE + CARD_GAP + 2) / step));
+        int w = cols * step - CARD_GAP, x = screenW - SHOP_EDGE - 6 - w, y = SHOP_EDGE + SHOP_TOP + 8, infoY = screenH - SHOP_EDGE - SHOP_INFO;
+        int rows = Math.max(1, (infoY - y) / (CARD_H + CARD_GAP));
+        return new ShopGrid(cols, rows, new Rect(x, y, w, rows * (CARD_H + CARD_GAP) - CARD_GAP), new Rect(x, infoY, w, SHOP_INFO));
     }
 
     /** 専用の画面の上に出す知らせの札(client/ui/ScreenNotice): 高さ・文字の左右の余白・枠との間・画面の端との間。 */
@@ -103,6 +116,7 @@ public final class UiLayout {
         return new Rect(x, y, w, NOTICE_H);
     }
 
+    /** 画面の中央に置く枠。望む大きさが画面に収まらなければ、余白を残して縮める。 */
     public static Rect panel(int screenW, int screenH, int wantW, int wantH) {
         int w = Math.max(1, Math.min(wantW, screenW - 2 * MARGIN));
         int h = Math.max(1, Math.min(wantH, screenH - 2 * MARGIN));
@@ -205,7 +219,7 @@ public final class UiLayout {
     }
 
     /** 馬の枠(乗っている間。左下、ホットバーと利き手でない手の枠の左に収まる幅): 名前とレベル・スタミナの帯・跳ぶ力の帯。 */
-    public static final int MOUNT_W = 110, MOUNT_H = 22, OFFHAND_W = 29;
+    public static final int MOUNT_W = 104, MOUNT_H = 34, OFFHAND_W = 29;
 
     public static Rect mount(int screenW, int screenH) {
         int w = Math.max(1, Math.min(MOUNT_W, hotbar(screenW, screenH).x() - OFFHAND_W - 2 * MARGIN));
@@ -217,15 +231,29 @@ public final class UiLayout {
         return new Rect(screenW / 2 - HOTBAR_W / 2, screenH - HOTBAR_H, HOTBAR_W, HOTBAR_H);
     }
 
-    /**
-     * スキルの枠: 右下。ホットバーの右に収まらない狭い画面では、ホットバーの上の段(体力・レベル・マナ)より上へ上げる。
-     * 右下に置くのは、ホットバーの台(両端のリボン)の右に収まる時。
-     */
+    /** ホットバーの台の、絵の見えている端(台の絵は両側が透けている)。 */
+    public static final int FRAME_EDGE = 6;
+
+    /** ホットバーの台の見えている所。 */
+    public static Rect hotbarShown(int screenW, int screenH) {
+        Rect hb = hotbar(screenW, screenH);
+        return new Rect(hb.x() - FRAME_EDGE, hb.y() - FRAME_TOP, hb.w() + 2 * FRAME_EDGE, FRAME_H);
+    }
+
+    /** スキルの枠: ホットバーのすぐ右隣(依頼者の指示 2026-12-24)。右に収まらない狭い画面では、右寄せで体力・レベル・マナの段より上。 */
     public static SkillBar skillBar(int screenW, int screenH) {
+        return skillBar(screenW, screenH, 0);
+    }
+
+    /** shift = 右隣にある物(左利きの時の、利き手でない手の枠)の分だけ右へ。 */
+    public static SkillBar skillBar(int screenW, int screenH, int shift) {
         int n = 5, w = n * SLOT + (n - 2) * SLOT_GAP + ULT_GAP;
         Rect hb = hotbar(screenW, screenH);
-        int x = screenW - MARGIN - w;
-        int y = x - PLATE >= hb.right() + FRAME_SIDE + 2 ? screenH - MARGIN - SLOT : hb.y() - HOTBAR_ROWS_H - MARGIN - SLOT;
+        int x = hb.right() + FRAME_EDGE + PLATE + shift, y = screenH - PLATE - SLOT;
+        if (x + w + PLATE > screenW) {
+            x = screenW - MARGIN - w;
+            y = hb.y() - HOTBAR_ROWS_H - MARGIN - SLOT;
+        }
         java.util.List<Rect> slots = new java.util.ArrayList<>();
         for (int i = 0; i < n; i++) slots.add(new Rect(x + i * (SLOT + SLOT_GAP) + (i == n - 1 ? ULT_GAP - SLOT_GAP : 0), y, SLOT, SLOT));
         return new SkillBar(java.util.List.copyOf(slots));
@@ -240,8 +268,18 @@ public final class UiLayout {
         return new Rect(screenW - MARGIN - 2 - side, MARGIN + 2, side, side);
     }
 
+    /** 所持金の行の幅の上限と高さ。 */
+    public static final int WALLET_W = 100, WALLET_H = 11;
+
+    /** 所持金(右上。依頼者の指示 2026-12-24)。ミニマップが出ている時は座標の行の下、無い時は画面の右上の端。ボスの帯にかからない幅。右揃えで描く。 */
+    public static Rect wallet(int screenW, int screenH, boolean minimap) {
+        int w = Math.max(1, Math.min(WALLET_W, (screenW - BOSS_BAR_W) / 2 - MARGIN));
+        int y = minimap ? minimap(screenW, screenH).bottom() + MINIMAP_LABEL_H + 2 : MARGIN;
+        return new Rect(screenW - MARGIN - w, y, w, WALLET_H);
+    }
+
     /** スロットの配当の表(台かレバーを見ている間。画面の上の中央。左上の印と右上のミニマップの間)。 */
-    public static final int SLOT_PAY_W = 250, SLOT_PAY_H = 62;
+    public static final int SLOT_PAY_W = 236, SLOT_PAY_H = 74;
 
     public static Rect slotPay(int screenW, int screenH) {
         int w = Math.max(1, Math.min(SLOT_PAY_W, screenW - 2 * (MINIMAP + MARGIN * 3)));
@@ -262,11 +300,11 @@ public final class UiLayout {
         return Math.max(casinoBannerTitleY(screenH) + 18, screenH / 2 + CASINO_BANNER_COUNT_GAP);
     }
 
-    /** 依頼の追跡。ミニマップが出ている時は、その下から。 */
+    /** 依頼の追跡。ミニマップが出ている時は、その下の所持金の行の下から。 */
     public static Rect tracker(int screenW, int screenH, boolean minimap) {
         Rect base = tracker(screenW, screenH);
         if (!minimap) return base;
-        int y = Math.max(base.y(), minimap(screenW, screenH).bottom() + MINIMAP_LABEL_H + MARGIN);
+        int y = Math.max(base.y(), wallet(screenW, screenH, true).bottom() + 2);
         return new Rect(base.x(), y, base.w(), Math.max(1, base.bottom() - y));
     }
 

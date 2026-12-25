@@ -5,6 +5,7 @@ import com.mmmo.ui.UiLayout;
 import com.mmmo.ui.UiLayout.Rect;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.client.gui.components.Renderable;
 import net.minecraft.client.gui.components.events.GuiEventListener;
 import net.minecraft.client.gui.screens.Screen;
@@ -45,11 +46,40 @@ public abstract class MmmoScreen extends Screen {
 
     @Override
     protected void init() {
+        fields.clear();
+        if (paperFont()) this.font = BookFont.gui(BookFont.TEXT);
         this.panel = UiLayout.panel(this.width, this.height, wantW, wantH);
         if (!opened) {
             opened = true;
             play(ModSounds.UI_OPEN.get());
         }
+    }
+
+    /** 入力欄の紙(欄の黒い地と白い縁の代わり)。 */
+    private final java.util.List<Rect> fields = new java.util.ArrayList<>();
+
+    /** 入力欄は、黒い箱の代わりに紙と墨の字にする(メニューは自分で下線を引く)。 */
+    @Override
+    protected <T extends GuiEventListener & Renderable & net.minecraft.client.gui.narration.NarratableEntry> T addRenderableWidget(T widget) {
+        if (widget instanceof EditBox e && e.getInnerWidth() < e.getWidth()) {
+            fields.add(new Rect(e.getX(), e.getY(), e.getWidth(), e.getHeight()));
+            ink(e);
+        }
+        return super.addRenderableWidget(widget);
+    }
+
+    /** 入力欄を枠無しの墨の字にし、紙の縁の分だけ内側へ寄せる。 */
+    public static void ink(EditBox e) {
+        e.setBordered(false);
+        e.setTextColor(UiTheme.TEXT & 0xFFFFFF);
+        e.setX(e.getX() + 5);
+        e.setY(e.getY() + (e.getHeight() - 8) / 2);
+        e.setWidth(e.getWidth() - 10);
+    }
+
+    /** 古い活字の書体で書くか(星図の画面は自分の書体)。 */
+    protected boolean paperFont() {
+        return true;
     }
 
     /** 枠の中身を描く。座標は画面の単位。panel の中に収めること。 */
@@ -62,7 +92,7 @@ public abstract class MmmoScreen extends Screen {
     }
 
     /** 開閉の進み具合(0 = 閉じている、1 = 開ききった)。 */
-    private float progress(float partialTick) {
+    protected float progress(float partialTick) {
         if (closing) return 1F - Mth.clamp((closeAge + partialTick) / CLOSE_TICKS, 0F, 1F);
         float k = Mth.clamp((age + partialTick) / OPEN_TICKS, 0F, 1F);
         return 1F - (1F - k) * (1F - k);
@@ -79,6 +109,7 @@ public abstract class MmmoScreen extends Screen {
         g.pose().translate(-panel.centerX(), -panel.centerY(), 0F);
         drawFrame(g);
         renderContent(g, mouseX, mouseY, partialTick);
+        for (Rect f : fields) UiDraw.inset(g, f);
         for (GuiEventListener child : this.children()) {
             if (child instanceof Renderable renderable) renderable.render(g, mouseX, mouseY, partialTick);
         }
@@ -87,21 +118,20 @@ public abstract class MmmoScreen extends Screen {
         ScreenNotice.render(g, this.font, panel, this.width, this.height);
     }
 
-    /** 枠と見出し。会話の画面は別の形に変える。
-     *  2026-11-25: メニューと同じ木と金の外枠(UiSprites.PANEL を作り直した)と、暗い木の見出しの板(依頼者「MMMO の全画面」)。 */
+    /** 紙と、上の縁に貼った朱の見出し(依頼者の選び 2026-12-24「は 切り貼りの色紙」)。会話と店の画面は別の形に変える。 */
     protected void drawFrame(GuiGraphics g) {
         UiDraw.panel(g, panel);
         drawGround(g);
         int tw = Math.min(panel.w() - 40, this.font.width(this.title) + TITLE_PAD * 2);
-        g.blitSprite(UiSprites.MENU_TITLE, panel.centerX() - tw / 2, panel.y() + TITLE_PLATE_Y, tw, TITLE_PLATE_H);
-        g.drawString(this.font, this.title, panel.centerX() - this.font.width(this.title) / 2, panel.y() + TITLE_PLATE_Y + 5, UiTheme.RIBBON, true);
+        g.blitSprite(UiSprites.TITLE_BAR, panel.centerX() - tw / 2, panel.y() + TITLE_PLATE_Y, tw, TITLE_PLATE_H);
+        BookFont.light(g, this.font, this.title.getString(), panel.centerX() - this.font.width(this.title) / 2F, panel.y() + TITLE_PLATE_Y + 5, UiTheme.ON_DARK);
     }
 
-    /** 枠の中の地(枠を描いた後、見出しの板の前)。既定は枠の絵の羊皮紙のまま。 */
+    /** 枠の中の地(紙を描いた後、見出しの前)。既定は生成りの紙のまま。 */
     protected void drawGround(GuiGraphics g) {}
 
-    /** 見出しの板の上端(枠の上端から)と高さ(メニューと同じ)。 */
-    public static final int TITLE_PLATE_Y = 1, TITLE_PLATE_H = 18;
+    /** 見出しの紙の上端(枠の上端から)と高さ。 */
+    public static final int TITLE_PLATE_Y = -3, TITLE_PLATE_H = 18;
 
     /** 見出しの帯の上端(枠の上端から)・高さ・文字の左右の余白。 */
     public static final int TITLE_BAR_Y = 4, TITLE_BAR_H = 16, TITLE_PAD = 18;

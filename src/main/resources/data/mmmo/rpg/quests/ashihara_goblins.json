@@ -5,15 +5,15 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:goblin",
-      "count": 6,
-      "x": -430,
-      "z": -560,
-      "radius": 55
+      "type": "track",
+      "target": "ashihara_goblins",
+      "count": 5,
+      "x": -362,
+      "z": -620,
+      "radius": 8
     }
   ],
-  "exp_ratio": 0.04,
+  "exp_ratio": 0.147,
   "turn_in": "gen",
   "chapter": -1
 }

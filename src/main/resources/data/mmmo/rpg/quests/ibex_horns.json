@@ -5,9 +5,9 @@
   ],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:ibex_horn",
-      "count": 3,
+      "type": "choose",
+      "target": "ibex_horns",
+      "count": 1,
       "x": 500,
       "z": -3350,
       "radius": 55
@@ -15,5 +15,27 @@
   ],
   "exp_ratio": 0.035,
   "turn_in": "astrid",
-  "chapter": -1
+  "chapter": -1,
+  "options": [
+    {
+      "give": {
+        "mmmo:ibex_horn": 3
+      },
+      "gift": [
+        "mmmo:glacie_elixir",
+        "mmmo:glacie_elixir"
+      ]
+    },
+    {
+      "give": {
+        "mmmo:frost_fang": 3
+      },
+      "gift": [
+        "mmmo:glacie_heal",
+        "mmmo:glacie_heal",
+        "mmmo:glacie_heal",
+        "mmmo:glacie_heal"
+      ]
+    }
+  ]
 }

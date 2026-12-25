@@ -146,6 +146,8 @@ public final class DialogueRunner {
             case "quest_active" -> st == QuestLog.ACTIVE && !QuestRunner.ready(p, id);
             case "quest_ready" -> QuestRunner.ready(p, id);
             case "quest_done" -> st == QuestLog.DONE;
+            case "heard" -> QuestRunner.heard(p, id);   // 嘘を当てる依頼(2026-12-24)
+            case "can_give" -> QuestRunner.canGive(p, id.substring(0, id.indexOf(':')), parseInt(id.substring(id.indexOf(':') + 1)));   // 選んで渡す依頼: can_give:依頼:番号
             // 上級職(2026-11-14)
             case "level_at_least" -> Progression.get(p).level() >= parseInt(id);
             case "class_is" -> Progression.get(p).classId().equals(id);
@@ -181,6 +183,8 @@ public final class DialogueRunner {
             }
             case "accept" -> QuestRunner.accept(p, id);
             case "complete" -> QuestRunner.complete(p, id);
+            case "give" -> QuestRunner.give(p, id.substring(0, id.indexOf(':')), parseInt(id.substring(id.indexOf(':') + 1)));
+            case "answer" -> QuestRunner.answer(p, id.substring(0, id.indexOf(':')), parseInt(id.substring(id.indexOf(':') + 1)));
             case "shop" -> com.mmmo.economy.Shops.open(p, id);
             case "record" -> com.mmmo.world.Records.open(p, id);
             case "ferry" -> com.mmmo.world.Ferry.act(p, id);
@@ -195,6 +199,7 @@ public final class DialogueRunner {
             case "respec_quote" -> com.mmmo.economy.Respec.quote(p);
             case "respec" -> com.mmmo.economy.Respec.run(p);
             case "arena" -> com.mmmo.arena.Arena.act(p, id);
+            case "ruins" -> com.mmmo.world.ruins.Ruins.act(p, id);   // 変遷する遺跡(2026-12-24)
             case "town" -> com.mmmo.economy.TownServices.act(p, id);
             case "inn" -> com.mmmo.economy.Inn.rest(p, id);
             case "house" -> com.mmmo.economy.Estate.act(p, id);

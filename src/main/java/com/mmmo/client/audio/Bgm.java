@@ -131,7 +131,8 @@ public final class Bgm {
         }
         if (raid && kind != null) raidKind = kind;
         if (!raid) raidKind = null;
-        String want = BgmRules.track(world, Continent.regionAt(x, z).id, site, dungeon, boss, raid, kind);
+        boolean memory = ModDimensions.isMemory(mc.level) || ModDimensions.isRuins(mc.level);   // 燃える前の都: ダンジョンの曲(主が出たらボス戦の曲。2026-12-24)
+        String want = BgmRules.track(world || memory, Continent.regionAt(x, z).id, site, dungeon || memory, boss, raid, kind);
         since++;
         if (!want.equals(key)) {
             if (playing != null) playing.fadeOut();

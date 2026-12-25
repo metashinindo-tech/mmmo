@@ -10,8 +10,16 @@
       "group_max": 3
     },
     {
+      "mob": "mmmo:hourglass_bandit",
+      "weight": 2,
+      "level_min": 25,
+      "level_max": 27,
+      "group_min": 1,
+      "group_max": 2
+    },
+    {
       "mob": "mmmo:bandit",
-      "weight": 4,
+      "weight": 2,
       "level_min": 25,
       "level_max": 27,
       "group_min": 2,

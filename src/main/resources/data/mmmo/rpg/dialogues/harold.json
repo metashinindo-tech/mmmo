@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "when": [
+        "quest_active:milfen_tusks"
+      ],
+      "node": "milfen_tusks_say"
+    },
+    {
       "when": [],
       "node": "idle"
     }
@@ -17,6 +23,18 @@
         },
         {
           "text": "dialogue.mmmo.harold.idle.c1"
+        }
+      ]
+    },
+    "milfen_tusks_say": {
+      "text": "dialogue.mmmo.harold.milfen_tusks_say",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.harold.milfen_tusks_say.c0"
+        },
+        {
+          "text": "dialogue.mmmo.harold.milfen_tusks_say.c1",
+          "next": "idle"
         }
       ]
     }

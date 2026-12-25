@@ -5,12 +5,12 @@
   ],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:buyer_coin",
-      "count": 4,
-      "x": 1250,
-      "z": -3050,
-      "radius": 55
+      "type": "haul",
+      "target": "buyer_coins",
+      "count": 1,
+      "x": 616,
+      "z": -3416,
+      "radius": 8
     }
   ],
   "exp_ratio": 0.04,

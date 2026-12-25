@@ -5,12 +5,12 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:coin_jackal",
-      "count": 6,
-      "x": -1450,
-      "z": -2875,
-      "radius": 55
+      "type": "escort",
+      "target": "calm_dune_patrol",
+      "count": 1,
+      "x": -1368,
+      "z": -3175,
+      "radius": 8
     }
   ],
   "exp_ratio": 0.035,

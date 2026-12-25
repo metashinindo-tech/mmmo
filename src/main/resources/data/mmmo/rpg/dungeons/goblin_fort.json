@@ -71,7 +71,12 @@
             "level": 7
           }
         ]
-      ]
+      ],
+      "trick": {
+        "kind": "nest",
+        "block": "minecraft:packed_mud",
+        "color": 13208139
+      }
     },
     {
       "room": "boss",

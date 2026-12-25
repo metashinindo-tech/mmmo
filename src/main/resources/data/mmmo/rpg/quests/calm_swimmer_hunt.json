@@ -5,15 +5,15 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:sand_swimmer",
-      "count": 5,
-      "x": -700,
-      "z": -2875,
-      "radius": 55
+      "type": "lure",
+      "target": "calm_swimmer_hunt",
+      "count": 4,
+      "x": -706,
+      "z": -2891,
+      "radius": 8
     }
   ],
-  "exp_ratio": 0.035,
+  "exp_ratio": 0.128,
   "turn_in": "laila",
   "chapter": -1
 }

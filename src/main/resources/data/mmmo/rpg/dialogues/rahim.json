@@ -2,6 +2,12 @@
   "entries": [
     {
       "when": [
+        "heard:calm_caravan_salt"
+      ],
+      "node": "calm_caravan_salt_ask"
+    },
+    {
+      "when": [
         "quest_active:calm_mirage_foxes"
       ],
       "node": "calm_mirage_foxes_wait"
@@ -66,6 +72,41 @@
     },
     "idle": {
       "text": "dialogue.mmmo.rahim.idle"
+    },
+    "calm_caravan_salt_ask": {
+      "text": "dialogue.mmmo.rahim.calm_caravan_salt_ask",
+      "choices": [
+        {
+          "text": "npc.mmmo.jamila",
+          "do": [
+            "answer:calm_caravan_salt:0"
+          ],
+          "next": "calm_caravan_salt_wrong"
+        },
+        {
+          "text": "npc.mmmo.tamuz",
+          "do": [
+            "answer:calm_caravan_salt:1"
+          ],
+          "next": "calm_caravan_salt_wrong"
+        },
+        {
+          "text": "npc.mmmo.basim",
+          "do": [
+            "answer:calm_caravan_salt:2"
+          ],
+          "next": "calm_caravan_salt_right"
+        },
+        {
+          "text": "dialogue.mmmo.rahim.calm_caravan_salt_ask.c3"
+        }
+      ]
+    },
+    "calm_caravan_salt_right": {
+      "text": "dialogue.mmmo.rahim.calm_caravan_salt_right"
+    },
+    "calm_caravan_salt_wrong": {
+      "text": "dialogue.mmmo.rahim.calm_caravan_salt_wrong"
     }
   }
 }

@@ -1,0 +1,16 @@
+Item icons based on "Unused Textures" by malcolmriley
+Source:  https://github.com/malcolmriley/unused-textures
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+         https://creativecommons.org/licenses/by/4.0/
+The author does not endorse MMMO. The original work is provided as-is, without warranties.
+
+Files are in assets/mmmo/textures/item/.
+
+Used unchanged:
+ape_ice, boat_splinter, chief_shard, chimera_mane, fist_core, frost_crystal, gale_core, gargoyle_obsidian, golem_glass, heartwood, ifrit_ember, mandrake_root, manticore_stinger, mirage_fur, moss_pelt, peat_lump, queen_silk, puppet_string, rime_core, rock_core, salt_crystal, spider_silk, spore_sac, vessel_shard, violin_string, wisp_ember, wyvern_scale, marsh_herb, frost_ore, bog_iron_ore, fortune_tonic, wisdom_tonic, fest_tonic, ward_bleed, wish_shard, travel_scroll, class_scroll, skill_book, pouch, pouch_small, fishing_crate, card_pack, unit_seal, lord_bait_calm, lord_bait_elda, lord_bait_glacie, lord_bait_nocte, lord_bait_riefe, seed_meadow_herbs, seed_forest_herbs, seed_desert_herbs, seed_snow_herbs, seed_marsh_herbs, old_coin, buyer_coin, ferry_coin, coin_bone, coin_mold, warlord_badge, lich_phylactery, horn_reed, harp_chime, ember_page, wyvern_stamina_feed, token_bandit_fort, token_bergholm_mine, token_colossus, token_dead_city, token_elder_hollow, token_goblin_fort, token_ice_fortress, token_puppet_manor, token_root_hollow, token_sky_isles, token_wish_shrine, arena_mark
+
+Changed (recolored or partly redrawn):
+ash_bone, banshee_veil, coffin_plank, cursed_straw, deer_antler, drowned_weed, dryad_bark, frost_petal, giant_beard, glass_fin, lamia_scale, leopard_pelt, mourning_jet, spirit_seed, troll_hide, ward_poison, ward_stun, enhance_stone, look_book, guide_book, soul_stone_mask_owl, soul_stone_star_ram, soul_stone_vessel_colossus, soul_stone_frost_wyvern, soul_stone_grudge_whale, soul_stone_crater_dragon, djinn_orb, lantern_glass, toad_eye, token_beast_bones, token_frozen_falls, token_gale_cave, token_overgrown_temple, trophy_fish_riefe, trophy_fish_elda, trophy_fish_calm, trophy_fish_glacie, trophy_fish_nocte
+
+Changed (cropped, recolored and recomposed):
+wolf_fang, frost_fang, hydra_fang, quartz_tusk, beetle_horn, ibex_horn, unicorn_horn, bison_crystal, bee_stinger, fire_plume, bone_quill, knight_plume, pixie_wing, trophy_mount_max

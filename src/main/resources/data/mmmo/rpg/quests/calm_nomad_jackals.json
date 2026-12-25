@@ -3,12 +3,12 @@
   "requires": [],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:coin_jackal",
-      "count": 6,
-      "x": -2125,
-      "z": -3550,
-      "radius": 55
+      "type": "guard",
+      "target": "calm_nomad_jackals",
+      "count": 60,
+      "x": -1976,
+      "z": -3542,
+      "radius": 8
     }
   ],
   "exp_ratio": 0.04,

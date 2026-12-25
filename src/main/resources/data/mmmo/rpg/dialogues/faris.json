@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "when": [
+        "quest_active:calm_fire_plumes"
+      ],
+      "node": "calm_fire_plumes_say"
+    },
+    {
       "when": [],
       "node": "idle"
     }
@@ -17,6 +23,18 @@
         },
         {
           "text": "dialogue.mmmo.faris.idle.c1"
+        }
+      ]
+    },
+    "calm_fire_plumes_say": {
+      "text": "dialogue.mmmo.faris.calm_fire_plumes_say",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.faris.calm_fire_plumes_say.c0"
+        },
+        {
+          "text": "dialogue.mmmo.faris.calm_fire_plumes_say.c1",
+          "next": "idle"
         }
       ]
     }

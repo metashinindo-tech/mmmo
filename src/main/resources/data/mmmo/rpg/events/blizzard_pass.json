@@ -1,0 +1,87 @@
+{
+  "type": "blizzard",
+  "x": 1256,
+  "z": -3041,
+  "radius": 40,
+  "per_day": 0.6,
+  "duration": 3600,
+  "path": [
+    [
+      1256,
+      87,
+      -3041
+    ],
+    [
+      1267,
+      87,
+      -3042
+    ],
+    [
+      1257,
+      87,
+      -3030
+    ],
+    [
+      1246,
+      87,
+      -3036
+    ],
+    [
+      1253,
+      87,
+      -3051
+    ]
+  ],
+  "waves": [
+    [
+      {
+        "mob": "mmmo:frost_sprite",
+        "count": 2,
+        "level": 33
+      }
+    ],
+    [
+      {
+        "mob": "mmmo:frost_wolf",
+        "count": 3,
+        "level": 33
+      }
+    ],
+    [
+      {
+        "mob": "mmmo:frost_sprite",
+        "count": 2,
+        "level": 34
+      },
+      {
+        "mob": "mmmo:lake_wolf",
+        "count": 1,
+        "level": 34
+      }
+    ],
+    [
+      {
+        "mob": "mmmo:frost_wolf",
+        "count": 2,
+        "level": 34
+      },
+      {
+        "mob": "mmmo:rime_elemental",
+        "count": 1,
+        "level": 34
+      }
+    ],
+    [
+      {
+        "mob": "mmmo:ice_ape",
+        "count": 1,
+        "level": 35
+      },
+      {
+        "mob": "mmmo:frost_sprite",
+        "count": 1,
+        "level": 34
+      }
+    ]
+  ]
+}

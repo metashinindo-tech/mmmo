@@ -31,7 +31,13 @@
             "level": 29
           }
         ]
-      ]
+      ],
+      "trick": {
+        "kind": "beam",
+        "block": "minecraft:polished_diorite",
+        "color": 15328255,
+        "prize": "minecraft:pearlescent_froglight"
+      }
     },
     {
       "room": "gallery",

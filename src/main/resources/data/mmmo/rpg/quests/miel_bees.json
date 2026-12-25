@@ -5,15 +5,15 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:flower_bee",
-      "count": 6,
-      "x": 330,
-      "z": -380,
-      "radius": 55
+      "type": "lure",
+      "target": "miel_bees",
+      "count": 4,
+      "x": 321,
+      "z": -399,
+      "radius": 8
     }
   ],
-  "exp_ratio": 0.035,
+  "exp_ratio": 0.266,
   "turn_in": "bern",
   "chapter": -1
 }

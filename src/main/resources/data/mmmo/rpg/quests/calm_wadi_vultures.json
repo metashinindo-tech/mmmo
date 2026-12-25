@@ -3,12 +3,12 @@
   "requires": [],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:fire_vulture",
-      "count": 3,
-      "x": -2125,
-      "z": -3100,
-      "radius": 55
+      "type": "inspect",
+      "target": "calm_wadi_vultures",
+      "count": 4,
+      "x": -2105,
+      "z": -3103,
+      "radius": 8
     }
   ],
   "exp_ratio": 0.04,

@@ -1,0 +1,17 @@
+{
+  "type": "anomaly",
+  "x": -1825,
+  "z": -3700,
+  "radius": 55,
+  "per_day": 1.0,
+  "duration": 6000,
+  "waves": [
+    [
+      {
+        "mob": "mmmo:great_salt_scorpion",
+        "count": 1,
+        "level": 28
+      }
+    ]
+  ]
+}

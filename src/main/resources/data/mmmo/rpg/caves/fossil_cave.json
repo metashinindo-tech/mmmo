@@ -27,5 +27,10 @@
     }
   ],
   "elite": "mmmo:goblin_warlord",
-  "elite_level": 6
+  "elite_level": 6,
+  "trick": {
+    "kind": "flame",
+    "color": 16757575,
+    "block": "minecraft:smooth_sandstone"
+  }
 }

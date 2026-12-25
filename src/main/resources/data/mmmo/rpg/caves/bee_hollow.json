@@ -19,5 +19,10 @@
     }
   ],
   "elite": "mmmo:crystal_bison",
-  "elite_level": 8
+  "elite_level": 8,
+  "trick": {
+    "kind": "nest",
+    "block": "minecraft:bee_nest",
+    "color": 15251018
+  }
 }

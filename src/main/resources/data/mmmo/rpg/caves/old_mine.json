@@ -19,5 +19,10 @@
     }
   ],
   "elite": "mmmo:sapling_sentinel",
-  "elite_level": 17
+  "elite_level": 17,
+  "trick": {
+    "kind": "collapse",
+    "block": "minecraft:cobblestone",
+    "prize": "minecraft:coal_block"
+  }
 }

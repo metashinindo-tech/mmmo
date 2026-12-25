@@ -137,7 +137,7 @@ public final class Bestiary {
     }
 
     private static MutableComponent head(String key, Object... args) {
-        return Component.translatable(key, args).withStyle(ChatFormatting.GOLD);
+        return Component.translatable(key, args).withColor(0xA9601A);
     }
 
     private static BestiaryPayload.Entry mob(MinecraftServer server, BaselineData d, String id, Mob m) {

@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "when": [
+        "quest_active:sludge_antidote"
+      ],
+      "node": "sludge_antidote_say"
+    },
+    {
       "when": [],
       "node": "idle"
     }
@@ -35,6 +41,18 @@
         },
         {
           "text": "dialogue.mmmo.kusu.idle.c5"
+        }
+      ]
+    },
+    "sludge_antidote_say": {
+      "text": "dialogue.mmmo.kusu.sludge_antidote_say",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.kusu.sludge_antidote_say.c0"
+        },
+        {
+          "text": "dialogue.mmmo.kusu.sludge_antidote_say.c1",
+          "next": "idle"
         }
       ]
     }

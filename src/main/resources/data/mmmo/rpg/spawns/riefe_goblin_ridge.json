@@ -10,7 +10,7 @@
       "group_max": 3
     },
     {
-      "mob": "mmmo:horned_boar",
+      "mob": "mmmo:scrap_boar",
       "weight": 1,
       "level_min": 7,
       "level_max": 8,

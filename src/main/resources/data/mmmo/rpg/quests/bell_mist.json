@@ -5,15 +5,15 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:puppet_spider",
-      "count": 2,
-      "x": 1600,
-      "z": -2400,
-      "radius": 55
+      "type": "rush",
+      "target": "bell_mist",
+      "count": 5,
+      "x": 1374,
+      "z": -2344,
+      "radius": 8
     }
   ],
-  "exp_ratio": 0.03,
+  "exp_ratio": 0.105,
   "turn_in": "kaneyoshi",
   "chapter": -1
 }

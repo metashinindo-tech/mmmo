@@ -11,5 +11,10 @@
     }
   ],
   "elite": "mmmo:queen_spider",
-  "elite_level": 19
+  "elite_level": 19,
+  "trick": {
+    "kind": "nest",
+    "block": "minecraft:white_wool",
+    "color": 15263976
+  }
 }

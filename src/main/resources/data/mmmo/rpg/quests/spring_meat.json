@@ -5,12 +5,12 @@
   ],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:mountain_meat",
-      "count": 4,
-      "x": 1500,
-      "z": -2650,
-      "radius": 55
+      "type": "haul",
+      "target": "spring_meat",
+      "count": 1,
+      "x": 1492,
+      "z": -2661,
+      "radius": 8
     }
   ],
   "exp_ratio": 0.04,

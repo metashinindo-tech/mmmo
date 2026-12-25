@@ -3,12 +3,12 @@
   "requires": [],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:thorn_spider",
-      "count": 6,
-      "x": -1650,
-      "z": -1930,
-      "radius": 55
+      "type": "guard",
+      "target": "web_cut",
+      "count": 60,
+      "x": -1701,
+      "z": -2032,
+      "radius": 8
     }
   ],
   "exp_ratio": 0.04,

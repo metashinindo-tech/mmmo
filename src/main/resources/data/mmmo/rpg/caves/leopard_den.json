@@ -19,5 +19,10 @@
     }
   ],
   "elite": "mmmo:ice_ape",
-  "elite_level": 36
+  "elite_level": 36,
+  "trick": {
+    "kind": "nest",
+    "block": "minecraft:snow_block",
+    "color": 15135487
+  }
 }

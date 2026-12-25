@@ -73,7 +73,7 @@ public class GuildScreen extends MmmoScreen {
                 armed = -1;
                 rebuildWidgets();
             }));
-            b.active = t != tab;
+            b.style(MmmoButton.Style.TAB).selected(t == tab).active = t != tab;
             x += tw + 4;
         }
         // パーティ募集の掲示板(依頼者の決定 2026-11-24: 町のギルドからも開ける)。枠の内側(2026-11-26: 上の縁に掛かっていた)
@@ -101,11 +101,11 @@ public class GuildScreen extends MmmoScreen {
     }
 
     private static Component rankName(int rank) {
-        return Component.empty().append(GuildRank.mark(rank)).append(Component.literal(" ").append(Component.translatable(GuildRank.key(rank))).withStyle(GuildRank.style(rank)));
+        return Component.empty().append(GuildRank.mark(rank)).append(Component.literal(" ").append(Component.translatable(GuildRank.key(rank))));
     }
 
     /** 緊急の依頼の文字の色。 */
-    private static final int URGENT_COLOR = 0xFFFF6A50;
+    private static final int URGENT_COLOR = 0xFFC23C2E;
 
     private static ItemStack icon(GuildStatePayload.Req r) {
         ResourceLocation id = ResourceLocation.tryParse(r.target());
@@ -163,7 +163,7 @@ public class GuildScreen extends MmmoScreen {
             Rect r = new Rect(b.x(), b.y() + k * ROW_H, b.w(), ROW_H - 2);
             boolean over = mouseX >= r.x() && mouseX < r.right() && mouseY >= r.y() && mouseY < r.bottom();
             UiDraw.inset(g, r);
-            if (over) g.fill(r.x() + 1, r.y() + 1, r.right() - 1, r.bottom() - 1, UiTheme.SHADE_LIGHT);
+            if (over) g.fill(r.x() + 1, r.y() + 1, r.right() - 1, r.bottom() - 1, UiTheme.HOVER);
             ItemStack stack;
             Component line1, line2, right;
             int rightColor = UiTheme.TITLE, color1 = UiTheme.TEXT;

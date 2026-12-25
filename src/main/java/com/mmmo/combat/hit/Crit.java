@@ -59,6 +59,7 @@ public final class Crit {
         // 敵のクリティカル耐性: 増える分が (1 − 耐性) 倍(mob/MobResist。2026-12-09)
         com.mmmo.combat.DamageSum.out(event.getEntity(), event.getSource(), (critMult - 1) * com.mmmo.mob.MobResist.keep(event.getEntity(), com.mmmo.mob.MobResist.CRIT));
         com.mmmo.desaria.Breaks.onCrit(attacker);   // きっかけ(会心)
+        com.mmmo.world.ruins.BoonEffects.onCrit(attacker, event.getEntity());   // 遺跡の技の加護
         MARK.put(event.getEntity(), event.getEntity().level().getGameTime());
         SHOWN.put(event.getEntity(), event.getEntity().level().getGameTime());
     }

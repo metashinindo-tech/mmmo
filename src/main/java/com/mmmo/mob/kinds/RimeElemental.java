@@ -10,6 +10,7 @@ import net.minecraft.world.level.Level;
 /**
  * 氷晶の精霊(ファンタジーの敵。2026-12-10)。吹雪が凝って生まれた氷の精霊。氷柱を放ち、凍てつく輪を広げる。
  * 技: icicle・frost_ring。時刻は tools/gen_fantasy_mobs.py の TIMES と data/mmmo/rpg/mob_moves/rime_elemental.json。
+ * 3 つ目の技(2026-12-24): icerun = 走る印(横へ)。型は ai/ThirdMoves、動きは tools/gen_third_moves.py。
  */
 public class RimeElemental extends FantasyMoves.Base {
 
@@ -43,6 +44,7 @@ public class RimeElemental extends FantasyMoves.Base {
     protected List<Move> buildMoves() {
         return List.of(
                 FantasyMoves.bolt("icicle", 3.0, 11.0, 0.8F, 14, 12, 50, 0xA0E0FF, SoundEvents.SNOW_GOLEM_SHOOT, ModEffects.FREEZE, 40),
-                FantasyMoves.slam("frost_ring", 3.8, 1.0F, 24, 26, 160, 0xA0E0FF, SoundEvents.IRON_GOLEM_ATTACK, ModEffects.FREEZE, 40));
+                FantasyMoves.slam("frost_ring", 3.8, 1.0F, 24, 26, 160, 0xA0E0FF, SoundEvents.IRON_GOLEM_ATTACK, ModEffects.FREEZE, 40),
+                com.mmmo.mob.ai.ThirdMoves.line("icerun", 3, 11, 6, 1.5, 1.2, 0.9F, 18, 3, 20, 160, 0xA0E0FF, com.mmmo.mob.fx.MobFx.Kind.ICE_ERUPT, net.minecraft.sounds.SoundEvents.GLASS_BREAK, com.mmmo.core.registry.ModEffects.FREEZE, 40));
     }
 }

@@ -1,7 +1,8 @@
 package com.mmmo.client.ui.hud;
 
 import com.mmmo.client.ClientParty;
-import com.mmmo.client.ui.UiDraw;
+import com.mmmo.client.ui.BookFont;
+import com.mmmo.client.ui.UiSprites;
 import com.mmmo.client.ui.UiTheme;
 import com.mmmo.party.PartyStatePayload;
 import com.mmmo.party.PartyVitalsPayload;
@@ -9,6 +10,7 @@ import com.mmmo.ui.UiLayout;
 import com.mmmo.ui.UiLayout.Rect;
 import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
 import net.minecraft.util.Mth;
@@ -20,9 +22,8 @@ import net.minecraft.util.Mth;
  */
 public class PartyHud implements HudElement {
 
-    private static final int BACK = 0x70000000;
     /** 小さい字の大きさ(距離・体力の数)。 */
-    private static final float SMALL = 0.6F;
+    private static final float SMALL = 6F;
     /** 右上の欄の幅(距離と点)。 */
     private static final int SIDE_W = 22;
     /** 向きの矢印(右回りに 8 方向。0 = 前)。 */
@@ -32,23 +33,24 @@ public class PartyHud implements HudElement {
     public void render(GuiGraphics g, Minecraft mc, DeltaTracker delta) {
         PartyStatePayload st = ClientParty.get();
         if (!st.inParty() || mc.player == null) return;
+        Font font = BookFont.gui(BookFont.TEXT - 0.6F);
         int i = 0;
         for (PartyStatePayload.Member m : st.members()) {
             if (m.id().equals(mc.player.getUUID())) continue;
             if (i >= UiLayout.PARTY_ROWS) break;
             Rect r = UiLayout.partyRow(g.guiWidth(), g.guiHeight(), i++);
-            g.fill(r.x(), r.y(), r.right(), r.bottom(), BACK);
-            g.fill(r.x(), r.y(), r.x() + 2, r.bottom(), 0xFF000000 | classColor(m.classId()));
+            g.blitSprite(UiSprites.CARD, r.x() - 2, r.y() - 1, r.w() + 4, r.h() + 3);
+            g.fill(r.x(), r.y() + 1, r.x() + 2, r.bottom(), 0xFF000000 | classColor(m.classId()));
             PartyVitalsPayload.Vital v = m.online() ? ClientParty.vital(m.id()) : null;
             boolean downed = v != null && v.downedTicks() >= 0;
             String head = (m.id().equals(st.leader()) ? "★" : "") + m.name();
-            int nameW = r.w() - 4 - SIDE_W - mc.font.width(" 00");
-            Component name = Component.literal(com.mmmo.client.ui.UiText.fit(mc.font, head, Math.max(8, nameW)) + " " + m.level());
-            g.drawString(mc.font, name, r.x() + 4, r.y() + 1, v == null ? UiTheme.HUD_TEXT_DISABLED : downed ? 0xFFE04838 : UiTheme.HUD_TEXT, true);
+            int nameW = r.w() - 4 - SIDE_W - font.width(" 00");
+            Component name = Component.literal(com.mmmo.client.ui.UiText.fit(font, head, Math.max(8, nameW)) + " " + m.level());
+            g.drawString(font, name, r.x() + 4, r.y() + 1, v == null ? UiTheme.TEXT_DISABLED : downed ? UiTheme.TITLE : UiTheme.TEXT, false);
             if (v == null) continue;
             // 右上: 向きと距離(戦闘不能なら残りの秒)
             Component side = downed ? Component.translatable("mmmo.hud.party_downed", (v.downedTicks() + 19) / 20) : direction(mc, v);
-            small(g, mc, side, r.right() - 2, r.y() + 1, downed ? 0xFFE04838 : 0xFFCFD6E4);
+            small(g, mc, side, r.right() - 2, r.y() + 1, downed ? UiTheme.TITLE : UiTheme.TEXT_DIM);
             // その下: 害のある効果の色の点
             int dx = r.right() - 2 - 3;
             for (int c : v.marks()) {
@@ -58,11 +60,12 @@ public class PartyHud implements HudElement {
             }
             // 体力の帯(中に数)とマナの帯
             Rect bar = new Rect(r.x() + 3, r.y() + 10, r.w() - 4, 5);
-            UiDraw.gauge(g, bar, downed ? 0F : v.maxHp() > 0 ? v.hp() / v.maxHp() : 0F, UiTheme.HP);
-            if (!downed) small(g, mc, Component.literal(Mth.ceil(v.hp()) + "/" + Mth.ceil(v.maxHp())), bar.right() - 2, bar.y() + 1, 0xFFFFFFFF);
+            g.fill(bar.x(), bar.y(), bar.right(), bar.bottom(), 0xFF5A4A4E);
+            g.fill(bar.x(), bar.y(), bar.x() + Math.round(bar.w() * (downed || v.maxHp() <= 0 ? 0F : Mth.clamp(v.hp() / v.maxHp(), 0F, 1F))), bar.bottom(), 0xFF000000 | UiTheme.HP);
+            if (!downed) small(g, mc, Component.literal(Mth.ceil(v.hp()) + "/" + Mth.ceil(v.maxHp())), bar.right() - 2, bar.y(), 0xFFFFFFFF);
             float mana = v.maxMana() > 0 ? Mth.clamp(v.mana() / v.maxMana(), 0F, 1F) : 0F;
             int my = r.y() + 15;
-            g.fill(bar.x(), my, bar.right(), my + 2, 0xFF141822);
+            g.fill(bar.x(), my, bar.right(), my + 2, 0xFF5A4A4E);
             g.fill(bar.x(), my, bar.x() + Math.round(bar.w() * mana), my + 2, 0xFF000000 | UiTheme.MANA);
         }
     }
@@ -81,11 +84,9 @@ public class PartyHud implements HudElement {
 
     /** 小さい字(右揃え。right = 右の端)。 */
     private static void small(GuiGraphics g, Minecraft mc, Component t, int right, int y, int color) {
-        g.pose().pushPose();
-        g.pose().translate(right - mc.font.width(t) * SMALL, y, 0);
-        g.pose().scale(SMALL, SMALL, 1F);
-        g.drawString(mc.font, t, 0, 0, color, true);
-        g.pose().popPose();
+        Font f = BookFont.gui(SMALL);
+        if (color == 0xFFFFFFFF) BookFont.light(g, f, t.getString(), right - f.width(t), y, color);
+        else g.drawString(f, t, right - f.width(t), y, color, false);
     }
 
     /** クラスの色(左の縁の帯)。 */

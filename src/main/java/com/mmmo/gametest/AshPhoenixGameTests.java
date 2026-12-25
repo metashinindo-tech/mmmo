@@ -59,8 +59,23 @@ public class AshPhoenixGameTests {
     }
 
     /** 倒れると灰の山になって頁が 5 枚刺さり、傷を受けない。時間が来ると残った頁の分で蘇り(第二形態)、もう一度倒して頁を全部壊すと本当に倒れる。 */
-    @GameTest(template = "empty", timeoutTicks = 200, batch = "moth_swarm")
+    @GameTest(template = "empty", timeoutTicks = 800, batch = "moth_swarm")
     public static void ashPhoenixRebirthAndBurnOut(GameTestHelper helper) {
+        // 頁は 3 ブロック離れて刺さる。試験の場が区画の端に来ても数えられるよう、まわりの区画を読み込んでから始める(2026-12-24)
+        var at = helper.absolutePos(new net.minecraft.core.BlockPos(4, 2, 4));
+        for (int dx = -1; dx <= 1; dx++) for (int dz = -1; dz <= 1; dz++) helper.getLevel().setChunkForced((at.getX() >> 4) + dx, (at.getZ() >> 4) + dz, true);
+        whenLoaded(helper, at, 0);
+    }
+
+    /** まわりの区画の実体が引けるようになってから始める(混んでいる時は 20 tick では足りなかった)。 */
+    private static void whenLoaded(GameTestHelper helper, net.minecraft.core.BlockPos at, int waited) {
+        boolean ok = true;
+        for (int dx = -1; dx <= 1; dx++) for (int dz = -1; dz <= 1; dz++) ok &= helper.getLevel().isPositionEntityTicking(at.offset(dx * 16, 0, dz * 16));
+        if (ok || waited > 400) rebirthAndBurnOut(helper);
+        else helper.runAfterDelay(5, () -> whenLoaded(helper, at, waited + 5));
+    }
+
+    private static void rebirthAndBurnOut(GameTestHelper helper) {
         ServerPlayer pl = T.fakePlayer(helper, "phoenix_hit");
         DamageSource src = helper.getLevel().damageSources().playerAttack(pl);
         AshPhoenix p = helper.spawnWithNoFreeWill(ModEntityTypes.ASH_PHOENIX.get(), 4.5F, 2F, 4.5F);

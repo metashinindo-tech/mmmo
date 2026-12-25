@@ -1,0 +1,22 @@
+{
+  "gore": {
+    "windup": 10,
+    "active": 4,
+    "recover": 8
+  },
+  "charge": {
+    "windup": 20,
+    "active": 24,
+    "recover": 30
+  },
+  "bristle": {
+    "windup": 6,
+    "active": 40,
+    "recover": 4
+  },
+  "swarm": {
+    "windup": 20,
+    "active": 6,
+    "recover": 16
+  }
+}

@@ -5,12 +5,12 @@
   ],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:slime_gel",
-      "count": 4,
-      "x": -420,
-      "z": 380,
-      "radius": 55
+      "type": "haul",
+      "target": "shiosaki_gel",
+      "count": 1,
+      "x": -479,
+      "z": 435,
+      "radius": 8
     }
   ],
   "exp_ratio": 0.03,

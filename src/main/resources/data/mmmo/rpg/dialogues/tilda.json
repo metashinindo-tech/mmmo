@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "when": [
+        "quest_active:frost_petals"
+      ],
+      "node": "frost_petals_say"
+    },
+    {
       "when": [],
       "node": "idle"
     }
@@ -26,6 +32,18 @@
         },
         {
           "text": "dialogue.mmmo.tilda.idle.c1"
+        }
+      ]
+    },
+    "frost_petals_say": {
+      "text": "dialogue.mmmo.tilda.frost_petals_say",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.tilda.frost_petals_say.c0"
+        },
+        {
+          "text": "dialogue.mmmo.tilda.frost_petals_say.c1",
+          "next": "idle"
         }
       ]
     }

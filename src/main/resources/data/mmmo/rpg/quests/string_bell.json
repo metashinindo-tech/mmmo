@@ -5,15 +5,15 @@
   ],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:puppet_string",
-      "count": 3,
-      "x": 1600,
-      "z": -2400,
-      "radius": 55
+      "type": "escort",
+      "target": "string_bell",
+      "count": 1,
+      "x": 1499,
+      "z": -2369,
+      "radius": 8
     }
   ],
-  "exp_ratio": 0.03,
+  "exp_ratio": 0.067,
   "turn_in": "kaneyoshi",
   "chapter": -1
 }

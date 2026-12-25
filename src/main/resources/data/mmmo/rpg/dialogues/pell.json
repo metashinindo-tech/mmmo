@@ -103,7 +103,36 @@
       "text": "dialogue.mmmo.pell.queen_nest_wait"
     },
     "heartwood_tonic_wait": {
-      "text": "dialogue.mmmo.pell.heartwood_tonic_wait"
+      "text": "dialogue.mmmo.pell.heartwood_tonic_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.pell.heartwood_tonic_wait.c0",
+          "when": [
+            "can_give:heartwood_tonic:0"
+          ],
+          "do": [
+            "give:heartwood_tonic:0"
+          ],
+          "next": "heartwood_tonic_given0"
+        },
+        {
+          "text": "dialogue.mmmo.pell.heartwood_tonic_wait.c1",
+          "when": [
+            "can_give:heartwood_tonic:1"
+          ],
+          "do": [
+            "give:heartwood_tonic:1"
+          ],
+          "next": "heartwood_tonic_given1"
+        },
+        {
+          "text": "dialogue.mmmo.pell.heartwood_tonic_wait.c2"
+        },
+        {
+          "text": "dialogue.mmmo.pell.heartwood_tonic_wait.c3",
+          "next": "idle"
+        }
+      ]
     },
     "spore_roots_brief": {
       "text": "dialogue.mmmo.pell.spore_roots_brief",
@@ -149,6 +178,12 @@
     },
     "idle": {
       "text": "dialogue.mmmo.pell.idle"
+    },
+    "heartwood_tonic_given0": {
+      "text": "dialogue.mmmo.pell.heartwood_tonic_given0"
+    },
+    "heartwood_tonic_given1": {
+      "text": "dialogue.mmmo.pell.heartwood_tonic_given1"
     }
   }
 }

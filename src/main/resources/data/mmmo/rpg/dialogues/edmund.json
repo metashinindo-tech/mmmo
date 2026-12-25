@@ -2,6 +2,12 @@
   "entries": [
     {
       "when": [
+        "quest_active:milfen_tusks"
+      ],
+      "node": "milfen_tusks_say"
+    },
+    {
+      "when": [
         "quest_active:milfen_bees"
       ],
       "node": "milfen_bees_wait"
@@ -66,6 +72,18 @@
     },
     "idle": {
       "text": "dialogue.mmmo.edmund.idle"
+    },
+    "milfen_tusks_say": {
+      "text": "dialogue.mmmo.edmund.milfen_tusks_say",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.edmund.milfen_tusks_say.c0"
+        },
+        {
+          "text": "dialogue.mmmo.edmund.milfen_tusks_say.c1",
+          "next": "idle"
+        }
+      ]
     }
   }
 }

@@ -5,12 +5,12 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:hollow_man",
-      "count": 3,
-      "x": -1750,
-      "z": -2350,
-      "radius": 60
+      "type": "escort",
+      "target": "wild_caps_hollows",
+      "count": 1,
+      "x": -1428,
+      "z": -1519,
+      "radius": 8
     }
   ],
   "exp_ratio": 0.045,

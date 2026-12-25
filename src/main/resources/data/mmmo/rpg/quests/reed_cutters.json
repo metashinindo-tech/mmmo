@@ -5,12 +5,12 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:coin_loach",
-      "count": 5,
-      "x": 1300,
-      "z": -1650,
-      "radius": 60
+      "type": "guard",
+      "target": "reed_cutters",
+      "count": 60,
+      "x": 1049,
+      "z": -1841,
+      "radius": 8
     }
   ],
   "exp_ratio": 0.024,

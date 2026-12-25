@@ -75,7 +75,12 @@
             "level": 49
           }
         ]
-      ]
+      ],
+      "trick": {
+        "kind": "souls",
+        "block": "minecraft:polished_blackstone",
+        "color": 8378623
+      }
     },
     {
       "room": "atrium",
@@ -113,7 +118,13 @@
             "level": 49
           }
         ]
-      ]
+      ],
+      "trick": {
+        "kind": "flame",
+        "block": "minecraft:polished_blackstone",
+        "color": 8378623,
+        "fx": "soul"
+      }
     },
     {
       "room": "boss",

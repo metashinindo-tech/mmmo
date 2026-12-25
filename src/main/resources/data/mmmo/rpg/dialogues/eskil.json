@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "when": [
+        "quest_active:miners_meat"
+      ],
+      "node": "miners_meat_say"
+    },
+    {
       "when": [],
       "node": "idle"
     }
@@ -17,6 +23,18 @@
         },
         {
           "text": "dialogue.mmmo.eskil.idle.c1"
+        }
+      ]
+    },
+    "miners_meat_say": {
+      "text": "dialogue.mmmo.eskil.miners_meat_say",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.eskil.miners_meat_say.c0"
+        },
+        {
+          "text": "dialogue.mmmo.eskil.miners_meat_say.c1",
+          "next": "idle"
         }
       ]
     }

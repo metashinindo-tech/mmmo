@@ -5,15 +5,15 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:spore_fungus",
-      "count": 4,
-      "x": -1430,
-      "z": -1740,
-      "radius": 55
+      "type": "rush",
+      "target": "fen_spores",
+      "count": 5,
+      "x": -1566,
+      "z": -1701,
+      "radius": 8
     }
   ],
-  "exp_ratio": 0.035,
+  "exp_ratio": 0.135,
   "turn_in": "nami",
   "chapter": -1
 }

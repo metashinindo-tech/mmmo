@@ -287,6 +287,96 @@ public final class QuestRunner {
         for (String id : finish) complete(p, id);
     }
 
+    // ---- 選んで渡す・嘘を当てる(2026-12-24)
+
+    private static int objective(QuestDef d, String type) {
+        for (int i = 0; i < d.objectives().size(); i++) if (d.objectives().get(i).type().equals(type)) return i;
+        return -1;
+    }
+
+    /** k 番目の選び方の物を持っているか。 */
+    public static boolean canGive(ServerPlayer p, String id, int k) {
+        QuestDef d = QuestDefs.of(id);
+        if (d == null || log(p).state(id) != QuestLog.ACTIVE || k < 0 || k >= d.options().size()) return false;
+        for (var g : d.options().get(k).give().entrySet()) if (countItem(p, g.getKey()) < g.getValue()) return false;
+        return true;
+    }
+
+    /** k 番目の物を渡して、その品をもらい、依頼を終える。 */
+    public static boolean give(ServerPlayer p, String id, int k) {
+        if (!canGive(p, id, k)) return false;
+        QuestDef d = QuestDefs.of(id);
+        QuestDef.Option o = d.options().get(k);
+        for (var g : o.give().entrySet()) com.mmmo.pouch.PouchStore.take(p, BuiltInRegistries.ITEM.get(ResourceLocation.parse(g.getKey())), g.getValue());
+        java.util.Map<String, Integer> gifts = new java.util.LinkedHashMap<>();
+        for (String s : o.gift()) gifts.merge(s, 1, Integer::sum);
+        for (var g : gifts.entrySet()) {
+            net.minecraft.world.item.ItemStack s = new net.minecraft.world.item.ItemStack(BuiltInRegistries.ITEM.get(ResourceLocation.parse(g.getKey())), g.getValue());
+            if (s.isEmpty()) continue;
+            p.sendSystemMessage(Component.translatable("mmmo.quest.reward_item", Component.translatable("mmmo.quest.stack", s.getHoverName(), g.getValue())));
+            if (!p.getInventory().add(s)) p.drop(s, false);
+        }
+        set(p, id, objective(d, "choose"), 1);
+        return true;
+    }
+
+    /** 話を聞く人の全員から聞いたか。 */
+    public static boolean heard(ServerPlayer p, String id) {
+        QuestDef d = QuestDefs.of(id);
+        QuestLog.Entry e = log(p).quests().get(id);
+        if (d == null || e == null || e.state() != QuestLog.ACTIVE) return false;
+        for (int i = 0; i < d.objectives().size(); i++) if ("talk".equals(d.objectives().get(i).type()) && progress(p, d, e, i) < d.objectives().get(i).count()) return false;
+        return true;
+    }
+
+    /** 嘘をついた人を答える。外れたら、もう一度聞いて回る。 */
+    public static boolean answer(ServerPlayer p, String id, int k) {
+        if (!heard(p, id)) return false;
+        QuestDef d = QuestDefs.of(id);
+        if (k == d.answer()) {
+            set(p, id, objective(d, "answer"), 1);
+            return true;
+        }
+        p.sendSystemMessage(Component.translatable("mmmo.quest.wrong"));
+        for (int i = 0; i < d.objectives().size(); i++) if ("talk".equals(d.objectives().get(i).type())) set(p, id, i, 0);
+        return false;
+    }
+
+    /** 目標 i の数を決める(依頼の場面 Scenes。やり直しで減ることもある)。満たせば、その場で終える依頼は終える。 */
+    public static void set(ServerPlayer p, String id, int i, int n) {
+        QuestLog.Entry e = log(p).quests().get(id);
+        QuestDef d = QuestDefs.of(id);
+        if (d == null || e == null || e.state() != QuestLog.ACTIVE) return;
+        List<Integer> counts = new ArrayList<>(e.counts());
+        while (counts.size() < d.objectives().size()) counts.add(0);
+        int to = Math.clamp(n, 0, d.objectives().get(i).count());
+        if (counts.get(i) == to) return;
+        boolean up = counts.get(i) < to;
+        counts.set(i, to);
+        save(p, log(p).with(id, new QuestLog.Entry(QuestLog.ACTIVE, List.copyOf(counts))));
+        if (up && !QuestScene.GUARD.equals(d.objectives().get(i).type())) com.mmmo.core.Sfx.play(p, com.mmmo.core.Sfx.Cue.QUEST_PROGRESS);
+        if (!ready(p, id)) return;
+        if (autoComplete(d)) complete(p, id);
+        else p.sendSystemMessage(Component.translatable("mmmo.quest.ready", Component.translatable(QuestDef.nameKey(id))));
+    }
+
+    /** 謎解き(相手を伏せた目標。隠者の問答): 答えなら数え、違えばそう知らせる。 */
+    public static void riddle(ServerPlayer p, String dead) {
+        boolean asked = false, right = false;
+        for (var en : log(p).quests().entrySet()) {
+            QuestDef d = en.getValue().state() == QuestLog.ACTIVE ? QuestDefs.of(en.getKey()) : null;
+            if (d == null || ready(p, en.getKey())) continue;
+            for (QuestDef.Objective o : d.objectives()) if (RIDDLE.equals(o.type())) {
+                asked = true;
+                right |= o.target().equals(dead);
+            }
+        }
+        if (right) count(p, RIDDLE, dead, 1);
+        else if (asked) p.displayClientMessage(Component.translatable("mmmo.quest.riddle.wrong"), true);
+    }
+
+    public static final String RIDDLE = "riddle";
+
     @SubscribeEvent
     public static void onKill(LivingDeathEvent event) {
         LivingEntity dead = event.getEntity();
@@ -295,7 +385,8 @@ public final class QuestRunner {
         ServerPlayer p = event.getSource().getEntity() instanceof ServerPlayer sp ? sp : dead.getKillCredit() instanceof ServerPlayer kc ? kc : null;
         if (p == null) return;
         // 近くの仲間の全員に数える(経験値と同じ範囲。P2b)
-        for (ServerPlayer member : com.mmmo.party.Parties.sharing(p)) count(member, "kill", BuiltInRegistries.ENTITY_TYPE.getKey(dead.getType()).toString(),
+        for (ServerPlayer member : com.mmmo.party.Parties.sharing(p)) riddle(member, com.mmmo.mob.Variants.countsAs(dead).toString());
+        for (ServerPlayer member : com.mmmo.party.Parties.sharing(p)) count(member, "kill", com.mmmo.mob.Variants.countsAs(dead).toString(),
                 member == p ? com.mmmo.desaria.Breaks.kills(p, dead) : 1);   // デザリアの決まり破り「死の継承」(武器): 倒した本人は 2 回分
     }
 
@@ -340,10 +431,12 @@ public final class QuestRunner {
             List<QuestSyncPayload.Goal> goals = new ArrayList<>();
             for (int i = 0; i < d.objectives().size(); i++) {
                 QuestDef.Objective o = d.objectives().get(i);
-                goals.add(new QuestSyncPayload.Goal(o.type(), o.target(), progress(p, d, en.getValue(), i), o.count(), o.x(), o.z()));
+                int have = progress(p, d, en.getValue(), i);
+                net.minecraft.core.BlockPos at = QuestScene.KINDS.contains(o.type()) ? Scenes.place(p, en.getKey(), have) : null;   // 場面は、今の所を指す
+                goals.add(new QuestSyncPayload.Goal(o.type(), o.target(), have, o.count(), at == null ? o.x() : at.getX(), at == null ? o.z() : at.getZ()));
             }
             com.mmmo.npc.NpcDef to = com.mmmo.npc.NpcDefs.LOADER.get(com.mmmo.Mmmo.id(d.turnIn()));
-            out.add(new QuestSyncPayload.Quest(en.getKey(), ready(p, en.getKey()), d.turnIn(), goals, to == null ? 0 : (int) Math.floor(to.x()), to == null ? 0 : (int) Math.floor(to.z())));
+            out.add(new QuestSyncPayload.Quest(en.getKey(), ready(p, en.getKey()), d.turnIn(), goals, to == null ? 0 : (int) Math.floor(to.x()), to == null ? 0 : (int) Math.floor(to.z()), new QuestSyncPayload.Reward(rewardExp(d), rewardVel(d))));
         }
         // 勧められて、まだ受けていない依頼(今受けられる物だけ。メニューから受ける)
         List<QuestSyncPayload.Offer> offers = new ArrayList<>();

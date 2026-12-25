@@ -144,6 +144,25 @@ public final class ClientSetup {
         event.registerEntityRenderer(ModEntityTypes.HOLLOW_MAN.get(), ctx -> new MmmoMobRenderer<>(ctx, "hollow_man", 1.0F, 0.4F));
         event.registerEntityRenderer(ModEntityTypes.SAPLING_SENTINEL.get(), ctx -> new MmmoMobRenderer<>(ctx, "sapling_sentinel", 1.0F, 1.0F));
         event.registerEntityRenderer(ModEntityTypes.QUEEN_SPIDER.get(), ctx -> new MmmoMobRenderer<>(ctx, "queen_spider", 1.0F, 1.2F));
+        // 場所ごとの変種(2026-12-24)
+        event.registerEntityRenderer(ModEntityTypes.WIND_WOLF.get(), ctx -> new MmmoMobRenderer<>(ctx, "wind_wolf", 1.0F, 0.5F));
+        event.registerEntityRenderer(ModEntityTypes.WHEAT_WOLF.get(), ctx -> new MmmoMobRenderer<>(ctx, "wheat_wolf", 1.0F, 0.5F));
+        event.registerEntityRenderer(ModEntityTypes.SCRAP_BOAR.get(), ctx -> new MmmoMobRenderer<>(ctx, "scrap_boar", 1.0F, 0.7F));
+        event.registerEntityRenderer(ModEntityTypes.HIVE_BOAR.get(), ctx -> new MmmoMobRenderer<>(ctx, "hive_boar", 1.0F, 0.7F));
+        event.registerEntityRenderer(ModEntityTypes.LAKE_WOLF.get(), ctx -> new MmmoMobRenderer<>(ctx, "lake_wolf", 1.0F, 0.5F));
+        event.registerEntityRenderer(ModEntityTypes.MINE_WOLF.get(), ctx -> new MmmoMobRenderer<>(ctx, "mine_wolf", 1.0F, 0.5F));
+        event.registerEntityRenderer(ModEntityTypes.JAR_BANDIT.get(), ctx -> {
+            MmmoMobRenderer<com.mmmo.mob.kinds.JarBandit> r = new MmmoMobRenderer<>(ctx, "jar_bandit", 1.0F, 0.4F);
+            r.addRenderLayer(new com.mmmo.client.mob.HeldItemLayer<>(r, "sword", net.minecraft.resources.ResourceLocation.withDefaultNamespace("iron_sword"), 1.0F));
+            return r;
+        });
+        event.registerEntityRenderer(ModEntityTypes.HOURGLASS_BANDIT.get(), ctx -> {
+            MmmoMobRenderer<com.mmmo.mob.kinds.HourglassBandit> r = new MmmoMobRenderer<>(ctx, "hourglass_bandit", 1.0F, 0.4F);
+            r.addRenderLayer(new com.mmmo.client.mob.HeldItemLayer<>(r, "sword", net.minecraft.resources.ResourceLocation.withDefaultNamespace("golden_sword"), 1.0F));
+            return r;
+        });
+        event.registerEntityRenderer(ModEntityTypes.MESA_JACKAL.get(), ctx -> new MmmoMobRenderer<>(ctx, "mesa_jackal", 1.0F, 1.0F));
+        event.registerEntityRenderer(ModEntityTypes.BOLT_JACKAL.get(), ctx -> new MmmoMobRenderer<>(ctx, "bolt_jackal", 1.0F, 1.0F));
         // カルム荒野(P4)
         event.registerEntityRenderer(ModEntityTypes.SAND_SWIMMER.get(), ctx -> new MmmoMobRenderer<>(ctx, "sand_swimmer", 1.0F, 1.2F));
         event.registerEntityRenderer(ModEntityTypes.SALT_SCORPION.get(), ctx -> new MmmoMobRenderer<>(ctx, "salt_scorpion", 1.0F, 1.2F));

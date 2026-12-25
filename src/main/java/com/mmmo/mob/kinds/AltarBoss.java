@@ -293,7 +293,7 @@ public abstract class AltarBoss extends MmmoMob {
         super.die(source);
         if (raid() && !summoned() && level() instanceof net.minecraft.server.level.ServerLevel sl) com.mmmo.world.Raids.onBossDeath(sl, this);
         if (!altar().isEmpty() && !summoned() && level() instanceof net.minecraft.server.level.ServerLevel sl2) com.mmmo.world.Altars.onDefeated(sl2, altar());
-        if (level().isClientSide || summoned() || !com.mmmo.loot.BossCards.known(kindId())) return;
+        if (level().isClientSide || summoned() || bagOnly() || !com.mmmo.loot.BossCards.known(kindId())) return;
         net.minecraft.world.entity.Entity killer = source.getEntity();
         if (!(killer instanceof ServerPlayer) && getKillCredit() instanceof ServerPlayer credit) killer = credit;
         if (!(killer instanceof ServerPlayer player)) return;

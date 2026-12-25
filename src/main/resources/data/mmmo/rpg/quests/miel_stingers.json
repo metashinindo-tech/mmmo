@@ -5,12 +5,12 @@
   ],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:bee_stinger",
-      "count": 4,
-      "x": 330,
-      "z": -380,
-      "radius": 55
+      "type": "haul",
+      "target": "miel_stingers",
+      "count": 1,
+      "x": 282,
+      "z": -532,
+      "radius": 8
     }
   ],
   "exp_ratio": 0.035,

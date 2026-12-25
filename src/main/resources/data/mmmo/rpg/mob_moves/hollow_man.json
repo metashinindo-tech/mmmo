@@ -8,5 +8,10 @@
     "windup": 20,
     "active": 8,
     "recover": 24
+  },
+  "cry": {
+    "windup": 20,
+    "active": 10,
+    "recover": 16
   }
 }

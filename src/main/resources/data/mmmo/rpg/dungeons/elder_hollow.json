@@ -62,7 +62,12 @@
             "level": 21
           }
         ]
-      ]
+      ],
+      "trick": {
+        "kind": "flame",
+        "block": "minecraft:stripped_oak_log",
+        "color": 16757575
+      }
     },
     {
       "room": "hall2",
@@ -119,7 +124,12 @@
             "level": 22
           }
         ]
-      ]
+      ],
+      "trick": {
+        "kind": "souls",
+        "block": "minecraft:decorated_pot",
+        "color": 8382680
+      }
     },
     {
       "room": "boss",

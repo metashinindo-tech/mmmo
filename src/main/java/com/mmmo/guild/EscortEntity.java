@@ -61,6 +61,17 @@ public class EscortEntity extends NpcEntity {
         return e;
     }
 
+    /** 依頼の場面の人(quest/Scenes)。follow するまで動かない。 */
+    public static EscortEntity still(Level level, String skin) {
+        EscortEntity e = new EscortEntity(ModEntityTypes.ESCORT.get(), level);
+        e.setIdentity(ID, skin);
+        return e;
+    }
+
+    public void follow(ServerPlayer p) {
+        owner = p.getUUID();
+    }
+
     public static AttributeSupplier.Builder attributes() {
         return PathfinderMob.createMobAttributes().add(Attributes.MAX_HEALTH, 40).add(Attributes.MOVEMENT_SPEED, SPEED).add(Attributes.FOLLOW_RANGE, GIVE_UP);
     }

@@ -5,15 +5,15 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:eye_toad",
+      "type": "lure",
+      "target": "toad_pond_watch",
       "count": 4,
-      "x": 1150,
-      "z": -1250,
-      "radius": 60
+      "x": 1134,
+      "z": -1251,
+      "radius": 8
     }
   ],
-  "exp_ratio": 0.024,
+  "exp_ratio": 0.064,
   "turn_in": "ashio",
   "chapter": -1
 }

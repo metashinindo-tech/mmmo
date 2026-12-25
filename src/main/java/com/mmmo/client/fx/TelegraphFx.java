@@ -76,7 +76,7 @@ public final class TelegraphFx {
     private static final List<Mark> MARKS = new ArrayList<>();
     private static long ticks;
 
-    private static final RenderType AREA = RenderType.create("mmmo_telegraph", DefaultVertexFormat.POSITION_COLOR, VertexFormat.Mode.QUADS, 1536, false, true,
+    static final RenderType AREA = RenderType.create("mmmo_telegraph", DefaultVertexFormat.POSITION_COLOR, VertexFormat.Mode.QUADS, 1536, false, true,
             RenderType.CompositeState.builder().setShaderState(RenderStateShard.POSITION_COLOR_SHADER).setTransparencyState(RenderStateShard.TRANSLUCENT_TRANSPARENCY)
                     .setCullState(RenderStateShard.NO_CULL).setWriteMaskState(RenderStateShard.COLOR_WRITE).setLayeringState(RenderStateShard.POLYGON_OFFSET_LAYERING)
                     .createCompositeState(false));
@@ -106,7 +106,7 @@ public final class TelegraphFx {
     // ---- 形を地面へ写す
 
     /** 列 (x, z) の地面の高さ(範囲の高さの近くで、上が空いている一番上の床)。無ければ範囲の高さ。 */
-    private static float ground(ClientLevel level, int bx, int bz, double y) {
+    static float ground(ClientLevel level, int bx, int bz, double y) {
         BlockPos.MutableBlockPos pos = new BlockPos.MutableBlockPos();
         int top = Mth.floor(y) + SEARCH_UP;
         for (int by = top; by >= Mth.floor(y) - SEARCH_DOWN; by--) {

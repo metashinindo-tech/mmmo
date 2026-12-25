@@ -19,5 +19,10 @@
     }
   ],
   "elite": "mmmo:puppet_spider",
-  "elite_level": 48
+  "elite_level": 48,
+  "trick": {
+    "kind": "echo",
+    "block": "minecraft:verdant_froglight",
+    "color": 13172634
+  }
 }

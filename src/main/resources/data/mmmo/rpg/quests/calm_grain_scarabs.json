@@ -3,15 +3,15 @@
   "requires": [],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:coin_scarab",
+      "type": "lure",
+      "target": "calm_grain_scarabs",
       "count": 4,
-      "x": -1525,
-      "z": -3325,
-      "radius": 55
+      "x": -1540,
+      "z": -3337,
+      "radius": 8
     }
   ],
-  "exp_ratio": 0.04,
+  "exp_ratio": 0.109,
   "turn_in": "yusuf",
   "chapter": -1
 }

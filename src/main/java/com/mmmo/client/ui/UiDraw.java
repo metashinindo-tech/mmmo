@@ -9,27 +9,21 @@ import net.minecraft.util.Mth;
 /** 専用UIの描画の部品。画面も HUD も、枠・ゲージ・文字は必ずここを通して様式を揃える。 */
 public final class UiDraw {
 
-    /** ゲージの枠の太さ(素材 gauge_frame の縁の内側まで)。 */
-    public static final int GAUGE_BORDER = 2;
-
-    /** 大きな枠の木と金の太さ。 */
-    private static final int READ_BORDER = 7;
-
     private UiDraw() {}
 
-    /** 大きな枠。 */
+    /** 大きな紙。 */
     public static void panel(GuiGraphics g, Rect r) {
         g.blitSprite(UiSprites.PANEL, r.x(), r.y(), r.w(), r.h());
     }
 
-    /** 内側の沈んだ枠(項目の背景)。 */
+    /** 項目の紙。 */
     public static void inset(GuiGraphics g, Rect r) {
         g.blitSprite(UiSprites.INSET, r.x(), r.y(), r.w(), r.h());
     }
 
-    /** 読み物の画面の暗い地(枠の木と金の内側だけを塗る。枠の太さは tools/gen_ui.py の wood_frame の 7 画素)。 */
+    /** 読み物の画面の地(生成りの紙の上に貼った墨の紙)。 */
     public static void readGround(GuiGraphics g, Rect r) {
-        g.fill(r.x() + READ_BORDER, r.y() + READ_BORDER, r.right() - READ_BORDER, r.bottom() - READ_BORDER, UiTheme.READ_GROUND);
+        g.blitSprite(UiSprites.READ_GROUND, r.x() + 5, r.y() + 5, r.w() - 11, r.h() - 11);
     }
 
     /** 読み物の画面の内側の枠(項目の背景)。 */
@@ -38,15 +32,43 @@ public final class UiDraw {
         g.fill(r.x() + 1, r.y() + 1, r.right() - 1, r.bottom() - 1, UiTheme.READ_INSET);
     }
 
-    /** ゲージ。ratio は 0〜1、rgb は中身の色(0xRRGGBB)。 */
+    /** ゲージ(墨の溝に色)。ratio は 0〜1、rgb は中身の色(0xRRGGBB)。 */
     public static void gauge(GuiGraphics g, Rect r, float ratio, int rgb) {
-        g.blitSprite(UiSprites.GAUGE_FRAME, r.x(), r.y(), r.w(), r.h());
-        int inner = r.w() - 2 * GAUGE_BORDER;
-        int fill = Math.round(inner * Mth.clamp(ratio, 0F, 1F));
-        if (fill <= 0 || r.h() <= 2 * GAUGE_BORDER) return;
-        g.setColor((rgb >> 16 & 0xFF) / 255F, (rgb >> 8 & 0xFF) / 255F, (rgb & 0xFF) / 255F, 1F);
-        g.blitSprite(UiSprites.GAUGE_FILL, r.x() + GAUGE_BORDER, r.y() + GAUGE_BORDER, fill, r.h() - 2 * GAUGE_BORDER);
-        g.setColor(1F, 1F, 1F, 1F);
+        g.fill(r.x(), r.y(), r.right(), r.bottom(), 0xFF2A2030);
+        int inner = r.w() - 2, fill = Math.round(inner * Mth.clamp(ratio, 0F, 1F));
+        if (fill > 0 && r.h() > 2) g.fill(r.x() + 1, r.y() + 1, r.x() + 1 + fill, r.bottom() - 1, 0xFF000000 | rgb);
+    }
+
+    /** 破れた口の形(1 段ごとの出入り。0〜1)。体力の紙の切れ口(ボスの帯・敵の名札)。 */
+    private static final float[] RIP = {0.3F, 0.9F, 0.5F, 1F, 0.1F, 0.6F, 0.2F, 0.8F, 0.4F, 0.95F, 0.25F, 0.7F};
+
+    /** k 段目の破れ(0〜1)。 */
+    public static float rip(int k) {
+        return RIP[Math.floorMod(k, RIP.length)];
+    }
+
+    /**
+     * 右の端が破れた紙の帯。x0〜x1(x1 = 破れ口の一番出た所)、段の高さ step、出入りの深さ depth。seed で破れ方をずらす。
+     * whole = 右の端まで残っている(破れていない)。left = 左の端も破れている(落ちる切れ端)。
+     */
+    public static void ripped(GuiGraphics g, float x0, float x1, float y, float h, float step, float depth, int seed, boolean whole, boolean left, int argb, int edge) {
+        if (x1 <= x0) return;
+        int n = Math.max(1, Math.round(h / step));
+        for (int k = 0; k < n; k++) {
+            float a = left ? x0 - depth * rip(k + seed) : x0, b = whole ? x1 : Math.max(a, x1 - depth * rip(k + seed)), yy = y + k * step;
+            block(g, a, yy, b, yy + step, argb);
+            if (!whole && b - a > step) block(g, b - step, yy, b, yy + step, edge);
+        }
+    }
+
+    /** 小数の位置の四角。 */
+    public static void block(GuiGraphics g, float x0, float y0, float x1, float y1, int argb) {
+        if (x1 <= x0 || y1 <= y0) return;
+        g.pose().pushPose();
+        g.pose().translate(x0, y0, 0F);
+        g.pose().scale(x1 - x0, y1 - y0, 1F);
+        g.fill(0, 0, 1, 1, argb);
+        g.pose().popPose();
     }
 
     /** HUD の文字(景色の上なので影つき)。 */

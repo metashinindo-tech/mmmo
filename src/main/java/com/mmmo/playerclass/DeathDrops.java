@@ -23,6 +23,7 @@ public final class DeathDrops {
 
     /** 死んだ時: 未鑑定の装備の一部を落とす。落とした数を返す。 */
     public static int onDeath(ServerPlayer p) {
+        if (com.mmmo.world.ModDimensions.isMemory(p.level()) || com.mmmo.world.ModDimensions.isRuins(p.level())) return 0;   // 燃える前の都は終わると入れなくなるので、落とさない(2026-12-24)
         List<ItemStack> lost = takeUnidentified(p.getInventory(), CHANCE, p.getRandom());
         for (ItemStack st : lost) {
             ItemEntity item = new ItemEntity(p.level(), p.getX(), p.getY() + 0.5, p.getZ(), st);

@@ -108,10 +108,30 @@
       "text": "dialogue.mmmo.mio.eyes_in_water_wait",
       "choices": [
         {
-          "text": "dialogue.mmmo.mio.eyes_in_water_wait.c0"
+          "text": "dialogue.mmmo.mio.eyes_in_water_wait.c0",
+          "when": [
+            "can_give:eyes_in_water:0"
+          ],
+          "do": [
+            "give:eyes_in_water:0"
+          ],
+          "next": "eyes_in_water_given0"
         },
         {
           "text": "dialogue.mmmo.mio.eyes_in_water_wait.c1",
+          "when": [
+            "can_give:eyes_in_water:1"
+          ],
+          "do": [
+            "give:eyes_in_water:1"
+          ],
+          "next": "eyes_in_water_given1"
+        },
+        {
+          "text": "dialogue.mmmo.mio.eyes_in_water_wait.c2"
+        },
+        {
+          "text": "dialogue.mmmo.mio.eyes_in_water_wait.c3",
           "next": "idle"
         }
       ]
@@ -259,6 +279,12 @@
           "text": "dialogue.mmmo.mio.idle.bye"
         }
       ]
+    },
+    "eyes_in_water_given0": {
+      "text": "dialogue.mmmo.mio.eyes_in_water_given0"
+    },
+    "eyes_in_water_given1": {
+      "text": "dialogue.mmmo.mio.eyes_in_water_given1"
     }
   }
 }

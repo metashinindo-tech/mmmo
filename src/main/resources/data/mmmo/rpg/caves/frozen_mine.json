@@ -19,5 +19,10 @@
     }
   ],
   "elite": "mmmo:hunter_captain",
-  "elite_level": 39
+  "elite_level": 39,
+  "trick": {
+    "kind": "collapse",
+    "block": "minecraft:packed_ice",
+    "prize": "minecraft:raw_iron_block"
+  }
 }

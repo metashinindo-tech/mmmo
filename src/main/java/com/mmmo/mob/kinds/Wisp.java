@@ -18,6 +18,7 @@ import net.minecraft.world.level.Level;
 /**
  * 迷い火(エルダ大森林 Lv12〜20)。池と茸の森を漂う青白い炎。離れて撃ち、近づかれると弾ける。
  * 技: 炎の弾(燃焼)/ 弾け(溜めの構え。自分の周りに印。周りを焼く。弾けた後は長くしぼむ)。
+ * 3 つ目の技(2026-12-24): flicker = 消えて後ろへ出る(振り向いて離れる)。型は ai/ThirdMoves、動きは tools/gen_third_moves.py。
  * 攻略の答え: 弾けの溜めにスキルを当てると崩れる。弾けた後のしぼんだ間が狙い目。燃焼は効かない。
  * 当たり判定は地面から立つ柱で、見た目だけが浮いている(飛ばない)。
  */
@@ -74,6 +75,7 @@ public class Wisp extends MmmoMob {
             Moves.fx(m, MobFx.Kind.FLAME, m.position().add(0, 1.1, 0), BURST_R, FLAME_COLOR);
             Moves.sound(m, SoundEvents.FIRECHARGE_USE, 1.2F, 0.6F);
         });
-        return List.of(bolt, burst);
+        return List.of(bolt, burst,
+                com.mmmo.mob.ai.ThirdMoves.vanish("flicker", 3, 11, 2.0, 0.9F, 10, 18, 140, FLAME_COLOR, com.mmmo.mob.fx.MobFx.Kind.FLAME, net.minecraft.sounds.SoundEvents.FIRECHARGE_USE, com.mmmo.core.registry.ModEffects.BURN, 40));
     }
 }

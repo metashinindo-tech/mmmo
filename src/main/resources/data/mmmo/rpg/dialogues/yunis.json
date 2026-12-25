@@ -2,6 +2,12 @@
   "entries": [
     {
       "when": [
+        "heard:deer_antlers"
+      ],
+      "node": "deer_antlers_ask"
+    },
+    {
+      "when": [
         "quest_active:elda_trail_patrol"
       ],
       "node": "elda_trail_patrol_wait"
@@ -259,6 +265,41 @@
           "text": "dialogue.mmmo.yunis.boss_list.c4"
         }
       ]
+    },
+    "deer_antlers_ask": {
+      "text": "dialogue.mmmo.yunis.deer_antlers_ask",
+      "choices": [
+        {
+          "text": "npc.mmmo.elsa",
+          "do": [
+            "answer:deer_antlers:0"
+          ],
+          "next": "deer_antlers_wrong"
+        },
+        {
+          "text": "npc.mmmo.faro",
+          "do": [
+            "answer:deer_antlers:1"
+          ],
+          "next": "deer_antlers_right"
+        },
+        {
+          "text": "npc.mmmo.neri",
+          "do": [
+            "answer:deer_antlers:2"
+          ],
+          "next": "deer_antlers_wrong"
+        },
+        {
+          "text": "dialogue.mmmo.yunis.deer_antlers_ask.c3"
+        }
+      ]
+    },
+    "deer_antlers_right": {
+      "text": "dialogue.mmmo.yunis.deer_antlers_right"
+    },
+    "deer_antlers_wrong": {
+      "text": "dialogue.mmmo.yunis.deer_antlers_wrong"
     }
   }
 }

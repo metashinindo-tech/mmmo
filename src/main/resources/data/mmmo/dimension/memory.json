@@ -1,0 +1,10 @@
+{
+  "type": "mmmo:memory",
+  "generator": {
+    "type": "mmmo:memory",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "mmmo:burning_vel"
+    }
+  }
+}

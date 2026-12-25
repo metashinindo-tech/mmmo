@@ -31,7 +31,36 @@
   ],
   "nodes": {
     "halven_meat_wait": {
-      "text": "dialogue.mmmo.nell.halven_meat_wait"
+      "text": "dialogue.mmmo.nell.halven_meat_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.nell.halven_meat_wait.c0",
+          "when": [
+            "can_give:halven_meat:0"
+          ],
+          "do": [
+            "give:halven_meat:0"
+          ],
+          "next": "halven_meat_given0"
+        },
+        {
+          "text": "dialogue.mmmo.nell.halven_meat_wait.c1",
+          "when": [
+            "can_give:halven_meat:1"
+          ],
+          "do": [
+            "give:halven_meat:1"
+          ],
+          "next": "halven_meat_given1"
+        },
+        {
+          "text": "dialogue.mmmo.nell.halven_meat_wait.c2"
+        },
+        {
+          "text": "dialogue.mmmo.nell.halven_meat_wait.c3",
+          "next": "idle"
+        }
+      ]
     },
     "halven_wolves_wait": {
       "text": "dialogue.mmmo.nell.halven_wolves_wait"
@@ -66,6 +95,12 @@
     },
     "idle": {
       "text": "dialogue.mmmo.nell.idle"
+    },
+    "halven_meat_given0": {
+      "text": "dialogue.mmmo.nell.halven_meat_given0"
+    },
+    "halven_meat_given1": {
+      "text": "dialogue.mmmo.nell.halven_meat_given1"
     }
   }
 }

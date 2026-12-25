@@ -16,6 +16,7 @@ import net.minecraft.world.level.Level;
 /**
  * 棘蜘蛛(エルダ大森林 Lv13〜20)。深い森の棘の生えた蜘蛛。
  * 技: 毒の噛みつき(パリィ可、毒)/ 糸玉(離れると撃つ。当たると足が遅くなる)。
+ * 3 つ目の技(2026-12-24): webbing = しばらく残る溜まり(離れて戦う)。型は ai/ThirdMoves、動きは tools/gen_third_moves.py。
  * 攻略の答え: 糸玉は横へ動いて外す。近づけば噛みつきをパリィで返せる。
  */
 public class ThornSpider extends MmmoMob {
@@ -64,6 +65,7 @@ public class ThornSpider extends MmmoMob {
             }
             Moves.sound(m, SoundEvents.SPIDER_STEP, 1F, 0.6F);
         });
-        return List.of(bite, web);
+        return List.of(bite, web,
+                com.mmmo.mob.ai.ThirdMoves.puddle("webbing", 3, 9, 2.6, 120, 0.1F, 16, 14, 180, 0xE8E8E8, net.minecraft.world.level.block.Blocks.COBWEB, com.mmmo.mob.fx.MobFx.Kind.WEB, net.minecraft.sounds.SoundEvents.WOOL_PLACE, net.minecraft.world.effect.MobEffects.MOVEMENT_SLOWDOWN, 40));
     }
 }

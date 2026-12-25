@@ -5,15 +5,15 @@
   ],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:seal_key_shard",
-      "count": 3,
-      "x": 1400,
-      "z": -3650,
-      "radius": 55
+      "type": "inspect",
+      "target": "keeper_shards",
+      "count": 4,
+      "x": 1391,
+      "z": -3630,
+      "radius": 8
     }
   ],
-  "exp_ratio": 0.045,
+  "exp_ratio": 0.092,
   "turn_in": "eira",
   "chapter": -1
 }

@@ -82,6 +82,8 @@ public final class WorldEvents {
         final Set<UUID> joined = new HashSet<>();
         final ServerBossEvent bar;
         boolean announced;
+        /** 倒すだけではない出来事の中身(隊商・吹雪・百鬼夜行。FieldEvents)。無ければ null。 */
+        @Nullable FieldEvents.Field field;
         /** 異変の育ちの段(始めた時に決める)。 */
         int stage;
         /** 強い敵(異変の敵と、襲撃に来た異変の主)。倒すと異変の報酬。 */
@@ -115,7 +117,9 @@ public final class WorldEvents {
     private static BossEvent.BossBarColor color(EventDef d) {
         return switch (d.type()) {
             case EventDef.RAID -> BossEvent.BossBarColor.RED;
-            case EventDef.ANOMALY -> BossEvent.BossBarColor.PURPLE;
+            case EventDef.ANOMALY, EventDef.PARADE -> BossEvent.BossBarColor.PURPLE;
+            case EventDef.CARAVAN, EventDef.HARVEST, EventDef.DASH -> BossEvent.BossBarColor.YELLOW;
+            case EventDef.BLIZZARD -> BossEvent.BossBarColor.BLUE;
             default -> BossEvent.BossBarColor.GREEN;
         };
     }
@@ -135,9 +139,10 @@ public final class WorldEvents {
         return dx * dx + dz * dz <= r * r;
     }
 
-    private static List<ServerPlayer> near(ServerLevel level, EventDef d, double extra) {
+    static List<ServerPlayer> near(ServerLevel level, EventDef d, double extra) {
         List<ServerPlayer> out = new ArrayList<>();
         for (ServerPlayer p : level.players()) if (!p.isSpectator() && inside(d, p.getX(), p.getZ(), extra)) out.add(p);
+        for (ServerPlayer p : com.mmmo.party.Parties.TEST_PLAYERS.values()) if (p.level() == level && !out.contains(p) && inside(d, p.getX(), p.getZ(), extra)) out.add(p);
         return out;
     }
 
@@ -161,6 +166,12 @@ public final class WorldEvents {
         level.playSound(null, BlockPos.containing(r.def.x(), WorldShape.standY(r.def.x(), r.def.z()), r.def.z()),
                 EventDef.RAID.equals(r.def.type()) ? SoundEvents.RAID_HORN.value() : SoundEvents.BEACON_ACTIVATE, SoundSource.HOSTILE, 4F, 1F);
         for (ServerPlayer p : near(level, r.def, NEAR + 200)) p.sendSystemMessage(Component.translatable("mmmo.event.begin." + r.def.type(), title(r)));
+        if (r.def.field()) {
+            for (ServerPlayer p : near(level, r.def, NEAR)) p.sendSystemMessage(Component.translatable("mmmo.event.how." + r.def.type()));
+            r.field = FieldEvents.create(r);
+            r.field.begin(level);
+            return;
+        }
         if (EventDef.ANOMALY.equals(r.def.type())) {
             r.wave = 0;
             spawnWave(level, r);
@@ -172,8 +183,19 @@ public final class WorldEvents {
     /** 終える(success = 襲撃と異変の成功)。 */
     public static void finish(ServerLevel level, String id, boolean success) {
         Running r = RUNNING.remove(id);
-        if (r == null) return;
+        if (r != null) close(level, r, success);
+    }
+
+    static void close(ServerLevel level, Running r, boolean success) {
         r.bar.removeAllPlayers();
+        Map<UUID, Double> shares = new HashMap<>();
+        double score = r.field != null && success ? r.field.score() : 0;
+        if (r.field != null) {
+            success = score > 0;
+            for (UUID u : r.joined) shares.put(u, r.field.shareOf(u));   // 片付ける前に数える(隊商は、着いた者を片付けると 0 になり、礼が出なかった)
+            r.field.hide(level);
+            r.field.clear(level);
+        }
         for (UUID u : r.mobs) {
             var e = level.getEntity(u);
             if (e != null) e.discard();
@@ -184,17 +206,19 @@ public final class WorldEvents {
                     title(r)));
         }
         if (EventDef.ANOMALY.equals(r.def.type())) grow(level, r, success);
-        if (EventDef.RAID.equals(r.def.type())) {
+        if (EventDef.RAID.equals(r.def.type()) || r.field != null) {
             if (success) {
                 int lv = maxLevel(r);
-                long exp = Math.round(Baseline.expBase(Baseline.data(), lv) * RAID_EXP_RATIO);   // 後半の重さを掛けない(2026-12-18)
-                long vel = Math.round(Baseline.mobVel(Baseline.data(), com.mmmo.core.balance.MobRole.ELITE, lv) * 5);
                 for (UUID u : r.joined) {
-                    ServerPlayer p = level.getServer().getPlayerList().getPlayer(u);
-                    if (p == null) continue;
+                    ServerPlayer p = com.mmmo.party.Parties.find(level.getServer(), u);
+                    double share = r.field != null ? shares.getOrDefault(u, 0.0) : 1;
+                    if (p == null || share <= 0) continue;
+                    long exp = Math.round(Baseline.expBase(Baseline.data(), lv) * RAID_EXP_RATIO * share);   // 後半の重さを掛けない(2026-12-18)
+                    long vel = Math.round(Baseline.mobVel(Baseline.data(), com.mmmo.core.balance.MobRole.ELITE, lv) * 5 * share);
+                    if (r.field != null) com.mmmo.guild.Escorts.giveItems(p, lv);   // 礼の品(護衛の依頼と同じ薬)
                     Progression.addExp(p, exp);
                     com.mmmo.economy.Money.add(p, vel);
-                    p.sendSystemMessage(Component.translatable("mmmo.event.reward", exp, vel));
+                    p.sendSystemMessage(Component.translatable(r.field != null ? "mmmo.event.thanks" : "mmmo.event.reward", exp, vel));
                 }
             }
             // 負けた時の罰(町の店が閉まる)は無くした(依頼者の指示 2026-11-17)
@@ -250,8 +274,8 @@ public final class WorldEvents {
         return best * ZONE_LEVEL;
     }
 
-    private static int maxLevel(Running r) {
-        int lv = 1;
+    static int maxLevel(Running r) {
+        int lv = Math.max(1, r.def.level());
         for (List<EventDef.Spawn> w : r.def.waves()) for (EventDef.Spawn s : w) lv = Math.max(lv, s.level());
         return lv;
     }
@@ -321,6 +345,7 @@ public final class WorldEvents {
         for (ServerLevel l : server.getAllLevels()) if (ModDimensions.isWorld(l)) found = l;
         final ServerLevel level = found;
         long now = level.getGameTime();
+        for (Running r : RUNNING.values()) if (r.field != null) FieldEvents.tick(level, r, now);
         if (now % TICK != 0) return;
         // 起こす(本作の世界の中だけ。GameTest の場などでは勝手に起こさない)
         if (now % CHECK == 0 && ModDimensions.isWorld(level)) roll(level);
@@ -330,8 +355,8 @@ public final class WorldEvents {
             if (!r.started(now)) continue;
             if (!r.announced) begin(level, r);
             if (!RUNNING.containsKey(r.id)) continue;
-            if (now >= r.end) {
-                finish(level, r.id, EventDef.BLESSING.equals(r.def.type()));
+            if (now >= r.end || r.field != null && r.field.done) {
+                finish(level, r.id, EventDef.BLESSING.equals(r.def.type()) || r.field != null && (r.field.done || r.field.survivesTimeout()));
                 continue;
             }
             if (EventDef.BLESSING.equals(r.def.type())) bless(level, r, now);
@@ -360,7 +385,7 @@ public final class WorldEvents {
         for (Map.Entry<ResourceLocation, EventDef> e : LOADER.all().entrySet()) {
             String id = e.getKey().getPath();
             EventDef d = e.getValue();
-            if (RUNNING.containsKey(id) || near(level, d, NEAR).isEmpty()) continue;
+            if (RUNNING.containsKey(id) || near(level, d, NEAR).isEmpty() || !FieldEvents.allowed(level, d)) continue;
             int grown = EventDef.ANOMALY.equals(d.type()) ? Math.min(GROW_MAX, EventRecords.get(level.getServer()).growth(id)) : 0;
             if (level.random.nextDouble() >= d.perDay() * (1 + grown) * CHECK / (double) DAY) continue;
             boolean busy = false;
@@ -386,6 +411,7 @@ public final class WorldEvents {
         if (EventDef.RAID.equals(r.def.type())) {
             r.bar.setName(Component.translatable("mmmo.event.bar.raid", title(r), r.wave + 1, r.def.waves().size(), r.left()));
         }
+        if (r.field != null) r.bar.setName(r.field.bar(title(r)));
     }
 
     // ---- 加わった人・報酬
@@ -394,7 +420,10 @@ public final class WorldEvents {
     public static void onDamage(LivingIncomingDamageEvent event) {
         if (!(event.getSource().getEntity() instanceof ServerPlayer p)) return;
         UUID u = event.getEntity().getUUID();
-        for (Running r : RUNNING.values()) if (r.mobs.contains(u)) r.joined.add(p.getUUID());
+        for (Running r : RUNNING.values()) if (r.mobs.contains(u)) {
+            r.joined.add(p.getUUID());
+            if (r.field != null) FieldEvents.onHit(p.serverLevel(), r, p);
+        }
     }
 
     /** 異変の敵を倒した: 加わった人へ経験値の上乗せと、装備をもう 1 回抽選。 */
@@ -481,6 +510,10 @@ public final class WorldEvents {
     public static void reset(ServerLevel level) {
         for (Running r : RUNNING.values()) {
             r.bar.removeAllPlayers();
+            if (r.field != null) {
+                r.field.hide(level);
+                r.field.clear(level);
+            }
             for (UUID u : r.mobs) {
                 var e = level.getEntity(u);
                 if (e != null) e.discard();

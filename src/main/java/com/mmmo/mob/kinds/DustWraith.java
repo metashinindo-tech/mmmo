@@ -20,6 +20,7 @@ import net.minecraft.world.phys.Vec3;
 /**
  * 渇きの霊(カルム荒野 Lv24〜30)。吸い尽くされた願いの残り。砂の渦の体の芯に金の火、周りを割れた器の欠片と古い硬貨が回る。
  * 技: 砂礫の弾(当たると少し遅くなる)/ 渦(溜めの構え。自分の周りに印。周りを引き寄せて削る。後は長くしぼむ)。
+ * 3 つ目の技(2026-12-24): sandrun = 走る印(横へ)。型は ai/ThirdMoves、動きは tools/gen_third_moves.py。
  * 攻略の答え: 渦の溜めにスキルを当てると崩れる。渦の後のしぼんだ間が狙い目。
  * 当たり判定は地面から立つ柱で、見た目だけが浮いている(飛ばない)。
  */
@@ -90,6 +91,7 @@ public class DustWraith extends MmmoMob {
             Moves.fx(m, MobFx.Kind.GUST, m.position(), VORTEX_R, SAND_COLOR);
             Moves.sound(m, SoundEvents.SAND_BREAK, 1.4F, 0.5F);
         });
-        return List.of(bolt, burst);
+        return List.of(bolt, burst,
+                com.mmmo.mob.ai.ThirdMoves.line("sandrun", 3, 10, 5, 1.6, 1.2, 0.9F, 16, 3, 20, 150, SAND_COLOR, com.mmmo.mob.fx.MobFx.Kind.GUST, net.minecraft.sounds.SoundEvents.SAND_BREAK, net.minecraft.world.effect.MobEffects.MOVEMENT_SLOWDOWN, 40));
     }
 }

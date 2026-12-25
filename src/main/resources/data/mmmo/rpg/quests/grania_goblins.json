@@ -5,15 +5,15 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:goblin",
-      "count": 6,
-      "x": 600,
-      "z": -560,
-      "radius": 55
+      "type": "track",
+      "target": "grania_goblins",
+      "count": 5,
+      "x": 541,
+      "z": -626,
+      "radius": 8
     }
   ],
-  "exp_ratio": 0.04,
+  "exp_ratio": 0.147,
   "turn_in": "wren",
   "chapter": -1
 }

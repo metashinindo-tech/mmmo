@@ -72,15 +72,195 @@ public class TweakGameTests1125 {
         helper.succeed();
     }
 
-    /** メニューの文字の倍率: 実の画素で整数倍に寄せ、狭い画面では縮め、1 未満にしない。 */
+    /** メニュー「破いた頁」の寸法: どの画面と文字の倍率でも 480×270 単位より狭くならず、札・しおり・紙が重ならず、画面からはみ出さない(2026-12-24)。 */
     @GameTest(template = "empty")
-    public static void menuTextScaleSnaps(GameTestHelper helper) {
-        T.near(com.mmmo.ui.UiLayout.menuScale(4, 960, 540, 1.25, 412, 240), 1.25, 1e-9, "GUI 4・1.25");
-        T.near(com.mmmo.ui.UiLayout.menuScale(2, 960, 540, 1.25, 412, 240), 1.0, 1e-9, "GUI 2・1.25 は 2.5 画素 → 2");
-        T.near(com.mmmo.ui.UiLayout.menuScale(2, 960, 540, 1.5, 412, 240), 1.5, 1e-9, "GUI 2・1.5");
-        T.near(com.mmmo.ui.UiLayout.menuScale(3, 640, 360, 1.5, 412, 240), 4.0 / 3.0, 1e-9, "GUI 3・1.5 は 4.5 画素 → 4");
-        T.near(com.mmmo.ui.UiLayout.menuScale(2, 427, 240, 1.5, 412, 240), 1.0, 1e-9, "狭い画面は拡大しない");
-        T.near(com.mmmo.ui.UiLayout.menuScale(2, 427, 240, 1.0, 412, 240), 1.0, 1e-9, "1.0");
+    public static void menuBookFits(GameTestHelper helper) {
+        T.near(com.mmmo.ui.MenuBookLayout.pixels(1920, 1080, 1.0), 3, 1e-9, "1080p");
+        T.near(com.mmmo.ui.MenuBookLayout.pixels(1920, 1080, 1.25), 3.5, 1e-9, "1080p・1.25");
+        T.near(com.mmmo.ui.MenuBookLayout.pixels(1920, 1080, 1.5), 4, 1e-9, "1080p・1.5");
+        T.near(com.mmmo.ui.MenuBookLayout.pixels(3840, 2160, 1.0), 6, 1e-9, "4K");
+        int[][] screens = {{854, 480}, {1024, 768}, {1280, 720}, {1366, 705}, {1920, 1009}, {1920, 1080}, {2560, 1440}, {3440, 1440}, {3840, 2160}, {700, 900}};
+        for (int[] sc : screens) for (double want : new double[] {1.0, 1.25, 1.5}) {
+            double px = com.mmmo.ui.MenuBookLayout.pixels(sc[0], sc[1], want);
+            int w = (int) Math.ceil(sc[0] / px), h = (int) Math.ceil(sc[1] / px);
+            String at = sc[0] + "x" + sc[1] + " ×" + want + " → " + w + "x" + h;
+            T.check(w >= com.mmmo.ui.MenuBookLayout.MIN_W && h >= com.mmmo.ui.MenuBookLayout.MIN_H, at + " 狭い");
+            var skills = com.mmmo.ui.MenuBookLayout.skills(w, h);
+            var values = com.mmmo.ui.MenuBookLayout.values(w, h);
+            var slip = com.mmmo.ui.MenuBookLayout.slip(w, h, 9999);
+            T.check(!skills.intersects(values), at + " スキルの札と能力値の札");
+            for (var r : java.util.List.of(skills, values, slip)) {
+                T.check(r.inside(w, h) && r.x() >= com.mmmo.ui.MenuBookLayout.SHEET_RIGHT, at + " 札が紙か画面の外に掛かる: " + r);
+                for (int k = 0; k < 5; k++) T.check(!r.intersects(com.mmmo.ui.MenuBookLayout.ribbon(k, w, true)), at + " しおりに掛かる: " + r);
+            }
+            T.check(com.mmmo.ui.MenuBookLayout.ribbon(4, w, true).x() >= com.mmmo.ui.MenuBookLayout.SHEET_RIGHT, at + " しおりが紙に掛かる");
+        }
+        helper.succeed();
+    }
+
+    /** 依頼の追跡は 1 件だけ: 追っている物を選び、残りはギルドの依頼も入れて数える(2026-12-24)。 */
+    @GameTest(template = "empty")
+    public static void trackerShowsOne(GameTestHelper helper) {
+        var three = java.util.List.of("a", "b", "c");
+        T.check(com.mmmo.ui.TrackerPick.of(three, "b", 2).equals(new com.mmmo.ui.TrackerPick(1, false, 4)), "追っている物");
+        T.check(com.mmmo.ui.TrackerPick.of(three, "", 0).equals(new com.mmmo.ui.TrackerPick(0, false, 2)), "追う物が無ければ先頭");
+        T.check(com.mmmo.ui.TrackerPick.of(java.util.List.of("a"), "a", 0).others() == 0, "1 件だけなら札は無し");
+        T.check(com.mmmo.ui.TrackerPick.of(java.util.List.of(), "", 3).equals(new com.mmmo.ui.TrackerPick(-1, true, 2)), "ギルドだけ");
+        T.check(com.mmmo.ui.TrackerPick.of(java.util.List.of(), "", 0).equals(new com.mmmo.ui.TrackerPick(-1, false, 0)), "何も無い");
+        helper.succeed();
+    }
+
+    /** 持ち物の画面: 枠が重ならず、紙の中に収まり、一番小さい画面(320×240)に入る(2026-12-24)。 */
+    @GameTest(template = "empty")
+    public static void inventoryBookFits(GameTestHelper helper) {
+        T.check(com.mmmo.ui.InventoryLayout.W <= 320 && com.mmmo.ui.InventoryLayout.H <= 240 - 8, "画面より大きい");
+        var cells = com.mmmo.ui.InventoryLayout.cells(4);
+        T.check(cells.size() == 45, "枠の数 " + cells.size());
+        var papers = java.util.List.of(com.mmmo.ui.InventoryLayout.LEFT, com.mmmo.ui.InventoryLayout.RIGHT);
+        for (int i = 0; i < cells.size(); i++) {
+            var c = cells.get(i);
+            T.check(papers.stream().anyMatch(p -> c.x() >= p.x() + 4 && c.right() <= p.right() - 5 && c.y() >= p.y() + 4 && c.bottom() <= p.bottom() - 5), "紙の外 " + c);
+            T.check(!c.intersects(com.mmmo.ui.InventoryLayout.PRINT), "人の姿に掛かる " + c);
+            for (int j = i + 1; j < cells.size(); j++) T.check(!c.intersects(cells.get(j)), "枠が重なる " + c + " " + cells.get(j));
+        }
+        helper.succeed();
+    }
+
+    /** 持ち物の画面の装飾品の枠: 手に持った指輪を着ける・外して持つ・Shift で外す・持ち物から空いた枠へ。合わない物は着けられない(2026-12-24)。 */
+    @GameTest(template = "empty")
+    public static void accessorySlotClicks(GameTestHelper helper) {
+        net.minecraft.server.level.ServerPlayer p = T.fakePlayer(helper, "accessory");
+        var ring = new net.minecraft.world.item.ItemStack(com.mmmo.core.registry.ModItems.RING.get());
+        var places = com.mmmo.loot.AccessorySlots.places(p);
+        T.check(places.size() == 4, "装飾品の枠の数 " + places.size());
+        var first = places.getFirst();
+        p.inventoryMenu.setCarried(ring.copy());
+        com.mmmo.loot.AccessorySlots.click(p, new com.mmmo.loot.AccessoryClickPayload("ring", 0, false, -1));
+        T.check(com.mmmo.loot.AccessorySlots.get(p, first).is(ring.getItem()) && p.inventoryMenu.getCarried().isEmpty(), "着ける");
+        com.mmmo.loot.AccessorySlots.click(p, new com.mmmo.loot.AccessoryClickPayload("ring", 0, false, -1));
+        T.check(com.mmmo.loot.AccessorySlots.get(p, first).isEmpty() && p.inventoryMenu.getCarried().is(ring.getItem()), "外して持つ");
+        com.mmmo.loot.AccessorySlots.click(p, new com.mmmo.loot.AccessoryClickPayload("necklace", 0, false, -1));
+        T.check(p.inventoryMenu.getCarried().is(ring.getItem()), "指輪が首飾りの枠に入った");
+        com.mmmo.loot.AccessorySlots.click(p, new com.mmmo.loot.AccessoryClickPayload("ring", 7, false, -1));
+        T.check(p.inventoryMenu.getCarried().is(ring.getItem()), "無い枠");
+        com.mmmo.loot.AccessorySlots.click(p, new com.mmmo.loot.AccessoryClickPayload("ring", 1, false, -1));
+        com.mmmo.loot.AccessorySlots.click(p, new com.mmmo.loot.AccessoryClickPayload("ring", 1, true, -1));
+        T.check(p.getInventory().countItem(ring.getItem()) == 1 && com.mmmo.loot.AccessorySlots.get(p, places.get(1)).isEmpty(), "Shift で外す");
+        int at = -1;
+        for (int i = 9; i <= 44; i++) if (p.inventoryMenu.getSlot(i).getItem().is(ring.getItem())) at = i;
+        com.mmmo.loot.AccessorySlots.click(p, new com.mmmo.loot.AccessoryClickPayload("", 0, true, at));
+        T.check(p.getInventory().countItem(ring.getItem()) == 0 && com.mmmo.loot.AccessorySlots.get(p, first).is(ring.getItem()), "持ち物から着ける");
+        com.mmmo.loot.AccessorySlots.click(p, new com.mmmo.loot.AccessoryClickPayload("", 0, true, 6));
+        com.mmmo.loot.AccessorySlots.click(p, new com.mmmo.loot.AccessoryClickPayload("", 0, true, 999));
+        helper.succeed();
+    }
+
+    /** タイトル画面: どの大きさの画面でも、旗どうし・題の札・下の帯が重ならず、画面の中に収まり、地図が画面を覆う(2026-12-24)。 */
+    @GameTest(template = "empty")
+    public static void titleFlagsFit(GameTestHelper helper) {
+        int[][] screens = {{320, 240}, {341, 256}, {427, 240}, {455, 256}, {480, 270}, {640, 360}, {640, 270}, {860, 360}, {960, 540}, {400, 500}, {1920, 1080}};
+        for (int[] sc : screens) {
+            String at = sc[0] + "x" + sc[1];
+            double[] m = com.mmmo.ui.TitleLayout.map(sc[0], sc[1]);
+            T.check(m[0] <= 0.01 && m[1] <= 0.01 && m[0] + m[2] >= sc[0] - 0.01 && m[1] + m[3] >= sc[1] - 0.01, at + " 地図が画面を覆わない");
+            var flags = com.mmmo.ui.TitleLayout.Flag.values();
+            for (int i = 0; i < flags.length; i++) {
+                var r = com.mmmo.ui.TitleLayout.flag(flags[i], sc[0], sc[1]);
+                T.check(r.x() >= com.mmmo.ui.TitleLayout.FRAME && r.right() <= sc[0] - com.mmmo.ui.TitleLayout.FRAME && r.bottom() <= sc[1] - com.mmmo.ui.TitleLayout.FOOT, at + " 画面の外 " + flags[i] + r);
+                T.check(!r.intersects(com.mmmo.ui.TitleLayout.LOGO), at + " 題の札に掛かる " + flags[i] + r);
+                for (int j = i + 1; j < flags.length; j++) {
+                    var o = com.mmmo.ui.TitleLayout.flag(flags[j], sc[0], sc[1]);
+                    T.check(!r.intersects(o), at + " 旗が重なる " + flags[i] + r + " " + flags[j] + o);
+                }
+            }
+        }
+        helper.succeed();
+    }
+
+    /** 箱の画面: どの段の数でも、枠が重ならず紙の中に収まり、一番低い画面(240)に入る(2026-12-24)。 */
+    @GameTest(template = "empty")
+    public static void boxBookFits(GameTestHelper helper) {
+        for (int rows = 1; rows <= 6; rows++) {
+            var l = new com.mmmo.ui.BoxLayout(rows);
+            T.check(l.height() <= 232, rows + " 段で画面より高い " + l.height());
+            java.util.List<com.mmmo.ui.UiLayout.Rect> cells = new java.util.ArrayList<>();
+            for (int i = 0; i < rows * 9 + 36; i++) {
+                int[] at = l.slot(i);
+                var c = new com.mmmo.ui.UiLayout.Rect(at[0] - 1, at[1] - 1, 18, 18);
+                var p = i < rows * 9 ? l.box() : l.bag();
+                T.check(c.x() >= p.x() + 4 && c.right() <= p.right() - 5 && c.y() >= p.y() + 8 && c.bottom() <= p.bottom() - 5, rows + " 段の枠 " + i + " が紙の外 " + c);
+                for (var o : cells) T.check(!c.intersects(o), rows + " 段の枠 " + i + " が重なる");
+                cells.add(c);
+            }
+            T.check(!l.note().intersects(l.bag()) && !l.box().intersects(l.bag()), "紙が重なる");
+        }
+        helper.succeed();
+    }
+
+    /** 箱の「まとめて入れる」: 中に同じ物がある持ち物だけが移り、手元の 9 枚と中に無い物は動かない。箱でない画面では何もしない(2026-12-24)。 */
+    @GameTest(template = "empty")
+    public static void boxStackMovesSame(GameTestHelper helper) {
+        net.minecraft.server.level.ServerPlayer p = T.fakePlayer(helper, "box");
+        var apple = net.minecraft.world.item.Items.APPLE;
+        var bone = net.minecraft.world.item.Items.BONE;
+        var box = new net.minecraft.world.SimpleContainer(27);
+        box.setItem(0, new net.minecraft.world.item.ItemStack(apple, 60));
+        p.getInventory().items.set(10, new net.minecraft.world.item.ItemStack(apple, 10));
+        p.getInventory().items.set(11, new net.minecraft.world.item.ItemStack(bone, 5));
+        p.getInventory().items.set(2, new net.minecraft.world.item.ItemStack(apple, 3));
+        T.check(com.mmmo.loot.BoxStack.stack(p) == 0, "箱を開いていないのに動いた");
+        p.containerMenu = net.minecraft.world.inventory.ChestMenu.threeRows(1, p.getInventory(), box);
+        T.check(com.mmmo.loot.BoxStack.isBox(p.containerMenu) && !com.mmmo.loot.BoxStack.isBox(p.inventoryMenu), "箱の見分け");
+        T.check(com.mmmo.loot.BoxStack.stack(p) == 1, "動いた枠の数");
+        T.check(box.countItem(apple) == 70 && box.countItem(bone) == 0, "箱の中 " + box.countItem(apple));
+        T.check(p.getInventory().items.get(10).isEmpty() && p.getInventory().items.get(11).getCount() == 5 && p.getInventory().items.get(2).getCount() == 3, "持ち物");
+        p.containerMenu = p.inventoryMenu;
+        helper.succeed();
+    }
+
+    /** 死んだ時の知らせ: 復活の場所の種類と、場所の名前の鍵(2026-12-24)。 */
+    @GameTest(template = "empty")
+    public static void deathInfoPlace(GameTestHelper helper) {
+        net.minecraft.server.level.ServerPlayer p = T.fakePlayer(helper, "deathinfo");
+        var none = com.mmmo.playerclass.DeathInfoPayload.of(p, 5, 1);
+        T.check(none.where() == com.mmmo.playerclass.DeathInfoPayload.UNKNOWN && none.place().isEmpty() && none.vel() == 5 && none.dropped() == 1, "場所の無い時");
+        var town = com.mmmo.playerclass.DeathPenalty.respawnPoint(0, 0, id -> false);
+        p.setRespawnPosition(com.mmmo.world.ModDimensions.WORLD, com.mmmo.playerclass.DeathPenalty.standPos(town), 0F, true, false);
+        var at = com.mmmo.playerclass.DeathInfoPayload.of(p, 0, 0);
+        T.check(at.where() == com.mmmo.playerclass.DeathInfoPayload.TOWN && at.place().equals("site.mmmo." + com.mmmo.world.WorldLayout.TOWN.id()), "最初の町 " + at);
+        helper.succeed();
+    }
+
+    /** 読み込み中の手引き: 番号が 0 から続き、キーを書く手引き(1・2)だけに %s がある(2026-12-24)。 */
+    @GameTest(template = "empty")
+    public static void loadingTipsAreWhole(GameTestHelper helper) {
+        try (var in = com.mmmo.Mmmo.class.getResourceAsStream("/assets/mmmo/lang/ja_jp.json")) {
+            var lang = com.google.gson.JsonParser.parseReader(new java.io.InputStreamReader(in, java.nio.charset.StandardCharsets.UTF_8)).getAsJsonObject();
+            long all = lang.keySet().stream().filter(x -> x.startsWith("mmmo.tip.")).count();
+            T.check(all >= 10, "手引きが少ない " + all);
+            for (int i = 0; i < all; i++) {
+                T.check(lang.has("mmmo.tip." + i), "手引きの番号が抜けている " + i);
+                T.check(lang.get("mmmo.tip." + i).getAsString().contains("%s") == (i == 1 || i == 2), "手引き " + i + " のキー");
+            }
+        } catch (java.io.IOException ex) {
+            throw new IllegalStateException(ex);
+        }
+        helper.succeed();
+    }
+
+    /** 店の画面: どの大きさでも、札・説明・店の名前が重ならず、画面からはみ出さない(2026-12-24)。 */
+    @GameTest(template = "empty")
+    public static void shopGridFits(GameTestHelper helper) {
+        for (int[] sc : new int[][] {{320, 240}, {427, 240}, {480, 270}, {640, 360}, {853, 480}, {960, 540}, {1720, 720}}) {
+            var g = com.mmmo.ui.UiLayout.shop(sc[0], sc[1]);
+            String at = sc[0] + "x" + sc[1] + " " + g;
+            T.check(g.body().inside(sc[0], sc[1]) && g.info().inside(sc[0], sc[1]), at + " はみ出し");
+            T.check(!g.body().intersects(g.info()), at + " 札と説明が重なる");
+            T.check(g.body().x() >= com.mmmo.ui.UiLayout.SHOP_EDGE + com.mmmo.ui.UiLayout.SHOP_NAME_W, at + " 店の名前に掛かる");
+            var last = g.card(g.cols() * g.rows() - 1);
+            T.check(last.right() == g.body().right() && last.bottom() == g.body().bottom(), at + " 札の並び");
+        }
+        T.check(com.mmmo.ui.UiLayout.shop(427, 240).cols() == 3 && com.mmmo.ui.UiLayout.shop(427, 240).rows() == 2, "720p で 3 列 2 段");
         helper.succeed();
     }
 

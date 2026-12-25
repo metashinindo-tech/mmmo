@@ -81,7 +81,13 @@
             "level": 19
           }
         ]
-      ]
+      ],
+      "trick": {
+        "kind": "vent",
+        "block": "minecraft:mangrove_roots",
+        "color": 10934378,
+        "fx": "spores"
+      }
     },
     {
       "room": "boss",

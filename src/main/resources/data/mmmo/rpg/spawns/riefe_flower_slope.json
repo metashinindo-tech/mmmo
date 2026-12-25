@@ -2,7 +2,7 @@
   "cap": 8,
   "entries": [
     {
-      "mob": "mmmo:horned_boar",
+      "mob": "mmmo:hive_boar",
       "weight": 2,
       "level_min": 6,
       "level_max": 8,

@@ -15,6 +15,7 @@ import net.minecraft.world.level.Level;
 /**
  * 草原スライム(リーフェ平原 Lv1〜3)。最初の相手。
  * 技: 体当たり(パリィ可)/ 押し潰し(溜めの構え。足元の赤い印へ跳んで落ちる。避ける)。
+ * 3 つ目の技(2026-12-24): hops = 小跳ね(最後の着地を打つ)。型は ai/ThirdMoves、動きは tools/gen_third_moves.py。
  * 攻略の答え: 押し潰しの溜めの間にスキルを当てると崩れる。毒は効かない。
  */
 public class MeadowSlime extends MmmoMob {
@@ -73,6 +74,7 @@ public class MeadowSlime extends MmmoMob {
                         Moves.sound(m, SoundEvents.SLIME_SQUISH, 1.2F, 0.6F);
                     }
                 });
-        return List.of(tackle, slam);
+        return List.of(tackle, slam,
+                com.mmmo.mob.ai.ThirdMoves.hops("hops", 2, 8, 3, 1.3, 0.55F, 12, 18, 160, SLIME_COLOR, com.mmmo.mob.fx.MobFx.Kind.SLIME, net.minecraft.sounds.SoundEvents.SLIME_JUMP, null, 0));
     }
 }

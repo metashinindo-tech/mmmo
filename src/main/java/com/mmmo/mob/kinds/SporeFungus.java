@@ -15,6 +15,7 @@ import net.minecraft.world.level.Level;
 /**
  * 胞子の茸人(エルダ大森林 Lv11〜19)。茸の森を歩く小さな茸。
  * 技: 頭突き(パリィ可)/ 胞子の輪(溜めの構え。自分の周りに印。周りを毒にする)。
+ * 3 つ目の技(2026-12-24): bonk = 小跳ね(最後の着地を打つ)。型は ai/ThirdMoves、動きは tools/gen_third_moves.py。
  * 攻略の答え: 胞子の溜めの間にスキルを当てると崩れる。間に合わなければ印の外へ出る。毒は効かない。
  */
 public class SporeFungus extends MmmoMob {
@@ -59,6 +60,7 @@ public class SporeFungus extends MmmoMob {
             Moves.fx(m, MobFx.Kind.SPORES, m.position(), SPORE_R, SPORE_COLOR);
             Moves.sound(m, SoundEvents.FUNGUS_BREAK, 1.2F, 0.7F);
         });
-        return List.of(headbutt, spores);
+        return List.of(headbutt, spores,
+                com.mmmo.mob.ai.ThirdMoves.hops("bonk", 2, 6, 2, 1.5, 0.8F, 10, 16, 150, SPORE_COLOR, com.mmmo.mob.fx.MobFx.Kind.SPORES, net.minecraft.sounds.SoundEvents.FUNGUS_BREAK, com.mmmo.core.registry.ModEffects.POISON, 40));
     }
 }

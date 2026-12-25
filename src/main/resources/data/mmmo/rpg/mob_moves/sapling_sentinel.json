@@ -8,5 +8,10 @@
     "windup": 24,
     "active": 10,
     "recover": 20
+  },
+  "sweep": {
+    "windup": 16,
+    "active": 17,
+    "recover": 22
   }
 }

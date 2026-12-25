@@ -31,7 +31,36 @@
   ],
   "nodes": {
     "ruxe_straw_wait": {
-      "text": "dialogue.mmmo.maris.ruxe_straw_wait"
+      "text": "dialogue.mmmo.maris.ruxe_straw_wait",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.maris.ruxe_straw_wait.c0",
+          "when": [
+            "can_give:ruxe_straw:0"
+          ],
+          "do": [
+            "give:ruxe_straw:0"
+          ],
+          "next": "ruxe_straw_given0"
+        },
+        {
+          "text": "dialogue.mmmo.maris.ruxe_straw_wait.c1",
+          "when": [
+            "can_give:ruxe_straw:1"
+          ],
+          "do": [
+            "give:ruxe_straw:1"
+          ],
+          "next": "ruxe_straw_given1"
+        },
+        {
+          "text": "dialogue.mmmo.maris.ruxe_straw_wait.c2"
+        },
+        {
+          "text": "dialogue.mmmo.maris.ruxe_straw_wait.c3",
+          "next": "idle"
+        }
+      ]
     },
     "ruxe_boars_wait": {
       "text": "dialogue.mmmo.maris.ruxe_boars_wait"
@@ -66,6 +95,12 @@
     },
     "idle": {
       "text": "dialogue.mmmo.maris.idle"
+    },
+    "ruxe_straw_given0": {
+      "text": "dialogue.mmmo.maris.ruxe_straw_given0"
+    },
+    "ruxe_straw_given1": {
+      "text": "dialogue.mmmo.maris.ruxe_straw_given1"
     }
   }
 }

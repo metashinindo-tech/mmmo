@@ -19,5 +19,10 @@
     }
   ],
   "elite": "mmmo:crystal_bison",
-  "elite_level": 7
+  "elite_level": 7,
+  "trick": {
+    "kind": "echo",
+    "block": "minecraft:smooth_quartz",
+    "color": 16774112
+  }
 }

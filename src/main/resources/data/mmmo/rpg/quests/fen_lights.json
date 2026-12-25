@@ -3,15 +3,15 @@
   "requires": [],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:wisp",
-      "count": 5,
-      "x": -1430,
-      "z": -1740,
-      "radius": 55
+      "type": "lure",
+      "target": "fen_lights",
+      "count": 4,
+      "x": -1451,
+      "z": -1752,
+      "radius": 8
     }
   ],
-  "exp_ratio": 0.035,
+  "exp_ratio": 0.16,
   "turn_in": "nami",
   "chapter": -1
 }

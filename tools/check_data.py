@@ -487,9 +487,9 @@ def check_rpg_data():
     # 情勢イベント(P4): 種類・敵の登録・名前の文
     for p in sorted(glob.glob(os.path.join(RPG, 'events', '*.json'))):
         name, ev = os.path.basename(p)[:-5], load(p)
-        if ev.get('type') not in ('raid', 'anomaly', 'blessing'):
+        if ev.get('type') not in ('raid', 'anomaly', 'blessing', 'caravan', 'blizzard', 'parade', 'harvest', 'dash', 'seek', 'mushroom'):
             errs.append('%s: 種類 %s が不明' % (rel(p), ev.get('type')))
-        if ev.get('type') in ('raid', 'anomaly') and not ev.get('waves'):
+        if ev.get('type') in ('raid', 'anomaly', 'caravan', 'blizzard', 'parade', 'harvest') and not ev.get('waves'):
             errs.append('%s: 敵の波が無い' % rel(p))
         for wave in ev.get('waves', []):
             for e in wave:
@@ -509,6 +509,8 @@ def check_rpg_data():
         for m in [e.get('mob', '') for e in t.get('entries', [])] + [t.get('elite', '')]:
             if m.split(':')[-1] not in mobs:
                 errs.append('%s: 敵 %s が登録されていない' % (rel(cp), m))
+        if t.get('trick', {}).get('kind') not in ('flood', 'flame', 'collapse', 'plunder', 'echo', 'nest', 'vent'):
+            errs.append('%s: 仕掛け(trick)が無いか、種類が不明' % rel(cp))
         if lang_keys and 'cave.mmmo.' + c not in lang_keys:
             errs.append('洞窟 %s の名前の文が無い' % c)
     for p in glob.glob(os.path.join(RPG, 'caves/*.json')):
@@ -537,6 +539,7 @@ def check_rpg_data():
         if s in ('no_class', 'has_class', 'guide', 'bank', 'market', 'respec', 'respec_quote', 'has_job', 'job_quote', 'mount_fuse', 'fishlog'): return True
         if s in ('chara_open', 'chara:unlock', 'chara:swap', 'chara:menu'): return True   # キャラの枠(playerclass/Characters。2026-11-29)
         if s in ('arena:queue', 'arena:leave', 'arena:rank', 'arena:pack', 'arena:shop'): return True      # 闘技場の受付(arena/Arena.act。shop = 村人の取引の画面)
+        if s in ('ruins:enter', 'ruins:best'): return True   # 変遷する遺跡(world/ruins/Ruins.act。2026-12-24)
         if s in ('town:bless', 'town:reidentify', 'town:bestiary:elda', 'town:bestiary:calm', 'town:bestiary:riefe', 'town:bestiary:noct', 'casino:exchange', 'casino:prize'): return True   # 町の限定の機能(economy/TownServices.act)
         if s in ('glacie_town:spa', 'glacie_town:smelt', 'glacie_town:bestiary'): return True   # グラシエの町の限定の機能(economy/GlacieTownServices.act)
         if ':' not in s: return False
@@ -544,7 +547,10 @@ def check_rpg_data():
         if k in ('class', 'class_is'): return v in classes
         if k in ('job', 'job_not'): return os.path.exists(os.path.join(RPG, 'jobs', v + '.json'))
         if k == 'level_at_least': return v.isdigit()
-        if k in ('accept', 'complete', 'quest_none', 'quest_can', 'quest_locked', 'quest_active', 'quest_ready', 'quest_done'): return v in quests
+        if k in ('accept', 'complete', 'quest_none', 'quest_can', 'quest_locked', 'quest_active', 'quest_ready', 'quest_done', 'heard'): return v in quests
+        if k in ('can_give', 'give', 'answer'):   # 選んで渡す・嘘を当てる依頼(quest/QuestRunner)
+            q, _, n = v.partition(':')
+            return q in quests and n.isdigit() and int(n) < 3
         if k == 'shop': return os.path.exists(os.path.join(RPG, 'shops', v + '.json'))
         if k == 'record': return v in ('noct',)   # 地域の記録(world/Records.open)
         if k == 'ferry': return v in ('quote', 'ride')   # 迎え舟(world/Ferry.act)
@@ -595,11 +601,22 @@ def check_rpg_data():
             if r not in quests: errs.append('依頼 %s: 先の依頼 %s が無い' % (q, r))
         for o in d.get('objectives', []):
             t, tg = o.get('type'), o.get('target', '')
-            if t == 'kill' and tg.split(':')[-1] not in entities: errs.append('依頼 %s: 倒す相手 %s が登録されていない' % (q, tg))
+            if t in ('kill', 'riddle') and tg.split(':')[-1] not in entities: errs.append('依頼 %s: 倒す相手 %s が登録されていない' % (q, tg))
             elif t == 'deliver' and tg.startswith('tide:'): pass   # 釣りの魚(任意の MOD。check_guild で地域の魚か見る)
             elif t == 'deliver' and tg.split(':')[-1] not in items: errs.append('依頼 %s: 渡す物 %s が登録されていない' % (q, tg))
             elif t == 'talk' and tg not in npcs: errs.append('依頼 %s: 話す相手 %s が NPC に無い' % (q, tg))
-            elif t not in ('kill', 'deliver', 'talk', 'reach', 'defend', 'lead', 'card_win', 'inn_rest', 'hidden_chest', 'elite_kill', 'ferry'): errs.append('依頼 %s: 目標の種類 %s は無い' % (q, t))
+            if t in ('escort', 'guard', 'track', 'inspect', 'lure', 'rush', 'haul'):   # 依頼の場面(quest/Scenes)
+                sp = os.path.join(RPG, 'quest_scenes', q + '.json')
+                if tg != q or not os.path.exists(sp):
+                    errs.append('依頼 %s: 場面 quest_scenes/%s.json が無い' % (q, q))
+                    continue
+                sc = load(sp)
+                keys = ['goal', 'done'] + (['begin', 'goods'] if t == 'haul' else ['begin'] if t in ('escort', 'guard', 'lure', 'rush') else ['clue.%d' % (k + 1) for k in range(len(sc['spots']) - (t == 'track'))]) + (['who'] if t in ('escort', 'guard') else [])
+                for k in keys:
+                    if 'quest.mmmo.%s.%s' % (q, k) not in lang: errs.append('依頼 %s: 言語 quest.mmmo.%s.%s が無い' % (q, q, k))
+                for m in sc['mobs']:
+                    if m.split(':')[-1] not in entities: errs.append('依頼 %s: 場面の敵 %s が登録されていない' % (q, m))
+            elif t not in ('kill', 'deliver', 'talk', 'reach', 'defend', 'lead', 'card_win', 'inn_rest', 'hidden_chest', 'elite_kill', 'ferry', 'escort', 'guard', 'track', 'inspect', 'lure', 'rush', 'haul', 'choose', 'answer', 'riddle'): errs.append('依頼 %s: 目標の種類 %s は無い' % (q, t))
     for name in re.findall(r'EFFECTS\.register\("(\w+)"', java('core/registry/ModEffects.java')):
         if 'effect.mmmo.' + name not in lang:
             errs.append('状態効果 %s: 名前 effect.mmmo.%s が無い' % (name, name))

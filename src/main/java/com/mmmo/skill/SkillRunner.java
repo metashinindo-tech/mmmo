@@ -269,6 +269,7 @@ public final class SkillRunner {
                     + com.mmmo.desaria.Desarias.cooldownCut(player)   // デザリア
                     + com.mmmo.passive.Passives.special(player, "cooldown")   // 早詠み(パッシブ)
                     + (1 - RareSkills.cooldownScale(player))   // 超加速(レアスキル)
+                    + com.mmmo.world.ruins.BoonEffects.cooldownCut(player)   // 遺跡の主の加護
                     + (com.mmmo.desaria.Desarias.armsBoon(player) ? 1 - com.mmmo.desaria.Desarias.ARMS_SKILL_SCALE : 0);   // 武具型のデザリアが宿っている間
             int cooldown = com.mmmo.loot.Cards.freeCooldown(player) ? 0 : (int) Math.round(def.cooldown() * (1 - Math.min(COOLDOWN_CUT_MAX, cut))
                     * com.mmmo.playerclass.JobTraits.cooldownScale(player, id));   // 重槍兵の必殺: 突進と貫きの待ちが無い

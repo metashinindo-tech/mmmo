@@ -1,0 +1,17 @@
+{
+  "type": "anomaly",
+  "x": 1150,
+  "z": -1250,
+  "radius": 55,
+  "per_day": 1.0,
+  "duration": 6000,
+  "waves": [
+    [
+      {
+        "mob": "mmmo:mire_hydra",
+        "count": 1,
+        "level": 45
+      }
+    ]
+  ]
+}

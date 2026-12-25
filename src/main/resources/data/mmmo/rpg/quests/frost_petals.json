@@ -5,15 +5,40 @@
   ],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:frost_petal",
-      "count": 4,
-      "x": 300,
-      "z": -3100,
-      "radius": 55
+      "type": "talk",
+      "target": "oddvar",
+      "count": 1,
+      "x": 561,
+      "z": -3082,
+      "radius": 3
+    },
+    {
+      "type": "talk",
+      "target": "tilda",
+      "count": 1,
+      "x": 590,
+      "z": -3083,
+      "radius": 3
+    },
+    {
+      "type": "talk",
+      "target": "saga",
+      "count": 1,
+      "x": 618,
+      "z": -3041,
+      "radius": 3
+    },
+    {
+      "type": "answer",
+      "target": "frost_petals",
+      "count": 1,
+      "x": 575,
+      "z": -3077,
+      "radius": 3
     }
   ],
   "exp_ratio": 0.035,
   "turn_in": "liv",
-  "chapter": -1
+  "chapter": -1,
+  "answer": 2
 }

@@ -102,6 +102,9 @@ def main():
     sheet.save(os.path.join(PREVIEW, 'skill_icons.png'))
     print('skill icons', len(names))
 
+    import gen_human_skills
+    gen_human_skills.main()   # 人が描いた絵(CC0)を元にした 168 個で上書きする(依頼者の承認 2026-12-24)
+
 
 if __name__ == '__main__':
     main()

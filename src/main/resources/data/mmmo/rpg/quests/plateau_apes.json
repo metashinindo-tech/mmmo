@@ -5,15 +5,15 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:ice_ape",
-      "count": 3,
-      "x": 1150,
-      "z": -3400,
-      "radius": 55
+      "type": "rush",
+      "target": "plateau_apes",
+      "count": 5,
+      "x": 1160,
+      "z": -3476,
+      "radius": 8
     }
   ],
-  "exp_ratio": 0.045,
+  "exp_ratio": 0.185,
   "turn_in": "maren",
   "chapter": -1
 }

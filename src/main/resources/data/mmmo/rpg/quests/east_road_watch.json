@@ -5,23 +5,15 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:snow_leopard",
-      "count": 3,
-      "x": 1000,
-      "z": -3250,
-      "radius": 55
-    },
-    {
-      "type": "kill",
-      "target": "mmmo:frost_wolf",
-      "count": 3,
-      "x": 1000,
-      "z": -3250,
-      "radius": 55
+      "type": "track",
+      "target": "east_road_watch",
+      "count": 5,
+      "x": 935,
+      "z": -3316,
+      "radius": 8
     }
   ],
-  "exp_ratio": 0.04,
+  "exp_ratio": 0.078,
   "turn_in": "astrid",
   "chapter": -1
 }

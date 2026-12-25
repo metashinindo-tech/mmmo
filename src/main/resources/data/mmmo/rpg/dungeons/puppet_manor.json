@@ -62,7 +62,12 @@
             "level": 44
           }
         ]
-      ]
+      ],
+      "trick": {
+        "kind": "echo",
+        "block": "minecraft:note_block",
+        "color": 15044528
+      }
     },
     {
       "room": "gallery",
@@ -100,7 +105,12 @@
             "level": 45
           }
         ]
-      ]
+      ],
+      "trick": {
+        "kind": "souls",
+        "block": "minecraft:decorated_pot",
+        "color": 10475775
+      }
     },
     {
       "room": "boss",

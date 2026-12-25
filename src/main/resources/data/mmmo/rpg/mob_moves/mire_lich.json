@@ -8,5 +8,10 @@
     "windup": 24,
     "active": 4,
     "recover": 26
+  },
+  "gravefire": {
+    "windup": 22,
+    "active": 44,
+    "recover": 20
   }
 }

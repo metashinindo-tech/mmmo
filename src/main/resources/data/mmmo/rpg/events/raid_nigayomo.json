@@ -1,0 +1,51 @@
+{
+  "type": "raid",
+  "x": 1450,
+  "z": -950,
+  "radius": 60,
+  "per_day": 0.15,
+  "duration": 6000,
+  "waves": [
+    [
+      {
+        "mob": "mmmo:peat_walker",
+        "count": 4,
+        "level": 44
+      }
+    ],
+    [
+      {
+        "mob": "mmmo:weed_embracer",
+        "count": 2,
+        "level": 45
+      },
+      {
+        "mob": "mmmo:peat_walker",
+        "count": 2,
+        "level": 45
+      },
+      {
+        "mob": "mmmo:eye_toad",
+        "count": 1,
+        "level": 45
+      }
+    ],
+    [
+      {
+        "mob": "mmmo:mire_troll",
+        "count": 2,
+        "level": 46
+      },
+      {
+        "mob": "mmmo:peat_walker",
+        "count": 2,
+        "level": 46
+      },
+      {
+        "mob": "mmmo:mire_lich",
+        "count": 1,
+        "level": 46
+      }
+    ]
+  ]
+}

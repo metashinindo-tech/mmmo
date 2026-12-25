@@ -45,13 +45,13 @@ public final class WorldRules {
 
     /** その次元で、その者がブロックを変えられないか(本作の世界とレイドの場で、創造モードでない)。 */
     public static boolean isProtected(ResourceKey<Level> dim, Entity e) {
-        return (dim == ModDimensions.WORLD || dim == ModDimensions.RAID) && !(e instanceof Player p && p.isCreative());
+        return (dim == ModDimensions.WORLD || dim == ModDimensions.RAID || dim == ModDimensions.MEMORY || dim == ModDimensions.RUINS) && !(e instanceof Player p && p.isCreative());
     }
 
     @SubscribeEvent
     public static void onBreak(BlockEvent.BreakEvent event) {
         if (event.getLevel() instanceof Level level && protectedFor(level, event.getPlayer())
-                && (ModDimensions.isRaid(level) || !(event.getPlayer() instanceof net.minecraft.server.level.ServerPlayer p && com.mmmo.economy.Estate.canBreak(p, event.getPos()))
+                && (ModDimensions.isSealed(level) || !(event.getPlayer() instanceof net.minecraft.server.level.ServerPlayer p && com.mmmo.economy.Estate.canBreak(p, event.getPos()))
                 && !Sieges.mayBreak(level, event.getPlayer(), event.getPos()))) event.setCanceled(true);   // レイドの場では家も砦も無い   // 砦: 持ち主の飾りと攻城戦の壁(2026-11-23)
     }
 
@@ -81,14 +81,14 @@ public final class WorldRules {
     /** 畑を踏み荒らさない(作物が落とし物になる。依頼者の指示 2026-11-26「花とか作物がドロップするのやめて」)。 */
     @SubscribeEvent
     public static void onTrample(BlockEvent.FarmlandTrampleEvent event) {
-        if (event.getLevel() instanceof Level level && (ModDimensions.isWorld(level) || ModDimensions.isRaid(level))) event.setCanceled(true);
+        if (event.getLevel() instanceof Level level && (ModDimensions.isWorld(level) || ModDimensions.isSealed(level))) event.setCanceled(true);
     }
 
     @SubscribeEvent
     public static void onPlace(BlockEvent.EntityPlaceEvent event) {
         if (!(event.getLevel() instanceof Level level) || !isProtected(level.dimension(), event.getEntity())) return;
         // 自分の家の部屋の中なら置ける(ベッドなど 2 つ以上のブロックの物は全部が部屋の中の時だけ)
-        boolean ok = !ModDimensions.isRaid(level) && ownRoom(event.getEntity(), event.getPos());
+        boolean ok = !ModDimensions.isSealed(level) && ownRoom(event.getEntity(), event.getPos());
         if (ok && event instanceof BlockEvent.EntityMultiPlaceEvent multi)
             for (var snap : multi.getReplacedBlockSnapshots()) ok = ok && ownRoom(event.getEntity(), snap.getPos());
         if (!ok) event.setCanceled(true);
@@ -102,7 +102,7 @@ public final class WorldRules {
 
     @SubscribeEvent
     public static void onExplosion(ExplosionEvent.Detonate event) {
-        if (ModDimensions.isWorld(event.getLevel()) || ModDimensions.isRaid(event.getLevel())) event.getAffectedBlocks().clear();
+        if (ModDimensions.isWorld(event.getLevel()) || ModDimensions.isSealed(event.getLevel())) event.getAffectedBlocks().clear();
     }
 
     @SubscribeEvent

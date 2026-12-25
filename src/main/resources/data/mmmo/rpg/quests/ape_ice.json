@@ -5,15 +5,15 @@
   ],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:ape_ice",
-      "count": 3,
-      "x": 1150,
-      "z": -3400,
-      "radius": 55
+      "type": "rush",
+      "target": "ape_ice",
+      "count": 5,
+      "x": 1162,
+      "z": -3494,
+      "radius": 8
     }
   ],
-  "exp_ratio": 0.045,
+  "exp_ratio": 0.185,
   "turn_in": "maren",
   "chapter": -1
 }

@@ -3,15 +3,15 @@
   "requires": [],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:thorn_spider",
-      "count": 5,
-      "x": -1650,
-      "z": -1930,
-      "radius": 55
+      "type": "inspect",
+      "target": "kiln_spiders",
+      "count": 4,
+      "x": -1623,
+      "z": -1913,
+      "radius": 8
     }
   ],
-  "exp_ratio": 0.035,
+  "exp_ratio": 0.061,
   "turn_in": "kuro",
   "chapter": -1
 }

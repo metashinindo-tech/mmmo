@@ -5,15 +5,15 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:peat_walker",
-      "count": 4,
-      "x": 1600,
-      "z": -2400,
-      "radius": 55
+      "type": "track",
+      "target": "peat_graves",
+      "count": 5,
+      "x": 1647,
+      "z": -2321,
+      "radius": 8
     }
   ],
-  "exp_ratio": 0.03,
+  "exp_ratio": 0.039,
   "turn_in": "houji",
   "chapter": -1
 }

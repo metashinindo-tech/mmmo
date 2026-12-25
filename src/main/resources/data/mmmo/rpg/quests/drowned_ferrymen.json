@@ -5,15 +5,15 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:rotten_boatman",
+      "type": "lure",
+      "target": "drowned_ferrymen",
       "count": 4,
-      "x": 1100,
-      "z": -2400,
-      "radius": 60
+      "x": 1107,
+      "z": -2392,
+      "radius": 8
     }
   ],
-  "exp_ratio": 0.027,
+  "exp_ratio": 0.065,
   "turn_in": "sada",
   "chapter": -1
 }

@@ -5,15 +5,40 @@
   ],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:mountain_meat",
-      "count": 5,
-      "x": 500,
-      "z": -3350,
-      "radius": 55
+      "type": "talk",
+      "target": "brand",
+      "count": 1,
+      "x": 303,
+      "z": -3337,
+      "radius": 3
+    },
+    {
+      "type": "talk",
+      "target": "brynja",
+      "count": 1,
+      "x": 358,
+      "z": -3357,
+      "radius": 3
+    },
+    {
+      "type": "talk",
+      "target": "eskil",
+      "count": 1,
+      "x": 363,
+      "z": -3338,
+      "radius": 3
+    },
+    {
+      "type": "answer",
+      "target": "miners_meat",
+      "count": 1,
+      "x": 304,
+      "z": -3333,
+      "radius": 3
     }
   ],
   "exp_ratio": 0.035,
   "turn_in": "gunnar",
-  "chapter": -1
+  "chapter": -1,
+  "answer": 2
 }

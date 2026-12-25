@@ -5,9 +5,9 @@
   ],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:leopard_pelt",
-      "count": 3,
+      "type": "choose",
+      "target": "leopard_pelts",
+      "count": 1,
       "x": 1000,
       "z": -3250,
       "radius": 55
@@ -15,5 +15,27 @@
   ],
   "exp_ratio": 0.04,
   "turn_in": "dolma",
-  "chapter": -1
+  "chapter": -1,
+  "options": [
+    {
+      "give": {
+        "mmmo:leopard_pelt": 3
+      },
+      "gift": [
+        "mmmo:glacie_meal_treat",
+        "mmmo:glacie_meal_treat",
+        "mmmo:glacie_meal_treat"
+      ]
+    },
+    {
+      "give": {
+        "mmmo:mountain_meat": 4
+      },
+      "gift": [
+        "mmmo:glacie_meal_meat",
+        "mmmo:glacie_meal_meat",
+        "mmmo:glacie_meal_meat"
+      ]
+    }
+  ]
 }

@@ -1,6 +1,5 @@
 package com.mmmo.client.ui.hud;
 
-import com.mmmo.casino.table.CasinoTables;
 import com.mmmo.casino.table.PokerHands;
 import com.mmmo.casino.table.PoolStatePayload;
 import com.mmmo.casino.table.PoolTable;
@@ -11,16 +10,12 @@ import com.mmmo.casino.table.SeatZones;
 import com.mmmo.casino.table.TableSpot;
 import com.mmmo.client.casino.TableRender;
 import com.mmmo.client.fx.SlotReels;
-import com.mmmo.client.ui.UiDraw;
-import com.mmmo.client.ui.UiText;
-import com.mmmo.client.ui.UiTheme;
 import com.mmmo.ui.UiLayout;
 import com.mmmo.ui.UiLayout.Rect;
 import java.util.ArrayList;
 import java.util.List;
 import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
 
@@ -30,13 +25,10 @@ import net.minecraft.network.chat.Component;
  */
 public final class TableHud implements HudElement {
 
-    private static final int BACK = 0x80000000, LINE = 10;
-
-    @Override
+        @Override
     public void render(GuiGraphics g, Minecraft mc, DeltaTracker delta) {
         TableRender.Hover h = TableRender.hover(mc);
         if (h == null) return;
-        Font font = mc.font;
         TableSpot.Kind kind = h.spot().kind();
         String key = kind.name().toLowerCase(java.util.Locale.ROOT);
         List<Component> lines = new ArrayList<>();
@@ -49,15 +41,10 @@ public final class TableHud implements HudElement {
                 lines.add(Component.literal(sb.toString()));
             }
         }
-        Rect r = UiLayout.slotPay(g.guiWidth(), g.guiHeight());
-        int height = 15 + lines.size() * LINE + 2;
-        g.fill(r.x(), r.y(), r.right(), r.y() + height, BACK);
-        UiDraw.hudText(g, font, Component.translatable("mmmo.casino." + key + ".title"), r.x() + 4, r.y() + 3, UiTheme.HUD_TITLE);
         Component status = SlotReels.coins() >= 0 ? Component.translatable("mmmo.casino.table.status", TableRender.chip(), SlotReels.coins())
                 : Component.translatable("mmmo.casino.table.chip", TableRender.chip());
-        UiDraw.hudText(g, font, status, r.right() - 4 - font.width(status), r.y() + 3, UiTheme.HUD_TEXT);
-        for (int i = 0; i < lines.size(); i++)
-            UiDraw.hudText(g, font, Component.literal(UiText.fit(font, lines.get(i).getString(), r.w() - 8)), r.x() + 4, r.y() + 15 + i * LINE, i == 0 ? UiTheme.HUD_TEXT : UiTheme.HUD_TEXT_DIM);
+        Rect in = PaperTag.sheet(g, UiLayout.slotPay(g.guiWidth(), g.guiHeight()), 11 + lines.size() * PaperTag.LINE, Component.translatable("mmmo.casino." + key + ".title"), status);
+        PaperTag.lines(g, in, lines, 1);
     }
 
     /** 視点の先の枠を押すと何が起きるか(枠の外は遊びの決まり)。 */

@@ -121,9 +121,9 @@ public class RecruitScreen extends MmmoScreen {
         int x = panel.x() + PAD, w = panel.w() - PAD * 2;
         int hy = listTop() - 12;
         UiDraw.text(g, font, Component.translatable("mmmo.recruit.list", state.posts().size()), x, hy, UiTheme.TITLE);
-        g.fill(x, hy + 10, x + w, hy + 11, UiTheme.MENU_RULE);
+        g.fill(x, hy + 10, x + w, hy + 11, UiTheme.RULE);
         if (state.posts().isEmpty()) {
-            UiDraw.text(g, font, Component.translatable("mmmo.recruit.empty"), x, listTop() + 4, UiTheme.MENU_DIM);
+            UiDraw.text(g, font, Component.translatable("mmmo.recruit.empty"), x, listTop() + 4, UiTheme.TEXT_DIM);
             return;
         }
         int ly = listTop(), n = rows();
@@ -135,7 +135,7 @@ public class RecruitScreen extends MmmoScreen {
             String who = Component.translatable("mmmo.recruit.owner", p.name(), p.level(), p.size(), com.mmmo.party.PartyBook.MAX).getString();
             int ww = font.width(who);
             g.drawString(font, UiText.fit(font, what.getString(), w - 46 - ww - 8), x, y + 4, UiTheme.TEXT, false);
-            g.drawString(font, who, x + w - 46 - ww, y + 4, UiTheme.MENU_DIM, false);
+            g.drawString(font, who, x + w - 46 - ww, y + 4, UiTheme.TEXT_DIM, false);
         }
     }
 }

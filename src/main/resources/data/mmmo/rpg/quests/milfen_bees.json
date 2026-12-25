@@ -5,15 +5,15 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:flower_bee",
-      "count": 5,
-      "x": 220,
-      "z": 480,
-      "radius": 55
+      "type": "inspect",
+      "target": "milfen_bees",
+      "count": 4,
+      "x": 224,
+      "z": 454,
+      "radius": 8
     }
   ],
-  "exp_ratio": 0.035,
+  "exp_ratio": 0.077,
   "turn_in": "edmund",
   "chapter": -1
 }

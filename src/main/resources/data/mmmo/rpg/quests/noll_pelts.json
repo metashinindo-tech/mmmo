@@ -3,12 +3,12 @@
   "requires": [],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:moss_pelt",
-      "count": 4,
-      "x": -1650,
-      "z": -1080,
-      "radius": 55
+      "type": "haul",
+      "target": "noll_pelts",
+      "count": 1,
+      "x": -1736,
+      "z": -1083,
+      "radius": 8
     }
   ],
   "exp_ratio": 0.035,

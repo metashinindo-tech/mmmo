@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "when": [
+        "quest_active:ferry_splinters"
+      ],
+      "node": "ferry_splinters_say"
+    },
+    {
       "when": [],
       "node": "idle"
     }
@@ -23,6 +29,18 @@
         },
         {
           "text": "dialogue.mmmo.rokurou.idle.c2"
+        }
+      ]
+    },
+    "ferry_splinters_say": {
+      "text": "dialogue.mmmo.rokurou.ferry_splinters_say",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.rokurou.ferry_splinters_say.c0"
+        },
+        {
+          "text": "dialogue.mmmo.rokurou.ferry_splinters_say.c1",
+          "next": "idle"
         }
       ]
     }

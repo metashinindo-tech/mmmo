@@ -5,15 +5,15 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:key_hunter",
-      "count": 6,
-      "x": 1550,
-      "z": -3100,
-      "radius": 55
+      "type": "inspect",
+      "target": "sky_keepers",
+      "count": 4,
+      "x": 1561,
+      "z": -3124,
+      "radius": 8
     }
   ],
-  "exp_ratio": 0.04,
+  "exp_ratio": 0.063,
   "turn_in": "svanhild",
   "chapter": -1
 }

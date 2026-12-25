@@ -8,5 +8,10 @@
     "windup": 18,
     "active": 8,
     "recover": 16
+  },
+  "bonk": {
+    "windup": 10,
+    "active": 18,
+    "recover": 16
   }
 }

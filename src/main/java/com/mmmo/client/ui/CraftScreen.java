@@ -414,8 +414,8 @@ public class CraftScreen extends MmmoScreen {
             Rect row = new Rect(rl.x(), rl.y() + k * ROW_H, rl.w(), ROW_H - 2);
             boolean over = in(row, mouseX, mouseY);
             UiDraw.inset(g, row);
-            if (idx == recipe) g.fill(row.x() + 1, row.y() + 1, row.right() - 1, row.bottom() - 1, 0x60F0D88C);
-            else if (over) g.fill(row.x() + 1, row.y() + 1, row.right() - 1, row.bottom() - 1, UiTheme.SHADE_LIGHT);
+            if (idx == recipe) g.fill(row.x() + 1, row.y() + 1, row.right() - 1, row.bottom() - 1, UiTheme.PICK);
+            else if (over) g.fill(row.x() + 1, row.y() + 1, row.right() - 1, row.bottom() - 1, UiTheme.HOVER);
             ItemStack st = icon(r.result());
             g.renderItem(st, row.x() + 1, row.y());
             g.drawString(font, com.mmmo.client.ui.UiText.fit(font, st.getHoverName().getString(), row.w() - 22), row.x() + 19, row.y() + 4, UiTheme.TEXT, false);
@@ -444,10 +444,10 @@ public class CraftScreen extends MmmoScreen {
             if (hoverCat >= 0 && CraftPlan.affects(mat(board[hoverCat]).pos(), hoverCat, k)) tint = 0x70B060E0;
             g.fill(c.x() + 1, c.y() + 1, c.right() - 1, c.bottom() - 1, tint);
             if (k == selected) {
-                g.fill(c.x(), c.y(), c.right(), c.y() + 1, 0xFFFFFFFF);
-                g.fill(c.x(), c.bottom() - 1, c.right(), c.bottom(), 0xFFFFFFFF);
-                g.fill(c.x(), c.y(), c.x() + 1, c.bottom(), 0xFFFFFFFF);
-                g.fill(c.right() - 1, c.y(), c.right(), c.bottom(), 0xFFFFFFFF);
+                g.fill(c.x(), c.y(), c.right(), c.y() + 1, UiTheme.TITLE);
+                g.fill(c.x(), c.bottom() - 1, c.right(), c.bottom(), UiTheme.TITLE);
+                g.fill(c.x(), c.y(), c.x() + 1, c.bottom(), UiTheme.TITLE);
+                g.fill(c.right() - 1, c.y(), c.right(), c.bottom(), UiTheme.TITLE);
             }
             CraftStatePayload.Mat m = board[k].isEmpty() ? null : mat(board[k]);
             if (m != null) {
@@ -491,7 +491,7 @@ public class CraftScreen extends MmmoScreen {
         if (preview != null && !preview.result().isEmpty() && preview.cost() > 0) {
             boolean gear = cur != null && cur.kind().equals("gear");
             UiDraw.textCentered(g, font, Component.translatable(gear ? "mmmo.craft.cost.gear" : "mmmo.craft.cost.brew", Math.round(preview.cost() * 100)),
-                    panel.centerX(), py + 10, 0xFFE07070);
+                    panel.centerX(), py + 10, UiTheme.TITLE);
         }
         // 素材
         Rect ml = mats();
@@ -506,7 +506,7 @@ public class CraftScreen extends MmmoScreen {
             boolean over = in(row, mouseX, mouseY);
             int left = Math.max(0, m.count() - used(m.id()));
             UiDraw.inset(g, row);
-            if (over) g.fill(row.x() + 1, row.y() + 1, row.right() - 1, row.bottom() - 1, UiTheme.SHADE_LIGHT);
+            if (over) g.fill(row.x() + 1, row.y() + 1, row.right() - 1, row.bottom() - 1, UiTheme.HOVER);
             g.renderItem(icon(m.icon()), row.x() + 1, row.y());
             String n = "×" + left;
             g.drawString(font, com.mmmo.client.ui.UiText.fit(font, matName(m).getString(), row.w() - 26 - font.width(n)), row.x() + 19, row.y() + 4, left > 0 ? UiTheme.TEXT : UiTheme.TEXT_DISABLED, false);

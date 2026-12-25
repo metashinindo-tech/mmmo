@@ -5,15 +5,15 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:hollow_man",
-      "count": 4,
-      "x": -1200,
-      "z": -2360,
-      "radius": 55
+      "type": "track",
+      "target": "hollow_watch",
+      "count": 5,
+      "x": -1284,
+      "z": -2387,
+      "radius": 8
     }
   ],
-  "exp_ratio": 0.045,
+  "exp_ratio": 0.066,
   "turn_in": "kuro",
   "chapter": -1
 }

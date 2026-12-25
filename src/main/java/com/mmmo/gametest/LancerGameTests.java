@@ -180,4 +180,19 @@ public class LancerGameTests {
             });
         });
     }
+
+    /** 巡回の遍歴騎士を倒すと、レア以上の未鑑定の槍が 1 本。巡回でない騎士(空の島の波など)は渡さない。 */
+    @GameTest(template = "empty", timeoutTicks = 40)
+    public static void wanderKnightGivesSpear(GameTestHelper helper) {
+        var p = T.fakePlayer(helper, "spear_hunter");
+        for (boolean patrol : new boolean[] {false, true}) {
+            var k = helper.spawnWithNoFreeWill(com.mmmo.core.registry.ModEntityTypes.WANDER_KNIGHT.get(), 4.5F, 2F, 4.5F);
+            k.setPatrol(patrol);
+            k.hurt(helper.getLevel().damageSources().playerAttack(p), k.getMaxHealth() * 100F);
+            int n = p.getInventory().countItem(com.mmmo.core.registry.ModItems.SPEAR.get());
+            T.check(n == (patrol ? 1 : 0), "巡回 " + patrol + " の槍の数 " + n);
+        }
+        com.mmmo.world.WanderKnightPatrol.reset();
+        helper.succeed();
+    }
 }

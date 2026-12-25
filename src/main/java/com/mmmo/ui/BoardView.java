@@ -98,6 +98,54 @@ public final class BoardView {
         return out;
     }
 
+    /**
+     * 取ったマスを結ぶ線(子 → 親。根は "")。隣どうしを全部結ぶと網の目になって道が見えないので、枝の形にする(星図の線。2026-12-23)。
+     * prev = 前の線: 残せる枝はそのまま残し、新しく取ったマスだけを一番近い枝へ足す(取るたびに線が組み変わらない)。
+     */
+    public static Map<String, String> tree(BoardDef board, Collection<String> taken, String root, Map<String, String> prev) {
+        Set<String> own = new java.util.TreeSet<>();
+        for (String id : taken) if (board.node(id) != null) own.add(id);
+        Map<String, String> out = new java.util.LinkedHashMap<>();
+        if (own.contains(root)) out.put(root, "");
+        for (boolean grew = true; grew; ) {   // 前の枝のうち、根まで繋がる物
+            grew = false;
+            for (Map.Entry<String, String> e : prev.entrySet()) {
+                if (out.containsKey(e.getKey()) || !own.contains(e.getKey()) || !out.containsKey(e.getValue())) continue;
+                out.put(e.getKey(), e.getValue());
+                grew = true;
+            }
+        }
+        Map<String, Integer> depth = depths(out);
+        ArrayDeque<String> queue = new ArrayDeque<>(out.keySet().stream().sorted(java.util.Comparator.comparingInt(depth::get)).toList());
+        while (out.size() < own.size()) {
+            if (queue.isEmpty()) {   // 根から離れた塊(ふつうは無い)
+                for (String id : own) if (!out.containsKey(id)) {
+                    out.put(id, "");
+                    queue.add(id);
+                    break;
+                }
+            }
+            String id = queue.poll();
+            for (BoardDef.Node m : board.neighbors(board.node(id))) {
+                if (!own.contains(m.id()) || out.containsKey(m.id())) continue;
+                out.put(m.id(), id);
+                queue.add(m.id());
+            }
+        }
+        return out;
+    }
+
+    /** 線の根からの深さ(根 = 0)。 */
+    public static Map<String, Integer> depths(Map<String, String> tree) {
+        Map<String, Integer> out = new HashMap<>();
+        for (String id : tree.keySet()) {
+            int d = 0;
+            for (String p = tree.get(id); p != null && !p.isEmpty(); p = tree.get(p)) d++;
+            out.put(id, d);
+        }
+        return out;
+    }
+
     /** 道の値段: {レベルの点, 強化石}。 */
     public static int[] cost(List<BoardDef.Node> route) {
         int points = 0, stones = 0;

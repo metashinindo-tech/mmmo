@@ -58,10 +58,30 @@
       "text": "dialogue.mmmo.astrid.ibex_horns_wait",
       "choices": [
         {
-          "text": "dialogue.mmmo.astrid.ibex_horns_wait.c0"
+          "text": "dialogue.mmmo.astrid.ibex_horns_wait.c0",
+          "when": [
+            "can_give:ibex_horns:0"
+          ],
+          "do": [
+            "give:ibex_horns:0"
+          ],
+          "next": "ibex_horns_given0"
         },
         {
           "text": "dialogue.mmmo.astrid.ibex_horns_wait.c1",
+          "when": [
+            "can_give:ibex_horns:1"
+          ],
+          "do": [
+            "give:ibex_horns:1"
+          ],
+          "next": "ibex_horns_given1"
+        },
+        {
+          "text": "dialogue.mmmo.astrid.ibex_horns_wait.c2"
+        },
+        {
+          "text": "dialogue.mmmo.astrid.ibex_horns_wait.c3",
           "next": "idle"
         }
       ]
@@ -238,6 +258,12 @@
           "text": "dialogue.mmmo.astrid.boss_list.c3"
         }
       ]
+    },
+    "ibex_horns_given0": {
+      "text": "dialogue.mmmo.astrid.ibex_horns_given0"
+    },
+    "ibex_horns_given1": {
+      "text": "dialogue.mmmo.astrid.ibex_horns_given1"
     }
   }
 }

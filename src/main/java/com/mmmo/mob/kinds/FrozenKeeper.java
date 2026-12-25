@@ -74,6 +74,7 @@ public class FrozenKeeper extends MmmoMob {
                         Moves.sound(m, SoundEvents.GLASS_BREAK, 1.4F, 0.7F);
                     }
                 });
-        return List.of(smash, seal);
+        return List.of(smash, seal,
+                com.mmmo.mob.ai.ThirdMoves.guard("locked", 44, 3.6, 1.5F, 10, 22, 200, ICE_COLOR, com.mmmo.mob.fx.MobFx.Kind.ICE_SHATTER, net.minecraft.sounds.SoundEvents.GLASS_BREAK, com.mmmo.core.registry.ModEffects.FREEZE, FREEZE_TICKS));
     }
 }

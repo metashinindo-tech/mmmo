@@ -8,5 +8,10 @@
     "windup": 24,
     "active": 4,
     "recover": 26
+  },
+  "haunt": {
+    "windup": 14,
+    "active": 18,
+    "recover": 20
   }
 }

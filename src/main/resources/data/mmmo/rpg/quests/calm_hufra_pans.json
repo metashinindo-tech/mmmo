@@ -3,12 +3,12 @@
   "requires": [],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:sand_swimmer",
-      "count": 5,
-      "x": -850,
-      "z": -3325,
-      "radius": 55
+      "type": "guard",
+      "target": "calm_hufra_pans",
+      "count": 60,
+      "x": -1017,
+      "z": -3193,
+      "radius": 8
     }
   ],
   "exp_ratio": 0.035,

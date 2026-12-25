@@ -1,0 +1,74 @@
+{
+  "entries": [
+    {
+      "when": [
+        "level_at_least:30"
+      ],
+      "node": "idle"
+    },
+    {
+      "when": [],
+      "node": "low"
+    }
+  ],
+  "nodes": {
+    "idle": {
+      "text": "dialogue.mmmo.orm.idle",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.orm.idle.c0",
+          "do": [
+            "ruins:enter"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.orm.idle.c1",
+          "next": "rules"
+        },
+        {
+          "text": "dialogue.mmmo.orm.idle.c2",
+          "do": [
+            "ruins:best"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.orm.idle.c3"
+        }
+      ]
+    },
+    "rules": {
+      "text": "dialogue.mmmo.orm.rules",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.orm.rules.c0",
+          "next": "rules2"
+        },
+        {
+          "text": "dialogue.mmmo.orm.rules.c1"
+        }
+      ]
+    },
+    "rules2": {
+      "text": "dialogue.mmmo.orm.rules2",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.orm.rules2.c0",
+          "do": [
+            "ruins:enter"
+          ]
+        },
+        {
+          "text": "dialogue.mmmo.orm.rules2.c1"
+        }
+      ]
+    },
+    "low": {
+      "text": "dialogue.mmmo.orm.low",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.orm.low.c0"
+        }
+      ]
+    }
+  }
+}

@@ -19,5 +19,10 @@
     }
   ],
   "elite": "mmmo:great_salt_scorpion",
-  "elite_level": 30
+  "elite_level": 30,
+  "trick": {
+    "kind": "flame",
+    "color": 16757575,
+    "block": "minecraft:bone_block"
+  }
 }

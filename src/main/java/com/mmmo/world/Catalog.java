@@ -33,10 +33,10 @@ public final class Catalog {
     /** 機能の解説(依頼者の指示 2026-11-22「機能の解説も載せて、プレイヤー間のトレード機能とか」)。文は catalog.mmmo.feature.<id>(題)と .1〜.lines(行)。 */
     public record Feature(String id, int lines) {}
 
-    public static final List<Feature> FEATURES = List.of(new Feature("controls", 3), new Feature("board", 4), new Feature("raid", 4), new Feature("trade", 4), new Feature("party", 4),
+    public static final List<Feature> FEATURES = List.of(new Feature("controls", 3), new Feature("board", 4), new Feature("raid", 4), new Feature("memory", 4), new Feature("trade", 4), new Feature("party", 4),
             new Feature("clan", 3), new Feature("siege", 4),
-            new Feature("death", 2), new Feature("gear", 9), new Feature("cave", 2), new Feature("level", 3), new Feature("skills", 3), new Feature("stats", 2), new Feature("desaria", 2), new Feature("craft", 3),
-            new Feature("fishing", 4), new Feature("tackle", 10), new Feature("tackle_parts", 6), new Feature("tackle_shop", 6), new Feature("charm_float", 7), new Feature("fish_pond", 6), new Feature("mount", 2), new Feature("house", 5), new Feature("pouch", 1), new Feature("dungeon", 5), new Feature("travel", 2), new Feature("events", 1),
+            new Feature("death", 2), new Feature("gear", 9), new Feature("cave", 3), new Feature("level", 3), new Feature("skills", 3), new Feature("stats", 2), new Feature("desaria", 2), new Feature("craft", 3),
+            new Feature("fishing", 4), new Feature("tackle", 10), new Feature("tackle_parts", 6), new Feature("tackle_shop", 6), new Feature("charm_float", 7), new Feature("fish_pond", 6), new Feature("mount", 2), new Feature("house", 5), new Feature("pouch", 1), new Feature("dungeon", 5), new Feature("travel", 2), new Feature("events", 2),
             new Feature("tavern", 2), new Feature("casino", 2), new Feature("peddler", 2), new Feature("affinity", 2), new Feature("map", 2),
             new Feature("title", 1), new Feature("job", 5), new Feature("altar", 3)).stream().filter(f -> com.mmmo.desaria.Desarias.ON || !f.id().equals("desaria")).toList();   // デザリアを止めている間は載せない(2026-12-08)。上級職のなり方と祭壇(依頼者の指示 2026-11-27)。スキルボード・レイド・称号・ポーチ(2026-12-08)
 
@@ -46,7 +46,7 @@ public final class Catalog {
      */
     public record Special(String npc, String what) {}
     public static final List<Special> SPECIALS = List.of(new Special("liora", "bless"), new Special("kaede", "reidentify"), new Special("dalia", "brew"),
-            new Special("badr", "arena"), new Special("brand", "smelt"), new Special("haldis", "spa"),
+            new Special("badr", "arena"), new Special("brand", "smelt"), new Special("haldis", "spa"), new Special("orm", "ruins"),
             new Special("hollis", "bestiary"), new Special("miko", "bestiary"), new Special("farid", "bestiary"), new Special("fumi", "bestiary"), new Special("vera", "bestiary"));
 
     /** 町の施設と数える距離(広場から。これより遠い役目の NPC は「町の外」)。 */

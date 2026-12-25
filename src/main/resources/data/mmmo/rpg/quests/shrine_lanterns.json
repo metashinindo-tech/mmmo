@@ -3,15 +3,40 @@
   "requires": [],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:wisp_ember",
-      "count": 4,
-      "x": -1430,
-      "z": -1740,
-      "radius": 55
+      "type": "talk",
+      "target": "kaede",
+      "count": 1,
+      "x": -1667,
+      "z": -1331,
+      "radius": 3
+    },
+    {
+      "type": "talk",
+      "target": "mizuho",
+      "count": 1,
+      "x": -1643,
+      "z": -1283,
+      "radius": 3
+    },
+    {
+      "type": "talk",
+      "target": "chiyo",
+      "count": 1,
+      "x": -1682,
+      "z": -1268,
+      "radius": 3
+    },
+    {
+      "type": "answer",
+      "target": "shrine_lanterns",
+      "count": 1,
+      "x": -1651,
+      "z": -1309,
+      "radius": 3
     }
   ],
   "exp_ratio": 0.035,
   "turn_in": "tsubaki",
-  "chapter": -1
+  "chapter": -1,
+  "answer": 1
 }

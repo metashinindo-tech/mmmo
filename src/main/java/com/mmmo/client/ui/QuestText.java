@@ -27,6 +27,7 @@ public final class QuestText {
             case "talk" -> Component.translatable("mmmo.goal.talk", Component.translatable(NpcDef.nameKey(g.target())));
             case "reach" -> Component.translatable("mmmo.goal.reach");
             // 隠し依頼の数える目標(quest/Secrets)・連れ帰る・守る。名前は mmmo.goal.<種類>
+            case "escort", "guard", "track", "inspect", "lure", "rush", "haul", "choose", "answer" -> Component.translatable("quest.mmmo." + g.target() + ".goal", g.have(), g.need());   // 場面(quest/Scenes)
             default -> Component.translatable("mmmo.goal." + g.type(), g.have(), g.need());
         };
     }

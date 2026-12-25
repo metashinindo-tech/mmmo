@@ -44,10 +44,12 @@ public class TradeScreen extends AbstractContainerScreen<TradeMenu> {
     @Override
     protected void init() {
         super.init();
+        font = BookFont.gui(BookFont.TEXT);
         money = new EditBox(font, leftPos + PAD, topPos + MONEY_Y, GRID_W, 12, Component.translatable("mmmo.trade.money_hint"));
         money.setMaxLength(12);
         money.setFilter(s -> s.isEmpty() || s.chars().allMatch(Character::isDigit));
         money.setHint(Component.literal("0").withColor(UiTheme.TEXT_DIM));
+        MmmoScreen.ink(money);
         addRenderableWidget(money);
         addRenderableWidget(new MmmoButton(leftPos + PAD + GRID_W + 3, topPos + MONEY_Y - 1, 30, 14, Component.translatable("mmmo.trade.set_money"), this::sendMoney));
         ready = addRenderableWidget(new MmmoButton(leftPos + imageWidth / 2 - 40, topPos + BTN_Y, 80, 14, Component.translatable("mmmo.trade.ready"),
@@ -91,10 +93,11 @@ public class TradeScreen extends AbstractContainerScreen<TradeMenu> {
     @Override
     protected void renderBg(GuiGraphics g, float partialTick, int mouseX, int mouseY) {
         UiDraw.panel(g, new Rect(leftPos, topPos, imageWidth, imageHeight));
+        UiDraw.inset(g, new Rect(leftPos + PAD, topPos + MONEY_Y - 1, GRID_W, 14));
         for (Slot s : menu.slots) UiDraw.inset(g, new Rect(leftPos + s.x - 1, topPos + s.y - 1, 18, 18));
         // 確定した側の枠を緑で囲む
-        if (state.mineReady()) frame(g, TradeMenu.MINE_X, 0xFF8FD47A);
-        if (state.theirsReady()) frame(g, TradeMenu.THEIRS_X, 0xFF8FD47A);
+        if (state.mineReady()) frame(g, TradeMenu.MINE_X, UiTheme.TEXT_DONE);
+        if (state.theirsReady()) frame(g, TradeMenu.THEIRS_X, UiTheme.TEXT_DONE);
     }
 
     private void frame(GuiGraphics g, int x, int color) {
@@ -121,6 +124,6 @@ public class TradeScreen extends AbstractContainerScreen<TradeMenu> {
         // 税。前の確定が外れた訳があれば、そちらを赤で(2026-11-26)
         Component foot = state.problem().isEmpty() ? Component.translatable("mmmo.trade.tax", Math.round(Trade.TAX * 100)) : Component.translatable(state.problem());
         UiDraw.textCentered(g, font, Component.literal(UiText.fit(font, foot.getString(), imageWidth - 2 * PAD)),
-                imageWidth / 2, TAX_Y, state.problem().isEmpty() ? UiTheme.TEXT_DIM : 0xFFFF7A6A);
+                imageWidth / 2, TAX_Y, state.problem().isEmpty() ? UiTheme.TEXT_DIM : UiTheme.TITLE);
     }
 }

@@ -42,6 +42,8 @@ public final class Titles {
             DEATH = "death", FALL = "fall", GATHER = "gather", MEAL = "meal", VEL = "vel", PARRY = "parry", CRAFT = "craft", RAID = "raid",
             DUNGEON = "dungeon", SIEGE = "siege", MYTHIC = "mythic", CLASS_CHANGE = "class_change", CLAN = "clan";
     /** 格上殺しのレベルの差。 */
+    /** 変遷する遺跡の深さ(2026-12-24)。 */
+    public static final String RUINS_10 = "ruins_10", RUINS_25 = "ruins_25";
     public static final int GIANT_GAP = 10;
     /** 状態で取る称号を見る間(tick)。 */
     public static final int STATE_CHECK = 200;
@@ -73,6 +75,8 @@ public final class Titles {
         ALL.put("myth_touched", new Def(MYTHIC, 1));
         ALL.put("reborn", new Def(CLASS_CHANGE, 1));
         ALL.put("banner_raiser", new Def(CLAN, 1));
+        ALL.put("ruin_delver", new Def(RUINS_10, 1));
+        ALL.put("ruin_abyss", new Def(RUINS_25, 1));
         // 状態で取る物
         ALL.put("full_fledged", new Def("", 30));          // レベル 30
         ALL.put("summit", new Def("", 60));                // レベルの上限

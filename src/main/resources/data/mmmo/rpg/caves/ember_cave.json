@@ -19,5 +19,11 @@
     }
   ],
   "elite": "mmmo:bandit_chief",
-  "elite_level": 23
+  "elite_level": 23,
+  "trick": {
+    "kind": "vent",
+    "block": "minecraft:smooth_basalt",
+    "color": 16751162,
+    "fx": "flame"
+  }
 }

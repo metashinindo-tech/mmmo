@@ -5,12 +5,9 @@
   ],
   "objectives": [
     {
-      "type": "kill",
+      "type": "riddle",
       "target": "mmmo:eye_toad",
-      "count": 3,
-      "x": 1150,
-      "z": -1250,
-      "radius": 60
+      "count": 3
     }
   ],
   "exp_ratio": 0.024,

@@ -14,6 +14,12 @@
     },
     {
       "when": [
+        "heard:calm_fire_plumes"
+      ],
+      "node": "calm_fire_plumes_ask"
+    },
+    {
+      "when": [
         "quest_active:coin_crest"
       ],
       "node": "coin_crest_wait"
@@ -178,6 +184,41 @@
     },
     "idle": {
       "text": "dialogue.mmmo.zayd.idle"
+    },
+    "calm_fire_plumes_ask": {
+      "text": "dialogue.mmmo.zayd.calm_fire_plumes_ask",
+      "choices": [
+        {
+          "text": "npc.mmmo.hala",
+          "do": [
+            "answer:calm_fire_plumes:0"
+          ],
+          "next": "calm_fire_plumes_right"
+        },
+        {
+          "text": "npc.mmmo.huda",
+          "do": [
+            "answer:calm_fire_plumes:1"
+          ],
+          "next": "calm_fire_plumes_wrong"
+        },
+        {
+          "text": "npc.mmmo.faris",
+          "do": [
+            "answer:calm_fire_plumes:2"
+          ],
+          "next": "calm_fire_plumes_wrong"
+        },
+        {
+          "text": "dialogue.mmmo.zayd.calm_fire_plumes_ask.c3"
+        }
+      ]
+    },
+    "calm_fire_plumes_right": {
+      "text": "dialogue.mmmo.zayd.calm_fire_plumes_right"
+    },
+    "calm_fire_plumes_wrong": {
+      "text": "dialogue.mmmo.zayd.calm_fire_plumes_wrong"
     }
   }
 }

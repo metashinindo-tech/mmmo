@@ -5,15 +5,15 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:frost_sprite",
-      "count": 5,
-      "x": 700,
-      "z": -2850,
-      "radius": 55
+      "type": "lure",
+      "target": "lake_sprites",
+      "count": 4,
+      "x": 658,
+      "z": -2843,
+      "radius": 8
     }
   ],
-  "exp_ratio": 0.035,
+  "exp_ratio": 0.101,
   "turn_in": "liv",
   "chapter": -1
 }

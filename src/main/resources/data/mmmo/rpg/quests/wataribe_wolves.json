@@ -5,12 +5,12 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:plains_wolf",
-      "count": 5,
-      "x": -260,
-      "z": 60,
-      "radius": 70
+      "type": "escort",
+      "target": "wataribe_wolves",
+      "count": 1,
+      "x": -231,
+      "z": -113,
+      "radius": 8
     }
   ],
   "exp_ratio": 0.03,

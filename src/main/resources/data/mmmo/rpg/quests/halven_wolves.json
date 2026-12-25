@@ -5,12 +5,12 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:plains_wolf",
-      "count": 6,
-      "x": -600,
-      "z": 120,
-      "radius": 55
+      "type": "guard",
+      "target": "halven_wolves",
+      "count": 60,
+      "x": -508,
+      "z": -9,
+      "radius": 8
     }
   ],
   "exp_ratio": 0.035,

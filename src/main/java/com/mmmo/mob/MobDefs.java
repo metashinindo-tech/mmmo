@@ -77,6 +77,17 @@ public final class MobDefs {
         m.put(Mmmo.id("hollow_man"), new MobDef(MobRole.MINION, 18, PoiseTier.SOLDIER, 1.2F, 1.1F, 0.2F, Map.of("bleed", 0.5F)));
         m.put(Mmmo.id("sapling_sentinel"), new MobDef(MobRole.ELITE, 17, PoiseTier.HEAVY, 1.0F, 1.0F, 0.18F, Map.of("poison", 0.5F, "bleed", 0.5F, "stun", 0.5F)));
         m.put(Mmmo.id("queen_spider"), new MobDef(MobRole.ELITE, 18, PoiseTier.HEAVY, 1.0F, 1.0F, 0.24F, Map.of("poison", 1.0F)));
+        // 場所ごとの変種(2026-12-24。私の判断の初期値。元の種類の値から少しだけ動かした)
+        m.put(Mmmo.id("wind_wolf"), new MobDef(MobRole.MINION, 4, PoiseTier.SOLDIER, 0.9F, 1.0F, 0.34F, Map.of("bleed", 0.3F)));
+        m.put(Mmmo.id("wheat_wolf"), new MobDef(MobRole.MINION, 3, PoiseTier.SOLDIER, 0.9F, 1.0F, 0.32F, Map.of()));
+        m.put(Mmmo.id("scrap_boar"), new MobDef(MobRole.MINION, 7, PoiseTier.HEAVY, 1.6F, 1.1F, 0.27F, Map.of("bleed", 0.5F, "stun", 0.5F)));
+        m.put(Mmmo.id("hive_boar"), new MobDef(MobRole.MINION, 7, PoiseTier.HEAVY, 1.4F, 1.1F, 0.27F, Map.of("poison", 0.5F, "stun", 0.5F)));
+        m.put(Mmmo.id("lake_wolf"), new MobDef(MobRole.MINION, 32, PoiseTier.SOLDIER, 0.9F, 1.0F, 0.33F, Map.of("freeze", 1.0F)));
+        m.put(Mmmo.id("mine_wolf"), new MobDef(MobRole.MINION, 31, PoiseTier.SOLDIER, 1.1F, 1.0F, 0.31F, Map.of("burn", 1.0F)));
+        m.put(Mmmo.id("jar_bandit"), new MobDef(MobRole.MINION, 25, PoiseTier.SOLDIER, 1.1F, 1.0F, 0.25F, Map.of("stun", 0.3F)));
+        m.put(Mmmo.id("hourglass_bandit"), new MobDef(MobRole.MINION, 25, PoiseTier.SOLDIER, 0.9F, 1.1F, 0.26F, Map.of()));
+        m.put(Mmmo.id("mesa_jackal"), new MobDef(MobRole.MINION, 22, PoiseTier.SOLDIER, 1.1F, 1.0F, 0.32F, Map.of("bleed", 0.5F)));
+        m.put(Mmmo.id("bolt_jackal"), new MobDef(MobRole.MINION, 21, PoiseTier.SOLDIER, 0.9F, 1.0F, 0.35F, Map.of("stun", 0.5F)));
         // カルム荒野(P4。私の判断の初期値)
         m.put(Mmmo.id("sand_swimmer"), new MobDef(MobRole.MINION, 21, PoiseTier.SOLDIER, 1.0F, 1.0F, 0.3F, Map.of("freeze", 0.3F)));
         m.put(Mmmo.id("salt_scorpion"), new MobDef(MobRole.MINION, 23, PoiseTier.SOLDIER, 1.1F, 1.0F, 0.28F, Map.of("poison", 1.0F, "bleed", 0.5F)));

@@ -19,5 +19,10 @@
     }
   ],
   "elite": "mmmo:sapling_sentinel",
-  "elite_level": 20
+  "elite_level": 20,
+  "trick": {
+    "kind": "echo",
+    "block": "minecraft:amethyst_block",
+    "color": 11898111
+  }
 }

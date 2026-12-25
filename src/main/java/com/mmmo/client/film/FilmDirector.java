@@ -382,11 +382,45 @@ public final class FilmDirector {
             }
             if (d.has("drive")) driveForward = d.get("drive").getAsBoolean();
             if (d.has("face")) face(mc, pl, d.get("face"));
+            if (d.has("respawn") && mc.player != null && mc.player.isDeadOrDying()) mc.player.respawn();
+            if (d.has("say") && mc.player != null) mc.player.connection.sendChat(d.get("say").getAsString());
             if (d.has("srv")) srv(d.get("srv").getAsString());
             if (d.has("screen")) {
                 String sc = d.get("screen").getAsString();
                 if (sc.equals("board")) mc.setScreen(new com.mmmo.client.ui.SkillBoardScreen());
                 else if (sc.equals("map")) mc.setScreen(new com.mmmo.client.ui.menu.MenuScreen(com.mmmo.client.ui.menu.MenuScreen.Tab.MAP));
+                else if (sc.equals("title")) mc.setScreen(new com.mmmo.client.ui.TitleScreen());
+                else if (sc.equals("passive")) mc.setScreen(new com.mmmo.client.ui.PassiveScreen());
+                else if (sc.equals("guide")) mc.setScreen(new com.mmmo.client.ui.GuideScreen());
+                else if (sc.equals("classes")) mc.setScreen(new com.mmmo.client.ui.ClassScrollScreen());
+                else if (sc.equals("recruit")) net.neoforged.neoforge.network.PacketDistributor.sendToServer(new com.mmmo.party.RecruitActionPayload(com.mmmo.party.RecruitActionPayload.OPEN, "", ""));
+                else if (sc.equals("fort")) net.neoforged.neoforge.network.PacketDistributor.sendToServer(new com.mmmo.world.SiegeActionPayload(com.mmmo.world.SiegeActionPayload.OPEN, ""));
+                else if (sc.startsWith("mini:")) {   // 生産のミニゲーム(中身だけ。サーバーの遊びは始めない)
+                    String[] mg = sc.split(":");
+                    var start = new com.mmmo.craft.forge.ForgeStartPayload(0, 7L, Integer.parseInt(mg[2]), 3, 1, 1, 1, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.IRON_SWORD));
+                    switch (mg[1]) {
+                        case "forge" -> com.mmmo.client.ui.ForgeScreen.open(start);
+                        case "cook" -> com.mmmo.client.ui.CookScreen.open(start);
+                        case "jewel" -> com.mmmo.client.ui.JewelScreen.open(start);
+                        default -> com.mmmo.client.ui.AlchScreen.open(start);
+                    }
+                }
+                else if (sc.equals("main")) mc.setScreen(new net.minecraft.client.gui.screens.TitleScreen());
+                else if (sc.startsWith("chat:")) mc.setScreen(new net.minecraft.client.gui.screens.ChatScreen(sc.substring(5)));
+                else if (sc.equals("loading")) mc.setScreen(new net.minecraft.client.gui.screens.ReceivingLevelScreen(() -> false, net.minecraft.client.gui.screens.ReceivingLevelScreen.Reason.OTHER));
+                else if (sc.equals("connect")) try {
+                    var k = net.minecraft.client.gui.screens.ConnectScreen.class.getDeclaredConstructor(net.minecraft.client.gui.screens.Screen.class, net.minecraft.network.chat.Component.class);
+                    k.setAccessible(true);
+                    mc.setScreen(k.newInstance(null, net.minecraft.network.chat.Component.empty()));
+                } catch (ReflectiveOperationException ex) {
+                    Mmmo.LOGGER.warn("FILM 接続画面を出せない", ex);
+                }
+                else if (sc.equals("loading_world")) {
+                    var pl2 = net.minecraft.server.level.progress.StoringChunkProgressListener.create(5);
+                    for (int k = 0; k < 75; k++) pl2.onStatusChange(new net.minecraft.world.level.ChunkPos(k % 11 - 5, k / 11 - 5), net.minecraft.world.level.chunk.status.ChunkStatus.FULL);
+                    mc.setScreen(new net.minecraft.client.gui.screens.LevelLoadingScreen(pl2));
+                }
+                else if (sc.equals("pause")) mc.setScreen(new net.minecraft.client.gui.screens.PauseScreen(true));
                 else if (sc.equals("none")) mc.setScreen(null);
             }
             // カーソルを画面の端へ(地図の上の説明の札を出さない)
@@ -404,6 +438,22 @@ public final class FilmDirector {
                 }
             }
             // 全体地図を (x, z) へ拡大 zoom で滑らかに寄せる(画面の flyTo を呼ぶ)
+            // 画面の操作(スキルボードの確認): scroll = [x, y, 段]、click = [x, y](どちらも GUI の座標)
+            if (d.has("scroll") && mc.screen != null) {
+                JsonArray a = d.get("scroll").getAsJsonArray();
+                for (int k = 0; k < Math.abs(a.get(2).getAsInt()); k++) mc.screen.mouseScrolled(a.get(0).getAsDouble(), a.get(1).getAsDouble(), 0, Math.signum(a.get(2).getAsDouble()));
+            }
+            if (d.has("boardring")) {   // 輪の開き方と取ったマスを変えた時の見え方(画面だけ。サーバーの状態は変えない)
+                var b = com.mmmo.client.ui.SkillBoardScreen.state();
+                var own = new java.util.ArrayList<>(b.taken());
+                if (d.has("boardtake")) for (JsonElement id : d.getAsJsonArray("boardtake")) own.add(id.getAsString());
+                com.mmmo.client.ui.SkillBoardScreen.set(new com.mmmo.skillboard.BoardStatePayload(b.nodes(), own, d.get("boardring").getAsInt(), d.has("boardpoints") ? d.get("boardpoints").getAsInt() : b.points(), b.stones(), b.classId(), b.lordStones()));
+            }
+            if (d.has("click") && mc.screen != null) {
+                JsonArray a = d.get("click").getAsJsonArray();
+                mc.screen.mouseClicked(a.get(0).getAsDouble(), a.get(1).getAsDouble(), 0);
+                mc.screen.mouseReleased(a.get(0).getAsDouble(), a.get(1).getAsDouble(), 0);
+            }
             if (d.has("mapfly") && mc.screen instanceof com.mmmo.client.ui.menu.MenuScreen ms) {
                 JsonArray a = d.get("mapfly").getAsJsonArray();
                 try {
@@ -688,6 +738,32 @@ public final class FilmDirector {
                 return;
             }
             // cast:<スキル> 動きつきでスキルを出す(クラス・マナ・待ち時間は見ない。2026-12-23)
+            if (what.startsWith("ruins:")) {   // ruins:<dodge|guard|skill|crit|hits>: 遺跡の技の加護を起こす
+                var foe = sp.serverLevel().getEntitiesOfClass(com.mmmo.mob.MmmoMob.class, sp.getBoundingBox().inflate(20), LivingEntity::isAlive).stream().min(java.util.Comparator.comparingDouble(sp::distanceToSqr)).orElse(null);
+                switch (what.substring(6)) {
+                    case "dodge" -> com.mmmo.world.ruins.BoonEffects.onDodge(sp);
+                    case "guard" -> com.mmmo.world.ruins.BoonEffects.onGuard(sp);
+                    case "skill" -> com.mmmo.world.ruins.BoonEffects.onSkill(sp);
+                    case "crit" -> { if (foe != null) com.mmmo.world.ruins.BoonEffects.onCrit(sp, foe); }
+                    default -> {
+                        for (int i = 0; foe != null && i < com.mmmo.world.ruins.BoonEffects.RIME_EVERY; i++) {
+                            foe.invulnerableTime = 0;
+                            foe.hurt(sp.damageSources().playerAttack(sp), 1F);
+                        }
+                    }
+                }
+                return;
+            }
+            if (what.startsWith("mobmove:")) {   // mobmove:<敵>:<技>: 近くのその敵の 1 体が、自分へその技を出す
+                String[] mv = what.split(":");
+                var found = sp.serverLevel().getEntitiesOfClass(com.mmmo.mob.MmmoMob.class, sp.getBoundingBox().inflate(40), m -> m.kindId().equals(mv[1]) && m.isAlive());
+                found.sort(java.util.Comparator.comparingDouble(sp::distanceToSqr));
+                if (!found.isEmpty()) {
+                    for (var m : found) m.forceTarget(sp);
+                    com.mmmo.Mmmo.LOGGER.info("FILM 技 {} {} {}", mv[1], mv[2], found.getFirst().moveGoal().force(mv[2]));
+                }
+                return;
+            }
             if (what.startsWith("cast:")) {
                 var def = com.mmmo.skill.SkillDefs.of(what.substring(5));
                 if (def != null) com.mmmo.skill.SkillRunner.start(sp, def);
@@ -797,6 +873,15 @@ public final class FilmDirector {
             int[] row = com.mmmo.world.MilfenLayout.CASINO_SLOT_ROWS[0];
             int mx = com.mmmo.world.MilfenLayout.castleX(com.mmmo.world.MilfenLayout.CASINO_SLOT_XS[2]), y = com.mmmo.world.MilfenLayout.CASINO_Y;
             net.minecraft.core.BlockPos machine = new net.minecraft.core.BlockPos(mx, y, com.mmmo.world.MilfenLayout.castleZ(row[0]));
+            if (what.startsWith("open_box:")) {   // 箱の画面(中身は持ち物の写しと林檎)
+                int rows = Integer.parseInt(what.substring(9));
+                var box = new net.minecraft.world.SimpleContainer(rows * 9);
+                for (int k = 0; k < box.getContainerSize(); k++) if (k % 3 != 1) box.setItem(k, sp.getInventory().items.get(k * 7 % 36).copy());
+                sp.openMenu(new net.minecraft.world.SimpleMenuProvider((id, inv, pl) -> rows == 6 ? net.minecraft.world.inventory.ChestMenu.sixRows(id, inv, box)
+                        : new net.minecraft.world.inventory.ChestMenu(rows == 1 ? net.minecraft.world.inventory.MenuType.GENERIC_9x1 : net.minecraft.world.inventory.MenuType.GENERIC_9x3, id, inv, box, rows),
+                        net.minecraft.network.chat.Component.literal(rows == 6 ? "倉庫" : "腰のポーチ")));
+                return;
+            }
             // 遊びの机: "casino_table:<机の番号>" で客の位置に立ち、最初の枠に賭ける。"casino_click:<机>:<枠>" で枠を押す
             if (what.startsWith("casino_table:") || what.startsWith("casino_click:")) {
                 String[] a = what.split(":");
@@ -843,6 +928,10 @@ public final class FilmDirector {
 
     /** サーバー(同じ JVM の統合サーバー)で、プレイヤーとしてコマンドを打つ(権限 4)。 */
     private static void run(String cmd) {
+        if (cmd.equals("srv close")) {   // 開いている画面を閉じる(読み込み中の画面は次の場面まで残る)
+            Minecraft.getInstance().setScreen(null);
+            return;
+        }
         if (cmd.startsWith("srv ")) {   // 台本の prep / setup からも srv の操作(ダンジョンへの移動など)を呼べる
             srv(cmd.substring(4));
             return;

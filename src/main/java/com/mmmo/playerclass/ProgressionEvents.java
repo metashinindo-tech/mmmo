@@ -83,7 +83,8 @@ public final class ProgressionEvents {
         long[] money = new long[1];
         DeathPenalty.apply(player, money);
         if (money[0] > 0) player.sendSystemMessage(Component.translatable("mmmo.death_vel_loss", money[0]));
-        DeathDrops.onDeath(player);
+        int dropped = DeathDrops.onDeath(player);
+        net.neoforged.neoforge.network.PacketDistributor.sendToPlayer(player, DeathInfoPayload.of(player, money[0], dropped));   // やられた時の画面(2026-12-24)
     }
 
     @SubscribeEvent

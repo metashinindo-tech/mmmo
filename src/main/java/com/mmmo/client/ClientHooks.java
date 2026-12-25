@@ -179,6 +179,30 @@ public final class ClientHooks {
         ClientTitles.set(payload);
     }
 
+    /** 燃える前の都の札。 */
+    public static void ruinsState(com.mmmo.world.ruins.RuinsStatePayload payload) {
+        com.mmmo.client.ui.hud.RuinsHud.accept(payload);
+    }
+
+    /** 遺跡で 1 つ選ぶ画面。 */
+    public static void ruinsPick(com.mmmo.world.ruins.RuinsPickPayload payload) {
+        net.minecraft.client.Minecraft.getInstance().setScreen(new com.mmmo.client.ui.RuinsPickScreen(payload));
+    }
+
+    public static void memoryState(com.mmmo.world.MemoryStatePayload payload) {
+        com.mmmo.client.ui.hud.MemoryHud.accept(payload);
+    }
+
+    /** 依頼の場面の印と棒。 */
+    public static void sceneView(com.mmmo.quest.SceneViewPayload payload) {
+        com.mmmo.client.fx.SceneFx.accept(payload);
+    }
+
+    /** 死んだ時に失った物(やられた時の画面)。 */
+    public static void deathInfo(com.mmmo.playerclass.DeathInfoPayload payload) {
+        com.mmmo.client.ui.menu.DeathPage.info(payload);
+    }
+
     /** あるプレイヤーの頭上の称号。 */
     public static void titleShow(com.mmmo.title.TitleShowPayload payload) {
         ClientTitles.show(payload.player(), payload.id());

@@ -19,5 +19,10 @@
     }
   ],
   "elite": "mmmo:great_salt_scorpion",
-  "elite_level": 27
+  "elite_level": 27,
+  "trick": {
+    "kind": "echo",
+    "block": "minecraft:light_blue_stained_glass",
+    "color": 12578815
+  }
 }

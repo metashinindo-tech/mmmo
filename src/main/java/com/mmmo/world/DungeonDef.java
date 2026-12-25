@@ -34,13 +34,18 @@ public record DungeonDef(int cooldownTicks, int rewardLevel, List<Stage> stages,
         return Math.max(0, Math.min(top, levelCap) - rewardLevel);
     }
 
-    /** 段: 部屋、入口の通路(戦いの間は封じる)、出口の通路(倒すまで封じる)、波の並び。 */
-    public record Stage(String room, String enter, String exit, List<List<Group>> waves) {
+    /** 段(trick = 部屋の仕掛け。無くてもよい。cave/DungeonTricks): 部屋、入口の通路(戦いの間は封じる)、出口の通路(倒すまで封じる)、波の並び。 */
+    public record Stage(String room, String enter, String exit, List<List<Group>> waves, java.util.Optional<com.mmmo.world.cave.TrickDef> trick) {
+        public Stage(String room, String enter, String exit, List<List<Group>> waves) {
+            this(room, enter, exit, waves, java.util.Optional.empty());
+        }
+
         public static final Codec<Stage> CODEC = RecordCodecBuilder.create(i -> i.group(
                 Codec.STRING.fieldOf("room").forGetter(Stage::room),
                 Codec.STRING.fieldOf("enter").forGetter(Stage::enter),
                 Codec.STRING.fieldOf("exit").forGetter(Stage::exit),
-                Group.CODEC.listOf().listOf().fieldOf("waves").forGetter(Stage::waves)
+                Group.CODEC.listOf().listOf().fieldOf("waves").forGetter(Stage::waves),
+                com.mmmo.world.cave.TrickDef.CODEC.optionalFieldOf("trick").forGetter(Stage::trick)
         ).apply(i, Stage::new));
     }
 

@@ -14,6 +14,7 @@ import net.minecraft.world.level.Level;
 /**
  * 苔狼(エルダ大森林 Lv10〜14)。群れで動く。仲間が打たれると、近くの苔狼が全部その相手へ向かう。
  * 技: 噛みつき(パリィ可)/ 跳びかかり(パリィ不可。相手の足元に印。避ける。着地の後に長い隙)。
+ * 3 つ目の技(2026-12-24): cry = 呼び声(近くの同じ種類が急ぐ。溜めをスキルで崩す)。型は ai/ThirdMoves、動きは tools/gen_third_moves.py。
  * 攻略の答え: 跳びかかりは横へ避けて着地の隙に打つ。群れの外側から 1 匹ずつ引き剥がす。
  */
 public class MossWolf extends MmmoMob {
@@ -71,6 +72,7 @@ public class MossWolf extends MmmoMob {
                     Moves.pounce(m, k);
                     if (Moves.touch(m, t, 0.4) && m.markOnce("hit")) Moves.hit(m, lunge, t, Moves.atk(m, 1.5F), Moves.facing(m).scale(0.6), 0.2);
                 });
-        return List.of(bite, lunge);
+        return List.of(bite, lunge,
+                com.mmmo.mob.ai.ThirdMoves.cry("cry", 14, 14, 10, 260, 0x8FBF6A, net.minecraft.sounds.SoundEvents.WOLF_HOWL));
     }
 }

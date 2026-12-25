@@ -88,6 +88,45 @@ public final class Paths {
         return -1;
     }
 
+    /** walk と同じ探し方で、通る点の並びを返す(from から着いた所まで。行けなければ空)。依頼の場面の道筋を焼く道具(gametest/SceneBakeGameTests)が使う。 */
+    public static java.util.List<BlockPos> route(BlockPos from, int toX, int toZ, int toleranceXZ) {
+        Columns cols = new Columns();
+        if (!cols.open(from.getX(), from.getY(), from.getZ())) return java.util.List.of();
+        PriorityQueue<Node> open = new PriorityQueue<>((a, b) -> Integer.compare(a.f, b.f));
+        Map<Long, Integer> best = new HashMap<>();
+        Map<Long, Long> back = new HashMap<>();
+        open.add(new Node(from.getX(), from.getY(), from.getZ(), 0, h(from.getX(), from.getZ(), toX, toZ)));
+        best.put(from.asLong(), 0);
+        int seen = 0;
+        while (!open.isEmpty() && seen++ < MAX_NODES) {
+            Node n = open.poll();
+            if (Math.abs(n.x - toX) <= toleranceXZ && Math.abs(n.z - toZ) <= toleranceXZ) {
+                java.util.LinkedList<BlockPos> out = new java.util.LinkedList<>();
+                for (Long k = BlockPos.asLong(n.x, n.y, n.z); k != null; k = back.get(k)) out.addFirst(BlockPos.of(k));
+                return java.util.List.copyOf(out);
+            }
+            for (int[] d : DIRS) {
+                int nx = n.x + d[0], nz = n.z + d[1];
+                for (int dy = 1; dy >= -3; dy--) {
+                    int ny = n.y + dy;
+                    if (dy == 1 && !cols.passable(n.x, n.y + 2, n.z)) continue;
+                    if (dy < 0 && !cols.passable(nx, n.y, nz)) break;
+                    if (!cols.open(nx, ny, nz)) continue;
+                    long key = BlockPos.asLong(nx, ny, nz);
+                    int g = n.g + 1 + Math.abs(dy) * 2;   // 坂と段差は避ける
+                    Integer old = best.get(key);
+                    if (old == null || g < old) {
+                        best.put(key, g);
+                        back.put(key, BlockPos.asLong(n.x, n.y, n.z));
+                        open.add(new Node(nx, ny, nz, g, g + h(nx, nz, toX, toZ)));
+                    }
+                    break;
+                }
+            }
+        }
+        return java.util.List.of();
+    }
+
     private static int h(int x, int z, int tx, int tz) {
         return Math.abs(x - tx) + Math.abs(z - tz);
     }

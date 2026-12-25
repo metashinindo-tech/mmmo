@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "when": [
+        "quest_active:calm_fire_plumes"
+      ],
+      "node": "calm_fire_plumes_say"
+    },
+    {
       "when": [],
       "node": "idle"
     }
@@ -35,6 +41,18 @@
         },
         {
           "text": "dialogue.mmmo.hala.idle.c5"
+        }
+      ]
+    },
+    "calm_fire_plumes_say": {
+      "text": "dialogue.mmmo.hala.calm_fire_plumes_say",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.hala.calm_fire_plumes_say.c0"
+        },
+        {
+          "text": "dialogue.mmmo.hala.calm_fire_plumes_say.c1",
+          "next": "idle"
         }
       ]
     }

@@ -2,6 +2,12 @@
   "entries": [
     {
       "when": [
+        "heard:grania_crystal"
+      ],
+      "node": "grania_crystal_ask"
+    },
+    {
+      "when": [
         "quest_active:grania_crystal"
       ],
       "node": "grania_crystal_wait"
@@ -66,6 +72,41 @@
     },
     "idle": {
       "text": "dialogue.mmmo.magnus.idle"
+    },
+    "grania_crystal_ask": {
+      "text": "dialogue.mmmo.magnus.grania_crystal_ask",
+      "choices": [
+        {
+          "text": "npc.mmmo.gideon",
+          "do": [
+            "answer:grania_crystal:0"
+          ],
+          "next": "grania_crystal_wrong"
+        },
+        {
+          "text": "npc.mmmo.petra",
+          "do": [
+            "answer:grania_crystal:1"
+          ],
+          "next": "grania_crystal_wrong"
+        },
+        {
+          "text": "npc.mmmo.wren",
+          "do": [
+            "answer:grania_crystal:2"
+          ],
+          "next": "grania_crystal_right"
+        },
+        {
+          "text": "dialogue.mmmo.magnus.grania_crystal_ask.c3"
+        }
+      ]
+    },
+    "grania_crystal_right": {
+      "text": "dialogue.mmmo.magnus.grania_crystal_right"
+    },
+    "grania_crystal_wrong": {
+      "text": "dialogue.mmmo.magnus.grania_crystal_wrong"
     }
   }
 }

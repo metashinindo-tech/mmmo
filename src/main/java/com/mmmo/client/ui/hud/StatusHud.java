@@ -19,7 +19,6 @@ public final class StatusHud implements HudElement {
     /** 残りがこの tick を切ったら点滅させる。 */
     private static final int BLINK_TICKS = 60;
     private static final float LABEL_SCALE = 0.75F;
-    private static final net.minecraft.resources.ResourceLocation FRAME = com.mmmo.Mmmo.id("hud_status");
 
     @Override
     public void render(GuiGraphics g, Minecraft mc, DeltaTracker delta) {
@@ -31,7 +30,7 @@ public final class StatusHud implements HudElement {
         for (MobEffectInstance e : list) {
             Rect r = UiLayout.statusIcon(g.guiWidth(), g.guiHeight(), i++);
             boolean blink = !e.isInfiniteDuration() && e.getDuration() < BLINK_TICKS && (e.getDuration() / 5) % 2 == 0;
-            g.blitSprite(FRAME, r.x(), r.y(), r.w(), r.h());   // 木の縁の暗い枠(2026-11-24「写真のように」。tools/gen_hud.py)
+            g.blitSprite(e.getEffect().value().isBeneficial() ? com.mmmo.client.ui.UiSprites.CARD : com.mmmo.client.ui.UiSprites.CARD_RING, r.x() - 1, r.y() - 1, r.w() + 3, r.h() + 3);   // 良い効果は生成り、害のある物は朱の紙
             TextureAtlasSprite sprite = mc.getMobEffectTextures().get(e.getEffect());
             if (blink) g.setColor(1F, 1F, 1F, 0.45F);
             g.blit(r.x() + 2, r.y() + 2, 0, r.w() - 4, r.h() - 4, sprite);

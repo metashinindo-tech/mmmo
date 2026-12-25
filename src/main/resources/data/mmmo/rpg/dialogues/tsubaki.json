@@ -2,6 +2,12 @@
   "entries": [
     {
       "when": [
+        "heard:shrine_lanterns"
+      ],
+      "node": "shrine_lanterns_ask"
+    },
+    {
+      "when": [
         "quest_active:shrine_lanterns"
       ],
       "node": "shrine_lanterns_wait"
@@ -66,6 +72,41 @@
     },
     "idle": {
       "text": "dialogue.mmmo.tsubaki.idle"
+    },
+    "shrine_lanterns_ask": {
+      "text": "dialogue.mmmo.tsubaki.shrine_lanterns_ask",
+      "choices": [
+        {
+          "text": "npc.mmmo.kaede",
+          "do": [
+            "answer:shrine_lanterns:0"
+          ],
+          "next": "shrine_lanterns_wrong"
+        },
+        {
+          "text": "npc.mmmo.mizuho",
+          "do": [
+            "answer:shrine_lanterns:1"
+          ],
+          "next": "shrine_lanterns_right"
+        },
+        {
+          "text": "npc.mmmo.chiyo",
+          "do": [
+            "answer:shrine_lanterns:2"
+          ],
+          "next": "shrine_lanterns_wrong"
+        },
+        {
+          "text": "dialogue.mmmo.tsubaki.shrine_lanterns_ask.c3"
+        }
+      ]
+    },
+    "shrine_lanterns_right": {
+      "text": "dialogue.mmmo.tsubaki.shrine_lanterns_right"
+    },
+    "shrine_lanterns_wrong": {
+      "text": "dialogue.mmmo.tsubaki.shrine_lanterns_wrong"
     }
   }
 }

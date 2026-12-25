@@ -5,9 +5,9 @@
   ],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:game_meat",
-      "count": 4,
+      "type": "choose",
+      "target": "halven_meat",
+      "count": 1,
       "x": 250,
       "z": -60,
       "radius": 70
@@ -15,5 +15,27 @@
   ],
   "exp_ratio": 0.035,
   "turn_in": "nell",
-  "chapter": -1
+  "chapter": -1,
+  "options": [
+    {
+      "give": {
+        "mmmo:game_meat": 4
+      },
+      "gift": [
+        "mmmo:riefe_meal_meat",
+        "mmmo:riefe_meal_meat",
+        "mmmo:riefe_meal_meat"
+      ]
+    },
+    {
+      "give": {
+        "mmmo:meadow_herb": 5
+      },
+      "gift": [
+        "mmmo:riefe_meal_herb",
+        "mmmo:riefe_meal_herb",
+        "mmmo:riefe_meal_herb"
+      ]
+    }
+  ]
 }

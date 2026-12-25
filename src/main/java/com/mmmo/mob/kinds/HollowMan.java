@@ -15,6 +15,7 @@ import net.minecraft.world.phys.Vec3;
 /**
  * 虚ろ人(エルダ大森林 Lv17〜20)。願いを奪われて抜け殻になった人。北の廃村の周りを彷徨う。遅い。
  * 技: 引き裂き(パリィ可)/ 掴みかかり(パリィ不可。避ける。掴まれると動けない)。
+ * 3 つ目の技(2026-12-24): cry = 呼び声(近くの同じ種類が急ぐ。溜めをスキルで崩す)。型は ai/ThirdMoves、動きは tools/gen_third_moves.py。
  * 攻略の答え: 掴みかかりは横へ避けて、よろめいた隙に打つ。引き裂きはパリィで返す。
  */
 public class HollowMan extends MmmoMob {
@@ -59,6 +60,7 @@ public class HollowMan extends MmmoMob {
                     if (k < 6) Moves.dash(m, m.moveVec(), GRAB_SPEED);
                     if (Moves.touch(m, t, 0.5) && m.markOnce("hit")) Moves.hit(m, grab, t, Moves.atk(m, 1.4F), Vec3.ZERO, 0, ModEffects.STUN, GRAB_STUN);
                 });
-        return List.of(claw, grab);
+        return List.of(claw, grab,
+                com.mmmo.mob.ai.ThirdMoves.cry("cry", 12, 20, 16, 280, 0x9FB8C8, net.minecraft.sounds.SoundEvents.ZOMBIE_VILLAGER_AMBIENT));
     }
 }

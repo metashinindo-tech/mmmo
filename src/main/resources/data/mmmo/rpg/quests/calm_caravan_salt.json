@@ -5,15 +5,40 @@
   ],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:salt_crystal",
-      "count": 4,
-      "x": -850,
-      "z": -3325,
-      "radius": 55
+      "type": "talk",
+      "target": "jamila",
+      "count": 1,
+      "x": -1366,
+      "z": -3634,
+      "radius": 3
+    },
+    {
+      "type": "talk",
+      "target": "tamuz",
+      "count": 1,
+      "x": -1367,
+      "z": -3646,
+      "radius": 3
+    },
+    {
+      "type": "talk",
+      "target": "basim",
+      "count": 1,
+      "x": -1358,
+      "z": -3591,
+      "radius": 3
+    },
+    {
+      "type": "answer",
+      "target": "calm_caravan_salt",
+      "count": 1,
+      "x": -1350,
+      "z": -3635,
+      "radius": 3
     }
   ],
   "exp_ratio": 0.04,
   "turn_in": "rahim",
-  "chapter": -1
+  "chapter": -1,
+  "answer": 2
 }

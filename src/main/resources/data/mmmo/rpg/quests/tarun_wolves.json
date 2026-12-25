@@ -5,12 +5,12 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:frost_wolf",
-      "count": 6,
-      "x": 1550,
-      "z": -3100,
-      "radius": 55
+      "type": "guard",
+      "target": "tarun_wolves",
+      "count": 60,
+      "x": 1541,
+      "z": -3178,
+      "radius": 8
     }
   ],
   "exp_ratio": 0.04,

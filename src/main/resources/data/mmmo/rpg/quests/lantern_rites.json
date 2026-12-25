@@ -5,12 +5,12 @@
   ],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:ferry_coin",
-      "count": 4,
-      "x": 1300,
-      "z": -1650,
-      "radius": 60
+      "type": "haul",
+      "target": "lantern_rites",
+      "count": 1,
+      "x": 1509,
+      "z": -1322,
+      "radius": 8
     }
   ],
   "exp_ratio": 0.021,

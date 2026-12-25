@@ -33,11 +33,6 @@ FILES = [
     ("Curios API", "curios", 309927, 9806453, "9.6.1", "必須"),
     ("Handcrafted", "handcrafted", 538214, 6330030, "4.0.3", "必須"),
     ("Resourceful Lib", "resourceful-lib", 570073, 5973188, "3.0.12", "必須(Handcrafted の前提)"),
-    # E20 Simply Tooltips(必須。クライアントだけ。2026-12-18)と前提(Curse Maven で落として modId と版を確かめた)
-    ("Simply Tooltips", "simply-tooltips", 1475755, 8715141, "0.1.5", "必須(装備のツールチップの枠)"),
-    ("Architectury API", "architectury-api", 419699, 8492726, "13.0.11", "必須(Simply Tooltips の前提)"),
-    ("Fzzy Config", "fzzy-config", 1005914, 8883390, "0.7.7", "必須(Simply Tooltips の前提)"),
-    ("Kotlin for Forge", "kotlin-for-forge", 351264, 8335665, "5.12.0", "必須(Fzzy Config の前提)"),
     # 推奨
     ("Tide 2", "tide", 884685, 8570111, "2.1.1", "推奨(釣り)"),
     ("Cloth Config API", "cloth-config", 348521, 5729127, "15.0.140", "推奨(Tide の前提)"),
@@ -56,7 +51,7 @@ FILES = [
 ]
 EXCALIBUR_FILE = "Excalibur_V1.21.1.zip"
 # MMMO を CurseForge に載せたら (projectID, fileID) を書く
-MMMO_PROJECT = (1881924, 10418761)  # CurseForge の MMMO 0.1.3(2026-12-19。0.1.2 は 10405819、0.1.1 は 10405291、0.1.0 は 10383237)
+MMMO_PROJECT = (1881924, 10547443)  # CurseForge の MMMO 0.1.4(2026-12-23。0.1.3 は 10418761、0.1.2 は 10405819、0.1.1 は 10405291、0.1.0 は 10383237)
 # MMMO Shader を CurseForge に載せた番号 (projectID, fileID, ファイル名)。CurseForge のパックは CurseForge に無い物を入れられないので overrides でなくこちら
 MMMO_SHADER = (1882129, 10385216, "MMMO-Shader.zip")  # 2026-12-18 に上げた
 # MMMO Lite(perf ブランチの perf/)を CurseForge に載せた番号 (projectID, fileID)。依頼者 2026-12-18「パックに入れる」

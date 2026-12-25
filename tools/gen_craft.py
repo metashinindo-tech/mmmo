@@ -638,6 +638,9 @@ DROPS = {
     'mire_hydra': [('mmmo:hydra_fang', 1.0)],
 }
 
+# 場所ごとの変種(2026-12-24。mob/Variants)は元の種類と同じ物を落とす
+for _v, _b in {'wind_wolf': 'plains_wolf', 'wheat_wolf': 'plains_wolf', 'scrap_boar': 'horned_boar', 'hive_boar': 'horned_boar', 'lake_wolf': 'frost_wolf', 'mine_wolf': 'frost_wolf', 'jar_bandit': 'bandit', 'hourglass_bandit': 'bandit', 'mesa_jackal': 'coin_jackal', 'bolt_jackal': 'coin_jackal'}.items(): DROPS[_v] = DROPS[_b]
+
 LINES = {'smith': '鍛冶', 'alchemy': '錬金', 'cooking': '料理', 'jewel': '装飾'}
 GROUPS = {'metal': '金属', 'wood': '木材', 'gem': '宝石', 'herb': '薬草', 'meat': '肉', 'fish': '魚', 'mushroom': '茸'}
 ROLES = {'main': '主の素材', 'supplement': '補助の素材', 'catalyst': '触媒'}

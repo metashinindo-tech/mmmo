@@ -1,0 +1,22 @@
+{
+  "slash": {
+    "windup": 10,
+    "active": 4,
+    "recover": 10
+  },
+  "jar": {
+    "windup": 14,
+    "active": 4,
+    "recover": 14
+  },
+  "blast": {
+    "windup": 18,
+    "active": 14,
+    "recover": 16
+  },
+  "feint": {
+    "windup": 8,
+    "active": 24,
+    "recover": 18
+  }
+}

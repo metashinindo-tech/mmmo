@@ -1,0 +1,46 @@
+{
+  "type": "raid",
+  "x": 340,
+  "z": -3330,
+  "radius": 60,
+  "per_day": 0.15,
+  "duration": 6000,
+  "waves": [
+    [
+      {
+        "mob": "mmmo:frost_wolf",
+        "count": 4,
+        "level": 31
+      }
+    ],
+    [
+      {
+        "mob": "mmmo:mine_wolf",
+        "count": 2,
+        "level": 32
+      },
+      {
+        "mob": "mmmo:frost_wolf",
+        "count": 2,
+        "level": 32
+      },
+      {
+        "mob": "mmmo:frost_sprite",
+        "count": 2,
+        "level": 32
+      }
+    ],
+    [
+      {
+        "mob": "mmmo:key_hunter",
+        "count": 4,
+        "level": 33
+      },
+      {
+        "mob": "mmmo:hunter_captain",
+        "count": 1,
+        "level": 34
+      }
+    ]
+  ]
+}

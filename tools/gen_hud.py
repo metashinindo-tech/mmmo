@@ -143,45 +143,6 @@ def offhand(right):
     return px[:, ::-1].copy() if right else px
 
 
-def skill_slot(kind):
-    """スキルの枠(20×20。印は 2〜18)。kind: plain = 焦茶、selected = 銅の縁と明るい焦茶(発動のキーで使う枠)、ult = 銅の縁と焦茶(奥義)。"""
-    w = 20
-    px = canvas(w, w)
-    outline_rect(px, 0, 0, w, w)
-    if kind == 'plain':
-        outline_rect(px, 1, 1, w - 1, w - 1, WOOD_D)
-        slot_cell(px, 2, 2, w - 2, w - 2)
-        return px
-    fill(px, 1, 1, w - 1, w - 1, GOLD)
-    fill(px, 1, 1, w - 1, 2, GOLD_L)
-    fill(px, 1, 1, 2, w - 1, GOLD_L)
-    fill(px, 1, w - 2, w - 1, w - 1, GOLD_D)
-    fill(px, w - 2, 1, w - 1, w - 1, GOLD_D)
-    if kind == 'ult':
-        slot_cell(px, 2, 2, w - 2, w - 2)
-        for (x, y) in ((1, 1), (w - 2, 1), (1, w - 2), (w - 2, w - 2)):
-            px[y, x, :3] = GOLD_X
-        return px
-    for y in range(2, w - 2):
-        t = (y - 2) / (w - 5)
-        col = tuple(int(SEL_L[k] * (1 - t) + SEL_D[k] * t) for k in range(3))
-        fill(px, 2, y, w - 2, y + 1, col)
-    fill(px, 2, 2, w - 2, 3, SEL_D)
-    fill(px, 2, 2, 3, w - 2, SEL_D)
-    return px
-
-
-def plate():
-    """スキルの枠の後ろの木の台(九分割 16×16、縁 4)。"""
-    w = 16
-    px = canvas(w, w)
-    wood(px, 0, 0, w, w, 29)
-    fill(px, 1, 1, w - 1, 2, WOOD_HI)
-    fill(px, 1, w - 2, w - 1, w - 1, WOOD_D)
-    outline_rect(px, 0, 0, w, w)
-    return px, 4
-
-
 # ---- 本作の HUD ----
 
 def frame():
@@ -300,23 +261,8 @@ def _icon(rows, cols):
     return px
 
 
-def status_frame():
-    """状態異常の印の枠(九分割 18×18、縁 3)。中は暗い。"""
-    w = 18
-    px = canvas(w, w)
-    fill(px, 0, 0, w, w, OUTLINE)
-    fill(px, 1, 1, w - 1, w - 1, WOOD_M)
-    fill(px, 1, 1, w - 1, 2, WOOD_HI)
-    fill(px, 1, w - 2, w - 1, w - 1, WOOD_D)
-    fill(px, 2, 2, w - 2, w - 2, OUTLINE)
-    fill(px, 3, 3, w - 3, w - 3, (46, 32, 30))
-    fill(px, 3, 3, w - 3, 4, (30, 20, 18))
-    return px, 3
-
-
-SPRITES = {'hud_panel': panel, 'hud_bar': bar, 'hud_status': status_frame, 'hud_plate': plate}
-PLAIN = {'hud_frame': frame, 'hud_level': level, 'hud_compass': compass, 'hud_heart': heart, 'hud_gem': gem,
-         'hud_slot': lambda: skill_slot('plain'), 'hud_slot_selected': lambda: skill_slot('selected'), 'hud_slot_ult': lambda: skill_slot('ult')}
+SPRITES = {'hud_panel': panel, 'hud_bar': bar}
+PLAIN = {'hud_frame': frame, 'hud_level': level, 'hud_compass': compass, 'hud_heart': heart, 'hud_gem': gem}
 
 
 def save(px, path, border=0):
@@ -353,9 +299,6 @@ def main():
     ui.alpha_composite(made['hud_frame'][0], (hbx - 20, hby - 5))
     ui.alpha_composite(made['hotbar'][0], (hbx, hby))
     ui.alpha_composite(made['offhand_left'][0], (hbx - 29, H - 23))
-    ui.alpha_composite(nine(*made['hud_plate'], 118, 26), (W - 124, H - 29))
-    for i, k in enumerate(('hud_slot_selected', 'hud_slot', 'hud_slot', 'hud_slot', 'hud_slot_ult')):
-        ui.alpha_composite(made[k][0], (W - 121 + i * 22 + (4 if i == 4 else 0), H - 26))
     ui.alpha_composite(made['hotbar_selection'][0], (hbx - 1, hby - 1))
     xp = Image.new('RGBA', (80, 3), (240, 192, 64, 255))
     ui.alpha_composite(xp, (hbx - 4, hby - 4))
@@ -368,8 +311,6 @@ def main():
     ui.alpha_composite(made['hud_gem'][0], (lvl[0] + 30 + pw - 9, hby - 13))
     ui.alpha_composite(made['hud_compass'][0], (hbx - 25, hby - 1))
     ui.alpha_composite(made['hud_level'][0], lvl)
-    for i in range(4):
-        ui.alpha_composite(nine(*made['hud_status'], 18, 18), (10 + i * 20, 4))
     sheet = Image.new('RGBA', (W * 3, H * 5 + 10), (40, 40, 40, 255))
     sheet.alpha_composite(ui.resize((W * 2, H * 2), Image.NEAREST), (0, 0))
     sheet.alpha_composite(ui.resize((W * 3, H * 3), Image.NEAREST), (0, H * 2 + 10))

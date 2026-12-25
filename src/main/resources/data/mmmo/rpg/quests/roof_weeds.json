@@ -5,15 +5,15 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:weed_embracer",
-      "count": 4,
-      "x": 1600,
-      "z": -1050,
-      "radius": 60
+      "type": "rush",
+      "target": "roof_weeds",
+      "count": 5,
+      "x": 1871,
+      "z": -1117,
+      "radius": 8
     }
   ],
-  "exp_ratio": 0.027,
+  "exp_ratio": 0.065,
   "turn_in": "yanagi",
   "chapter": -1
 }

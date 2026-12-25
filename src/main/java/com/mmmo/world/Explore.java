@@ -195,6 +195,7 @@ public final class Explore {
         for (int i = 0; i < c.nodes().size(); i++) {
             EldaCaves.Node room = c.nodes().get(i);
             if (room.kind() != EldaCaves.Kind.HALL && room.kind() != EldaCaves.Kind.SIDE) continue;
+            if (com.mmmo.world.cave.CaveTricks.busy(c.id())) break;   // 仕掛けの間は、部屋の敵を足さない
             // 部屋を埋めた後は ROOM_RESPAWN の間は足さない(依頼者の指摘 2026-11-22「無限に湧く」: 前は倒すと 1 秒で足していた)
             String key = c.id() + "#" + i;
             Long filled = ROOM_FILLED.get(key);
@@ -253,6 +254,28 @@ public final class Explore {
             if (create(level, e.mob(), at[0], at[1], at[2], lv, party, rand) != null) made++;
         }
         return made;
+    }
+
+    /** 仕掛けが呼ぶ敵: その洞窟の表から n 体を near の周り(min〜max)に出し、who を狙わせる。 */
+    public static List<MmmoMob> call(ServerLevel level, CaveDef def, net.minecraft.world.phys.Vec3 near, int n, double min, double max, @javax.annotation.Nullable net.minecraft.world.entity.LivingEntity who) {
+        RandomSource rand = level.getRandom();
+        List<MmmoMob> out = new java.util.ArrayList<>();
+        for (int i = 0; i < n; i++) {
+            SpawnTable.Entry e = pick(def.table(), rand);
+            if (e == null) break;
+            for (int t = 0; t < 16; t++) {
+                double a = rand.nextDouble() * Math.PI * 2, d = min + rand.nextDouble() * (max - min);
+                BlockPos at = com.mmmo.world.cave.CaveTricks.stand(level, near.x + Math.cos(a) * d, near.z + Math.sin(a) * d, (int) Math.floor(near.y), 1);
+                if (at == null) continue;
+                MmmoMob m = create(level, e.mob(), at.getX(), at.getY(), at.getZ(), e.levelMin() + rand.nextInt(e.levelMax() - e.levelMin() + 1), 1, rand);
+                if (m != null) {
+                    if (who != null) m.setTarget(who);
+                    out.add(m);
+                }
+                break;
+            }
+        }
+        return out;
     }
 
     private static MmmoMob create(ServerLevel level, net.minecraft.resources.ResourceLocation type, int x, int y, int z, int lv, int party, RandomSource rand) {

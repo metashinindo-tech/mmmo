@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "when": [
+        "quest_active:shrine_lanterns"
+      ],
+      "node": "shrine_lanterns_say"
+    },
+    {
       "when": [],
       "node": "idle"
     }
@@ -26,6 +32,18 @@
         },
         {
           "text": "dialogue.mmmo.chiyo.idle.c1"
+        }
+      ]
+    },
+    "shrine_lanterns_say": {
+      "text": "dialogue.mmmo.chiyo.shrine_lanterns_say",
+      "choices": [
+        {
+          "text": "dialogue.mmmo.chiyo.shrine_lanterns_say.c0"
+        },
+        {
+          "text": "dialogue.mmmo.chiyo.shrine_lanterns_say.c1",
+          "next": "idle"
         }
       ]
     }

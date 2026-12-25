@@ -71,7 +71,13 @@
             "level": 9
           }
         ]
-      ]
+      ],
+      "trick": {
+        "kind": "vent",
+        "block": "minecraft:chiseled_stone_bricks",
+        "color": 13625586,
+        "fx": "gust"
+      }
     },
     {
       "room": "boss",

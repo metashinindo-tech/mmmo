@@ -19,5 +19,10 @@
     }
   ],
   "elite": "mmmo:crystal_bison",
-  "elite_level": 9
+  "elite_level": 9,
+  "trick": {
+    "kind": "collapse",
+    "block": "minecraft:andesite",
+    "prize": "minecraft:polished_granite"
+  }
 }

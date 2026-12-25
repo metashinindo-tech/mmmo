@@ -5,12 +5,12 @@
   ],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:coffin_plank",
-      "count": 4,
-      "x": 1550,
-      "z": -1500,
-      "radius": 60
+      "type": "haul",
+      "target": "coffin_planks",
+      "count": 1,
+      "x": 1580,
+      "z": -1441,
+      "radius": 8
     }
   ],
   "exp_ratio": 0.021,

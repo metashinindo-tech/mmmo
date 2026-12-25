@@ -2,6 +2,12 @@
   "entries": [
     {
       "when": [
+        "heard:miners_meat"
+      ],
+      "node": "miners_meat_ask"
+    },
+    {
+      "when": [
         "quest_active:coin_buyer"
       ],
       "node": "clue_coin_buyer"
@@ -81,6 +87,41 @@
     },
     "idle": {
       "text": "dialogue.mmmo.gunnar.idle"
+    },
+    "miners_meat_ask": {
+      "text": "dialogue.mmmo.gunnar.miners_meat_ask",
+      "choices": [
+        {
+          "text": "npc.mmmo.brand",
+          "do": [
+            "answer:miners_meat:0"
+          ],
+          "next": "miners_meat_wrong"
+        },
+        {
+          "text": "npc.mmmo.brynja",
+          "do": [
+            "answer:miners_meat:1"
+          ],
+          "next": "miners_meat_wrong"
+        },
+        {
+          "text": "npc.mmmo.eskil",
+          "do": [
+            "answer:miners_meat:2"
+          ],
+          "next": "miners_meat_right"
+        },
+        {
+          "text": "dialogue.mmmo.gunnar.miners_meat_ask.c3"
+        }
+      ]
+    },
+    "miners_meat_right": {
+      "text": "dialogue.mmmo.gunnar.miners_meat_right"
+    },
+    "miners_meat_wrong": {
+      "text": "dialogue.mmmo.gunnar.miners_meat_wrong"
     }
   }
 }

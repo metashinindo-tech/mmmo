@@ -22,6 +22,7 @@ import net.minecraft.world.phys.Vec3;
 /**
  * 泥炭の屍人(ノクト湿地 Lv47〜49)。泥炭に漬かって朽ちなかった死者。願い「不屈」の裏返し = 死ねない。体力が尽きても 1 度だけ起き上がる。
  * 技: 殴り(パリィ可)/ 叩きつけ(溜めの構え。前の扇に重い一撃)。
+ * 3 つ目の技(2026-12-24): bog = しばらく残る溜まり(離れて戦う)。型は ai/ThirdMoves、動きは tools/gen_third_moves.py。
  * 攻略の答え: 1 度目に倒れたら、起き上がる前の隙に畳みかけず、2 度目に備える。叩きつけは横へ避ける。
  */
 public class PeatWalker extends MmmoMob {
@@ -98,6 +99,7 @@ public class PeatWalker extends MmmoMob {
             Moves.cone(m, Moves.facing(m), 3.4, 60, e -> Moves.hit(m, slam, e, Moves.atk(m, 1.9F), Moves.facing(m).scale(0.8), 0.3));
             Moves.sound(m, SoundEvents.ZOMBIE_ATTACK_IRON_DOOR, 0.9F, 0.5F);
         });
-        return List.of(punch, slam);
+        return List.of(punch, slam,
+                com.mmmo.mob.ai.ThirdMoves.puddle("bog", 2, 8, 2.4, 100, 0.25F, 18, 20, 170, PEAT_COLOR, net.minecraft.world.level.block.Blocks.SOUL_SOIL, com.mmmo.mob.fx.MobFx.Kind.SLIME, net.minecraft.sounds.SoundEvents.MUD_BREAK, net.minecraft.world.effect.MobEffects.MOVEMENT_SLOWDOWN, 40));
     }
 }

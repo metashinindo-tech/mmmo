@@ -33,8 +33,14 @@ public final class DeathPenalty {
 
     /** 死んだ時の罰を掛ける(所持金と復活の場所。経験値は Progression.applyDeathPenalty、未鑑定の装備は DeathDrops)。 */
     public static void apply(ServerPlayer p, long[] lostMoney) {
+        if (ModDimensions.isRuins(p.level())) {   // 変遷する遺跡: 所持金は減らず、袋の中身が半分になる(2026-12-24)
+            lostMoney[0] = 0;
+            com.mmmo.world.ruins.Ruins.fell(p);
+            return;
+        }
         lostMoney[0] = takeMoney(p);
         if (p.level().dimension() == ModDimensions.WORLD) setRespawn(p);
+        else if (ModDimensions.isMemory(p.level())) com.mmmo.world.Memory.onDeath(p);   // 燃える前の都: 鐘の所で目を覚ます(2026-12-24)
     }
 
     /** 復活の場所に選べる転移地点(最初の町と大都市)。 */

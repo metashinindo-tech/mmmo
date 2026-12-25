@@ -5,12 +5,12 @@
   ],
   "objectives": [
     {
-      "type": "kill",
-      "target": "mmmo:bandit",
-      "count": 5,
-      "x": -1600,
-      "z": -3100,
-      "radius": 55
+      "type": "escort",
+      "target": "calm_caravan_guard",
+      "count": 1,
+      "x": -1436,
+      "z": -3233,
+      "radius": 8
     }
   ],
   "exp_ratio": 0.04,

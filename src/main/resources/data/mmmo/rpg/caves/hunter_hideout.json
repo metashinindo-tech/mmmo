@@ -19,5 +19,10 @@
     }
   ],
   "elite": "mmmo:hunter_captain",
-  "elite_level": 34
+  "elite_level": 34,
+  "trick": {
+    "kind": "plunder",
+    "block": "minecraft:barrel",
+    "prize": "minecraft:barrel"
+  }
 }

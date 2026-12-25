@@ -68,6 +68,11 @@ public final class DungeonRun {
         public int boost;
         public boolean fighting, cleared, primed;
         public final List<UUID> alive = new ArrayList<>();
+        /** 部屋の仕掛け(cave/DungeonTricks): 解いたか(仕掛けの無い段は true)・動いている物・やり直しの時刻。 */
+        public boolean solved = true;
+        @Nullable
+        public com.mmmo.world.cave.Tricks.Run trick;
+        public long retryAt;
         /** 鍵で入ることを許された人(鍵を使った人と組の仲間。作り直すまで。DungeonKeys)。 */
         public final java.util.Set<UUID> allowed = new java.util.HashSet<>();
         /** 最初の段を封じた時刻(地上の世界のゲーム時刻。-1 = まだ)と、踏破にかかった tick(-1 = まだ)。 */
@@ -243,12 +248,13 @@ public final class DungeonRun {
             return;
         }
         if (aliveCount(level, run) > 0) return;
-        run.wave++;
+        if (run.wave < st.waves().size()) run.wave++;
         if (run.wave < st.waves().size()) {
             run.gap = WAVE_GAP;
             tell(inside, Component.translatable("dungeon.mmmo.wave", run.wave + 1, st.waves().size()));
             return;
         }
+        if (!run.solved) return;   // 仕掛けが残っている
         // 段の終わり: 封印を解いて次へ
         run.fighting = false;
         run.stage++;
@@ -280,10 +286,50 @@ public final class DungeonRun {
         sound(level, inside, SoundEvents.IRON_DOOR_CLOSE);
         tell(inside, Component.translatable("dungeon.mmmo.sealed"));
         spawnWave(level, run, site, st, room);
+        com.mmmo.world.cave.DungeonTricks.begin(level, run, site, st, room, inside);
+    }
+
+    /** 動いているダンジョン(仕掛けを毎 tick 進める)。 */
+    public static void active(ServerLevel level, java.util.function.BiConsumer<DungeonSite, Run> each) {
+        Map<String, Run> here = RUNS.get(level.dimension());
+        if (here == null) return;
+        for (DungeonSite site : Dungeons.ALL) {
+            Run r = here.get(site.id());
+            if (r != null && (r.fighting || r.trick != null)) each.accept(site, r);
+        }
+    }
+
+    /** 仕掛けの呼ぶ敵: その段の波に出る種類から。倒すまで扉は開かない。 */
+    public static List<MmmoMob> call(ServerLevel level, Run run, DungeonDef.Stage st, net.minecraft.world.phys.Vec3 near, int n, double min, double max, @Nullable ServerPlayer who) {
+        List<DungeonDef.Group> all = new ArrayList<>();
+        for (List<DungeonDef.Group> w : st.waves()) for (DungeonDef.Group g : w) if (g.count() > 1) all.add(g);   // 1 体だけの群れは中ボスなので呼ばない
+        if (all.isEmpty()) for (List<DungeonDef.Group> w : st.waves()) all.addAll(w);
+        List<MmmoMob> out = new ArrayList<>();
+        RandomSource rand = level.getRandom();
+        for (int i = 0; i < n && !all.isEmpty(); i++) {
+            DungeonDef.Group g = all.get(rand.nextInt(all.size()));
+            for (int t = 0; t < 16; t++) {
+                double a = rand.nextDouble() * Math.PI * 2, d = min + rand.nextDouble() * (max - min);
+                BlockPos at = com.mmmo.world.cave.CaveTricks.stand(level, near.x + Math.cos(a) * d, near.z + Math.sin(a) * d, (int) Math.floor(near.y), 1);
+                if (at == null || !(BuiltInRegistries.ENTITY_TYPE.get(g.mob()).create(level) instanceof MmmoMob mob)) continue;
+                mob.moveTo(at.getX() + 0.5, at.getY(), at.getZ() + 0.5, rand.nextFloat() * 360F, 0F);
+                mob.setMobLevel(g.level() + run.boost);
+                mob.setPartySize(run.party);
+                mob.addTag(TAG);
+                mob.setPersistenceRequired();
+                if (!level.addFreshEntity(mob)) break;
+                if (who != null) mob.setTarget(who);
+                run.alive.add(mob.getUUID());
+                com.mmmo.mob.fx.MobFx.play(level, com.mmmo.mob.fx.MobFx.Kind.APPEAR, mob.position(), mob.getBbWidth() + 0.6, mob.hitColor());
+                out.add(mob);
+                break;
+            }
+        }
+        return out;
     }
 
     /** 階のあるダンジョンでは、部屋の床から天井までの高さにいるか(無いダンジョンはいつも true)。 */
-    static boolean inRoomHeight(ServerPlayer p, DungeonSite site, DungeonLayout.Room room) {
+    public static boolean inRoomHeight(ServerPlayer p, DungeonSite site, DungeonLayout.Room room) {
         if (!site.levels()) return true;
         int floor = site.roomFloor(room.id());
         return p.getY() > floor && p.getY() < floor + room.air() + 2;
@@ -291,7 +337,7 @@ public final class DungeonRun {
 
     /** 今の波を出す。 */
     static void spawnWave(ServerLevel level, Run run, DungeonSite site, DungeonDef.Stage st, DungeonLayout.Room room) {
-        run.alive.clear();
+        run.alive.removeIf(u -> !(level.getEntity(u) instanceof MmmoMob m) || !m.isAlive());   // 仕掛けが呼んだ敵は残す
         RandomSource rand = level.getRandom();
         for (DungeonDef.Group g : st.waves().get(run.wave)) {
             EntityType<?> type = BuiltInRegistries.ENTITY_TYPE.get(g.mob());
@@ -406,6 +452,8 @@ public final class DungeonRun {
             if (e != null) e.discard();
         }
         run.alive.clear();
+        com.mmmo.world.cave.DungeonTricks.clear(run);
+        run.solved = true;
         run.allowed.clear();
         run.paid.clear();
         run.startedAt = -1;

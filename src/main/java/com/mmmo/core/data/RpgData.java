@@ -39,6 +39,7 @@ public final class RpgData {
             NpcDefs.LOADER,
             Dialogues.LOADER,
             QuestDefs.LOADER,
+            com.mmmo.quest.QuestScene.LOADER,
             com.mmmo.world.DungeonDef.LOADER,
             com.mmmo.world.Explore.LOADER,
             com.mmmo.economy.Shops.LOADER,

@@ -19,5 +19,11 @@
     }
   ],
   "elite": "mmmo:puppet_spider",
-  "elite_level": 47
+  "elite_level": 47,
+  "trick": {
+    "kind": "vent",
+    "block": "minecraft:mud_bricks",
+    "color": 11575392,
+    "fx": "spores"
+  }
 }

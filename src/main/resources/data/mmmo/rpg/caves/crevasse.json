@@ -19,5 +19,10 @@
     }
   ],
   "elite": "mmmo:ice_ape",
-  "elite_level": 40
+  "elite_level": 40,
+  "trick": {
+    "kind": "collapse",
+    "block": "minecraft:blue_ice",
+    "prize": "minecraft:snow_block"
+  }
 }

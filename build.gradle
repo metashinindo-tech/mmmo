@@ -58,7 +58,9 @@ neoForge {
         gameTestServer {
             type = "gameTestServer"
             // -PauditMobs=<先> = 敵の技の点検、-PauditLoad=<先> = 重さの点検だけを走らせる(gametest/*AuditGameTests。普段の試験には入らない)
-            systemProperty 'neoforge.enabledGameTestNamespaces', project.hasProperty('auditMobs') || project.hasProperty('auditLoad') ? 'mmmo_audit' : project.mod_id
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.hasProperty('auditMobs') || project.hasProperty('auditLoad') || project.hasProperty('bakeScenes') ? 'mmmo_audit' : project.mod_id
+            // -PbakeScenes = 依頼の場面(護衛・追跡など)の道筋を地形から焼く(tools/gen_quest_scenes.py の表 → tools/quest_scenes_baked.json)
+            if (project.hasProperty('bakeScenes')) systemProperty 'mmmo.bakeScenes', file('tools').absolutePath
             if (project.hasProperty('auditLoad')) systemProperty 'mmmo.audit.load', project.property('auditLoad')
             if (project.hasProperty('auditMobs')) {
                 systemProperty 'mmmo.audit.out', project.property('auditMobs')
@@ -116,13 +118,6 @@ dependencies {
 
     // E4 Curios(必須): 装飾品枠。jar には含めない
     implementation "maven.modrinth:curios:${curios_version}"
-
-    // E20 Simply Tooltips(必須。クライアントだけ。2026-12-18 承認): 装備のツールチップの枠(client/EpicFightTooltipOff が名前と反射で繋ぐ。クラスは読まない)。
-    // 前提の Architectury・Fzzy Config・Kotlin for Forge と一緒に開発時の起動へ入れる。jar には含めない(Timefall Development License 1.2)
-    localRuntime "maven.modrinth:simply-tooltips:${simply_tooltips_version}"
-    localRuntime "maven.modrinth:architectury-api:${architectury_version}"
-    localRuntime "maven.modrinth:fzzy-config:${fzzy_config_version}"
-    localRuntime "maven.modrinth:kotlin-for-forge:${kotlin_for_forge_version}"
 
     // E12 Handcrafted(必須): 街の家具と飾り(world/ の拠点が置く)。前提の Resourceful Lib は開発時の起動用。jar には含めない
     implementation "maven.modrinth:handcrafted:${handcrafted_version}"

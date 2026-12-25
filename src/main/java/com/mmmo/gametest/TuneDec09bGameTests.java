@@ -213,7 +213,7 @@ public class TuneDec09bGameTests {
         helper.succeed();
     }
 
-    /** 絵: 16×16 のまま残っていた 5 品は第 4 版の絵(32×32)、修練の装身具はほかの装飾品と同じ元の絵(textures/item/acc)。模型の指す絵がある。 */
+    /** 絵: 5 品は 16×16 の絵(gen_human_items.py。2026-12-24)、修練の装身具はほかの装飾品と同じ元の絵(textures/item/acc)。模型の指す絵がある。 */
     @GameTest(template = "empty", timeoutTicks = 20)
     public static void leftoverIconsRedrawn(GameTestHelper helper) throws Exception {
         for (String name : java.util.List.of("class_scroll", "card_pack", "wyvern_whistle", "wyvern_speed_charm", "wyvern_stamina_feed",
@@ -225,7 +225,7 @@ public class TuneDec09bGameTests {
             try (java.io.InputStream in = Mmmo.class.getResourceAsStream("/assets/mmmo/textures/" + tex.substring(5) + ".png")) {
                 T.check(in != null, name + " の絵が無い");
                 var img = javax.imageio.ImageIO.read(in);
-                T.check(img.getWidth() == (training ? 16 : 32) && img.getHeight() == img.getWidth(), name + " の絵の大きさ " + img.getWidth());
+                T.check(img.getWidth() == 16 && img.getHeight() == img.getWidth(), name + " の絵の大きさ " + img.getWidth());
             }
         }
         helper.succeed();

@@ -17,6 +17,7 @@ import net.minecraft.world.phys.Vec3;
 /**
  * 若木の番兵(エルダ大森林の精鋭 Lv14〜20)。森を守る若い木の巨人。強靱が高い(重装)。
  * 技: 叩き潰し(両腕を振り下ろす。パリィ可)/ 根の噴出(溜めの構え。相手の足元に印。少し遅れて根が突き上がる)。
+ * 3 つ目の技(2026-12-24): sweep = 二段(2 打目まで待ってパリィ)。型は ai/ThirdMoves、動きは tools/gen_third_moves.py。
  * 攻略の答え: 叩き潰しはパリィで返すと崩れる。根は印を見て外へ出る。溜めの間にスキルを当てると崩れる。
  */
 public class SaplingSentinel extends MmmoMob {
@@ -75,6 +76,7 @@ public class SaplingSentinel extends MmmoMob {
                         Moves.sound(m, SoundEvents.ROOTED_DIRT_BREAK, 1.4F, 0.7F);
                     }
                 });
-        return List.of(smash, roots);
+        return List.of(smash, roots,
+                com.mmmo.mob.ai.ThirdMoves.twice("sweep", 4.0, 75, 1.0F, 16, 14, 22, 150, net.minecraft.sounds.SoundEvents.PLAYER_ATTACK_STRONG, null, 0));
     }
 }

@@ -5,12 +5,12 @@
   ],
   "objectives": [
     {
-      "type": "deliver",
-      "target": "mmmo:glass_fin",
-      "count": 4,
-      "x": -850,
-      "z": -3325,
-      "radius": 55
+      "type": "haul",
+      "target": "calm_glass_fins",
+      "count": 1,
+      "x": -998,
+      "z": -3254,
+      "radius": 8
     }
   ],
   "exp_ratio": 0.035,

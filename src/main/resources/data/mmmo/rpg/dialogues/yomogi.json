@@ -14,6 +14,12 @@
     },
     {
       "when": [
+        "heard:sludge_antidote"
+      ],
+      "node": "sludge_antidote_ask"
+    },
+    {
+      "when": [
         "quest_active:bitter_remedy"
       ],
       "node": "clue_bitter_remedy"
@@ -139,10 +145,30 @@
       "text": "dialogue.mmmo.yomogi.peat_for_drying_wait",
       "choices": [
         {
-          "text": "dialogue.mmmo.yomogi.peat_for_drying_wait.c0"
+          "text": "dialogue.mmmo.yomogi.peat_for_drying_wait.c0",
+          "when": [
+            "can_give:peat_for_drying:0"
+          ],
+          "do": [
+            "give:peat_for_drying:0"
+          ],
+          "next": "peat_for_drying_given0"
         },
         {
           "text": "dialogue.mmmo.yomogi.peat_for_drying_wait.c1",
+          "when": [
+            "can_give:peat_for_drying:1"
+          ],
+          "do": [
+            "give:peat_for_drying:1"
+          ],
+          "next": "peat_for_drying_given1"
+        },
+        {
+          "text": "dialogue.mmmo.yomogi.peat_for_drying_wait.c2"
+        },
+        {
+          "text": "dialogue.mmmo.yomogi.peat_for_drying_wait.c3",
           "next": "idle"
         }
       ]
@@ -214,6 +240,47 @@
           "text": "dialogue.mmmo.yomogi.idle.c4"
         }
       ]
+    },
+    "sludge_antidote_ask": {
+      "text": "dialogue.mmmo.yomogi.sludge_antidote_ask",
+      "choices": [
+        {
+          "text": "npc.mmmo.kusu",
+          "do": [
+            "answer:sludge_antidote:0"
+          ],
+          "next": "sludge_antidote_wrong"
+        },
+        {
+          "text": "npc.mmmo.tatara",
+          "do": [
+            "answer:sludge_antidote:1"
+          ],
+          "next": "sludge_antidote_wrong"
+        },
+        {
+          "text": "npc.mmmo.sawa",
+          "do": [
+            "answer:sludge_antidote:2"
+          ],
+          "next": "sludge_antidote_right"
+        },
+        {
+          "text": "dialogue.mmmo.yomogi.sludge_antidote_ask.c3"
+        }
+      ]
+    },
+    "sludge_antidote_right": {
+      "text": "dialogue.mmmo.yomogi.sludge_antidote_right"
+    },
+    "sludge_antidote_wrong": {
+      "text": "dialogue.mmmo.yomogi.sludge_antidote_wrong"
+    },
+    "peat_for_drying_given0": {
+      "text": "dialogue.mmmo.yomogi.peat_for_drying_given0"
+    },
+    "peat_for_drying_given1": {
+      "text": "dialogue.mmmo.yomogi.peat_for_drying_given1"
     }
   }
 }

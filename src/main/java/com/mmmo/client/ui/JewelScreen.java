@@ -349,10 +349,9 @@ public class JewelScreen extends MmmoScreen {
         int w = 74, gap = 6, total = 2 * w + gap, x = panel.centerX() - total / 2, y = py + 22;
         for (int k = 0; k < 2; k++) {
             boolean now = game.stage == k, past = game.stage > k;
-            g.fill(x, y, x + w, y + 12, now ? 0xFF8A2E14 : past ? 0xFF6E5A3A : 0xFFB8A27A);
-            g.fill(x + 1, y + 1, x + w - 1, y + 11, now ? 0xFFB04A20 : past ? 0xFF8C7650 : 0xFFD8C49C);
+            g.blitSprite(now ? UiSprites.CHOICE_FIRST : past ? UiSprites.BUTTON_DISABLED : UiSprites.TAB, x, y - 1, w, 14);
             Component label = Component.literal((k + 1) + " ").append(Component.translatable(keys[k]));
-            UiDraw.textCentered(g, font, label, x + w / 2, y + 2, now || past ? 0xFFF2E6CC : UiTheme.TEXT_DIM);
+            UiDraw.textCentered(g, font, label, x + w / 2, y + 2, now ? UiTheme.ON_DARK : past ? UiTheme.BUTTON_TEXT_DISABLED : UiTheme.TEXT);
             x += w + gap;
         }
     }
@@ -407,7 +406,7 @@ public class JewelScreen extends MmmoScreen {
         if (sent || result != null) return;
         Hint h = hint();
         boolean blink = (game.time / 5) % 2 == 0;
-        int bg = h.now() ? (blink ? 0xFF2E7A1E : 0xFF3E9A2E) : h.warn() ? (blink ? 0xFF9A2A14 : 0xFFB83A1E) : 0xFF5A3A20;
+        int bg = h.now() ? (blink ? 0xFF2E7A1E : 0xFF3E9A2E) : h.warn() ? (blink ? 0xFF9A2A14 : 0xFFB83A1E) : 0xFF2A2030;
         g.fill(px + 8, py + 35, px + W - 8, py + 47, bg);
         String text = (h.now() || h.warn() ? "▶ " : "") + h.text().getString();
         UiDraw.textCentered(g, font, Component.literal(UiText.fit(font, text, W - 24)), panel.centerX(), py + 37, 0xFFFFF6DC);
