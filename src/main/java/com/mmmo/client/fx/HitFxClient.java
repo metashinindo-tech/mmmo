@@ -96,67 +96,9 @@ public final class HitFxClient {
         }
     }
 
-    /** ドット調の数と大きさ(段階ごと。依頼者の資料 12.1 の粒子上限 20 / 60 / 400 の内)。 */
-    public static final int[] PX_PETALS = {6, 10, 16}, PX_SHARDS = {3, 6, 10}, PX_CUBES = {3, 6, 10};
-    public static final float[] PX_PETAL_LEN = {0.9F, 1.35F, 1.9F}, PX_SHARD_LEN = {0.8F, 1.3F, 2.0F}, PX_RING = {0F, 1.1F, 1.5F}, PX_SLASH = {0.9F, 1.2F, 1.6F}, PX_SPLAT = {0F, 0.8F, 1.3F};
-    /** 当たった所を見る人の側へ出す距離(ブロック)。花びらが相手の体に全部埋まらない。 */
-    public static final double PX_FRONT = 0.45;
-
-    /**
-     * ドット調の打撃(依頼者の指示 2026-11-24。手本の動画と、依頼者の資料「マインクラフト戦闘スキルエフェクト理論 v2」の 6・10.5・12.1)。
-     * 当たった所から、炎の花びら(陰影 8 段)を立体の色々な向き(手前と上へ寄せる)へ放ち、細い棘を飛ばす。強攻撃から上は攻撃の向きを向いた
-     * 魔法陣の輪が回りながら広がり、地面に跡が残る。刃なら三日月の斬撃。面ごとに明るさの違う立方体のかけらが転がり落ちて弾む。色は属性の 8 段を焼き込んだ絵。
-     */
+    /** 通常攻撃と見本帳の技のほかの当たり(2026-12-26 から焼けて散る星と火花。前の花びら・棘・魔法陣の輪はやめた)。 */
     private static void pixel(Minecraft mc, ClientLevel level, HitFxPayload p, Entity attacker, Weapon weapon) {
-        int k = p.grade().ordinal(), pal = PixelParticle.paletteOf(p.color());
-        RandomSource rand = level.random;
-        Vec3 dir = attacker != null ? new Vec3(p.x() - attacker.getX(), 0, p.z() - attacker.getZ()) : Vec3.ZERO;
-        dir = dir.lengthSqr() > 1.0E-6 ? dir.normalize() : new Vec3(0, 0, 1);
-        Vec3 eye = mc.gameRenderer.getMainCamera().getPosition();
-        Vec3 at = new Vec3(p.x(), p.y(), p.z()), front = eye.subtract(at);
-        Vec3 c = front.lengthSqr() > 1.0E-6 ? at.add(front.normalize().scale(PX_FRONT)) : at;
-        // 炎の花びら: 向きは乱数を攻撃した側(手前)と上へ寄せる(奥へ伸びると相手の体に隠れる)。長さは段階と乱数
-        for (int i = 0; i < PX_PETALS[k]; i++) {
-            Vec3 d = new Vec3(rand.nextGaussian(), rand.nextGaussian(), rand.nextGaussian()).normalize().add(dir.scale(-0.35)).add(0, 0.3, 0).normalize();
-            float len = PX_PETAL_LEN[k] * (0.7F + rand.nextFloat() * 0.5F);
-            Vec3 v = d.scale(0.02 + rand.nextDouble() * 0.02);
-            px(mc, ModParticles.PX_PETAL.get(), c.x, c.y, c.z, v.x, v.y, v.z).ifPresent(q -> q.palette(pal).reach((float) d.x, (float) d.y, (float) d.z, len)
-                    .size(len * 0.5F, len * 0.5F).life(7 + k * 2 + rand.nextInt(4)).delay(rand.nextInt(4) == 0 ? 1 : 0));
-        }
-        // 細い棘: 根元ごと外へ飛ぶ
-        for (int i = 0; i < PX_SHARDS[k]; i++) {
-            Vec3 d = new Vec3(rand.nextGaussian(), rand.nextGaussian() * 0.7 + 0.2, rand.nextGaussian()).normalize().add(dir.scale(0.4)).normalize();
-            float len = PX_SHARD_LEN[k] * (0.6F + rand.nextFloat() * 0.6F);
-            Vec3 v = d.scale(0.22 + rand.nextDouble() * 0.18);
-            px(mc, ModParticles.PX_SHARD.get(), c.x, c.y, c.z, v.x, v.y, v.z).ifPresent(q -> q.palette(pal).reach((float) d.x, (float) d.y, (float) d.z, len)
-                    .size(len * 0.17F, len * 0.17F).life(5 + rand.nextInt(3)).drag(0.78F));
-        }
-        // 魔法陣の輪(強攻撃から): 攻撃の向きから斜めに傾けて、回りながら広がる。必殺技は二重で逆に回る
-        if (k > 0) {
-            float r0 = rand.nextFloat() * Mth.TWO_PI;
-            // 面は攻撃の向きから斜めに傾ける(真正面の丸でなく、手本のように立体の輪に見える)
-            Vec3 n = dir.add(new Vec3(-dir.z, 0, dir.x).scale(rand.nextBoolean() ? 0.7 : -0.7)).add(0, 0.45, 0).normalize();
-            px(mc, ModParticles.PX_RING.get(), c.x, c.y, c.z, 0, 0, 0).ifPresent(q -> q.palette(pal).facing((float) n.x, (float) n.y, (float) n.z)
-                    .size(PX_RING[k] * 0.55F, PX_RING[k]).life(9 + k * 3).spin(0.09F, r0));
-            if (k == 2) px(mc, ModParticles.PX_RING.get(), c.x - n.x * 0.3, c.y, c.z - n.z * 0.3, 0, 0, 0).ifPresent(q -> q.palette(pal).facing((float) n.x, (float) n.y, (float) n.z)
-                    .size(PX_RING[k] * 0.8F, PX_RING[k] * 1.4F).life(13).delay(2).spin(-0.06F, r0 + 1F));
-            // 地面の跡: 当たった所の下の地面
-            Vec3 g = ground(level, at);
-            if (g != null) px(mc, ModParticles.PX_SPLAT.get(), g.x, g.y, g.z, 0, 0, 0).ifPresent(q -> q.palette(pal).facing(0F, 1F, 0F)
-                    .size(PX_SPLAT[k] * 0.7F, PX_SPLAT[k]).life(40 + rand.nextInt(20)).spin(0F, rand.nextFloat() * Mth.TWO_PI).dim());
-        }
-        if (weapon == Weapon.BLADE || weapon == Weapon.SPEAR) {
-            float tilt = (rand.nextBoolean() ? 1F : -1F) * (0.45F + rand.nextFloat() * 0.5F);
-            px(mc, ModParticles.PX_SLASH.get(), c.x, c.y, c.z, 0, 0, 0).ifPresent(q -> q.palette(pal).size(PX_SLASH[k] * 0.85F, PX_SLASH[k]).life(5 + k).spin(0F, tilt));
-            if (k == 2) px(mc, ModParticles.PX_SLASH.get(), c.x, c.y, c.z, 0, 0, 0).ifPresent(q -> q.palette(pal).size(PX_SLASH[k] * 0.85F, PX_SLASH[k]).life(7).spin(0F, tilt + Mth.HALF_PI));
-        }
-        // 立方体のかけら: 跳ねて転がる
-        for (int i = 0; i < PX_CUBES[k]; i++) {
-            Vec3 d = new Vec3(rand.nextGaussian(), Math.abs(rand.nextGaussian()) + 0.7, rand.nextGaussian()).normalize().scale(0.16 + rand.nextDouble() * 0.18 + k * 0.03).add(dir.scale(0.1));
-            float sz = 0.05F + rand.nextFloat() * 0.04F + k * 0.01F;
-            px(mc, ModParticles.PX_CUBE.get(), at.x, at.y, at.z, d.x, d.y, d.z).ifPresent(q -> q.palette(pal).size(sz, sz).life(18 + rand.nextInt(12)).grav(1.3F).drag(0.97F)
-                    .tumble(0.25F + rand.nextFloat() * 0.3F).solid().dim());
-        }
+        com.mmmo.client.fx.book.BookShows.impact(new Vec3(p.x(), p.y(), p.z()), attacker, p.grade().ordinal(), weapon == Weapon.BLADE || weapon == Weapon.SPEAR, p.color(), attacker == mc.player);
     }
 
     /** pos から下へ 4 ブロックまでの地面の上(無ければ null)。 */

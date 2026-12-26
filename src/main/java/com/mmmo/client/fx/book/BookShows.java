@@ -264,6 +264,20 @@ public final class BookShows {
         return out;
     }
 
+    /** 当たりだけの演出の印(Show.mini。この番号 + 段階、刃なら + 10)と、同時に出す数。 */
+    static final int IMPACT = 90;
+    private static final int IMPACTS = 14;
+
+    /** 見本帳の技のほかの当たり: at に焼けて散る星と火花。grade = 0 軽い・1 重い・2 必殺。 */
+    public static void impact(Vec3 at, @Nullable Entity attacker, int grade, boolean blade, int color, boolean own) {
+        if (SHOWS.stream().filter(s -> s.mini >= IMPACT).count() >= IMPACTS) return;
+        Vec3 d = attacker == null ? new Vec3(0, 0, 1) : new Vec3(at.x - attacker.getX(), 0, at.z - attacker.getZ());
+        float yaw = d.lengthSqr() < 1.0E-4 ? 0 : (float) Math.toDegrees(Math.atan2(-d.x, d.z));
+        Vec3 dir = Vec3.directionFromRotation(0, yaw);
+        Show s = add(BookFx.Art.SPARK_CUT, new Contact(new Vec3(at.x + dir.x * 0.45, at.y - 1.12, at.z + dir.z * 0.45), yaw, Math.max(0.8, d.length()), 1, true), color, 0, own, false);
+        s.mini = IMPACT + grade + (blade ? 10 : 0);
+    }
+
     /** この人の当たりは見本帳のエフェクトが受け持つ(ticks の間)。 */
     public static void cover(int entity, int ticks) {
         ClientLevel level = Minecraft.getInstance().level;
@@ -364,7 +378,8 @@ public final class BookShows {
             if (dx * dx + dy * dy + dz * dz > VIEW * VIEW) continue;
             PEN.begin(pose, buffers, dx, dy, dz, s.yaw, s.k, s.seed, lit(LevelRenderer.getLightColor(level, BlockPos.containing(s.x, s.y + 0.6, s.z)), s.age + pt), Math.max(0.15F, Blaze.sideScale(s.own)), event.getCamera().rotation());
             soil(level, s);
-            BookArts.draw(PEN, s.age + pt, s);
+            PEN.eyes = s.own && mc.options.getCameraType().isFirstPerson();
+            EmberArts.draw(PEN, s.age + pt, s);
             PEN.end();
         }
         buffers.endBatch();

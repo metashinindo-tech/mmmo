@@ -51,7 +51,7 @@ FILES = [
 ]
 EXCALIBUR_FILE = "Excalibur_V1.21.1.zip"
 # MMMO を CurseForge に載せたら (projectID, fileID) を書く
-MMMO_PROJECT = (1881924, 10547443)  # CurseForge の MMMO 0.1.4(2026-12-23。0.1.3 は 10418761、0.1.2 は 10405819、0.1.1 は 10405291、0.1.0 は 10383237)
+MMMO_PROJECT = (1881924, 10599261)  # CurseForge の MMMO 0.1.5(2026-12-25。0.1.4 は 10547443、0.1.3 は 10418761、0.1.2 は 10405819、0.1.1 は 10405291、0.1.0 は 10383237)
 # MMMO Shader を CurseForge に載せた番号 (projectID, fileID, ファイル名)。CurseForge のパックは CurseForge に無い物を入れられないので overrides でなくこちら
 MMMO_SHADER = (1882129, 10385216, "MMMO-Shader.zip")  # 2026-12-18 に上げた
 # MMMO Lite(perf ブランチの perf/)を CurseForge に載せた番号 (projectID, fileID)。依頼者 2026-12-18「パックに入れる」

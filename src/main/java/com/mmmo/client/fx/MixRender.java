@@ -1,6 +1,7 @@
 package com.mmmo.client.fx;
 
 import com.mmmo.Mmmo;
+import com.mmmo.client.fx.book.Ember;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.blaze3d.vertex.VertexConsumer;
 import net.minecraft.client.Minecraft;
@@ -71,27 +72,99 @@ public final class MixRender {
 
     // ---- 刃の軌跡
 
+    /** 帯(2026-12-26 から焼けて散る絵 client/fx/book/Ember): 先が白く、尾から冷めて、ドットの塊に崩れる。 */
     private static final class Ribbon extends Item {
+        /** 絵ごと: 名前、縦のドットの半分 ÷ 帯の太さの半分。 */
+        private static final String[] KIND = {"line", "cut0", "heavy"};
+        private static final float[] ROOM = {5.8F, 3.3F, 2.7F};
         float[] pts;      // 点ごとに: 明るい縁の位置 xyz(起点からの差)、幅の向き xyz
-        int pal;
+        int pal, kind;
+        /** 目の方を向く筋か(突き)。 */
+        boolean face;
 
         @Override
         void draw(PoseStack.Pose p, MultiBufferSource buffers, ClientLevel level, float pt) {
-            VertexConsumer vc = buffers.getBuffer(RenderType.entityTranslucentEmissive(tex("blade", pal, Math.min(2, age * 3 / life))));
-            int n = pts.length / 6;
+            float t = 0.5F + (age + pt) * EMBER_END / life;
+            float glow = Ember.softOf(t) * (Minecraft.getInstance().options.getCameraType().isFirstPerson() ? 0.4F : 1);
+            int n = pts.length / 6, rgb = Ember.heat(pal, 0.55F);
+            Vec3 eye = Minecraft.getInstance().gameRenderer.getMainCamera().getPosition().subtract(x, y, z);
+            float[][] a = new float[n][], b = new float[n][];
+            for (int i = 0; i < n; i++) {
+                int q = i * 6, f = Math.max(0, i - 1) * 6, g = Math.min(n - 1, i + 1) * 6;
+                Vector3f w = new Vector3f(pts[q + 3], pts[q + 4], pts[q + 5]), c = new Vector3f(pts[q], pts[q + 1], pts[q + 2]);
+                float len = w.length();
+                if (face) w.set(pts[g] - pts[f], pts[g + 1] - pts[f + 1], pts[g + 2] - pts[f + 2]).cross((float) eye.x - c.x, (float) eye.y - c.y, (float) eye.z - c.z);
+                else c.add(w.x / 2, w.y / 2, w.z / 2);
+                if (w.lengthSquared() < 1.0E-8F) w.set(0, 1, 0);
+                w.normalize(Math.min(len / 2 * ROOM[kind], NEAR_RIBBON * (float) eye.distanceTo(new Vec3(c.x, c.y, c.z))));
+                a[i] = new float[]{c.x - w.x, c.y - w.y, c.z - w.z};
+                b[i] = new float[]{c.x + w.x, c.y + w.y, c.z + w.z};
+            }
+            strip(buffers.getBuffer(RenderType.entityTranslucentEmissive(Ember.tex(KIND[kind], NAMES[Math.floorMod(pal, NAMES.length)]))), p, a, b, t, 1, 1, 1);
+            if (glow > 0.03F) strip(buffers.getBuffer(com.mmmo.client.fx.book.Pen.soft(Ember.tex(KIND[kind], "soft"))), p, a, b, t, (rgb >> 16 & 255) / 255F * glow, (rgb >> 8 & 255) / 255F * glow, (rgb & 255) / 255F * glow);
+        }
+
+        /** 点の並びは先 → 尾、絵の横は尾 → 先。 */
+        private static void strip(VertexConsumer vc, PoseStack.Pose p, float[][] a, float[][] b, float t, float r, float g, float bl) {
+            int n = a.length;
+            float v0 = Ember.row(t), v1 = v0 + Ember.ROW;
             for (int i = 0; i < n - 1; i++) {
-                int a = i * 6, b = a + 6;
-                float u0 = i / (float) (n - 1), u1 = (i + 1) / (float) (n - 1);
-                vert(vc, p, pts[a], pts[a + 1], pts[a + 2], 1, 1, 1, 1, u0, 0, 0xF000F0, 0, 1, 0);
-                vert(vc, p, pts[a] + pts[a + 3], pts[a + 1] + pts[a + 4], pts[a + 2] + pts[a + 5], 1, 1, 1, 1, u0, 1, 0xF000F0, 0, 1, 0);
-                vert(vc, p, pts[b] + pts[b + 3], pts[b + 1] + pts[b + 4], pts[b + 2] + pts[b + 5], 1, 1, 1, 1, u1, 1, 0xF000F0, 0, 1, 0);
-                vert(vc, p, pts[b], pts[b + 1], pts[b + 2], 1, 1, 1, 1, u1, 0, 0xF000F0, 0, 1, 0);
+                float u0 = 1 - i / (float) (n - 1), u1 = 1 - (i + 1) / (float) (n - 1);
+                vert(vc, p, a[i][0], a[i][1], a[i][2], r, g, bl, 1, u0, v0, 0xF000F0, 0, 1, 0);
+                vert(vc, p, b[i][0], b[i][1], b[i][2], r, g, bl, 1, u0, v1, 0xF000F0, 0, 1, 0);
+                vert(vc, p, b[i + 1][0], b[i + 1][1], b[i + 1][2], r, g, bl, 1, u1, v1, 0xF000F0, 0, 1, 0);
+                vert(vc, p, a[i + 1][0], a[i + 1][1], a[i + 1][2], r, g, bl, 1, u1, v0, 0xF000F0, 0, 1, 0);
             }
         }
     }
 
+    /** 当たりの星(前は MIX_FLASH の粒)。本人の目の前では小さく。 */
+    private static final class Star extends Item {
+        float size, roll;
+        int pal;
+
+        @Override
+        void draw(PoseStack.Pose p, MultiBufferSource buffers, ClientLevel level, float pt) {
+            float t = age + pt, d = (float) Minecraft.getInstance().gameRenderer.getMainCamera().getPosition().distanceTo(new Vec3(x, y, z)), h = Math.min(size, d * NEAR_STAR) * 0.8F;
+            org.joml.Quaternionf q = Minecraft.getInstance().gameRenderer.getMainCamera().rotation();
+            Vector3f r = new Vector3f((float) Math.cos(roll), (float) Math.sin(roll), 0).rotate(q).mul(h), u = new Vector3f((float) -Math.sin(roll), (float) Math.cos(roll), 0).rotate(q).mul(h);
+            int rgb = Ember.heat(pal, 0.55F);
+            float glow = Ember.softOf(t * 1.6F);
+            quad(buffers.getBuffer(RenderType.entityTranslucentEmissive(Ember.tex("hit", NAMES[Math.floorMod(pal, NAMES.length)]))), p, r, u, t, 1, 1, 1);
+            if (glow > 0.03F) quad(buffers.getBuffer(com.mmmo.client.fx.book.Pen.soft(Ember.tex("hit", "soft"))), p, r, u, t, (rgb >> 16 & 255) / 255F * glow, (rgb >> 8 & 255) / 255F * glow, (rgb & 255) / 255F * glow);
+        }
+
+        private static void quad(VertexConsumer vc, PoseStack.Pose p, Vector3f r, Vector3f u, float t, float cr, float cg, float cb) {
+            float v0 = Ember.hitRow(t), v1 = v0 + 1F / Ember.HIT_N;
+            vert(vc, p, u.x - r.x, u.y - r.y, u.z - r.z, cr, cg, cb, 1, 0, v0, 0xF000F0, 0, 1, 0);
+            vert(vc, p, u.x + r.x, u.y + r.y, u.z + r.z, cr, cg, cb, 1, 1, v0, 0xF000F0, 0, 1, 0);
+            vert(vc, p, r.x - u.x, r.y - u.y, r.z - u.z, cr, cg, cb, 1, 1, v1, 0xF000F0, 0, 1, 0);
+            vert(vc, p, -r.x - u.x, -r.y - u.y, -r.z - u.z, cr, cg, cb, 1, 0, v1, 0xF000F0, 0, 1, 0);
+        }
+    }
+
+    /** 帯の絵を最後まで進める時刻、星が目の前で取れる大きさ(目からの距離に対して)。 */
+    private static final float EMBER_END = 13.5F, NEAR_STAR = 0.16F;
+    /** 帯の太さの半分が目の近くで取れる大きさ(目からの距離に対して)。 */
+    private static final float NEAR_RIBBON = 0.11F;
+    /** 帯が崩れきるまでの最短の長さ(tick)。 */
+    private static final int EMBER_LEAST = 10;
+
+    /** 当たりの星を出す。 */
+    public static void star(Vec3 at, float size, int pal) {
+        Star s = new Star();
+        s.size = size;
+        s.pal = pal;
+        s.roll = (float) (Math.abs(at.x * 7.3 + at.z * 3.1) % 1.5);
+        add(s, at, 9, 0);
+    }
+
     /** 帯を 1 本張る。edge = 明るい縁の点(先 → 尾)、width = 点ごとの幅の向き(長さが幅)。 */
     public static void ribbon(List<Vec3> edge, List<Vec3> width, int pal, int life, int delay) {
+        ribbon(edge, width, pal, life, delay, false);
+    }
+
+    private static void ribbon(List<Vec3> edge, List<Vec3> width, int pal, int life, int delay, boolean face) {
         if (edge.size() < 2) return;
         Ribbon r = new Ribbon();
         Vec3 o = edge.get(0);
@@ -102,19 +175,21 @@ public final class MixRender {
             r.pts[i * 6 + 3] = (float) w.x; r.pts[i * 6 + 4] = (float) w.y; r.pts[i * 6 + 5] = (float) w.z;
         }
         r.pal = pal;
-        add(r, o, life, delay);
+        double wide = 0;
+        for (Vec3 w : width) wide = Math.max(wide, w.length());
+        r.kind = wide < 0.22 ? 0 : wide < 0.6 ? 1 : 2;
+        r.face = face;
+        add(r, o, Math.max(EMBER_LEAST, life), delay);
     }
 
-    /** 突きの筋: a(尾)から b(先)へ、芯の線から上下左右へ 4 枚。 */
+    /** 突きの筋: a(尾)から b(先)へ、目の方を向く 1 枚。 */
     public static void thrust(Vec3 a, Vec3 b, float w, int pal, int life) {
-        Vec3 dir = b.subtract(a).normalize(), up = Math.abs(dir.y) > 0.9 ? new Vec3(1, 0, 0) : new Vec3(0, 1, 0);
-        Vec3 s1 = dir.cross(up).normalize(), s2 = dir.cross(s1).normalize();
-        for (Vec3 s : new Vec3[]{s1, s1.scale(-1), s2, s2.scale(-1)}) ribbon(List.of(b, a), List.of(s.scale(w)), pal, life, 0);
+        ribbon(List.of(b, b.lerp(a, 0.33), b.lerp(a, 0.67), a), List.of(new Vec3(0, w * 1.6, 0)), pal, life, 0, true);
     }
 
     /** 三日月: 中心 c、面の 2 つの軸 u・v、半径 r、角度 a0 → a1(a1 の側が先)。外の縁が明るく、内へ暗い。 */
     public static void arc(Vec3 c, Vec3 u, Vec3 v, float r, float a0, float a1, float w, int pal, int life, int delay) {
-        int n = 14;
+        int n = Math.max(14, Math.min(56, Math.round(Math.abs(a1 - a0) * r * 2.2F)));   // 大きな輪が多角形に見えないように
         Vec3 un = u.normalize(), vn = v.normalize();
         List<Vec3> edge = new ArrayList<>(), width = new ArrayList<>();
         for (int i = 0; i <= n; i++) {

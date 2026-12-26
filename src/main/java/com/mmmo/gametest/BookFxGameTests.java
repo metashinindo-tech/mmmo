@@ -35,11 +35,13 @@ public class BookFxGameTests {
         for (String keep : new String[]{"dragoon_gale", "dragoon_ultimate", "rift_strike", "paladin_judge", "venom_fog", "hunter_trap", "blizzard", "archmage_ultimate"}) T.check(BookFx.of(keep) == null, keep + " は今のままにする");
         for (String kind : new String[]{"bloom", "tube", "beam", "orb"}) for (String c : new String[]{"phys", "fire", "ice", "thunder", "wind", "dark", "holy"}) texture(kind + "_" + c);
         for (String n : new String[]{"pillar_fire", "pillar_dark", "pillar_phys", "bubble_0", "bubble_1", "bubble_2"}) texture(n);
+        // 焼けて散る絵(client/fx/book/Ember)
+        for (String kind : new String[]{"cut0", "cut1", "heavy", "lap", "line", "hit", "ring", "circle"}) for (String c : new String[]{"phys", "fire", "ice", "thunder", "wind", "dark", "holy", "soft"}) texture("../ember/" + kind + "_" + c);
         helper.succeed();
     }
 
     private static void texture(String name) {
-        T.check(Mmmo.class.getResource("/assets/mmmo/textures/fx/book/" + name + ".png") != null, name + " の絵が無い");
+        T.check(Mmmo.class.getResource(("/assets/mmmo/textures/fx/book/" + name + ".png").replace("book/../", "")) != null, name + " の絵が無い");
     }
 
     /** 三連矢が当たると、相手の足元へ束ね針の合図が 1 本ごとに届く。通常の矢(スキル無し)では送らない。 */

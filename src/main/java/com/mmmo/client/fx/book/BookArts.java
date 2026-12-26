@@ -508,7 +508,7 @@ final class BookArts {
     // ================================================================== 重い打撃
 
     /** 打痕: 打った向きへ岩の板が突き抜け、熱いひびが走って砕ける。 */
-    private static void rockMark(Pen p, float s, BookShows.Show w) {
+    static void rockMark(Pen p, float s, BookShows.Show w) {
         if (s < 0) return;
         int n = w.crit ? 11 : 7;
         float big = w.crit ? 1.35F : 1;
@@ -545,7 +545,7 @@ final class BookArts {
     }
 
     /** 地砕き: 足元から奥へ、地面のブロックが次々に跳ね上がって元へ戻る。w.len = 奥までの長さ。 */
-    private static void groundPop(Pen p, float s, BookShows.Show w) {
+    static void groundPop(Pen p, float s, BookShows.Show w) {
         wedges(p, s, 6, 0.7F, WHITE, w.pale, v(-0.5F, 1.0F, 0));
         float big = w.crit ? 1.5F : 1, z = 0.4F;
         int half = w.crit ? 2 : 1, n = Math.min(26, Math.max(10, Math.round(w.len / z)));
@@ -580,7 +580,7 @@ final class BookArts {
     }
 
     /** 地うねり: 自分の周りの地面が輪になって跳ね、外へ走る。w.len = 半径。 */
-    private static void groundWave(Pen p, float s, BookShows.Show w) {
+    static void groundWave(Pen p, float s, BookShows.Show w) {
         wedges(p, s, 6, 0.6F, WHITE, w.pale, v(-0.5F, 1.0F, 0));
         float big = w.crit ? 1.4F : 1, z = 0.46F, rm = Math.min(4.6F, w.len), ox = -w.dist, near = Math.min(rm * 0.5F, 1.75F);
         int m = (int) Math.ceil(rm / z);
@@ -593,7 +593,7 @@ final class BookArts {
     }
 
     /** 押し壁: 盾の前に光る板を並べた湾曲した壁が出て敵ごと押し、外側から剥がれて砕ける。 */
-    private static void pressWall(Pen p, float s, BookShows.Show w) {
+    static void pressWall(Pen p, float s, BookShows.Show w) {
         if (s < 0) return;
         float m = w.crit ? 1.4F : 1, z = 0.34F * m, x0 = -0.62F + 1.7F * m * (1 - exp(-s * 0.3F));
         boolean hot = s < 1;
@@ -692,7 +692,7 @@ final class BookArts {
         }
     }
 
-    private static void smoke(Pen p, Vector3f o, float u, int full, int sd) {
+    static void smoke(Pen p, Vector3f o, float u, int full, int sd) {
         for (int i = 0; i < p.n(full); i++) {
             float life = 7 + 8 * p.h(i, sd), a = i * 2.4F, q = 1 - exp(-u * 0.35F), z = (0.12F + 0.24F * p.h(i, sd + 1)) * (1 - u / life) + 0.01F;
             if (u < 0 || u > life) continue;
@@ -710,7 +710,7 @@ final class BookArts {
     }
 
     /** 毒しぶき: 体から毒の泡が一斉に膨らみ、次々に割れて滴が飛ぶ。 */
-    private static void venom(Pen p, float s, BookShows.Show w) {
+    static void venom(Pen p, float s, BookShows.Show w) {
         if (s < 0) return;
         int n = p.n(w.crit ? 40 : 27);
         for (int i = 0; i < n; i++) {
@@ -908,7 +908,7 @@ final class BookArts {
     }
 
     /** 矢しぐれ: 最初の 1 束が敵に当たり、続けて一帯(半径 w.len)へ降って刺さる。 */
-    private static void arrowRain(Pen p, float s, BookShows.Show w) {
+    static void arrowRain(Pen p, float s, BookShows.Show w) {
         int n = p.n(w.crit ? 44 : 26);
         float r = Math.max(2.2F, w.len);
         Vector3f d = v(0.3F, -1, 0.05F).normalize();
@@ -973,7 +973,7 @@ final class BookArts {
     }
 
     /** 雷の枝: 1.5 tick ごとに形を変える。 */
-    private static void bolts(Pen p, float s, Vector3f o, int[] e, float big) {
+    static void bolts(Pen p, float s, Vector3f o, int[] e, float big) {
         if (s > 13) return;
         int f = (int) (s / 1.5F), n = 7;
         for (int i = 0; i < 9; i++) {
@@ -1199,7 +1199,7 @@ final class BookArts {
     }
 
     /** 地走り: 足元から相手へ属性の棘が順に突き出し、相手の真下で一番大きい。 */
-    private static void runner(Pen p, float s, BookShows.Show w) {
+    static void runner(Pen p, float s, BookShows.Show w) {
         int[] e = EL[w.pal];
         int el = e[3];
         float m = w.crit ? 1.35F : 1, x0 = -w.dist + 0.8F;

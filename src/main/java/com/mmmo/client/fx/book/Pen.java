@@ -35,6 +35,7 @@ public final class Pen {
         int rgb;
         float alpha;
         ResourceLocation tex;
+        boolean add;
     }
 
     private final List<Quad> pool = new ArrayList<>();
@@ -49,6 +50,8 @@ public final class Pen {
     final Vector3f cam = new Vector3f(), right = new Vector3f(), up = new Vector3f();
     /** 重ねる板を目の方へ寄せる長さ(ブロック)。この描き方は奥行きも書くので、並べる順だけでなく場所もずらす。 */
     float bias;
+    /** 本人視点で自分の技を見ている(目の前が光で埋まらないように、帯・星・にじみを控えめにする)。 */
+    boolean eyes;
     BlockState ground;
     /** 地面の粒の色(上・中)。 */
     int[] dirt = {0x7FAE4E, 0x86603F};
@@ -89,13 +92,23 @@ public final class Pen {
         return oz + (x * fz + z * fx) * k;
     }
 
+    /** 光のにじみ(加算。奥行きは書かない)。 */
+    private static final java.util.Map<ResourceLocation, RenderType> SOFT = new java.util.HashMap<>();
+
+    public static RenderType soft(ResourceLocation tex) {
+        return SOFT.computeIfAbsent(tex, k -> RenderType.create("mmmo_ember_soft_" + k.getPath().replaceAll("[^a-z0-9]", "_"), com.mojang.blaze3d.vertex.DefaultVertexFormat.NEW_ENTITY, com.mojang.blaze3d.vertex.VertexFormat.Mode.QUADS, 4096, false, false,
+                RenderType.CompositeState.builder().setShaderState(net.minecraft.client.renderer.RenderStateShard.RENDERTYPE_EYES_SHADER).setTextureState(new net.minecraft.client.renderer.RenderStateShard.TextureStateShard(k, true, false))
+                        .setTransparencyState(net.minecraft.client.renderer.RenderStateShard.LIGHTNING_TRANSPARENCY).setCullState(net.minecraft.client.renderer.RenderStateShard.NO_CULL).setWriteMaskState(net.minecraft.client.renderer.RenderStateShard.COLOR_WRITE)
+                        .createCompositeState(false)));
+    }
+
     void end() {
-        glow.sort((a, b) -> Float.compare(b.depth, a.depth));
+        glow.sort((a, b) -> a.add != b.add ? (a.add ? 1 : -1) : Float.compare(b.depth, a.depth));   // にじみは最後に
         ResourceLocation last = null;
         VertexConsumer vc = null;
         PoseStack.Pose p = pose.last();
         for (Quad q : glow) {
-            if (vc == null || !q.tex.equals(last)) vc = buffers.getBuffer(RenderType.entityTranslucentEmissive(last = q.tex));
+            if (vc == null || !q.tex.equals(last)) vc = buffers.getBuffer(q.add ? soft(last = q.tex) : RenderType.entityTranslucentEmissive(last = q.tex));
             float r = (q.rgb >> 16 & 255) / 255F, g = (q.rgb >> 8 & 255) / 255F, b = (q.rgb & 255) / 255F;
             for (int i = 0; i < 4; i++) {
                 float x = q.p[i * 3], y = q.p[i * 3 + 1], z = q.p[i * 3 + 2];
@@ -220,6 +233,7 @@ public final class Pen {
         q.tex = tex;
         q.u0 = q.v0 = 0;
         q.u1 = q.v1 = 1;
+        q.add = false;
         glow.add(q);
         return q;
     }
@@ -234,6 +248,16 @@ public final class Pen {
 
     void tri(Vector3f a, Vector3f b, Vector3f c, int rgb, float alpha) {
         quad(a, b, c, c, rgb, alpha, WHITE);
+    }
+
+    /** 絵の一部を 4 つの角へ(a = 左上、b = 右上、c = 右下、d = 左下)。add = にじみとして足す。 */
+    void tex(ResourceLocation tex, Vector3f a, Vector3f b, Vector3f c, Vector3f d, float u0, float v0, float u1, float v1, int rgb, float alpha, boolean add) {
+        Quad q = quad(a, b, c, d, rgb, alpha, tex);
+        q.u0 = u0;
+        q.v0 = v0;
+        q.u1 = u1;
+        q.v1 = v1;
+        q.add = add;
     }
 
     /** 絵の 1 コマ(列 col / cols、行 row / rows)を、中心 c・右 r・上 u・幅 w・高さ hh の板で。u0〜u1 = コマの中で使う幅。 */

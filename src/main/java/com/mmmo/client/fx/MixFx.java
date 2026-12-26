@@ -798,7 +798,7 @@ public final class MixFx {
 
     /** 小さな閃光(案3 の当たりと同じ絵)。 */
     private static void flashAt(Minecraft mc, Vec3 at, float size, int pal) {
-        px(mc, ModParticles.MIX_FLASH.get(), at, Vec3.ZERO).ifPresent(q -> q.palette(pal).size(size, size).life(6).step(2));
+        MixRender.star(at, size * 1.25F, pal);   // 2026-12-26: 焼けて散る星へ
     }
 
     /** 傾けた三日月(side = +1 で左前・-1 で右前の面。tilt = 0 で縦、π/2 で横)。 */
@@ -1817,11 +1817,16 @@ public final class MixFx {
         Vec3 look = s.look(), lat = new Vec3(s.lx, 0, s.lz), up = new Vec3(0, 1, 0);
         Add add = addOf(pal);
         if (e > 3) MixRender.helix(ground(s.level, s.body(0.5)).add(0, 0.1, 0), up, lat, look, 0.6F, 1.5F, 1.8F, 0.16F, pal, e + 2, 0);
-        for (int t = 0; t < e; t += 3) s.later(t, () -> glints(mc, s.rand, staff(s), side(2, own, s.rand), 0.5, Vec3.ZERO, pal));
+        if (!own || !mc.options.getCameraType().isFirstPerson()) for (int t = 0; t < e; t += 3) s.later(t, () -> glints(mc, s.rand, staff(s), side(2, own, s.rand), 0.5, Vec3.ZERO, pal));
         s.later(e, () -> {
             // 2026-12-08: 閃光を大きく・火花を倍に・色ごとの上乗せを強く、足元に色ごとの小さな輪と軽い揺れ
             Vec3 tip = staff(s);
             flashAt(mc, tip, SPELL_FLASH, pal);
+            if (own && mc.options.getCameraType().isFirstPerson()) {   // 本人視点では、手元の火花・炎・欠片が画面を塞ぐので出さない(2026-12-26)
+                if (pal == PixelParticle.ICE) iceRing(s, ground(s.level, s.body(0.5)), SPELL_RING, SPELL_RING_N, 0.6F, 0);
+                else ringAdd(s, ground(s.level, s.body(0.5)), SPELL_RING, SPELL_RING_N, 0.6F, 0, add, pal);
+                return;
+            }
             sparks(mc, s.rand, tip, side(SPELL_SPARKS, own, s.rand), 0.28, pal);
             glints(mc, s.rand, tip, side(4, own, s.rand), 0.7, look.scale(0.05), pal);
             switch (add) {
@@ -1833,7 +1838,7 @@ public final class MixFx {
                     MixRender.arc(tip, look, lat, 0.5F, (float) Math.PI, (float) (Math.PI * 2.6), 0.2F, pal, 6, 1);
                 }
             }
-            if (color == com.mmmo.skill.fx.SpellHits.ICE) iceRing(s, ground(s.level, s.body(0.5)), SPELL_RING, SPELL_RING_N, 0.6F, 0);
+            if (pal == PixelParticle.ICE) iceRing(s, ground(s.level, s.body(0.5)), SPELL_RING, SPELL_RING_N, 0.6F, 0);
             else ringAdd(s, ground(s.level, s.body(0.5)), SPELL_RING, SPELL_RING_N, 0.6F, 0, add, pal);
         });
         if (own) s.shake(e, SPELL_SHAKE, 4);
